@@ -48,7 +48,7 @@ data class ThemePrefs(
     val uiHaptics: Boolean = false,
     /** Dedicated SoundDrop Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
     val lastWaveTheme: Boolean = false,
-    val useLegacyColors: Boolean = true,
+    val useLegacyColors: Boolean = false,
     val appIcon: AppIcon = AppIcon.DEFAULT,
 )
 
@@ -85,7 +85,7 @@ class ThemePreferences @Inject constructor(
                 hideNavTabs = p.readSafely(Keys.HIDE_NAV_TABS) ?: false,
                 uiHaptics = p.readSafely(Keys.UI_HAPTICS) ?: false,
                 lastWaveTheme = p.readSafely(Keys.LASTWAVE_THEME) ?: false,
-                useLegacyColors = p.readSafely(Keys.USE_LEGACY_COLORS) ?: true,
+                useLegacyColors = p.readSafely(Keys.USE_LEGACY_COLORS) ?: false,
                 appIcon = AppIcon.fromId(p.readSafely(Keys.APP_ICON)),
             )
         }

@@ -115,7 +115,7 @@ enum class SeekbarStyle(val id: String) {
                 return entries.firstOrNull { it.id == id }
                     ?: if (legacyWavyEnabled == true) WAVY else DEFAULT
             }
-            return if (legacyWavyEnabled == true) WAVY else DEFAULT
+            return if (legacyWavyEnabled == false) DEFAULT else WAVY
         }
     }
 }
@@ -231,18 +231,18 @@ data class MiscSettings(
     val crossfadeSeconds: Int = 5,
     /** Player seekbar visual style (Default, Wavy, Waveform). */
     val lyricsStyle: LyricsStyle = LyricsStyle.DEFAULT,
-    val seekbarStyle: SeekbarStyle = SeekbarStyle.DEFAULT,
+    val seekbarStyle: SeekbarStyle = SeekbarStyle.WAVY,
     /** Animated wavy seekbar in the player (kept for backward compatibility). */
     val wavySeekbarEnabled: Boolean = (seekbarStyle == SeekbarStyle.WAVY),
     val rotatingBackgroundEnabled: Boolean = true,
     /** When true, animates fluid rotating artwork in the lyrics background.
      *  When false (default), uses static blurred artwork background in the lyrics view. */
-    val lyricsRotatingBackgroundEnabled: Boolean = true,
+    val lyricsRotatingBackgroundEnabled: Boolean = false,
     /** When true (default), fluid background motion dynamically surges and pulses to musical beats.
      *  When false, fluid background moves at a steady constant speed. */
     val fluidBeatSyncEnabled: Boolean = false,
     /** When true, keeps the screen from turning off when the user has the lyrics view open. */
-    val keepLyricsScreenAwake: Boolean = true,
+    val keepLyricsScreenAwake: Boolean = false,
     /** Seconds of inactivity before the floating lyrics buttons (font size,
      *  fullscreen) fade out on the Lyrics screen; 0 = Never. Default 5. */
     val lyricsButtonsAutoHideSeconds: Int = 5,
@@ -650,7 +650,7 @@ class SettingsPreferences @Inject constructor(
                 httpAddons = resolvedAddons,
                 canvasEnabled = p.readSafely(Keys.CANVAS_ENABLED) ?: true,
                 canvasFullBleed = p.readSafely(Keys.CANVAS_FULL_BLEED) ?: true,
-                canvasGradientBlurEnabled = p.readSafely(Keys.CANVAS_GRADIENT_BLUR_ENABLED) ?: false,
+                canvasGradientBlurEnabled = p.readSafely(Keys.CANVAS_GRADIENT_BLUR_ENABLED) ?: true,
                 canvasOverCellular = p.readSafely(Keys.CANVAS_OVER_CELLULAR) ?: true,
                 podcastsEnabled = p.readSafely(Keys.PODCASTS_ENABLED) ?: true,
                 stopPlaybackOnTaskRemoved = p.readSafely(Keys.STOP_PLAYBACK_ON_TASK_REMOVED) ?: false,
