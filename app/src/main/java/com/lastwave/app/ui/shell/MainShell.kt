@@ -1383,8 +1383,8 @@ private fun JoinSupportDialog(
                         ) {
                             Box(contentAlignment = Alignment.Center) {
                                 Icon(
-                                    imageVector = Icons.AutoMirrored.Filled.Send,
-                                    contentDescription = "Developer Official_1f81",
+                                    imageVector = Icons.AutoMirrored.Rounded.Send,
+                                    contentDescription = "Material You Channel",
                                     tint = Color(0xFF24A1DE),
                                     modifier = Modifier.size(18.dp),
                                 )

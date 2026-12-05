@@ -1272,19 +1272,7 @@ fun SettingsScreen(
                                 isHighlighted = (highlightedSettingId == "appearance.amoled"),
                             )
                             4 -> SettingsToggleCard(
-                                icon = Icons.Filled.Palette,
-                                iconContainer = MaterialTheme.colorScheme.secondaryContainer,
-                                iconTint = MaterialTheme.colorScheme.onSecondaryContainer,
-                                title = stringResource(R.string.settings_legacy_colors),
-                                subtitle = stringResource(R.string.settings_legacy_colors_sub),
-                                checked = theme?.useLegacyColors ?: false,
-                                enabled = !(theme?.amoled ?: true),
-                                onCheckedChange = viewModel::setLegacyColors,
-                                position = position,
-                                isHighlighted = (highlightedSettingId == "appearance.legacy_colors"),
-                            )
-                            5 -> SettingsToggleCard(
-                                icon = Icons.Filled.Palette,
+                                icon = Icons.Rounded.Palette,
                                 iconContainer = MaterialTheme.colorScheme.primaryContainer,
                                 iconTint = MaterialTheme.colorScheme.onPrimaryContainer,
                                 title = stringResource(R.string.settings_dynamic_color),
