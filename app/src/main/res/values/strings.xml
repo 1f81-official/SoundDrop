@@ -1082,8 +1082,8 @@
     <string name="set_yt_hist_off">Off • listening in SoundDrop stays out of your YouTube Music history</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">On • your track, quality and cover show on your Discord profile</string>
-    <string name="set_discord_off">Off • SoundDrop stays off your Discord profile</string>
-    <string name="set_tg_sub">Join @xaero_community on Telegram</string>
+    <string name="set_discord_off">Off • LastWave stays off your Discord profile</string>
+    <string name="set_tg_sub">Join @clashprojects on Telegram</string>
     <string name="set_discord_support">Discord Support</string>
     <string name="set_discord_support_sub">Join our Discord community</string>
     <string name="set_more_apps_sub">Developer @official_1f81 on Telegram</string>
