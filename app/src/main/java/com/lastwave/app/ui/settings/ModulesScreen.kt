@@ -15,12 +15,15 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.Add
-import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.Extension
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.ArrowDownward
+import androidx.compose.material.icons.rounded.ArrowUpward
+import androidx.compose.material.icons.rounded.Delete
+import androidx.compose.material.icons.rounded.Extension
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -48,9 +51,9 @@ import com.lastwave.app.R
 import com.lastwave.app.data.plugin.InstalledProviderModule
 import com.lastwave.app.ui.player.MiniPlayerAwareSnackbarHost
 
-import androidx.compose.material.icons.filled.Cloud
-import androidx.compose.material.icons.filled.Edit
-import androidx.compose.material.icons.filled.Refresh
+import androidx.compose.material.icons.rounded.Cloud
+import androidx.compose.material.icons.rounded.Edit
+import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.TextButton
@@ -73,6 +76,7 @@ fun ModulesScreen(
     val notice by viewModel.notice.collectAsStateWithLifecycle()
     val preferModules by viewModel.preferModules.collectAsStateWithLifecycle()
     val httpAddons by viewModel.httpAddons.collectAsStateWithLifecycle()
+    val addonRace by viewModel.addonRace.collectAsStateWithLifecycle()
     val addonHealthMap by viewModel.addonHealthMap.collectAsStateWithLifecycle()
 
     var showAddonDialog by remember { mutableStateOf(false) }
@@ -142,7 +146,7 @@ fun ModulesScreen(
                 title = { Text(stringResource(R.string.settings_modules_title)) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
-                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null)
+                        Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = null)
                     }
                 },
             )
@@ -168,7 +172,7 @@ fun ModulesScreen(
                 )
             }
 
-            items(httpAddons, key = { it.id }) { addon ->
+            itemsIndexed(httpAddons, key = { _, it -> it.id }) { index, addon ->
                 val health = addonHealthMap[addon.id]
                 Card(
                     shape = RoundedCornerShape(20.dp),
@@ -183,7 +187,7 @@ fun ModulesScreen(
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
                             Icon(
-                                Icons.Filled.Cloud,
+                                Icons.Rounded.Cloud,
                                 contentDescription = null,
                                 tint = if (health is AddonHealth.Unreachable) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.size(28.dp),
@@ -234,11 +238,20 @@ fun ModulesScreen(
                                 modifier = Modifier.weight(1f),
                             )
                             Row(verticalAlignment = Alignment.CenterVertically) {
+                                // Order only matters when addons are asked one after another.
+                                if (!addonRace && httpAddons.size > 1) {
+                                    IconButton(onClick = { viewModel.moveAddon(addon.id, -1) }, enabled = index > 0) {
+                                        Icon(Icons.Rounded.ArrowUpward, contentDescription = stringResource(R.string.mod_move_up_cd))
+                                    }
+                                    IconButton(onClick = { viewModel.moveAddon(addon.id, 1) }, enabled = index < httpAddons.lastIndex) {
+                                        Icon(Icons.Rounded.ArrowDownward, contentDescription = stringResource(R.string.mod_move_down_cd))
+                                    }
+                                }
                                 IconButton(
                                     onClick = { viewModel.testAddon(addon.id) },
                                     enabled = !busy,
                                 ) {
-                                    Icon(Icons.Filled.Refresh, contentDescription = stringResource(R.string.mod_test_cd))
+                                    Icon(Icons.Rounded.Refresh, contentDescription = stringResource(R.string.mod_test_cd))
                                 }
                                 IconButton(
                                     onClick = {
@@ -247,14 +260,43 @@ fun ModulesScreen(
                                         showAddonDialog = true
                                     },
                                 ) {
-                                    Icon(Icons.Filled.Edit, contentDescription = stringResource(R.string.mod_edit_cd))
+                                    Icon(Icons.Rounded.Edit, contentDescription = stringResource(R.string.mod_edit_cd))
                                 }
                                 IconButton(
                                     onClick = { viewModel.removeAddon(addon.id) },
                                 ) {
-                                    Icon(Icons.Filled.Delete, contentDescription = stringResource(R.string.mod_remove_cd))
+                                    Icon(Icons.Rounded.Delete, contentDescription = stringResource(R.string.mod_remove_cd))
                                 }
                             }
+                        }
+                    }
+                }
+            }
+
+            if (httpAddons.size > 1) {
+                item {
+                    Card(
+                        shape = RoundedCornerShape(20.dp),
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(
+                            containerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.6f),
+                        ),
+                    ) {
+                        Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Column(Modifier.weight(1f)) {
+                                Text(
+                                    stringResource(if (addonRace) R.string.mod_addon_race else R.string.mod_addon_order),
+                                    fontWeight = FontWeight.Bold,
+                                    style = MaterialTheme.typography.titleMedium,
+                                )
+                                Text(
+                                    stringResource(if (addonRace) R.string.mod_addon_race_desc else R.string.mod_addon_order_desc),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                            Spacer(Modifier.width(12.dp))
+                            Switch(checked = addonRace, onCheckedChange = viewModel::setAddonRace)
                         }
                     }
                 }
@@ -277,7 +319,7 @@ fun ModulesScreen(
                         modifier = Modifier.padding(horizontal = 18.dp, vertical = 14.dp).fillMaxWidth(),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Icon(if (httpAddons.isEmpty()) Icons.Filled.Cloud else Icons.Filled.Add, contentDescription = null)
+                        Icon(if (httpAddons.isEmpty()) Icons.Rounded.Cloud else Icons.Rounded.Add, contentDescription = null)
                         Spacer(Modifier.width(16.dp))
                         Column(Modifier.weight(1f)) {
                             Text(
@@ -332,7 +374,7 @@ fun ModulesScreen(
                         if (busy) {
                             ExpressiveInlineLoadingIndicator(size = 22.dp)
                         } else {
-                            Icon(Icons.Filled.Add, contentDescription = null)
+                            Icon(Icons.Rounded.Add, contentDescription = null)
                         }
                         Spacer(Modifier.width(16.dp))
                         Column(Modifier.weight(1f)) {
@@ -387,7 +429,7 @@ private fun ModuleRow(
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 12.dp).fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Icon(Icons.Filled.Extension, contentDescription = null)
+            Icon(Icons.Rounded.Extension, contentDescription = null)
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
                 Text(manifest.name.ifBlank { manifest.id }, fontWeight = FontWeight.Bold)
@@ -399,7 +441,7 @@ private fun ModuleRow(
             }
             Switch(checked = module.enabled, onCheckedChange = onToggle)
             IconButton(onClick = onRemove) {
-                Icon(Icons.Filled.Delete, contentDescription = null)
+                Icon(Icons.Rounded.Delete, contentDescription = null)
             }
         }
     }

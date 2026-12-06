@@ -3,8 +3,8 @@
 package com.lastwave.app.ui.player
 
 import com.lastwave.app.data.local.SeekbarStyle
-import androidx.compose.material.icons.outlined.AddCircleOutline
-import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.rounded.AddCircleOutline
+import androidx.compose.material.icons.rounded.CheckCircle
 import com.lastwave.app.data.playlist.isLikedIn
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.border
@@ -28,7 +28,7 @@ import com.lastwave.app.playback.haptics.MusicHapticsConfig
 import com.lastwave.app.playback.haptics.MusicHapticsEngineMode
 import com.lastwave.app.playback.haptics.MusicHapticsIntensity
 import com.lastwave.app.playback.haptics.MusicHapticsMode
-import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateContentSize
@@ -127,46 +127,44 @@ import coil.compose.AsyncImage
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.AllInclusive
-import androidx.compose.material.icons.filled.Add
-import androidx.compose.material.icons.filled.Remove
-import androidx.compose.material.icons.filled.ClearAll
-import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.DeleteOutline
-import androidx.compose.material.icons.filled.DragHandle
-import androidx.compose.material.icons.filled.ErrorOutline
-import androidx.compose.material.icons.filled.ExpandMore
-import androidx.compose.material.icons.filled.FastForward
-import androidx.compose.material.icons.filled.FastRewind
-import androidx.compose.material.icons.filled.FormatQuote
-import androidx.compose.material.icons.filled.Favorite
-import androidx.compose.material.icons.filled.GraphicEq
-import androidx.compose.material.icons.filled.Headphones
-import androidx.compose.material.icons.filled.MoreVert
-import androidx.compose.material.icons.filled.Lock
-import androidx.compose.material.icons.filled.LockOpen
-import androidx.compose.material.icons.filled.MusicNote
-import androidx.compose.material.icons.filled.Pause
-import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.PlaylistAdd
-import androidx.compose.material.icons.filled.QueueMusic
-import androidx.compose.material.icons.filled.Repeat
-import androidx.compose.material.icons.filled.RepeatOne
-import androidx.compose.material.icons.filled.Shuffle
-import androidx.compose.material.icons.filled.SkipNext
-import androidx.compose.material.icons.filled.SkipPrevious
-import androidx.compose.material.icons.filled.Timer
-import androidx.compose.material.icons.filled.Visibility
-import androidx.compose.material.icons.filled.Lock
-import androidx.compose.material.icons.filled.LockOpen
-import androidx.compose.material.icons.filled.RestartAlt
-import androidx.compose.material.icons.filled.VolumeMute
-import androidx.compose.material.icons.filled.VolumeUp
-import androidx.compose.material.icons.filled.SmartDisplay
-import androidx.compose.material.icons.filled.AutoAwesome
-import androidx.compose.material.icons.filled.Tune
-import androidx.compose.material.icons.automirrored.filled.ArrowForwardIos
-import androidx.compose.material.icons.outlined.FavoriteBorder
+import androidx.compose.material.icons.rounded.AllInclusive
+import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.Remove
+import androidx.compose.material.icons.rounded.ClearAll
+import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.DeleteOutline
+import androidx.compose.material.icons.rounded.DragHandle
+import androidx.compose.material.icons.rounded.ErrorOutline
+import androidx.compose.material.icons.rounded.ExpandMore
+import androidx.compose.material.icons.rounded.FastForward
+import androidx.compose.material.icons.rounded.FastRewind
+import androidx.compose.material.icons.rounded.FormatQuote
+import androidx.compose.material.icons.rounded.Favorite
+import androidx.compose.material.icons.rounded.GraphicEq
+import androidx.compose.material.icons.rounded.Headphones
+import androidx.compose.material.icons.rounded.MoreVert
+import androidx.compose.material.icons.rounded.Lock
+import androidx.compose.material.icons.rounded.LockOpen
+import androidx.compose.material.icons.rounded.MusicNote
+import androidx.compose.material.icons.rounded.Pause
+import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.PlaylistAdd
+import androidx.compose.material.icons.rounded.QueueMusic
+import androidx.compose.material.icons.rounded.Repeat
+import androidx.compose.material.icons.rounded.RepeatOne
+import androidx.compose.material.icons.rounded.Shuffle
+import androidx.compose.material.icons.rounded.SkipNext
+import androidx.compose.material.icons.rounded.SkipPrevious
+import androidx.compose.material.icons.rounded.Timer
+import androidx.compose.material.icons.rounded.Visibility
+import androidx.compose.material.icons.rounded.RestartAlt
+import androidx.compose.material.icons.rounded.VolumeMute
+import androidx.compose.material.icons.rounded.VolumeUp
+import androidx.compose.material.icons.rounded.SmartDisplay
+import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.Tune
+import androidx.compose.material.icons.automirrored.rounded.ArrowForwardIos
+import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -212,7 +210,7 @@ import androidx.compose.ui.BiasAlignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.drawWithContent
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.platform.LocalContext
@@ -299,9 +297,9 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.combine
-import androidx.compose.material.icons.filled.Timer
 import com.lastwave.app.ui.common.ExpressiveInlineLoadingIndicator
 import com.lastwave.app.ui.common.ExpressiveMotion
+import com.lastwave.app.ui.support.SupportPromptArtwork
 import com.lastwave.app.ui.common.PlaylistCover
 import com.lastwave.app.ui.common.TrackContextMenuSheet
 import com.lastwave.app.ui.common.TrackMenuCapabilities
@@ -347,12 +345,17 @@ internal fun FullPlayerLandscape(
     state: MusicPlayerState,
     player: MusicPlayer,
     progressState: StateFlow<PlaybackProgressState>?,
+    lyricsState: LyricsUiState = LyricsUiState.Idle,
+    lyricsOffsetMs: Long = 0L,
+    nowPlayingMiniLyricsEnabled: Boolean = false,
     seekbarStyle: SeekbarStyle = SeekbarStyle.DEFAULT,
+    nowPlayingDesign: com.lastwave.app.data.local.NowPlayingDesign = com.lastwave.app.data.local.NowPlayingDesign.CLASSIC,
     wavySeekbarEnabled: Boolean = (seekbarStyle == SeekbarStyle.WAVY),
     showSleeveCanvas: Boolean,
     canvas: com.lastwave.app.data.canvas.CanvasArtwork?,
     /** Off = framed sleeve in the left pane, like the single-column layout. */
     canvasFullBleed: Boolean = true,
+    hideArtwork: Boolean = false,
     ambientColor: Color,
     ambientCompanion: Color,
     ambientDeep: Color,
@@ -368,21 +371,22 @@ internal fun FullPlayerLandscape(
     onOpenSignalPath: () -> Unit = {},
     autoMixUi: AutoMixPopupState,
     onOpenAudioControls: () -> Unit = {},
-    musicVideoEnabled: Boolean = true,
-    showAutoEqInVolumePanel: Boolean = true,
     isVideoActive: Boolean = false,
     onCloseVideo: () -> Unit = {},
     onEnterFullscreen: () -> Unit = {},
-    onToggleVideo: (() -> Unit)? = null,
     resolvedArtworkUrl: String? = null,
 ) {
+    val playerForeground = LocalPlayerForeground.current
     val windowActive = rememberPlayerWindowActive()
 
     Row(
         modifier = Modifier.fillMaxSize(),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        LandscapeArtworkPane(
+        SupportPromptArtwork(Modifier.weight(1f).fillMaxHeight(), accent = ambientColor) {
+        if (hideArtwork) {
+            Spacer(Modifier.fillMaxSize())
+        } else LandscapeArtworkPane(
             track = track,
             state = state,
             player = player,
@@ -395,18 +399,40 @@ internal fun FullPlayerLandscape(
             isVideoActive = isVideoActive,
             onCloseVideo = onCloseVideo,
             onEnterFullscreen = onEnterFullscreen,
-            modifier = Modifier.weight(1f),
+            modifier = Modifier.fillMaxSize(),
         )
+        }
 
         // Right Column: Controls & Metadata
         Column(
             modifier = Modifier
                 .weight(1.15f)
                 .fillMaxHeight()
+                .verticalScroll(rememberScrollState())
                 .padding(start = 12.dp, end = 32.dp, top = 12.dp, bottom = 12.dp),
             verticalArrangement = Arrangement.Center,
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
+            val resolvedProgressState = progressState ?: player.progressState
+            val miniLyricsCandidate = nowPlayingMiniLyricsEnabled &&
+                eligibleSyncedLines(lyricsState, lyricsTrackKey(track)) != null
+
+            NowPlayingMiniLyrics(
+                enabled = nowPlayingMiniLyricsEnabled,
+                trackKey = lyricsTrackKey(track),
+                lyricsState = lyricsState,
+                progressState = resolvedProgressState,
+                isPlaying = state.isPlaying,
+                lyricsOffsetMs = lyricsOffsetMs,
+                onOpenFullLyrics = { onTabChange(FullPlayerTab.LYRICS) },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 4.dp),
+            )
+            if (miniLyricsCandidate) {
+                Spacer(Modifier.height(6.dp))
+            }
+
             Row(
                 Modifier
                     .fillMaxWidth()
@@ -420,7 +446,7 @@ internal fun FullPlayerLandscape(
                             letterSpacing = (-0.35).sp,
                             fontWeight = FontWeight.ExtraBold,
                         ),
-                        color = Color.White,
+                        color = playerForeground,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                         modifier = Modifier
@@ -444,7 +470,7 @@ internal fun FullPlayerLandscape(
                                     fontSize = 17.sp,
                                     fontWeight = FontWeight.Medium,
                                 ),
-                                color = Color.White.copy(alpha = 0.72f),
+                                color = playerForeground.copy(alpha = 0.72f),
                                 maxLines = 1,
                                 modifier = Modifier
                                     .clickable(
@@ -460,7 +486,7 @@ internal fun FullPlayerLandscape(
                                         fontSize = 17.sp,
                                         fontWeight = FontWeight.Normal,
                                     ),
-                                    color = Color.White.copy(alpha = 0.50f),
+                                    color = playerForeground.copy(alpha = 0.50f),
                                     maxLines = 1,
                                 )
                             }
@@ -491,8 +517,8 @@ internal fun FullPlayerLandscape(
                         onClick = hapticClick { onTabChange(FullPlayerTab.LYRICS) },
                         interactionSource = lyricsInteraction,
                         shape = CircleShape,
-                        color = liquidGlassContainerColor(Color.White.copy(alpha = 0.14f)),
-                        contentColor = Color.White.copy(alpha = 0.90f),
+                        color = liquidGlassContainerColor(playerForeground.copy(alpha = 0.14f)),
+                        contentColor = playerForeground.copy(alpha = 0.90f),
                         tonalElevation = 0.dp,
                         shadowElevation = 0.dp,
                         modifier = Modifier
@@ -504,7 +530,7 @@ internal fun FullPlayerLandscape(
                     ) {
                         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                             Icon(
-                                Icons.Filled.FormatQuote,
+                                Icons.Rounded.FormatQuote,
                                 contentDescription = "Show lyrics",
                                 modifier = Modifier.size(26.dp),
                             )
@@ -513,10 +539,10 @@ internal fun FullPlayerLandscape(
                 }
             }
 
-            Spacer(Modifier.height(20.dp))
+            Spacer(Modifier.height(if (miniLyricsCandidate) 12.dp else 18.dp))
 
             SeekBar(
-                progressState = progressState ?: player.progressState,
+                progressState = resolvedProgressState,
                 isPlaying = state.isPlaying,
                 trackKey = track.videoId ?: "${track.artist}|${track.title}",
                 seekbarStyle = seekbarStyle,
@@ -542,20 +568,17 @@ internal fun FullPlayerLandscape(
                 onClick = onOpenSignalPath,
                 modifier = Modifier.offset(y = (-2).dp),
             )
-            Spacer(Modifier.height(14.dp))
+            Spacer(Modifier.height(if (miniLyricsCandidate) 10.dp else 14.dp))
 
-            MainControls(state, player, isTranslucent = LocalLiquidGlass.current)
+            MainControls(state, player, isTranslucent = LocalLiquidGlass.current, design = nowPlayingDesign)
 
-            Spacer(Modifier.height(30.dp))
+            Spacer(Modifier.height(if (miniLyricsCandidate) 16.dp else 30.dp))
 
             PlayerUtilityControls(
                 state = state,
                 player = player,
                 isTranslucent = LocalLiquidGlass.current,
                 onOpenAudioControls = onOpenAudioControls,
-                isVideoActive = isVideoActive,
-                musicVideoEnabled = musicVideoEnabled,
-                onToggleVideo = onToggleVideo,
                 modifier = Modifier.padding(top = 4.dp),
             )
         }
@@ -803,7 +826,7 @@ internal fun LandscapeArtworkPane(
                         ) {
                             Box(contentAlignment = Alignment.Center) {
                                 Icon(
-                                    Icons.Filled.FastRewind,
+                                    Icons.Rounded.FastRewind,
                                     contentDescription = "Seek rewind",
                                     tint = Color.White,
                                     modifier = Modifier.size(28.dp),
@@ -848,7 +871,7 @@ internal fun LandscapeArtworkPane(
                         ) {
                             Box(contentAlignment = Alignment.Center) {
                                 Icon(
-                                    Icons.Filled.FastForward,
+                                    Icons.Rounded.FastForward,
                                     contentDescription = "Seek forward",
                                     tint = Color.White,
                                     modifier = Modifier.size(28.dp),

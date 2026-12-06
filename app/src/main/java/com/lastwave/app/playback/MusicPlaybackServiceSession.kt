@@ -7,7 +7,6 @@ import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
-import android.net.wifi.WifiManager
 import android.os.PowerManager
 import android.graphics.Bitmap
 import android.graphics.Canvas
@@ -40,6 +39,7 @@ import coil.imageLoader
 import coil.request.ImageRequest
 import coil.request.SuccessResult
 import com.lastwave.app.MainShellActivity
+import com.lastwave.app.playback.auto.publishAndroidAutoSystemState
 import com.lastwave.app.R
 import com.lastwave.app.data.local.ScrobblerPreferences
 import com.lastwave.app.data.local.ScrobblerSettings
@@ -96,16 +96,7 @@ internal fun MusicPlaybackService.handleWaveWidgetMediaButton(intent: Intent) {
 
 internal fun MusicPlaybackService.cleanTrackMetadata(title: String, artist: String): CleanTrackMetadata {
         if (title == cleanedSourceTitle && artist == cleanedSourceArtist) return cleanedMetadata
-        var cleanArtist = artist.trim()
-            .replace(TOPIC_SUFFIX_REGEX, "")
-            .replace(VEVO_SUFFIX_REGEX, "")
-            .trim()
-        if (com.lastwave.app.util.ArtistHelper.isPlayCountOrStat(cleanArtist)) {
-            cleanArtist = ""
-        }
-        val cleanTitle = title.trim()
-            .replace(TITLE_SUFFIX_REGEX, "")
-            .trim()
+        val (cleanTitle, cleanArtist) = com.lastwave.app.util.cleanScrobbleMetadata(title, artist)
         cleanedSourceTitle = title
         cleanedSourceArtist = artist
         return CleanTrackMetadata(
@@ -130,7 +121,7 @@ internal fun MusicPlaybackService.detectTransition(state: MusicPlayerState) {
 
         // If previous track reached threshold before transition but wasn't submitted yet, submit now
         val prev = pendingPreviousTrack
-        if (prev != null && !submissionAttempted && accumulatedMs >= 30_000L) {
+        if (prev != null && !submissionAttempted && accumulatedMs >= QUALIFIED_LISTEN_MS) {
             val (prevTitle, prevArtist) = cleanTrackMetadata(prev.title, prev.artist)
             val prevStartedAt = pendingPreviousStartedAt
             scope.launch(Dispatchers.IO) {
@@ -140,6 +131,7 @@ internal fun MusicPlaybackService.detectTransition(state: MusicPlayerState) {
                         track = prevTitle,
                         album = prev.album,
                         timestampSec = prevStartedAt,
+                        durationMs = prev.durationMs ?: 0L,
                     )
                 }.onFailure { error ->
                     android.util.Log.e("MusicPlaybackService", "Deferred scrobble failed", error)
@@ -215,8 +207,11 @@ internal fun MusicPlaybackService.startDetector() {
                 val state = musicPlayer.state.value
                 val track = state.current
 
-                if (track == null) {
+                // Nothing to count while paused or idle: wait for playback
+                // instead of waking (and running the metadata regexes) every second.
+                if (track == null || !state.isPlaying) {
                     wasPlaying = false
+                    musicPlayer.state.first { it.isPlaying && it.current != null }
                     continue
                 }
 
@@ -229,7 +224,7 @@ internal fun MusicPlaybackService.startDetector() {
                     // timer below does not count stale seconds. The scrobble
                     // latch stays untouched: the next song must be able to
                     // scrobble normally.
-                    wasPlaying = state.isPlaying
+                    wasPlaying = true
                     lastPositionMs = state.positionMs
                     accumulatedMs = 0L
                     continue
@@ -239,12 +234,10 @@ internal fun MusicPlaybackService.startDetector() {
                 val key = "${cleanArtist.lowercase()}|${cleanTitle.lowercase()}"
 
                 // Announce Now Playing when transitioning to playing or if not yet announced
-                if (state.isPlaying && (!wasPlaying || key != nowPlayingAnnouncedKey)) {
+                if (!wasPlaying || key != nowPlayingAnnouncedKey) {
                     announceNowPlaying(state)
                 }
-                wasPlaying = state.isPlaying
-
-                if (!state.isPlaying) continue
+                wasPlaying = true
 
                 // Check for track replay / restart
                 if (state.positionMs in 1..4_000 && lastPositionMs > 20_000L && accumulatedMs > 15_000L) {
@@ -256,18 +249,12 @@ internal fun MusicPlaybackService.startDetector() {
                     scrobbleRepository.resetNowPlaying()
                     announceNowPlaying(state)
                 }
+                accumulatedMs += listeningProgressIncrement(lastPositionMs, state.positionMs)
                 lastPositionMs = state.positionMs
-
-                accumulatedMs += 1_000
 
                 if (submissionAttempted) continue
 
-                // Calculate threshold with fallback for streaming tracks where duration is not yet reported
-                val effectiveDuration = if (state.durationMs > 0) state.durationMs else 180_000L
-                val percent = if (settings.scrobblePercent in 25..90) settings.scrobblePercent else 50
-                val threshold = minOf(effectiveDuration * percent / 100, 4 * 60_000L).coerceAtLeast(30_000L)
-
-                if (accumulatedMs < threshold) continue
+                if (accumulatedMs < QUALIFIED_LISTEN_MS) continue
 
                 submissionAttempted = true
                 val submittedStartedAt = startedAtEpochSec
@@ -278,6 +265,7 @@ internal fun MusicPlaybackService.startDetector() {
                             track = cleanTitle,
                             album = track.album,
                             timestampSec = submittedStartedAt,
+                            durationMs = state.durationMs.takeIf { it > 0L } ?: track.durationMs ?: 0L,
                         )) {
                             ScrobbleRepository.Result.Success -> {
                                 val current = musicPlayer.state.value
@@ -333,8 +321,22 @@ internal fun MusicPlaybackService.publishSystemState(state: MusicPlayerState) {
         broadcastLegacyState(state)
         val session = mediaSession ?: return
         updateMediaSessionVolumeRouting(state.isCasting, state.appVolume)
+        if (isAutoBrowsing) {
+            publishAndroidAutoSystemState(state)
+            return
+        }
         publishSessionQueue(session, state)
         val isLiked = track != null && trackLikeController.isLiked(track)
+        val inCar = isCarMode()
+        if (inCar && carLyricsOn && track != null) loadCarLyrics(track, state.durationMs)
+        // Car only, so phone media controls and Bluetooth keep the plain artist.
+        val carSubtitle = if (inCar && track != null) {
+            carSubtitle(
+                artist = track.artist,
+                badge = qualityBadgeLabel(state),
+                lyric = if (carLyricsOn) lyricLineAt(carLyricsLines, state.positionMs) else null,
+            )
+        } else null
         val signature = buildString {
             append(track?.title).append('|')
             append(track?.artist).append('|')
@@ -347,7 +349,10 @@ internal fun MusicPlaybackService.publishSystemState(state: MusicPlayerState) {
             append(state.appVolume).append('|')
             append(artworkUrl).append('|')
             append(artworkBitmap != null).append('|')
-            append(isLiked)
+            append(isLiked).append('|')
+            append(inCar).append('|')
+            append(carLyricsOn).append('|')
+            append(carSubtitle)
             if (!state.isPlaying) append("|pos=").append(state.positionMs)
         }
         if (signature == systemStateSignature) return
@@ -383,19 +388,31 @@ internal fun MusicPlaybackService.publishSystemState(state: MusicPlayerState) {
                         OriginOsMusicCard.loopModeOf(state.shuffleEnabled, state.repeatMode).toLong(),
                     )
                     .apply {
+                        if (carSubtitle != null) {
+                            putString(MediaMetadataCompat.METADATA_KEY_DISPLAY_TITLE, track?.title.orEmpty())
+                            putString(MediaMetadataCompat.METADATA_KEY_DISPLAY_SUBTITLE, carSubtitle)
+                        }
+                    }
+                    .apply {
                         // Media3 / SimpMusic style: one bitmap in DISPLAY_ICON and
                         // ALBUM_ART, capped at the platform's own metadata artwork
                         // limit so MediaSession never rescales (or recycles) it.
                         val rawArt = artworkBitmap?.takeIf { !it.isRecycled }
                         val limit = sessionArtworkLimitPx
                         val art = if (rawArt != null && (rawArt.width > limit || rawArt.height > limit)) {
-                            val scale = limit.toFloat() / maxOf(rawArt.width, rawArt.height)
-                            Bitmap.createScaledBitmap(
-                                rawArt,
-                                (rawArt.width * scale).toInt().coerceAtLeast(1),
-                                (rawArt.height * scale).toInt().coerceAtLeast(1),
-                                true,
-                            )
+                            // Car lyrics republish this every line: scale each cover once.
+                            sessionArtScaled?.takeIf { sessionArtSource === rawArt && !it.isRecycled } ?: run {
+                                val scale = limit.toFloat() / maxOf(rawArt.width, rawArt.height)
+                                Bitmap.createScaledBitmap(
+                                    rawArt,
+                                    (rawArt.width * scale).toInt().coerceAtLeast(1),
+                                    (rawArt.height * scale).toInt().coerceAtLeast(1),
+                                    true,
+                                ).also {
+                                    sessionArtSource = rawArt
+                                    sessionArtScaled = it
+                                }
+                            }
                         } else rawArt
                         if (art != null) {
                             putBitmap(MediaMetadataCompat.METADATA_KEY_DISPLAY_ICON, art)
@@ -424,6 +441,13 @@ internal fun MusicPlaybackService.publishSystemState(state: MusicPlayerState) {
                                 addCustomAction(ca.action, ca.name, ca.iconRes)
                             }
                         }
+                        if (inCar) addCustomAction(
+                            PlaybackStateCompat.CustomAction.Builder(
+                                ACTION_LYRICS,
+                                if (carLyricsOn) "Lyrics on" else "Lyrics off",
+                                if (carLyricsOn) R.drawable.ic_auto_lyrics else R.drawable.ic_auto_lyrics_off,
+                            ).build(),
+                        )
                     }
                     .setActiveQueueItemId(state.currentIndex.toLong())
                     .setBufferedPosition(state.bufferedPositionMs)

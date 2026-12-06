@@ -91,6 +91,8 @@
     <string name="settings_downloads_sub_structured_custom">%1$d song(s) • %2$s • %3$s • %4$s</string>
     <string name="settings_downloads_empty">No offline songs downloaded</string>
 
+    <string name="settings_connectors">Connectors</string>
+    <string name="settings_connectors_sub">YouTube Music, Spotify &amp; Scrobblers</string>
     <string name="settings_modules_title">Provider Modules</string>
     <string name="settings_modules_sub">Extra sources queried alongside the addon</string>
     <string name="settings_modules_query_title">Query modules during playback</string>
@@ -136,12 +138,16 @@
     <string name="settings_collapsing_nav_bar">Collapsing Navigation Bar</string>
     <string name="settings_collapsing_nav_bar_sub">Shrink the bar to a tab icon and dock the mini player beside it while scrolling</string>
     <string name="settings_section_accent">Accent</string>
+    <string name="settings_section_customization">Customization</string>
 
     <string name="settings_section_experimental">Experimental</string>
+    <string name="settings_section_navigation_menus">Navigation &amp; menus</string>
+    <string name="settings_discord_sub">Control how your listening appears on Discord</string>
     <string name="settings_music_video">Music Video</string>
     <string name="settings_music_video_on">Watch synced music videos in Now Playing menu</string>
     <string name="settings_music_video_off">Disabled (enable to watch synced video in player menu)</string>
-    <string name="menu_watch_video">Watch Video</string>
+    <string name="menu_watch_video">Music Video</string>
+    <string name="menu_stop_video">Stop Music Video</string>
     <string name="menu_watch_video_sub">Exact ms sync with playing music</string>
     <string name="video_sync_tag">SYNCED</string>
     <string name="video_buffering">Syncing video stream…</string>
@@ -163,8 +169,12 @@
     <string name="settings_ui_haptics_sub">Vibrate on taps, buttons, toggles and gestures</string>
     <string name="settings_lyrics_animation">Lyrics Animation</string>
     <string name="settings_lyrics_provider">Lyrics provider</string>
-    <string name="settings_lyrics_settings">Lyrics settings</string>
-    <string name="settings_lyrics_settings_sub">Provider, sync offset, text size and button hiding</string>
+    <string name="settings_lyrics_settings">Lyrics</string>
+    <string name="settings_lyrics_settings_sub">Provider, style, sync offset, text size and display</string>
+    <string name="settings_now_playing_title">Now Playing</string>
+    <string name="settings_now_playing_player_sub">Background, Monet colors, seekbar and canvas</string>
+    <string name="settings_now_playing_mini_lyrics">Mini lyrics</string>
+    <string name="settings_now_playing_mini_lyrics_sub">Show the current synced lyric line above the song title</string>
     <string name="settings_lyrics_provider_desc">Tried first for every song. If it returns nothing, the app automatically falls through to the other providers.</string>
     <string name="settings_equalizer">Equalizer</string>
     <string name="settings_equalizer_sub">Shape your sound across 15 frequencies</string>
@@ -407,6 +417,11 @@
     <string name="signal_grant_usb">Grant USB access</string>
     <string name="signal_bit_perfect">BIT-PERFECT</string>
     <string name="signal_check_path">CHECK PATH</string>
+    <string name="signal_mode_direct">DIRECT</string>
+    <string name="signal_mode_direct_eq">DIRECT + AUTOEQ</string>
+    <string name="signal_mode_direct_bt">DIRECT → BLUETOOTH</string>
+    <string name="signal_mode_mixer">MIXER</string>
+    <string name="signal_mode_mixer_eq">MIXER + AUTOEQ</string>
     <string name="signal_resampled_dac">DAC RESAMPLED (48kHz HW LIMIT)</string>
     <string name="signal_shared_track">Shared AudioTrack</string>
     <string name="signal_direct_track">Direct USB output</string>
@@ -594,15 +609,23 @@
     <string name="settings_internal_direct_off">Off • Like UAPP HiRes Direct, without a USB DAC</string>
     <string name="settings_internal_direct_inactive">On, inactive here — %1$s</string>
     <string name="settings_internal_direct_enabled_toast">Internal direct output on — Bit-Perfect enabled too</string>
+    <string name="settings_qualcomm_direct">Direct Qualcomm (experimental)</string>
+    <string name="settings_qualcomm_direct_on">Uses Android\'s private C++ AudioTrack API (DIRECT flag, 24-bit at source rate) with automatic fallback</string>
+    <string name="settings_qualcomm_direct_off">Off • Experimental private path for Qualcomm direct_pcm_out (Android 10+)</string>
+    <string name="settings_qualcomm_direct_needs_internal">On, inactive until Internal direct output above is enabled</string>
+    <string name="settings_qualcomm_direct_old">Requires Android 10 or newer</string>
     <string name="settings_force_sw_volume">Software volume (USB DAC)</string>
     <string name="settings_force_sw_volume_on">PCM scaled by the app • DAC hardware level parked at 0 dB</string>
     <string name="settings_force_sw_volume_off">DAC hardware volume when available, software otherwise</string>
+    <string name="signal_detail_internal_mixer_qualcomm_direct">Bypassed — Qualcomm direct_pcm_out opened with AUDIO_OUTPUT_FLAG_DIRECT (no mixing, no resampling)</string>
     <string name="signal_detail_internal_mixer_direct_track">Bypassed — Android granted a DIRECT output (no mixing, no resampling)</string>
     <string name="signal_detail_internal_mixer_direct_unverified">Direct output requested — Android did not confirm it</string>
     <string name="signal_label_bt_codec">Bluetooth codec</string>
     <string name="signal_detail_bt_codec">Re-encoded by the Bluetooth codec (LDAC, aptX…) after the bypass — not bit-perfect to the headphones</string>
     <string name="internal_reason_mixed">Android mixed the stream on this output — no direct path here</string>
+    <string name="internal_reason_android_auto">Android Auto detected — using standard mixer (48 kHz / 16-bit)</string>
     <string name="signal_internal_backend_direct">DIRECT output</string>
+    <string name="signal_internal_backend_qualcomm_direct">Qualcomm DIRECT</string>
     <string name="signal_usb_diag_copy">Copy USB diagnostic</string>
     <string name="signal_usb_diag_copied">USB diagnostic copied — paste it in a message</string>
 
@@ -762,6 +785,9 @@
     <string name="pd_search_hint">Search in playlist</string>
     <string name="pd_search_cd">Search in playlist</string>
     <string name="pd_options_cd">Playlist options</string>
+    <string name="pd_select_songs">Select songs</string>
+    <string name="pd_move_songs">Move</string>
+    <string name="pd_move_to">Move to</string>
     <string name="pd_song_options_cd">Song options</string>
     <string name="pd_back_cd">Back</string>
     <string name="pd_shuffle_cd">Shuffle</string>
@@ -801,6 +827,8 @@
 
     <!-- Feed -->
     <string name="feed_home">Home</string>
+    <string name="feed_music_no_songs">No new songs available.</string>
+    <string name="feed_music_more_songs">Load more songs</string>
     <string name="feed_greeting_morning">Good morning</string>
     <string name="feed_greeting_afternoon">Good afternoon</string>
     <string name="feed_greeting_evening">Good evening</string>
@@ -962,6 +990,7 @@
     <string name="player_seek_back_cd">Seek rewind</string>
     <string name="player_seek_fwd_cd">Seek forward</string>
     <string name="player_show_lyrics_cd">Show lyrics</string>
+    <string name="player_mini_lyrics_open_cd">Open full lyrics</string>
     <string name="player_delete_cd">Delete</string>
     <string name="player_menu_cd">Menu</string>
 
@@ -1002,6 +1031,12 @@
     <string name="mod_test_cd">Test connection</string>
     <string name="mod_edit_cd">Edit Addon URL</string>
     <string name="mod_remove_cd">Remove Addon</string>
+    <string name="mod_move_up_cd">Move up</string>
+    <string name="mod_move_down_cd">Move down</string>
+    <string name="mod_addon_race">Race</string>
+    <string name="mod_addon_race_desc">Every addon is asked at once; the first one that has the track plays it</string>
+    <string name="mod_addon_order">Order</string>
+    <string name="mod_addon_order_desc">Addons are asked one after another, in the order above</string>
 
     <!-- External playlist import -->
     <string name="imp_clear_cd">Clear</string>
@@ -1083,6 +1118,9 @@
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">On • your track, quality and cover show on your Discord profile</string>
     <string name="set_discord_off">Off • LastWave stays off your Discord profile</string>
+    <string name="set_discord_paused_title">Show When Paused</string>
+    <string name="set_discord_paused_on">On • a Paused card stays up for up to 10 minutes</string>
+    <string name="set_discord_paused_off">Off • the card clears as soon as you pause</string>
     <string name="set_tg_sub">Join @clashprojects on Telegram</string>
     <string name="set_discord_support">Discord Support</string>
     <string name="set_discord_support_sub">Join our Discord community</string>
@@ -1128,7 +1166,7 @@
     <string name="toast_import_fail">Import failed: %1$s</string>
     <string name="toast_excl_cleared">Exclusion history cleared</string>
     <string name="set_cat_audio">Audio &amp; Playback</string>
-    <string name="set_cat_audio_sub">Streaming quality, Audio engine, Equalizer, Output &amp; Loudness</string>
+    <string name="set_cat_audio_sub">Streaming quality, Audio engine, Output &amp; Loudness</string>
     <string name="set_cat_appear">Appearance &amp; Visuals</string>
     <string name="set_cat_appear_sub">Themes, Colors, Artwork, Lyrics</string>
     <string name="set_cat_yt">YouTube &amp; Sync</string>
@@ -1563,4 +1601,6 @@
     <string name="recognize_error_no_match">This song could not be recognised. Move closer to the music and try again.</string>
     <string name="recognize_error_rate_limited">Too many attempts. Wait a moment and try again.</string>
     <string name="recognize_error_network">The recognition service could not be reached. Check your connection and try again.</string>
+    <string name="set_cat_wear">Wear OS</string>
+    <string name="set_cat_wear_sub">Remote playback and selected playlists</string>
 </resources>

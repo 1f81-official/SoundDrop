@@ -31,16 +31,16 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.AccountCircle
-import androidx.compose.material.icons.filled.AutoAwesome
-import androidx.compose.material.icons.filled.GraphicEq
-import androidx.compose.material.icons.filled.Headset
-import androidx.compose.material.icons.filled.MoreVert
-import androidx.compose.material.icons.filled.MusicNote
-import androidx.compose.material.icons.filled.OpenInNew
-import androidx.compose.material.icons.filled.Person
-import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.PushPin
+import androidx.compose.material.icons.rounded.AccountCircle
+import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.GraphicEq
+import androidx.compose.material.icons.rounded.Headset
+import androidx.compose.material.icons.rounded.MoreVert
+import androidx.compose.material.icons.rounded.MusicNote
+import androidx.compose.material.icons.rounded.OpenInNew
+import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.PushPin
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -72,7 +72,10 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.repeatOnLifecycle
 import com.lastwave.app.data.repository.HomeArtistItem
 import com.lastwave.app.data.repository.HomeTrack
 import com.lastwave.app.playback.PlayableTrack
@@ -121,6 +124,10 @@ fun FriendProfileScreen(
     LaunchedEffect(username) {
         viewModel.loadFriend(username, initialDisplayName, initialAvatarUrl)
     }
+    val lifecycleOwner = LocalLifecycleOwner.current
+    LaunchedEffect(viewModel) {
+        lifecycleOwner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) { viewModel.pollNowPlaying() }
+    }
 
     val displayTitle = uiState.displayName.ifBlank { username }
 
@@ -141,12 +148,12 @@ fun FriendProfileScreen(
                 onBack = onBack,
                 actions = {
                     HeaderActionIcon(
-                        icon = Icons.Filled.PushPin,
+                        icon = Icons.Rounded.PushPin,
                         contentDescription = if (uiState.isPinned) stringResource(R.string.fr_unpin_cd) else stringResource(R.string.fr_pin_cd),
                         onClick = viewModel::togglePinned,
                     )
                     HeaderActionIcon(
-                        icon = Icons.Filled.OpenInNew,
+                        icon = Icons.Rounded.OpenInNew,
                         contentDescription = stringResource(R.string.fr_open_lfm_cd),
                         onClick = {
                             val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://www.last.fm/user/$username"))
@@ -251,7 +258,7 @@ fun FriendProfileScreen(
                                                 modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
                                             ) {
                                                 Icon(
-                                                    Icons.Filled.Headset,
+                                                    Icons.Rounded.Headset,
                                                     contentDescription = null,
                                                     modifier = Modifier.size(16.dp),
                                                     tint = MaterialTheme.colorScheme.onPrimaryContainer,
@@ -430,7 +437,7 @@ private fun FriendHeroCard(
                         name = displayName,
                         artist = username,
                         embeddedUrl = avatarUrl,
-                        fallbackIcon = Icons.Filled.AccountCircle,
+                        fallbackIcon = Icons.Rounded.AccountCircle,
                         modifier = Modifier.fillMaxSize(),
                     )
                 } else {
@@ -474,7 +481,7 @@ private fun FriendHeroCard(
                             modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
                         ) {
                             Icon(
-                                Icons.Filled.Person,
+                                Icons.Rounded.Person,
                                 contentDescription = null,
                                 modifier = Modifier.size(13.dp),
                                 tint = MaterialTheme.colorScheme.primary,
@@ -497,7 +504,7 @@ private fun FriendHeroCard(
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
                             ) {
                                 Icon(
-                                    Icons.Filled.PushPin,
+                                    Icons.Rounded.PushPin,
                                     contentDescription = null,
                                     modifier = Modifier.size(12.dp),
                                     tint = MaterialTheme.colorScheme.primary,
@@ -571,7 +578,7 @@ private fun FriendNowPlayingBanner(
                 }
                 IconButton(onClick = onMenuClick, modifier = Modifier.size(28.dp)) {
                     Icon(
-                        Icons.Filled.MoreVert,
+                        Icons.Rounded.MoreVert,
                         contentDescription = stringResource(R.string.home_menu_cd),
                         tint = MaterialTheme.colorScheme.onPrimaryContainer,
                         modifier = Modifier.size(18.dp),
@@ -595,7 +602,7 @@ private fun FriendNowPlayingBanner(
                         name = track.name,
                         artist = track.artist,
                         embeddedUrl = track.artworkUrl,
-                        fallbackIcon = Icons.Filled.GraphicEq,
+                        fallbackIcon = Icons.Rounded.GraphicEq,
                         modifier = Modifier.fillMaxSize(),
                     )
                 }
@@ -632,7 +639,7 @@ private fun FriendNowPlayingBanner(
                     shape = BadgePillShape,
                     contentPadding = PaddingValues(horizontal = 12.dp, vertical = 0.dp),
                 ) {
-                    Icon(Icons.Filled.PlayArrow, contentDescription = null, modifier = Modifier.size(16.dp))
+                    Icon(Icons.Rounded.PlayArrow, contentDescription = null, modifier = Modifier.size(16.dp))
                     Spacer(Modifier.width(6.dp))
                     Text(stringResource(R.string.fr_listen_along), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold)
                 }
@@ -642,7 +649,7 @@ private fun FriendNowPlayingBanner(
                     shape = BadgePillShape,
                     contentPadding = PaddingValues(horizontal = 12.dp, vertical = 0.dp),
                 ) {
-                    Icon(Icons.Filled.AutoAwesome, contentDescription = null, modifier = Modifier.size(15.dp))
+                    Icon(Icons.Rounded.AutoAwesome, contentDescription = null, modifier = Modifier.size(15.dp))
                     Spacer(Modifier.width(6.dp))
                     Text(stringResource(R.string.fr_start_mix), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold)
                 }
@@ -846,7 +853,7 @@ private fun FriendTrackRow(
                     name = track.name,
                     artist = track.artist,
                     embeddedUrl = track.artworkUrl,
-                    fallbackIcon = Icons.Filled.MusicNote,
+                    fallbackIcon = Icons.Rounded.MusicNote,
                     modifier = Modifier.fillMaxSize(),
                 )
             }
@@ -888,7 +895,7 @@ private fun FriendTrackRow(
 
             IconButton(onClick = onMenuClick, modifier = Modifier.size(32.dp)) {
                 Icon(
-                    Icons.Filled.MoreVert,
+                    Icons.Rounded.MoreVert,
                     contentDescription = stringResource(R.string.dl_options_cd),
                     modifier = Modifier.size(18.dp),
                     tint = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -937,7 +944,7 @@ private fun FriendArtistRow(
                         name = artist.name,
                         artist = artist.name,
                         embeddedUrl = artist.artworkUrl,
-                        fallbackIcon = Icons.Filled.AccountCircle,
+                        fallbackIcon = Icons.Rounded.AccountCircle,
                         modifier = Modifier.fillMaxSize(),
                     )
                 } else {

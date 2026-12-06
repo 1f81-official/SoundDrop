@@ -14,8 +14,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Favorite
-import androidx.compose.material.icons.outlined.FavoriteBorder
+import androidx.compose.material.icons.rounded.Favorite
+import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -38,9 +38,7 @@ import com.lastwave.app.ui.theme.liquidGlassChrome
 import com.lastwave.app.ui.theme.liquidGlassContainerColor
 
 private val LikedColor = Color(0xFFE91E63) // Vibrant pink-red
-private val UnlikedColor = Color.White.copy(alpha = 0.85f)
 private val LikedBg = Color.White.copy(alpha = 0.92f)
-private val UnlikedBg = Color.White.copy(alpha = 0.14f)
 
 @Composable
 internal fun PlayerLikeButton(
@@ -49,6 +47,7 @@ internal fun PlayerLikeButton(
     size: Dp,
     modifier: Modifier = Modifier,
 ) {
+    val playerForeground = LocalPlayerForeground.current
     val interaction = remember { MutableInteractionSource() }
     val pressed by interaction.collectIsPressedAsState()
     val pressScale by animateFloatAsState(
@@ -81,13 +80,13 @@ internal fun PlayerLikeButton(
     )
 
     val background by animateColorAsState(
-        targetValue = if (liked) LikedBg else UnlikedBg,
+        targetValue = if (liked) LikedBg else playerForeground.copy(alpha = 0.14f),
         animationSpec = tween(durationMillis = 220, easing = FastOutSlowInEasing),
         label = "heartBackground",
     )
 
     val foreground by animateColorAsState(
-        targetValue = if (liked) LikedColor else UnlikedColor,
+        targetValue = if (liked) LikedColor else playerForeground.copy(alpha = 0.85f),
         animationSpec = tween(durationMillis = 200, easing = FastOutSlowInEasing),
         label = "heartForeground",
     )
@@ -121,9 +120,9 @@ internal fun PlayerLikeButton(
         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             if (fillProgress < 1f) {
                 Icon(
-                    imageVector = Icons.Outlined.FavoriteBorder,
+                    imageVector = Icons.Rounded.FavoriteBorder,
                     contentDescription = null,
-                    tint = UnlikedColor,
+                    tint = playerForeground.copy(alpha = 0.85f),
                     modifier = Modifier
                         .size(iconSize)
                         .graphicsLayer {
@@ -136,7 +135,7 @@ internal fun PlayerLikeButton(
             }
             if (fillProgress > 0f) {
                 Icon(
-                    imageVector = Icons.Filled.Favorite,
+                    imageVector = Icons.Rounded.Favorite,
                     contentDescription = null,
                     tint = LikedColor,
                     modifier = Modifier
