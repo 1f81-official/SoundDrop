@@ -94,7 +94,7 @@ class ThemePreferences @Inject constructor(
                 hideNavTabs = p.readSafely(Keys.HIDE_NAV_TABS) ?: false,
                 uiHaptics = p.readSafely(Keys.UI_HAPTICS) ?: false,
                 lastWaveTheme = p.readSafely(Keys.LASTWAVE_THEME) ?: false,
-                useLegacyColors = true,
+                useLegacyColors = false,
                 appIcon = AppIcon.fromId(p.readSafely(Keys.APP_ICON)),
                 savedAccentPresets = runCatching {
                     Json.decodeFromString<List<SavedAccentPreset>>(

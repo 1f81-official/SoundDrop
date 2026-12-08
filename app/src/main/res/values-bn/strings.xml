@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">LastWave</string>
+    <string name="app_name">SoundDrop</string>
     <string name="widget_name">লাস্টওয়েভ প্লেয়ার</string>
     <string name="widget_description">আর্টওয়ার্ক, ট্র্যাক বিবরণ এবং প্রতিটি মিডিয়া অ্যাপের জন্য প্লেব্যাক নিয়ন্ত্রণ</string>
     <string name="widget_obsidian_name">লাস্টওয়েভ অবসিডিয়ান গ্লাস</string>
@@ -50,7 +50,7 @@
     <string name="update_available">আপডেট উপলব্ধ</string>
     <string name="update">আপডেট</string>
     <string name="dismiss_update">আপডেট খারিজ করুন</string>
-    <string name="update_ready_to_install">LastWave v%1$s ইনস্টল করার জন্য প্রস্তুত</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s ইনস্টল করার জন্য প্রস্তুত</string>
     <string name="settings">সেটিংস</string>
     <string name="settings_section_language">ভাষা</string>
     <string name="settings_language_title">অ্যাপের ভাষা</string>
@@ -104,13 +104,13 @@
     <string name="app_icon_default">ডিফল্ট</string>
     <string name="app_icon_default_sub">অরিজিনাল ইলেকট্রিক লাইম এবং অবসিডিয়ান টিল</string>
     <string name="app_icon_desktop">ডেস্কটপ</string>
-    <string name="app_icon_desktop_sub">LastWave ডেস্কটপ প্লেয়ার সংস্করণ</string>
+    <string name="app_icon_desktop_sub">SoundDrop ডেস্কটপ প্লেয়ার সংস্করণ</string>
     <string name="app_icon_white">বিশুদ্ধ সাদা
 কালো স্ট্রিপ লাইন সহ</string>
     <string name="app_icon_white_sub">সাদা লোগো</string>
     <string name="app_icon_black">অবসিডিয়ান কালো</string>
     <string name="app_icon_black_sub">সাদা স্ট্রিপ লাইন সহ কালো লোগো</string>
-    <string name="settings_lastwave_theme">LastWave স্বাক্ষর থিম</string>
+    <string name="settings_lastwave_theme">SoundDrop স্বাক্ষর থিম</string>
     <string name="settings_lastwave_theme_sub">বেসপোক লোগো প্যালেট • ইলেকট্রিক লাইম এবং অবসিডিয়ান টিল</string>
     <string name="settings_amoled">AMOLED মোড</string>
     <string name="settings_amoled_sub">বিশুদ্ধ কালো ব্যাকগ্রাউন্ড (শুধুমাত্র ডার্ক মোড)</string>
@@ -206,7 +206,7 @@
     <string name="settings_keep_lyrics_screen_awake">লিরিক্সে স্ক্রীন জাগ্রত রাখুন</string>
     <string name="settings_keep_lyrics_screen_awake_desc">গান দেখার সময় স্ক্রীন বন্ধ হওয়া থেকে বিরত রাখুন</string>
     <string name="settings_stop_on_recents">সোয়াইপ করলে প্লেব্যাক বন্ধ করুন</string>
-    <string name="settings_stop_on_recents_on">সাম্প্রতিক থেকে LastWave সরানো প্লেব্যাক বন্ধ করে</string>
+    <string name="settings_stop_on_recents_on">সাম্প্রতিক থেকে SoundDrop সরানো প্লেব্যাক বন্ধ করে</string>
     <string name="settings_stop_on_recents_off">সাম্প্রতিকগুলি ছেড়ে যাওয়ার পরে পটভূমিতে প্লেব্যাক চলতে থাকে৷</string>
     <string name="settings_pause_on_zero_volume">ভলিউম 0 এ প্লেব্যাক পজ করুন</string>
     <string name="settings_pause_on_zero_volume_desc">মিডিয়া ভলিউম 0 এ পৌঁছালে স্বয়ংক্রিয়ভাবে প্লেব্যাক পজ করুন</string>
@@ -239,7 +239,7 @@
     <string name="storage_cache_last_cleared">শেষবার সাফ করা হয়েছে %1$s • %2$s মুক্ত করা হয়েছে৷</string>
     <string name="storage_cache_limit">ক্যাশে আকারের সীমা</string>
     <string name="storage_cache_limit_summary">নির্বাচিত ক্যাশে সীমা: %1$s • সর্বাধিক উপলব্ধ: %2$s৷ প্রাচীনতম ক্যাশে আইটেম প্রয়োজন হিসাবে সরানো হয়; ডাউনলোড বাদ দেওয়া হয়।</string>
-    <string name="storage_quality_note">আর্টওয়ার্ক মোবাইল ডেটাতে ছোট থাম্বনেল ব্যবহার করে। যদি একটি উচ্চ-রেজোলিউশন কভার ইতিমধ্যেই ক্যাশে করা থাকে, LastWave এটি আবার ডাউনলোড না করেই এটি পুনরায় ব্যবহার করে।</string>
+    <string name="storage_quality_note">আর্টওয়ার্ক মোবাইল ডেটাতে ছোট থাম্বনেল ব্যবহার করে। যদি একটি উচ্চ-রেজোলিউশন কভার ইতিমধ্যেই ক্যাশে করা থাকে, SoundDrop এটি আবার ডাউনলোড না করেই এটি পুনরায় ব্যবহার করে।</string>
     <string name="storage_clear_cache">ক্যাশে সাফ করুন</string>
     <string name="storage_clear_cache_title">ক্যাশে করা আর্টওয়ার্ক এবং অডিও সাফ করবেন?</string>
     <string name="storage_clear_cache_message">এটি ক্যাশে করা আর্টওয়ার্ক এবং স্ট্রিম করা অডিও সরিয়ে দেয়। ডাউনলোড করা মিউজিক আপনার ডিভাইসে থাকবে।</string>
@@ -266,7 +266,7 @@
     <string name="settings_check_updates">আপডেটের জন্য চেক করুন</string>
     <string name="settings_source_code">সোর্স কোড</string>
     <string name="settings_desktop_app">ডেস্কটপ অ্যাপ ডাউনলোড করুন</string>
-    <string name="about_made_by">LastWave টিম দ্বারা তৈরি</string>
+    <string name="about_made_by">SoundDrop টিম দ্বারা তৈরি</string>
     <string name="common_cancel">বাতিল</string>
     <string name="common_done">সম্পন্ন</string>
     <string name="common_delete">মুছুন</string>
@@ -466,7 +466,7 @@
     <string name="dialog_clear_all_text">এটি আপনার শংসাপত্র, প্লেলিস্ট, ডাউনলোড করা গান এবং ক্যাশে করা ডেটা সরিয়ে দেয়। এটি পূর্বাবস্থায় ফেরানো যাবে না।</string>
     <string name="dialog_clear_all_confirm">সবকিছু পরিষ্কার করুন</string>
     <string name="dialog_disconnect_yt_title">YouTube Music সংযোগ বিচ্ছিন্ন করবেন?</string>
-    <string name="dialog_disconnect_yt_text">প্লেলিস্টগুলি ইতিমধ্যেই আপনার অ্যাকাউন্টে মিরর হয়েছে সেখানেই থাকে, কিন্তু LastWave সিঙ্ক করা বন্ধ করে এবং সংযোগটি ভুলে যায়।</string>
+    <string name="dialog_disconnect_yt_text">প্লেলিস্টগুলি ইতিমধ্যেই আপনার অ্যাকাউন্টে মিরর হয়েছে সেখানেই থাকে, কিন্তু SoundDrop সিঙ্ক করা বন্ধ করে এবং সংযোগটি ভুলে যায়।</string>
     <string name="dialog_logout_title">Last.fm থেকে লগ আউট করবেন?</string>
     <string name="dialog_logout_text">আপনার প্লেলিস্ট এবং ক্যাশে করা ডেটা রাখা হবে।</string>
     <string name="settings_search_hint">অনুসন্ধান সেটিংস...</string>
@@ -1022,7 +1022,7 @@
     <string name="set_eq_enable">ইকুয়ালাইজার সক্ষম করুন</string>
     <string name="set_eq_custom">কাস্টম</string>
     <string name="set_yt_channel">ইউটিউব চ্যানেল</string>
-    <string name="set_yt_channel_sub">কোন চ্যানেলের লাইব্রেরি, পছন্দ এবং ইতিহাস LastWave ব্যবহার করে তা বেছে নিন</string>
+    <string name="set_yt_channel_sub">কোন চ্যানেলের লাইব্রেরি, পছন্দ এবং ইতিহাস SoundDrop ব্যবহার করে তা বেছে নিন</string>
     <string name="set_yt_loading">চ্যানেল লোড হচ্ছে...</string>
     <string name="set_yt_empty_title">কোনো চ্যানেল পাওয়া যায়নি</string>
     <string name="set_yt_empty_sub">আপনার সংযোগ পরীক্ষা করুন, তারপর আবার চেষ্টা করুন।</string>
@@ -1060,11 +1060,11 @@
     <string name="set_usb_old">এর জন্য Android 10 বা তার পরবর্তী সংস্করণ প্রয়োজন</string>
     <string name="set_usb_on">DAC-তে সরাসরি usbdevfs • বিট-পারফেক্ট এটি স্বয়ংক্রিয়ভাবে জড়িত</string>
     <string name="set_usb_off">বন্ধ • একটি USB DAC এবং বিট-পারফেক্ট প্রয়োজন (বা এই টগল)</string>
-    <string name="set_yt_hist_on">চালু • LastWave-এ আপনি যে গানগুলি শোনেন, তার মধ্যে ক্ষতিহীন এবং ডাউনলোড সহ, আপনার YouTube সঙ্গীত ইতিহাসে প্রদর্শিত হবে</string>
-    <string name="set_yt_hist_off">বন্ধ • LastWave-এ শোনা আপনার YouTube Music ইতিহাসের বাইরে থাকে</string>
+    <string name="set_yt_hist_on">চালু • SoundDrop-এ আপনি যে গানগুলি শোনেন, তার মধ্যে ক্ষতিহীন এবং ডাউনলোড সহ, আপনার YouTube সঙ্গীত ইতিহাসে প্রদর্শিত হবে</string>
+    <string name="set_yt_hist_off">বন্ধ • SoundDrop-এ শোনা আপনার YouTube Music ইতিহাসের বাইরে থাকে</string>
     <string name="set_discord_title">ডিসকর্ড সমৃদ্ধ উপস্থিতি</string>
     <string name="set_discord_on">চালু • আপনার ডিসকর্ড প্রোফাইলে আপনার ট্র্যাক, গুণমান এবং কভার শো</string>
-    <string name="set_discord_off">বন্ধ • LastWave আপনার Discord প্রোফাইল বন্ধ থাকবে
+    <string name="set_discord_off">বন্ধ • SoundDrop আপনার Discord প্রোফাইল বন্ধ থাকবে
 বিরাম দেওয়া হলে</string>
     <string name="set_discord_paused_title">দেখান৷</string>
     <string name="set_discord_paused_on">চালু • একটি পজ করা কার্ড 10 মিনিট পর্যন্ত থাকে৷</string>
@@ -1094,9 +1094,9 @@
     <string name="toast_sync_fail">প্লেলিস্ট সিঙ্ক ব্যর্থ হয়েছে: %1$s৷</string>
     <string name="toast_synced">স্থানীয় JSON থেকে %1$d প্লেলিস্ট(গুলি) সিঙ্ক হয়েছে</string>
     <string name="toast_restored">পুনরুদ্ধার করা হয়েছে %1$d প্লেলিস্ট(গুলি)%2$s৷</string>
-    <string name="toast_newer_backup">এই ব্যাকআপটি LastWave-এর একটি নতুন সংস্করণ দিয়ে তৈরি করা হয়েছে</string>
+    <string name="toast_newer_backup">এই ব্যাকআপটি SoundDrop-এর একটি নতুন সংস্করণ দিয়ে তৈরি করা হয়েছে</string>
     <string name="toast_not_backup">সেই ফাইলটি লাস্টওয়েভ ব্যাকআপের মতো দেখাচ্ছে না</string>
-    <string name="toast_not_json">এটি একটি LastWave ব্যাকআপ বা প্লেলিস্ট JSON নয়</string>
+    <string name="toast_not_json">এটি একটি SoundDrop ব্যাকআপ বা প্লেলিস্ট JSON নয়</string>
     <string name="toast_empty_file">নির্বাচিত ফাইলটি খালি বা অপঠনযোগ্য</string>
     <string name="toast_restore_fail">পুনরুদ্ধার ব্যর্থ হয়েছে: %1$s৷</string>
     <string name="toast_restore_read">রিস্টোর পঠিত ত্রুটি: %1$s</string>
@@ -1492,7 +1492,7 @@
     <string name="signal_label_autoeq">AutoEQ
 লাস্টওয়েভ দ্বারা প্রয়োগ করা</string>
     <string name="signal_detail_autoeq">সংশোধন (নমুনাগুলি পরিবর্তন করে, অ্যান্ড্রয়েড মিক্সার এখনও বাইপাস করা হয়েছে)</string>
-    <string name="signal_verdict_direct_eq">অ্যান্ড্রয়েড মিক্সার বাইপাস করা হয়েছে। LastWave আপনার AutoEQ সংশোধন প্রয়োগ করে, তারপর নমুনাগুলি সরাসরি HAL-এ যায়।</string>
+    <string name="signal_verdict_direct_eq">অ্যান্ড্রয়েড মিক্সার বাইপাস করা হয়েছে। SoundDrop আপনার AutoEQ সংশোধন প্রয়োগ করে, তারপর নমুনাগুলি সরাসরি HAL-এ যায়।</string>
     <string name="signal_direct_eq">সরাসরি + EQ</string>
     <string name="settings_section_recommendations">সুপারিশ</string>
     <string name="settings_recommendations_title">সুপারিশ প্রদানকারী</string>
@@ -1516,7 +1516,7 @@
     <string name="recognize_identifying">শনাক্ত করা হচ্ছে...</string>
     <string name="recognize_cancel">বাতিল</string>
     <string name="recognize_close">বন্ধ</string>
-    <string name="recognize_search">LastWave এ অনুসন্ধান করুন</string>
+    <string name="recognize_search">SoundDrop এ অনুসন্ধান করুন</string>
     <string name="recognize_retry">আবার চেষ্টা করুন</string>
     <string name="recognize_open_settings">সেটিংস খুলুন</string>
     <string name="recognize_error_permission">সঙ্গীত শোনার জন্য মাইক্রোফোন অ্যাক্সেস প্রয়োজন।</string>
