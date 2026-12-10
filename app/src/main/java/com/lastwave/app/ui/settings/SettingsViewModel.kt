@@ -717,6 +717,10 @@ class SettingsViewModel @Inject constructor(
         settingsPreferences.setButtonNowPlayingEnabled(enabled)
     }
 
+    fun setMiniPlayerTimelineEnabled(enabled: Boolean) = launchSettingsAction("update mini player timeline setting") {
+        settingsPreferences.setMiniPlayerTimelineEnabled(enabled)
+    }
+
     fun setNowPlayingMiniLyricsEnabled(enabled: Boolean) = launchSettingsAction("update mini lyrics setting") {
         settingsPreferences.setNowPlayingMiniLyricsEnabled(enabled)
     }
@@ -882,7 +886,28 @@ class SettingsViewModel @Inject constructor(
         launchSettingsAction("update pause on zero volume setting") {
             settingsPreferences.setPauseOnZeroVolume(enabled)
         }
+    val persistentShuffle: StateFlow<Boolean> = settingsPreferences.settings
+        .map { it.persistentShuffle }
+        .withSettingsFallback("persistent shuffle", false)
+        .stateIn(viewModelScope, SettingsSharing, false)
+
+    fun setPersistentShuffle(enabled: Boolean) =
+        launchSettingsAction("update persistent shuffle setting") {
+            settingsPreferences.setPersistentShuffle(enabled)
+        }
+
+    fun setAutoSaveLikedOnPlay(enabled: Boolean) =
+        launchSettingsAction("update auto-save liked songs setting") {
+            settingsPreferences.setAutoSaveLikedOnPlay(enabled)
+        }
+
+    fun setAutoSaveLikedQuality(quality: Int) =
+        launchSettingsAction("update auto-save liked songs quality") {
+            settingsPreferences.setAutoSaveLikedQuality(quality)
+        }
+
     fun setWordByWordLyrics(enabled: Boolean) = launchSettingsAction("update word-by-word lyrics") { settingsPreferences.setWordByWordLyrics(enabled) }
+    fun setContributeLyrics(enabled: Boolean) = launchSettingsAction("update contribute lyrics") { settingsPreferences.setContributeLyrics(enabled) }
     fun setLyricsProvider(provider: com.lastwave.app.data.local.LyricsProvider) = launchSettingsAction("update lyrics provider") { settingsPreferences.setLyricsProvider(provider) }
     fun setLyricsOffsetMs(offsetMs: Long) = launchSettingsAction("update lyrics sync offset") {
         settingsPreferences.setLyricsOffsetMs(offsetMs.coerceIn(-10000L, 10000L))
@@ -949,6 +974,9 @@ class SettingsViewModel @Inject constructor(
         launchSettingsAction("update now playing monet color") {
             settingsPreferences.setNowPlayingMonetMode(mode)
         }
+    fun setNowPlayingMediaGlassEnabled(enabled: Boolean) = launchSettingsAction("update now playing media glass") {
+        settingsPreferences.setNowPlayingMediaGlassEnabled(enabled)
+    }
     fun setNowPlayingMonetColorHex(hex: String) =
         launchSettingsAction("update now playing custom monet color") {
             settingsPreferences.setNowPlayingMonetColorHex(hex)

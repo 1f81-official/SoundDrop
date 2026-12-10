@@ -146,7 +146,6 @@ import com.lastwave.app.util.ArtistHelper
 import com.lastwave.app.data.generate.GeneratedTrack
 import com.lastwave.app.data.local.HomeSection
 import com.lastwave.app.data.local.DEFAULT_SECTION_ORDER
-import com.lastwave.app.data.model.FriendEntry
 import com.lastwave.app.data.model.RecentTrack
 import com.lastwave.app.data.music.YouTubeMusicTrack
 import com.lastwave.app.data.music.YouTubePlaylistSummary
@@ -238,7 +237,7 @@ internal fun InfiniteRadioLoadingSkeleton() {
     ) {
         val placeholderColor = MaterialTheme.colorScheme.surfaceContainerHighest
         Column(
-            modifier = Modifier.fillMaxWidth().height(224.dp).padding(horizontal = 20.dp, vertical = 18.dp),
+            modifier = Modifier.fillMaxWidth().height(212.dp).padding(horizontal = 20.dp, vertical = 18.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Box(Modifier.size(96.dp, 24.dp).background(placeholderColor, CircleShape))
@@ -308,16 +307,16 @@ internal fun InfiniteRadioHero(
                     contentScale = ContentScale.Crop,
                     // Paint alpha, not Modifier.alpha: a layer alpha re-rendered the
                     // full-width card offscreen on every frame Home was drawn.
-                    alpha = 0.32f,
+                    alpha = 0.38f,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(224.dp),
+                        .height(212.dp),
                 )
             }
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(224.dp)
+                    .height(212.dp)
                     .background(
                         Brush.verticalGradient(
                             colors = listOf(

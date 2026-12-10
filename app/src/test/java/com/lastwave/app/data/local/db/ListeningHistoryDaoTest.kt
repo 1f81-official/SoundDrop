@@ -3,6 +3,7 @@ package com.lastwave.app.data.local.db
 import android.app.Application
 import android.database.sqlite.SQLiteDatabase
 import androidx.room.Room
+import com.lastwave.app.data.repository.LocalStatsRepository
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.runBlocking
 import org.junit.After
@@ -36,6 +37,25 @@ class ListeningHistoryDaoTest {
         assertThat(dao.getAll().single().listenedAtMillis).isEqualTo(1_234_000L)
     }
 
+    @Test fun timelineWindowDeduplicatesSourcesWithoutLoadingOlderYears() = runBlocking<Unit> {
+        val db = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java).allowMainThreadQueries().build()
+        database = db
+        val dao = db.listeningHistoryDao()
+        dao.insert(listOf(
+            event().copy(eventId = "old", listenedAtMillis = 999_000L),
+            event().copy(eventId = "import", listenedAtMillis = 1_000_000L, durationMs = 180_000L),
+            event().copy(eventId = "local", listenedAtMillis = 1_000_000L, source = "local", durationMs = 0L),
+            event().copy(eventId = "latest", listenedAtMillis = 1_001_000L, source = "local"),
+        ))
+
+        val timeline = dao.getTimelineEvents(sinceMillis = 1_000_000L)
+        assertThat(timeline.map { it.listenedAtMillis }).containsExactly(1_001_000L, 1_000_000L).inOrder()
+        assertThat(timeline.last().durationMs).isEqualTo(180_000L)
+        val imported = dao.getTimelineEvents(sinceMillis = 1_000_000L, source = "listenbrainz")
+        assertThat(imported.map { it.listenedAtMillis }).containsExactly(1_000_000L)
+        assertThat(imported.single().source).isEqualTo("listenbrainz")
+    }
+
     @Test fun upgradeFrom15PreservesExistingPlaybackAndCreatesValidatedHistoryTable() = runBlocking<Unit> {
         context.deleteDatabase(databaseName)
         val before = Room.databaseBuilder(context, AppDatabase::class.java, databaseName).allowMainThreadQueries().build()
@@ -53,5 +73,45 @@ class ListeningHistoryDaoTest {
         assertThat(after.songPlayStatsDao().find("song|artist")).isEqualTo(old)
         after.listeningHistoryDao().insert(listOf(event()))
         assertThat(after.listeningHistoryDao().getAll()).containsExactly(event())
+    }
+
+    @Test fun homeTimerUsesTimelineInsteadOfInflatedLegacyDuration() = runBlocking<Unit> {
+        val db = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java).allowMainThreadQueries().build()
+        database = db
+        val songDao = db.songPlayStatsDao()
+        val historyDao = db.listeningHistoryDao()
+        songDao.upsert(SongPlayStatsEntity("song|artist", "Song", "Artist",
+            totalPlayTimeMs = 408L * 86_400_000L, playCount = 100_000))
+        historyDao.insert(listOf(
+            event().copy(eventId = "first", durationMs = 180_000L),
+            event().copy(eventId = "duplicate", source = "local", durationMs = 0L),
+            event().copy(eventId = "next", listenedAtMillis = 1_500_000L, durationMs = 240_000L),
+        ))
+
+        val snapshot = LocalStatsRepository(songDao, historyDao).loadFast(historyLimit = 1)
+
+        assertThat(snapshot.history).hasSize(1)
+        assertThat(snapshot.stats.knownListeningSeconds).isEqualTo(420L)
+        assertThat(historyDao.getTimelineEvents().sumOf { it.durationMs } / 1000L).isEqualTo(420L)
+    }
+
+    @Test fun timerUsesLatestKnownTrackDurationThenEstimateForUnknownTracks() = runBlocking<Unit> {
+        val db = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java).allowMainThreadQueries().build()
+        database = db
+        val dao = db.listeningHistoryDao()
+        dao.insert(listOf(
+            event().copy(eventId = "old", listenedAtMillis = 1_000_000L, durationMs = 180_000L),
+            event().copy(eventId = "known", listenedAtMillis = 1_500_000L, durationMs = 240_000L),
+            event().copy(eventId = "unknown", listenedAtMillis = 2_000_000L),
+            event().copy(eventId = "other", trackKey = "other|artist", title = "Other", listenedAtMillis = 2_500_000L),
+        ))
+
+        assertThat(dao.getListeningTimeMs()).isEqualTo(180_000L + 240_000L + 240_000L + 210_000L)
+    }
+
+    @Test fun emptyTimelineHasNoInventedListeningTime() = runBlocking<Unit> {
+        val db = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java).allowMainThreadQueries().build()
+        database = db
+        assertThat(db.listeningHistoryDao().getListeningTimeMs()).isEqualTo(0L)
     }
 }

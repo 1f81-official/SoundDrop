@@ -152,7 +152,6 @@ import com.lastwave.app.util.ArtistHelper
 import com.lastwave.app.data.generate.GeneratedTrack
 import com.lastwave.app.data.local.HomeSection
 import com.lastwave.app.data.local.DEFAULT_SECTION_ORDER
-import com.lastwave.app.data.model.FriendEntry
 import com.lastwave.app.data.model.RecentTrack
 import com.lastwave.app.data.music.YouTubeMusicTrack
 import com.lastwave.app.data.music.YouTubePlaylistSummary
@@ -161,6 +160,7 @@ import com.lastwave.app.data.music.HomeShelf
 import com.lastwave.app.data.music.HomeShelfItem
 import com.lastwave.app.playback.PlayableTrack
 import com.lastwave.app.ui.common.ArtworkImage
+import com.lastwave.app.ui.common.ExpressiveAddToQueueButton
 import com.lastwave.app.ui.common.ExpressiveHeader
 import com.lastwave.app.ui.common.ExpressiveShuffleButton
 import com.lastwave.app.ui.common.HeaderActionIcon
@@ -196,6 +196,7 @@ internal fun HomeShelfCard(
     onPlayTrack: (YouTubeMusicTrack, String) -> Unit,
     onPlayTracksQueue: (List<YouTubeMusicTrack>, Int, String) -> Unit,
     onShuffleTracksQueue: (List<YouTubeMusicTrack>, String) -> Unit,
+    onEnqueueTracksQueue: ((List<YouTubeMusicTrack>, String) -> Unit)? = null,
     onOpenFeedPlaylist: (String) -> Unit,
     onOpenAlbum: (title: String, artist: String, browseId: String) -> Unit,
     onTrackLongClick: (TrackMiniTrayData) -> Unit,
@@ -220,6 +221,7 @@ internal fun HomeShelfCard(
             onPlayPlaylist = onPlayPlaylist, onOpenPlaylist = onOpenFeedPlaylist,
             onTrackMenu = onTrackMenu,
             onTrackLongClick = { onTrackLongClick(trackTray(it, shelf.title, onPlayTrack)) },
+            onEnqueueTracksQueue = onEnqueueTracksQueue,
             onHeaderLongClick = onHeaderLongClick?.let { { it(shelf.title) } },
             modifier = modifier,
         ) { item ->
@@ -264,7 +266,10 @@ internal fun HomeShelfCard(
             subtitle = shelf.subtitle,
             showMore = morePlaylistId != null,
             onMoreClick = morePlaylistId?.let { { onOpenFeedPlaylist(it) } },
-            onShuffle = if (tracksInShelf.isNotEmpty()) {
+            onAddToQueue = if (tracksInShelf.isNotEmpty() && onEnqueueTracksQueue != null) {
+                { onEnqueueTracksQueue(tracksInShelf, shelf.title) }
+            } else null,
+            onShuffle = if (tracksInShelf.isNotEmpty() && onEnqueueTracksQueue == null) {
                 { onShuffleTracksQueue(tracksInShelf, shelf.title) }
             } else null,
             onLongClick = onHeaderLongClick?.let { { it(shelf.title) } },
@@ -761,59 +766,6 @@ internal fun ArtistAvatarCard(
 }
 
 @Composable
-internal fun FriendAvatarCard(
-    friend: FriendEntry,
-    onClick: () -> Unit = {},
-) {
-    Column(
-        horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = Modifier
-            .width(80.dp)
-            .clickable(
-                interactionSource = remember { MutableInteractionSource() },
-                indication = null,
-                onClick = onClick,
-            ),
-    ) {
-        Surface(
-            onClick = onClick,
-            shape = CircleShape,
-            color = MaterialTheme.colorScheme.surfaceContainerHigh,
-            modifier = Modifier.size(60.dp),
-        ) {
-            if (!friend.avatarUrl.isNullOrBlank()) {
-                AsyncImage(
-                    model = friend.avatarUrl,
-                    contentDescription = friend.displayName,
-                    contentScale = ContentScale.Crop,
-                    modifier = Modifier.fillMaxSize(),
-                )
-            } else {
-                Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                    Text(
-                        text = friend.displayName.take(1).uppercase(),
-                        style = MaterialTheme.typography.titleMedium,
-                        fontWeight = FontWeight.Bold,
-                        color = MaterialTheme.colorScheme.primary,
-                    )
-                }
-            }
-        }
-        Spacer(Modifier.height(6.dp))
-        Text(
-            text = friend.displayName,
-            style = MaterialTheme.typography.bodySmall,
-            fontWeight = FontWeight.Medium,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis,
-            color = MaterialTheme.colorScheme.onSurface,
-            textAlign = TextAlign.Center,
-            modifier = Modifier.padding(horizontal = 2.dp),
-        )
-    }
-}
-
-@Composable
 internal fun HomeContainerSection(
     modifier: Modifier = Modifier,
     shape: androidx.compose.ui.graphics.Shape = RoundedCornerShape(0.dp),
@@ -843,6 +795,7 @@ internal fun FeedSectionHeader(
     subtitle: String? = null,
     onActionClick: (() -> Unit)? = null,
     onShuffleClick: (() -> Unit)? = null,
+    onAddToQueueClick: (() -> Unit)? = null,
     onLongClick: (() -> Unit)? = null,
 ) {
     val haptics = LocalHapticFeedback.current
@@ -891,7 +844,12 @@ internal fun FeedSectionHeader(
                 )
             }
         }
-        if (onShuffleClick != null) {
+        if (onAddToQueueClick != null) {
+            ExpressiveAddToQueueButton(
+                onClick = onAddToQueueClick,
+                contentDescription = stringResource(R.string.feed_add_queue_title_cd, title),
+            )
+        } else if (onShuffleClick != null) {
             ExpressiveShuffleButton(
                 onClick = onShuffleClick,
                 contentDescription = stringResource(R.string.feed_shuffle_title_cd, title),

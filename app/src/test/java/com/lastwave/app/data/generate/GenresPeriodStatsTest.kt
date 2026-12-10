@@ -5,7 +5,6 @@ import com.lastwave.app.data.local.SessionData
 import com.lastwave.app.data.local.SessionPreferences
 import com.lastwave.app.data.music.InnerTubeMusicApi
 import com.lastwave.app.data.repository.LocalStatsRepository
-import com.lastwave.app.data.repository.ViewingProfileState
 import com.lastwave.app.data.scrobbler.ExtraScrobblerPreferences
 import com.lastwave.app.data.scrobbler.ExtraService
 import com.lastwave.app.data.scrobbler.ExtraStatsRepository
@@ -15,10 +14,12 @@ import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.every
 import io.mockk.mockk
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonObject
+import kotlin.time.Duration.Companion.seconds
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -49,7 +50,6 @@ class GenresPeriodStatsTest {
             preferences,
             generator,
             profiles,
-            ViewingProfileState(),
             extraPrefs,
             listenBrainzClient,
             extraStatsRepository,
@@ -89,7 +89,6 @@ class GenresPeriodStatsTest {
                     "All-time artist" -> json("""{"toptags":{"tag":[{"name":"ambient"}]}}""")
                     else -> json("""{"toptags":{"tag":[{"name":"electronic"}]}}""")
                 }
-                "chart.gettoptags" -> json("""{"tags":{"tag":[{"name":"global pop","count":"50"}]}}""")
                 else -> error("Unexpected request: $params")
             }
         }
@@ -139,10 +138,12 @@ class GenresPeriodStatsTest {
     }
 
     @Test
-    fun guestWithoutProfileSeedsKeepsOverallChartFallback() = runTest {
+    fun guestWithoutProfileSeedsFallsBackToProfileTagsNotLastFmCharts() = runTest {
         session.value = SessionData()
-        coEvery { profiles.get(any()) } returns profile.copy(topArtistsRaw = emptyList(), ytMusicFeedRaw = emptyList())
-        assertThat(repository.fetchGenreStats("overall")).containsExactly(GenreStat("global pop", 50, 1f))
+        coEvery { profiles.get(any()) } returns
+            profile.copy(topArtistsRaw = emptyList(), ytMusicFeedRaw = emptyList(), topTags = setOf("indie", "jazz"))
+        assertThat(repository.fetchGenreStats("overall").map { it.name }).containsExactly("indie", "jazz").inOrder()
+        coVerify(exactly = 0) { generator.call(match { it["method"]?.startsWith("chart.") == true }) }
     }
     @Test
     fun reopeningPeriodReusesGenreSnapshotWithoutRepeatingNetwork() = runTest {
@@ -160,4 +161,101 @@ class GenresPeriodStatsTest {
         coVerify(exactly = 0) { profiles.get(any()) }
     }
 
+    @Test
+    fun completeLastFmGenresDoNotLoadUnusedLocalHistory() = runTest {
+        coEvery { generator.call(match { it["method"] == "user.gettoptags" }) } returns
+            json("""{"toptags":{"tag":[]}}""")
+        assertThat(repository.fetchGenreStats("overall")).isNotEmpty()
+        coVerify(exactly = 0) { localStatsRepository.loadFast(any()) }
+    }
+
+    @Test
+    fun detailPageResolvesOnlyEnoughCandidatesToFillThirtyTracks() = runTest {
+        val payload = (1..50).joinToString(",") { """{"name":"Song $it","artist":{"name":"Artist"}}""" }
+        coEvery { generator.call(match { it["method"] == "tag.gettoptracks" }) } returns
+            json("""{"tracks":{"track":[$payload]}}""")
+        every { generator.deduplicate(any()) } answers { firstArg() }
+        coEvery { generator.filterRecommendationExclusions(any()) } coAnswers { firstArg() }
+        coEvery { generator.filterPlayable(any()) } coAnswers { firstArg() }
+        assertThat(repository.fetchGenreTracks("rock", 2)).hasSize(30)
+        coVerify(exactly = 1) { generator.filterPlayable(match { it.size == 30 }) }
+        coVerify(exactly = 1) { generator.filterPlayable(any()) }
+    }
+
+    @Test
+    fun detailPageRefillsOnlyTheSlotsDroppedByStrictMatching() = runTest {
+        val payload = (1..50).joinToString(",") { """{"name":"Song $it","artist":{"name":"Artist"}}""" }
+        coEvery { generator.call(match { it["method"] == "tag.gettoptracks" }) } returns
+            json("""{"tracks":{"track":[$payload]}}""")
+        every { generator.deduplicate(any()) } answers { firstArg() }
+        coEvery { generator.filterRecommendationExclusions(any()) } coAnswers { firstArg() }
+        coEvery { generator.filterPlayable(any()) } coAnswers {
+            val tracks = firstArg<List<GeneratedTrack>>()
+            if (tracks.size == 30) tracks.drop(5) else tracks
+        }
+        assertThat(repository.fetchGenreTracks("rock", 2)).hasSize(30)
+        coVerify(exactly = 1) { generator.filterPlayable(match { it.size == 30 }) }
+        coVerify(exactly = 1) { generator.filterPlayable(match { it.size == 5 }) }
+        coVerify(exactly = 2) { generator.filterPlayable(any()) }
+    }
+    @Test
+    fun statsTagLimitDoesNotHideASecondaryGenreFromDetailMatching() = runTest {
+        coEvery { generator.call(match { it["method"] == "artist.gettoptags" && it["artist"] == "Week artist" }) } returns
+            json("""{"toptags":{"tag":[{"name":"one"},{"name":"two"},{"name":"three"},{"name":"four"},{"name":"five"},{"name":"  DEEP FOCUS  "}]}}""")
+        val personal = GeneratedTrack("Deep cut", "Week artist")
+        coEvery { profiles.get(any()) } returns profile.copy(
+            topArtistsRaw = listOf("Week artist"), topArtistNames = setOf("week artist"),
+            topTracksRaw = listOf(personal), ytMusicFeedRaw = emptyList(),
+        )
+        coEvery { generator.call(match { it["method"] == "tag.gettoptracks" || it["method"] == "artist.gettoptracks" }) } returns
+            json("""{"tracks":{"track":[]},"toptracks":{"track":[]}}""")
+        every { generator.deduplicate(any()) } answers { firstArg() }
+        coEvery { generator.filterRecommendationExclusions(any()) } coAnswers { firstArg() }
+        coEvery { generator.filterPlayable(any()) } coAnswers { firstArg() }
+        assertThat(repository.fetchGenreStats("7day").map { it.name })
+            .containsExactly("one", "two", "three", "four", "five")
+        assertThat(repository.fetchGenreTracks("deep focus", 1)).contains(personal)
+        coVerify(exactly = 1) { generator.call(match { it["method"] == "artist.gettoptags" && it["artist"] == "Week artist" }) }
+        coEvery { generator.call(match { it["method"] == "user.gettopartists" && it["period"] == "1month" }) } returns
+            json("""{"topartists":{"artist":[{"name":"Week artist","playcount":"9"}]}}""")
+        assertThat(repository.fetchGenreStats("1month").map { it.name })
+            .containsExactly("one", "two", "three", "four", "five")
+    }
+
+    @Test
+    fun validAccountArtistTagsDoNotWaitForTheFirstArtistsResponse() = runTest(timeout = 10.seconds) {
+        val secondStarted = CompletableDeferred<Unit>()
+        coEvery { generator.call(match { it["method"] == "user.gettopartists" }) } returns
+            json("""{"topartists":{"artist":[{"name":"First","playcount":"2"},{"name":"Second","playcount":"1"}]}}""")
+        coEvery { generator.call(match { it["method"] == "artist.gettoptags" }) } coAnswers {
+            val artist = firstArg<Map<String, String>>()["artist"]
+            if (artist == "First") secondStarted.await() else secondStarted.complete(Unit)
+            json("""{"toptags":{"tag":[{"name":"rock"}]}}""")
+        }
+        assertThat(repository.fetchGenreStats("7day")).containsExactly(GenreStat("rock", 3, 1f))
+    }
+
+    @Test
+    fun youtubeFallbackStartsWhileMusicBrainzArtistsAreStillLoading() = runTest(timeout = 10.seconds) {
+        val youtubeStarted = CompletableDeferred<Unit>()
+        coEvery { generator.call(match { it["method"] == "tag.gettoptracks" }) } returns
+            json("""{"tracks":{"track":[]}}""")
+        coEvery { innerTube.searchSongs(any(), any(), prefetchStreams = false) } coAnswers {
+            youtubeStarted.complete(Unit)
+            emptyList()
+        }
+        coEvery { listenBrainzClient.genreArtists(any(), any()) } coAnswers {
+            youtubeStarted.await()
+            emptyList()
+        }
+        assertThat(repository.fetchGenreTracks("rock", 2)).isEmpty()
+    }
+
+    @Test
+    fun failedDatedPeriodWithoutAnyFallbackHistoryReportsTheFailure() = runTest {
+        coEvery { generator.call(match { it["method"] == "user.gettopartists" }) } throws
+            IllegalStateException("Network unavailable")
+        assertThat(runCatching { repository.fetchGenreStats("7day") }.exceptionOrNull())
+            .hasMessageThat().contains("Network unavailable")
+    }
 }

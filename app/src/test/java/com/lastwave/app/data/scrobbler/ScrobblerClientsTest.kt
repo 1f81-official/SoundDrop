@@ -9,7 +9,12 @@ import io.mockk.just
 import io.mockk.mockk
 import io.mockk.Runs
 import io.mockk.verify
+import java.io.IOException
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.async
 import kotlinx.coroutines.cancelAndJoin
+import kotlinx.coroutines.withTimeout
+import kotlinx.coroutines.yield
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.runCurrent
@@ -23,9 +28,13 @@ import okhttp3.FormBody
 import okhttp3.OkHttpClient
 import okhttp3.Protocol
 import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
 import okhttp3.Response
+import okhttp3.ResponseBody
 import okhttp3.ResponseBody.Companion.toResponseBody
 import okio.Buffer
+import okio.ForwardingSource
+import okio.buffer
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -87,6 +96,60 @@ class ScrobblerClientsTest {
         for (code in listOf(401, 429, 503)) {
             assertThat(ListenBrainzClient(http(code, "{}"), prefs).submit(listen, account)).isFalse()
         }
+    }
+
+    @Test(timeout = 5_000) fun listenBrainzBodyReadFailureReturnsRetryableNetworkFailure() = runBlocking {
+        val body = object : ResponseBody() {
+            private val input = object : ForwardingSource(Buffer()) {
+                override fun read(sink: Buffer, byteCount: Long): Long = throw IOException("Connection reset")
+            }.buffer()
+            override fun contentType(): okhttp3.MediaType? = null
+            override fun contentLength(): Long = -1L
+            override fun source() = input
+        }
+        val http = OkHttpClient.Builder().addInterceptor { chain ->
+            Response.Builder().request(chain.request()).protocol(Protocol.HTTP_1_1)
+                .code(200).message("OK").body(body).build()
+        }.build()
+        val client = ListenBrainzClient(http, prefs)
+        val response = client.call(Request.Builder().url("https://api.listenbrainz.org/1/submit-listens")
+            .post("{}".toRequestBody()).build())
+        assertThat(response).isNull()
+    }
+
+    @Test fun concurrentMetadataReadsShareWorkWhenOneScreenLeaves() = runBlocking {
+        withTimeout(5_000L) {
+            val started = CompletableDeferred<Unit>()
+            val release = java.util.concurrent.CountDownLatch(1)
+            val requests = java.util.concurrent.atomic.AtomicInteger()
+            val client = ListenBrainzClient(http(200, "{}") {
+                requests.incrementAndGet()
+                started.complete(Unit)
+                release.await(3, java.util.concurrent.TimeUnit.SECONDS)
+            }, prefs)
+            val request = Request.Builder().url("https://api.listenbrainz.org/1/metadata/artist/?artist_mbids=test")
+                .header("Authorization", "Token first").build()
+            val firstScreen = async { client.call(request) }
+            started.await()
+            val secondScreen = async { client.call(request) }
+            yield()
+            firstScreen.cancelAndJoin()
+            release.countDown()
+            assertThat(secondScreen.await()?.successful).isTrue()
+            assertThat(client.call(request)?.successful).isTrue()
+            assertThat(requests.get()).isEqualTo(1)
+            assertThat(client.call(request.newBuilder().header("Authorization", "Token second").build())?.successful).isTrue()
+            assertThat(requests.get()).isEqualTo(2)
+        }
+    }
+
+    @Test fun unsuccessfulMetadataReadsAreNotCached() = runBlocking {
+        val requests = java.util.concurrent.atomic.AtomicInteger()
+        val client = ListenBrainzClient(http(404, "{}") { requests.incrementAndGet() }, prefs)
+        val request = Request.Builder().url("https://api.listenbrainz.org/1/metadata/artist/?artist_mbids=missing").build()
+        assertThat(client.call(request)?.code).isEqualTo(404)
+        assertThat(client.call(request)?.code).isEqualTo(404)
+        assertThat(requests.get()).isEqualTo(2)
     }
 
     @Test fun libreFmUsesMobileAuthHashAndStoresOnlySession() = runBlocking {
@@ -151,6 +214,33 @@ class ScrobblerClientsTest {
         )
         assertThat(tagsByArtist["daft punk"]).containsExactly("electronic", "french house").inOrder()
         assertThat(requests.single().url.encodedPath).isEqualTo("/1/metadata/artist/")
+    }
+
+    @Test(timeout = 6_000L) fun artistTagsBatchKeepsFastHintsWhenMbidLookupStalls() = runBlocking<Unit> {
+        val paths = java.util.concurrent.CopyOnWriteArrayList<String>()
+        val http = mockk<OkHttpClient> {
+            every { newCall(any()) } answers {
+                val request = firstArg<Request>()
+                paths += request.url.encodedPath
+                mockk<Call>(relaxed = true) {
+                    every { enqueue(any()) } answers {
+                        if (request.url.encodedPath.endsWith("/lookup/")) {
+                            val response = Response.Builder().request(request).protocol(Protocol.HTTP_1_1)
+                                .code(200).message("OK")
+                                .body("""{"tag":{"artist":[{"tag":"house","count":50}]}}""".toResponseBody()).build()
+                            firstArg<okhttp3.Callback>().onResponse(this@mockk, response)
+                        }
+                    }
+                }
+            }
+        }
+        val tags = ListenBrainzClient(http, prefs).artistTagsBatch(
+            listOf("Slow Artist" to "slow-mbid", "Fast Artist" to null),
+            ScrobblerAccount("token", "listener"),
+            mapOf("fast artist" to "Fast Song"),
+        )
+        assertThat(tags["fast artist"]).containsExactly("house")
+        assertThat(paths).containsAtLeast("/1/metadata/artist/", "/1/metadata/lookup/")
     }
 
     @Test fun artistTagsBatchUsesTrackHintsWithoutMusicBrainzAndParsesCfRecommendations() = runBlocking<Unit> {

@@ -1,8 +1,58 @@
 package com.lastwave.app.ui.settings
 
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.BugReport
 import androidx.compose.material.icons.automirrored.rounded.Send
 import androidx.compose.material.icons.automirrored.rounded.VolumeOff
+import androidx.compose.material.icons.filled.Album
+import androidx.compose.material.icons.filled.Apps
+import androidx.compose.material.icons.filled.AutoAwesome
+import androidx.compose.material.icons.filled.Key
+import androidx.compose.material.icons.filled.Backup
+import androidx.compose.material.icons.filled.Bolt
+import androidx.compose.material.icons.filled.BubbleChart
+import androidx.compose.material.icons.filled.CloudDownload
+import androidx.compose.material.icons.filled.CloudSync
+import androidx.compose.material.icons.filled.Code
+import androidx.compose.material.icons.filled.Contrast
+import androidx.compose.material.icons.filled.Dashboard
+import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Extension
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Public
+import androidx.compose.material.icons.filled.Download
+import androidx.compose.material.icons.filled.FileDownload
+import androidx.compose.material.icons.filled.FormatListBulleted
+import androidx.compose.material.icons.filled.FormatSize
+import androidx.compose.material.icons.filled.GraphicEq
+import androidx.compose.material.icons.filled.Group
+import androidx.compose.material.icons.filled.HighQuality
+import androidx.compose.material.icons.filled.History
+import androidx.compose.material.icons.filled.Language
+import androidx.compose.material.icons.filled.Lyrics
+import androidx.compose.material.icons.filled.Mic
+import androidx.compose.material.icons.filled.NotificationsActive
+import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.material.icons.filled.BlurOn
+import androidx.compose.material.icons.filled.PlayCircle
+import androidx.compose.material.icons.filled.QueueMusic
+import androidx.compose.material.icons.filled.RestartAlt
+import androidx.compose.material.icons.filled.SmartDisplay
+import androidx.compose.material.icons.filled.Shuffle
+import androidx.compose.material.icons.filled.StopCircle
+import androidx.compose.material.icons.filled.SwitchAccount
+import androidx.compose.material.icons.filled.TextFields
+import androidx.compose.material.icons.filled.Vibration
+import androidx.compose.material.icons.filled.Timer
+import androidx.compose.material.icons.filled.Translate
+import androidx.compose.material.icons.filled.Tune
+import androidx.compose.material.icons.filled.Usb
+import androidx.compose.material.icons.filled.SpeakerPhone
+import androidx.compose.material.icons.filled.Visibility
+import androidx.compose.material.icons.filled.VisibilityOff
+import androidx.compose.material.icons.filled.VolumeUp
+import androidx.compose.material.icons.filled.Waves
 import androidx.compose.material.icons.rounded.Album
 import androidx.compose.material.icons.rounded.Apps
 import androidx.compose.material.icons.rounded.AutoAwesome
@@ -31,6 +81,7 @@ import androidx.compose.material.icons.rounded.HighQuality
 import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material.icons.rounded.Lyrics
+import androidx.compose.material.icons.rounded.LinearScale
 import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.NotificationsActive
 import androidx.compose.material.icons.rounded.Palette
@@ -309,6 +360,57 @@ object SettingsSearchIndex {
             )
             add(
                 SettingsEntry(
+                    id = "audio.auto_save_liked",
+                    title = "Auto-save Liked Songs on play",
+                    subtitle = "Automatically download played songs in Liked Songs",
+                    keywords = listOf(
+                        "auto save", "auto download", "liked songs", "favorite", "offline",
+                        "playing quality", "download", "save on play", "cache"
+                    ),
+                    icon = Icons.Filled.Favorite,
+                    iconContainer = { MaterialTheme.colorScheme.secondaryContainer },
+                    iconTint = { MaterialTheme.colorScheme.onSecondaryContainer },
+                    parentTab = SettingsTab.AUDIO,
+                    section = "Audio & Playback",
+                    type = EntryType.TOGGLE,
+                )
+            )
+            add(
+                SettingsEntry(
+                    id = "audio.auto_save_liked_quality",
+                    title = "Auto-save Liked quality",
+                    subtitle = "Match playing quality or choose an explicit override tier",
+                    keywords = listOf(
+                        "auto save", "liked quality", "match playing", "override",
+                        "hi-res", "lossless", "offline quality"
+                    ),
+                    icon = Icons.Rounded.CloudDownload,
+                    iconContainer = { MaterialTheme.colorScheme.secondaryContainer },
+                    iconTint = { MaterialTheme.colorScheme.onSecondaryContainer },
+                    parentTab = SettingsTab.AUDIO,
+                    section = "Audio & Playback",
+                    type = EntryType.ACTION,
+                )
+            )
+            add(
+                SettingsEntry(
+                    id = "audio.persistent_shuffle",
+                    title = "Persistent shuffle",
+                    subtitle = "Keep shuffling continuously (songs may repeat); turn off to shuffle the queue once and stop after the last track",
+                    keywords = listOf(
+                        "shuffle", "persistent shuffle", "one-time shuffle", "queue shuffle",
+                        "repeat songs", "random", "playback order"
+                    ),
+                    icon = Icons.Filled.Shuffle,
+                    iconContainer = { MaterialTheme.colorScheme.tertiaryContainer },
+                    iconTint = { MaterialTheme.colorScheme.onTertiaryContainer },
+                    parentTab = SettingsTab.AUDIO,
+                    section = "Audio & Playback",
+                    type = EntryType.TOGGLE,
+                )
+            )
+            add(
+                SettingsEntry(
                     id = "audio.download_lyrics",
                     title = "Download Lyrics",
                     subtitle = "Save .lrc companion files & embed lyrics in downloaded tracks",
@@ -451,7 +553,7 @@ object SettingsSearchIndex {
                         "clarity", "studio master", "master clarity", "separation", "detail", "crisp",
                         "highs", "vocal clarity", "soundstage", "dsp clarity"
                     ),
-                    icon = Icons.Rounded.Waves,
+                    icon = SettingsServiceGlyphs.StudioClarity,
                     iconContainer = { MaterialTheme.colorScheme.secondaryContainer },
                     iconTint = { MaterialTheme.colorScheme.onSecondaryContainer },
                     parentTab = SettingsTab.AUDIO,
@@ -686,10 +788,10 @@ object SettingsSearchIndex {
                 SettingsEntry(
                     id = "now_playing.background_style",
                     title = "Now Playing Background",
-                    subtitle = "Choose Fluid Artwork, Static Blur, Monet Dynamic Color, or Solid",
+                    subtitle = "Choose Fluid Artwork, Static Blur, Monet Dynamic Color, Solid Surface, or Monet Colors",
                     keywords = listOf(
                         "now playing background", "player background", "fluid artwork", "static blur",
-                        "monet background", "solid background", "wallpaper background"
+                        "monet background", "monet colors", "solid background", "wallpaper background"
                     ),
                     icon = Icons.Rounded.Palette,
                     iconContainer = { MaterialTheme.colorScheme.primaryContainer },
@@ -697,6 +799,23 @@ object SettingsSearchIndex {
                     parentTab = SettingsTab.NOW_PLAYING,
                     section = "Now Playing",
                     type = EntryType.ACTION,
+                )
+            )
+            add(
+                SettingsEntry(
+                    id = "now_playing.media_glass",
+                    title = "Liquid Glass for videos & Canvas",
+                    subtitle = "Use Liquid Glass in Now Playing over videos and Canvas, even when app-wide glass is off",
+                    keywords = listOf(
+                        "liquid glass", "video glass", "canvas glass", "spotify canvas",
+                        "music video", "automatic glass", "now playing glass"
+                    ),
+                    icon = Icons.Rounded.BubbleChart,
+                    iconContainer = { MaterialTheme.colorScheme.primaryContainer },
+                    iconTint = { MaterialTheme.colorScheme.onPrimaryContainer },
+                    parentTab = SettingsTab.NOW_PLAYING,
+                    section = "Background & Colors",
+                    type = EntryType.TOGGLE,
                 )
             )
             add(
@@ -794,6 +913,20 @@ object SettingsSearchIndex {
                     parentTab = SettingsTab.NOW_PLAYING,
                     section = "Controls & Layout",
                     type = EntryType.ACTION,
+                )
+            )
+            add(
+                SettingsEntry(
+                    id = "appearance.mini_player_timeline",
+                    title = "Mini player timeline",
+                    subtitle = "Show song progress around the mini player pill",
+                    keywords = listOf("mini player", "timeline", "progress", "border", "pill", "material 3"),
+                    icon = Icons.Rounded.LinearScale,
+                    iconContainer = { MaterialTheme.colorScheme.secondaryContainer },
+                    iconTint = { MaterialTheme.colorScheme.onSecondaryContainer },
+                    parentTab = SettingsTab.NOW_PLAYING,
+                    section = "Controls & Layout",
+                    type = EntryType.TOGGLE,
                 )
             )
             add(
@@ -1046,7 +1179,7 @@ object SettingsSearchIndex {
                         "youtube", "google account", "yt music", "login", "sign in", "oauth",
                         "connect youtube", "disconnect youtube", "account"
                     ),
-                    icon = Icons.Rounded.CloudSync,
+                    icon = SettingsServiceGlyphs.YouTube,
                     iconContainer = { MaterialTheme.colorScheme.primaryContainer },
                     iconTint = { MaterialTheme.colorScheme.onPrimaryContainer },
                     parentTab = SettingsTab.YOUTUBE,
@@ -1268,7 +1401,7 @@ object SettingsSearchIndex {
                     icon = Icons.Rounded.Watch,
                     iconContainer = { MaterialTheme.colorScheme.primaryContainer },
                     iconTint = { MaterialTheme.colorScheme.onPrimaryContainer },
-                    parentTab = SettingsTab.WEAR_OS,
+                    parentTab = SettingsTab.INTEGRATIONS,
                     section = "Watch",
                     type = EntryType.ACTION,
                 )
@@ -1282,7 +1415,7 @@ object SettingsSearchIndex {
                     icon = Icons.Rounded.CloudSync,
                     iconContainer = { MaterialTheme.colorScheme.secondaryContainer },
                     iconTint = { MaterialTheme.colorScheme.onSecondaryContainer },
-                    parentTab = SettingsTab.WEAR_OS,
+                    parentTab = SettingsTab.INTEGRATIONS,
                     section = "Sync",
                     type = EntryType.ACTION,
                 )
@@ -1372,7 +1505,7 @@ object SettingsSearchIndex {
                     icon = SettingsServiceGlyphs.Discord,
                     iconContainer = { MaterialTheme.colorScheme.secondaryContainer },
                     iconTint = { MaterialTheme.colorScheme.onSecondaryContainer },
-                    parentTab = SettingsTab.DISCORD,
+                    parentTab = SettingsTab.INTEGRATIONS,
                     section = "Services & Add-ons",
                     type = EntryType.ACTION,
                 )
@@ -1389,7 +1522,7 @@ object SettingsSearchIndex {
                     icon = Icons.Rounded.Pause,
                     iconContainer = { MaterialTheme.colorScheme.secondaryContainer },
                     iconTint = { MaterialTheme.colorScheme.onSecondaryContainer },
-                    parentTab = SettingsTab.DISCORD,
+                    parentTab = SettingsTab.INTEGRATIONS,
                     section = "Services & Add-ons",
                     type = EntryType.TOGGLE,
                 )
@@ -1661,6 +1794,23 @@ object SettingsSearchIndex {
                     parentTab = SettingsTab.ABOUT,
                     section = "About & Community",
                     type = EntryType.ACTION,
+                )
+            )
+            add(
+                SettingsEntry(
+                    id = "about.crash_reporting",
+                    title = "Crash reporting",
+                    subtitle = "Send crash and error reports to Sentry to help fix bugs",
+                    keywords = listOf(
+                        "crash reporting", "sentry", "error reports", "telemetry", "analytics",
+                        "privacy", "opt out", "bug report"
+                    ),
+                    icon = Icons.Rounded.BugReport,
+                    iconContainer = { MaterialTheme.colorScheme.secondaryContainer },
+                    iconTint = { MaterialTheme.colorScheme.onSecondaryContainer },
+                    parentTab = SettingsTab.ABOUT,
+                    section = "About & Community",
+                    type = EntryType.TOGGLE,
                 )
             )
             add(
