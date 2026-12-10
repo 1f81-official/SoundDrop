@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Indien"</string>
     <string name="player_intensity" formatted="false">"Intensitet"</string>
     <string name="profile_join_support" formatted="false">"Deltag I Support"</string>
-    <string name="set_sync_library_sub" formatted="false">"Hold dit YT Musik bibliotek synkroniseret med LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Hold dit YT Musik bibliotek synkroniseret med SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"VIK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm tillader kun scrobbling gennem en underskrevet session, og den eneste måde at få en uden en browser er med din adgangskode. Det er sendt én gang, direkte til Last.fm over HTTPS, og aldrig gemt."</string>
     <string name="set_sync_retry" formatted="false">"Sidste pass fejlede — vil forsøge igen automatisk"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Bly vokal frasering · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • sandsynlig match"</string>
     <string name="player_linked" formatted="false">"Linket"</string>

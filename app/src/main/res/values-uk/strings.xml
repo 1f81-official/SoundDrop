@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">Програвач LastWave</string>
+    <string name="widget_name">Програвач SoundDrop</string>
     <string name="widget_description">Деталі обкладинки, відстежування та керування відтворенням для кожної програми мультимедіа</string>
-    <string name="widget_obsidian_name">Плодове скло</string>
+    <string name="widget_obsidian_name">SoundDrop Obsidian Glass</string>
     <string name="widget_obsidian_description">Гравець замороженого обсидіану склом з картонною глибиною і кришталевою дискою</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">Останнім хвилевим ударним розривом · 3×1 - 4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Strip · 3×1 - 4×1</string>
     <string name="wave_widget_strip_description">Повнокрилий гравець з подібним чином, відтворення, наступний і змішаний; зміна розміру між 3×1 і 4×1</string>
-    <string name="wave_widget_glass_name">Останнє скло серця · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop Glass · 2×2</string>
     <string name="wave_widget_glass_description">Фіксований квадратний програвач з покриттям кольорів, прогрес та елементів керування відтворенням</string>
-    <string name="wave_widget_circular_name">Палична хвиля кругла · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Wave кругла · 2×2</string>
     <string name="wave_widget_circular_description">Фіксована кругла обкладинка з коливанням і попередньою, грою та наступним управлінням</string>
-    <string name="wave_widget_library_name">LastWave бібліотека</string>
+    <string name="wave_widget_library_name">SoundDrop бібліотека</string>
     <string name="wave_widget_library_description">Відтворюється, чотири останні треки та швидкий доступ; розмір між 3×2 та 4×2</string>
     <string name="wave_widget_recently_played">Нещодавно відтворені</string>
     <string name="wave_widget_coming_next">Наступне</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Недавні</string>
     <string name="wave_widget_playlist_most_played">Найбільш відтворювані</string>
     <string name="wave_widget_preview_title">Опівнічний струм</string>
-    <string name="wave_widget_preview_artist">Радіо LastWave</string>
+    <string name="wave_widget_preview_artist">Радіо SoundDrop</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -51,7 +51,7 @@
     <string name="update_available">Доступне оновлення</string>
     <string name="update">Оновити</string>
     <string name="dismiss_update">Відхилити оновлення</string>
-    <string name="update_ready_to_install">LastWave v%1$s готовий до встановлення</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s готовий до встановлення</string>
     <!-- Settings -->
     <string name="settings">Налаштування</string>
     <string name="settings_section_language">Мова:</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">Типово</string>
     <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Teal</string>
     <string name="app_icon_desktop">Стільниця</string>
-    <string name="app_icon_desktop_sub">Видання програвача LastWave</string>
+    <string name="app_icon_desktop_sub">Видання програвача SoundDrop</string>
     <string name="app_icon_white">Чистий білий</string>
     <string name="app_icon_white_sub">Білий логотип з лініями чорної смуги</string>
     <string name="app_icon_black">Обсидіан Блек</string>
     <string name="app_icon_black_sub">Логотип з білими смужками</string>
-    <string name="settings_lastwave_theme">Тема підпису LastWave</string>
+    <string name="settings_lastwave_theme">Тема підпису SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo palette • Electric Lime &amp; Obsidian Teal</string>
     <string name="settings_amoled">Режим AMOLED</string>
     <string name="settings_amoled_sub">Чистий чорний фон (тільки темний режим)</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Не вимикати дисплей пробуджувати тексти пісень</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Заборонити вимкнення екрану під час перегляду текстів пісень</string>
     <string name="settings_stop_on_recents">Зупинити відтворення при проведенні</string>
-    <string name="settings_stop_on_recents_on">Видалення LastWave з нещодавніх зупинок відтворення зупинок</string>
+    <string name="settings_stop_on_recents_on">Видалення SoundDrop з нещодавніх зупинок відтворення зупинок</string>
     <string name="settings_stop_on_recents_off">Відтворення триває у фоновому режимі після виходу з нещодавніх</string>
     <string name="settings_pause_on_zero_volume">Призупинити відтворення з том 0</string>
     <string name="settings_pause_on_zero_volume_desc">Автоматично призупинити відтворення коли гучність медіа досягне 0</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">Last cleared %1$s • %2$s freed</string>
     <string name="storage_cache_limit">Обмеження розміру кешу</string>
     <string name="storage_cache_limit_summary">Обраний ліміт кешу: %1$s • Максимально доступно: %2$s. Найстаріші кешовані елементи видаляються за потреби; завантаження виключаються.</string>
-    <string name="storage_quality_note">Ілюстрація використовує дрібні мініатюри при мобільних даних. Якщо високороздільне покриття вже кешоване, LastWave повторює їх без завантаження знову.</string>
+    <string name="storage_quality_note">Ілюстрація використовує дрібні мініатюри при мобільних даних. Якщо високороздільне покриття вже кешоване, SoundDrop повторює їх без завантаження знову.</string>
     <string name="storage_clear_cache">Очистити кеш</string>
     <string name="storage_clear_cache_title">Очистити кешовані файли та аудіо?</string>
     <string name="storage_clear_cache_message">Це видалить кешовані файли та транслює звук. Завантажена музика залишиться на вашому пристрої.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">Перевірити наявність оновлень</string>
     <string name="settings_source_code">Початковий код</string>
     <string name="settings_desktop_app">Завантажити застосунок для робочого столу</string>
-    <string name="about_made_by">Зроблено командою LastWave</string>
+    <string name="about_made_by">Зроблено командою SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Скасувати</string>
     <string name="common_done">Виконано</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">Це видаляє ваші облікові дані, списки відтворення, завантажені пісні і кешовані дані. Це не може бути скасовано.</string>
     <string name="dialog_clear_all_confirm">Очистити все</string>
     <string name="dialog_disconnect_yt_title">Відключити музику YouTube?</string>
-    <string name="dialog_disconnect_yt_text">Списки відтворення вже віддзеркалювані до вашого облікового запису, залишаються там, але LastWave зупиняє синхронізацію та забирає підключення.</string>
+    <string name="dialog_disconnect_yt_text">Списки відтворення вже віддзеркалювані до вашого облікового запису, залишаються там, але SoundDrop зупиняє синхронізацію та забирає підключення.</string>
     <string name="dialog_logout_title">Вийти з Last.fm?</string>
     <string name="dialog_logout_text">Ваші плейлисти й кешовані дані збережуться.</string>
     <!-- Settings Search -->
@@ -724,7 +724,7 @@
     <string name="menu_start_mix_short">Запустити мікс</string>
     <string name="menu_audio_details">Деталі звуку</string>
     <string name="menu_cast_short">Транслювати</string>
-    <string name="settings_jam_title">Ластвейв Джам</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Listen together in real-time \u2022 Host or join with code</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Спочатку нові</string>
@@ -1045,7 +1045,7 @@
     <string name="set_lfm_disc_title">Відключити Last.fm?</string>
     <string name="set_lfm_disc_text">Глобальне скроблеювання на паузу. Ваш перемикач статистики в локальну історію прослуховування - нічого не видалено.</string>
     <string name="set_lfm_disc_btn">Від\'єднатись</string>
-    <string name="set_about_title">Ластхвив</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Колір за користувачем</string>
     <string name="set_hue">Відтінок</string>
     <string name="set_sat">Насиченість</string>
@@ -1054,7 +1054,7 @@
     <string name="set_eq_enable">Увімкнути еквалайзер</string>
     <string name="set_eq_custom">Користувацька</string>
     <string name="set_yt_channel">YouTube канал</string>
-    <string name="set_yt_channel_sub">Виберіть бібліотеку каналу, подобається &amp; історію використовуються LastWave</string>
+    <string name="set_yt_channel_sub">Виберіть бібліотеку каналу, подобається &amp; історію використовуються SoundDrop</string>
     <string name="set_yt_loading">Завантаження каналів…</string>
     <string name="set_yt_empty_title">Каналів не знайдено</string>
     <string name="set_yt_empty_sub">Перевірте своє підключення, а потім спробуйте ще раз.</string>
@@ -1092,8 +1092,8 @@
     <string name="set_usb_old">Потрібен Android 10 або новіший</string>
     <string name="set_usb_on">Прямий usbdevfs до ЦАПА • Bit-Perfect включає цю автоматично</string>
     <string name="set_usb_off">Вимкнено • Потребує USB DAC і Bit-Perfect (або цього перемикача)</string>
-    <string name="set_yt_hist_on">На • пісні, які ви слухаєте в LastWave, включно з втратами &amp; завантажуються в історії YouTube музики</string>
-    <string name="set_yt_hist_off">При роботі з LastWave залишається поза Вашою історією YouTube Music</string>
+    <string name="set_yt_hist_on">На • пісні, які ви слухаєте в SoundDrop, включно з втратами &amp; завантажуються в історії YouTube музики</string>
+    <string name="set_yt_hist_off">При роботі з SoundDrop залишається поза Вашою історією YouTube Music</string>
     <string name="set_discord_title">Rich Presence Discord</string>
     <string name="set_discord_on">На • ваш трек, якість та публіка шоу у вашому профілі Discord</string>
     <string name="set_discord_off">Вимкнено • LastWave вимкнути ваш профіль Discord</string>
@@ -1125,9 +1125,9 @@
     <string name="toast_sync_fail">Playlist sync failed: %1$s</string>
     <string name="toast_synced">Синхронізовано списки відтворення %1$d з локального JSON</string>
     <string name="toast_restored">Відновлено плейлисти %1$d%2$s</string>
-    <string name="toast_newer_backup">Ця резервна копія була зроблена з новішої версії LastWave</string>
-    <string name="toast_not_backup">Цей файл не схожий на резервну копію LastWave</string>
-    <string name="toast_not_json">Це не резервна копія LastWave або список відтворення JSON</string>
+    <string name="toast_newer_backup">Ця резервна копія була зроблена з новішої версії SoundDrop</string>
+    <string name="toast_not_backup">Цей файл не схожий на резервну копію SoundDrop</string>
+    <string name="toast_not_json">Це не резервна копія SoundDrop або список відтворення JSON</string>
     <string name="toast_empty_file">Вибраний файл порожній або недоступний для читання</string>
     <string name="toast_restore_fail">Помилка при відновленні: %1$s</string>
     <string name="toast_restore_read">Відновити помилку: %1$s</string>
@@ -1357,7 +1357,7 @@
     <string name="lyshare_mode_lyrics">Тексти пісень</string>
     <string name="lyshare_action_share">Поділитись</string>
     <string name="lyshare_action_save">Зберегти</string>
-    <string name="lyshare_saved_to_gallery">Збережено на зображення/в Останніх рухах</string>
+    <string name="lyshare_saved_to_gallery">Збережено на зображення/SoundDrop</string>
     <string name="lyshare_save_failed">Не вдалося зберегти зображення</string>
     <string name="lyshare_share_failed">Не вдалося поділитись зображенням</string>
     <string name="lyshare_button_cd">Поділитись текстом пісні</string>
@@ -1372,7 +1372,7 @@
     <string name="lyshare_color_white">Білі</string>
     <string name="lyshare_color_black">Чорний колір</string>
     <string name="lyshare_color_accent">Акцент</string>
-    <string name="lyshare_color_brand">Лім Ластвал</string>
+    <string name="lyshare_color_brand">SoundDrop Lime</string>
     <string name="lyshare_accessibility_line_selected">Обрано, рядок %1$d з %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Рядок %1$d %2$d</string>
     <!-- Remaining screen strings -->
@@ -1494,8 +1494,8 @@
     <string name="autoeq_gain_label">Підсилення (дБ)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">АвтоEQ</string>
-    <string name="signal_detail_autoeq">Виправлення застосоване LastWave (змінює зразки, Android mixer все ще обходить паси)</string>
-    <string name="signal_verdict_direct_eq">Android mixer для встановлення. LastWave застосовує вашу корекцію AutoEQ, і тоді зразки йдуть прямо до HAL.</string>
+    <string name="signal_detail_autoeq">Виправлення застосоване SoundDrop (змінює зразки, Android mixer все ще обходить паси)</string>
+    <string name="signal_verdict_direct_eq">Android mixer для встановлення. SoundDrop застосовує вашу корекцію AutoEQ, і тоді зразки йдуть прямо до HAL.</string>
     <string name="signal_direct_eq">ВІДДАЛИТИ + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Рекомендації</string>
@@ -1520,7 +1520,7 @@
     <string name="recognize_identifying">Ідентифікація…</string>
     <string name="recognize_cancel">Скасувати</string>
     <string name="recognize_close">Закрити</string>
-    <string name="recognize_search">Шукати в LastWave</string>
+    <string name="recognize_search">Шукати в SoundDrop</string>
     <string name="recognize_error_playback">Цю пісню не вдалося відкрити. Перевірте підключення та повторіть спробу.</string>
     <string name="recognize_retry">Спробуйте ще раз</string>
     <string name="recognize_open_settings">Відкрити налаштування</string>

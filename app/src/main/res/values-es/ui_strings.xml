@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"India"</string>
     <string name="player_intensity" formatted="false">"Intensidad"</string>
     <string name="profile_join_support" formatted="false">"Únete a Soporte"</string>
-    <string name="set_sync_library_sub" formatted="false">"Mantén tu biblioteca de música YT sincronizada con LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Mantén tu biblioteca de música YT sincronizada con SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm sólo permite scrobbling a través de una sesión firmada, y la única manera de obtener una sin navegador es con su contraseña. Se envía una vez, directamente a Last.fm sobre HTTPS y nunca se almacena."</string>
     <string name="set_sync_retry" formatted="false">"Última pasada fallida — se reintentará automáticamente"</string>
-    <string name="profile_lastwave_discord" formatted="false">"Discord de LastWave"</string>
+    <string name="profile_lastwave_discord" formatted="false">"Discord de SoundDrop"</string>
     <string name="haptics_vocals_sub" formatted="false">"Frases vocales principales · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • Probablemente coincida"</string>
     <string name="player_linked" formatted="false">"Vinculado"</string>

@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Hindistan"</string>
     <string name="player_intensity" formatted="false">"Yoğunluk"</string>
     <string name="profile_join_support" formatted="false">"Desteğe Katılın"</string>
-    <string name="set_sync_library_sub" formatted="false">"YT Music kitaplığınızı LastWave ile senkronize tutun"</string>
+    <string name="set_sync_library_sub" formatted="false">"YT Music kitaplığınızı SoundDrop ile senkronize tutun"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm yalnızca imzalı bir oturumda skroplamaya izin verir ve tarayıcı olmadan oturum açmanın tek yolu şifrenizi kullanmaktır. HTTPS üzerinden doğrudan Last.fm'e bir kez gönderilir ve hiçbir zaman saklanmaz."</string>
     <string name="set_sync_retry" formatted="false">"Son geçiş başarısız oldu; otomatik olarak yeniden denenecek"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Ana vokal cümleleri · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • muhtemel eşleşme"</string>
     <string name="player_linked" formatted="false">"Bağlantılı"</string>

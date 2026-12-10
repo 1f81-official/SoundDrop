@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"印度"</string>
     <string name="player_intensity" formatted="false">"強度"</string>
     <string name="profile_join_support" formatted="false">"加入支持"</string>
-    <string name="set_sync_library_sub" formatted="false">"讓您的 YouTube 音樂庫與 LastWave 保持同步"</string>
+    <string name="set_sync_library_sub" formatted="false">"讓您的 YouTube 音樂庫與 SoundDrop 保持同步"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm 只允許透過簽章工作階段進行記錄，而無需瀏覽器即可取得會話的唯一方法是使用密碼。它透過 HTTPS 直接傳送到 Last.fm 一次，並且從不儲存。"</string>
     <string name="set_sync_retry" formatted="false">"上次傳遞失敗 — 將自動重試"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"主唱樂句 · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • 可能的匹配"</string>
     <string name="player_linked" formatted="false">"連結"</string>

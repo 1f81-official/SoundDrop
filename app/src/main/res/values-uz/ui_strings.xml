@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Hindiston"</string>
     <string name="player_intensity" formatted="false">"Intensivlik"</string>
     <string name="profile_join_support" formatted="false">"Qo'llab-quvvatlash xizmatiga qo'shiling"</string>
-    <string name="set_sync_library_sub" formatted="false">"YT Music kutubxonangizni LastWave bilan sinxronlashtiring"</string>
+    <string name="set_sync_library_sub" formatted="false">"YT Music kutubxonangizni SoundDrop bilan sinxronlashtiring"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm faqat imzolangan seans orqali scrobbing imkonini beradi va brauzersiz olishning yagona yo'li - parolingiz bilan. U HTTPS orqali to‘g‘ridan-to‘g‘ri Last.fmga bir marta yuboriladi va hech qachon saqlanmaydi."</string>
     <string name="set_sync_retry" formatted="false">"Oxirgi o'tish muvaffaqiyatsiz tugadi - avtomatik ravishda qayta urinib ko'radi"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Ovozli iboralar · 300–3200 Gts"</string>
     <string name="player_likely_match" formatted="false">" • mos kelishi mumkin"</string>
     <string name="player_linked" formatted="false">"Bog'langan"</string>

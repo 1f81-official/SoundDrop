@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"הודו"</string>
     <string name="player_intensity" formatted="false">"אינטנסיביות"</string>
     <string name="profile_join_support" formatted="false">"הצטרף לתמיכה"</string>
-    <string name="set_sync_library_sub" formatted="false">"שמור את ספריית YT Music שלך מסונכרנת עם LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"שמור את ספריית YT Music שלך מסונכרנת עם SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm מאפשר רק סרבול דרך סשן חתום, והדרך היחידה להשיג אחד ללא דפדפן היא באמצעות הסיסמה שלך. הוא נשלח פעם אחת, ישירות אל Last.fm באמצעות HTTPS, ולעולם לא מאוחסן."</string>
     <string name="set_sync_retry" formatted="false">"המעבר האחרון נכשל - ינסה שוב אוטומטית"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"ניסוח ווקאלי מוביל · 300–3,200 הרץ"</string>
     <string name="player_likely_match" formatted="false">" • התאמה סביר"</string>
     <string name="player_linked" formatted="false">"מקושר"</string>

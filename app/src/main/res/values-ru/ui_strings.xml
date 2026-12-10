@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Индия"</string>
     <string name="player_intensity" formatted="false">"Интенсивность"</string>
     <string name="profile_join_support" formatted="false">"Поддержка"</string>
-    <string name="set_sync_library_sub" formatted="false">"Синхронизируйте свою библиотеку YT Music с LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Синхронизируйте свою библиотеку YT Music с SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"ВЫБРАТЬ КУПИТЬ +%1$sмс"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm позволяет скробблинг только через подписанный сеанс, и единственный способ получить его без браузера - ваш пароль. Отправляется один раз, непосредственно на Last.fm по HTTPS, и никогда не хранится."</string>
     <string name="set_sync_retry" formatted="false">"Последняя передача не удалась — повторить попытку автоматически"</string>
-    <string name="profile_lastwave_discord" formatted="false">"Последняя волна Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Ведущая вокальная фраза · 300–3200 Гц"</string>
     <string name="player_likely_match" formatted="false">" • вероятный матч"</string>
     <string name="player_linked" formatted="false">"Связанные"</string>

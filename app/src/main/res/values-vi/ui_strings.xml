@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Ấn Độ"</string>
     <string name="player_intensity" formatted="false">"Cường độ"</string>
     <string name="profile_join_support" formatted="false">"Tham gia hỗ trợ"</string>
-    <string name="set_sync_library_sub" formatted="false">"Giữ thư viện YT Music của bạn được đồng bộ hóa với LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Giữ thư viện YT Music của bạn được đồng bộ hóa với SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm chỉ cho phép tìm kiếm thông qua phiên đã ký và cách duy nhất để có được một phiên mà không cần trình duyệt là sử dụng mật khẩu của bạn. Nó được gửi một lần, trực tiếp tới Last.fm qua HTTPS và không bao giờ được lưu trữ."</string>
     <string name="set_sync_retry" formatted="false">"Lần vượt qua cuối cùng không thành công - sẽ tự động thử lại"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Phân đoạn giọng hát chính · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • có thể trùng khớp"</string>
     <string name="player_linked" formatted="false">"Đã liên kết"</string>

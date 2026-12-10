@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"هندوستان"</string>
     <string name="player_intensity" formatted="false">"شدت"</string>
     <string name="profile_join_support" formatted="false">"به پشتیبانی بپیوندید"</string>
-    <string name="set_sync_library_sub" formatted="false">"کتابخانه YT Music خود را با LastWave همگام نگه دارید"</string>
+    <string name="set_sync_library_sub" formatted="false">"کتابخانه YT Music خود را با SoundDrop همگام نگه دارید"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm فقط اجازه می دهد تا از طریق یک جلسه امضا شده اسکروب کنید، و تنها راه برای دریافت آن بدون مرورگر، رمز عبور است. یک بار، مستقیماً از طریق HTTPS به Last.fm ارسال می‌شود و هرگز ذخیره نمی‌شود."</string>
     <string name="set_sync_retry" formatted="false">"آخرین پاس ناموفق - به طور خودکار دوباره امتحان می شود"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"عبارت آوازی اصلی · 300–3200 هرتز"</string>
     <string name="player_likely_match" formatted="false">" • تطابق احتمالی"</string>
     <string name="player_linked" formatted="false">"پیوند داده شده است"</string>

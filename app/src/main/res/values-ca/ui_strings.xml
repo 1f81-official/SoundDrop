@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Índia"</string>
     <string name="player_intensity" formatted="false">"Intensitat"</string>
     <string name="profile_join_support" formatted="false">"Uneix-te al suport"</string>
-    <string name="set_sync_library_sub" formatted="false">"Manteniu la vostra biblioteca YT Music sincronitzada amb LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Manteniu la vostra biblioteca YT Music sincronitzada amb SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm només permet navegar per una sessió signada i l'única manera d'aconseguir-ne una sense navegador és amb la vostra contrasenya. S'envia una vegada, directament a Last.fm per HTTPS i mai s'emmagatzema."</string>
     <string name="set_sync_retry" formatted="false">"L'última passada ha fallat: es tornarà a intentar automàticament"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Frase vocal principal · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • coincidència probable"</string>
     <string name="player_linked" formatted="false">"Enllaçat"</string>

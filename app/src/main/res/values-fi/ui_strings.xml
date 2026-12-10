@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Intia"</string>
     <string name="player_intensity" formatted="false">"Intensiteetti"</string>
     <string name="profile_join_support" formatted="false">"Liity Tukeen"</string>
-    <string name="set_sync_library_sub" formatted="false">"Pidä YT musiikkikirjastosi synkronoituna LastWaven kanssa"</string>
+    <string name="set_sync_library_sub" formatted="false">"Pidä YT musiikkikirjastosi synkronoituna SoundDrop kanssa"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm sallii scrobblaamisen vain allekirjoitetun istunnon läpi, ja ainoa tapa saada se ilman selainta on salasanasi. Se lähetetään kerran, suoraan Last.fm-palveluun HTTPS:n kautta, eikä koskaan tallennettu."</string>
     <string name="set_sync_retry" formatted="false">"Viimeisin syöte epäonnistui — yritä uudelleen automaattisesti"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Päälaulun fraseeraus · 300–3 200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • todennäköisesti täsmää"</string>
     <string name="player_linked" formatted="false">"Linkitetty"</string>

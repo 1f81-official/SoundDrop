@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"インド"</string>
     <string name="player_intensity" formatted="false">"強度"</string>
     <string name="profile_join_support" formatted="false">"サポートに参加"</string>
-    <string name="set_sync_library_sub" formatted="false">"YT Music ライブラリを LastWave と同期してください"</string>
+    <string name="set_sync_library_sub" formatted="false">"YT Music ライブラリを SoundDrop と同期してください"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm は署名されたセッションを通してのみscrobbling を許可し、ブラウザなしで得る唯一の方法はあなたのパスワードである。 HTTPS経由でLast.fmに直接送信され、保存されることはありません。"</string>
     <string name="set_sync_retry" formatted="false">"最終パスに失敗しました — 自動的に再試行されます"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"リードボーカルフレーズ· 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • おそらく一致する"</string>
     <string name="player_linked" formatted="false">"リンク"</string>

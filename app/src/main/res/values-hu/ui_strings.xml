@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"India"</string>
     <string name="player_intensity" formatted="false">"Intenzitás"</string>
     <string name="profile_join_support" formatted="false">"Csatlakozzon a támogatáshoz"</string>
-    <string name="set_sync_library_sub" formatted="false">"Tartsa szinkronban YT Music könyvtárát az LastWave-szel"</string>
+    <string name="set_sync_library_sub" formatted="false">"Tartsa szinkronban YT Music könyvtárát az SoundDrop-szel"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Az Last.fm csak aláírt munkameneten való scrollozást tesz lehetővé, és az egyetlen módja annak, hogy böngésző nélkül szerezzen be egyet, a jelszó megadása. Egyszer küldi el, közvetlenül az Last.fm címre HTTPS-en keresztül, és soha nem tárolja."</string>
     <string name="set_sync_retry" formatted="false">"Az utolsó továbbítás sikertelen – automatikusan újra próbálkozik"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Vezető vokális fogalmazás · 300–3200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • valószínű egyezés"</string>
     <string name="player_linked" formatted="false">"Összekapcsolva"</string>

@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">Pemutar LastWave</string>
+    <string name="widget_name">Pemutar SoundDrop</string>
     <string name="widget_description">Sampul, detail lagu, dan kontrol pemutaran untuk semua aplikasi media</string>
-    <string name="widget_obsidian_name">LastWave Kaca Obsidian</string>
+    <string name="widget_obsidian_name">SoundDrop Kaca Obsidian</string>
     <string name="widget_obsidian_description">Pemutar kaca obsidian buram dengan kedalaman tembus pandang dan tepi kristal</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave Strip · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Strip · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Pemutar sampul penuh dengan tombol suka, sebelumnya, putar, berikutnya, dan acak; ubah ukuran antara 3×1 dan 4×1</string>
-    <string name="wave_widget_glass_name">\"LastWave widget kaca · 2×2\"</string>
+    <string name="wave_widget_glass_name">\"SoundDrop widget kaca · 2×2\"</string>
     <string name="wave_widget_glass_description">Pemutar kaca persegi tetap dengan warna sampul, progres, dan kontrol pemutaran</string>
-    <string name="wave_widget_circular_name">\"Lastwave berbentuk lingkaran · 2×2\"</string>
+    <string name="wave_widget_circular_name">\"SoundDrop berbentuk lingkaran · 2×2\"</string>
     <string name="wave_widget_circular_description">Sampul lingkaran tetap dengan cincin gelombang serta kontrol sebelumnya, putar, dan berikutnya</string>
-    <string name="wave_widget_library_name">\"Lastwave Daftar Pustaka\"</string>
+    <string name="wave_widget_library_name">\"SoundDrop Daftar Pustaka\"</string>
     <string name="wave_widget_library_description">Sedang diputar, empat lagu terbaru, dan akses cepat; ubah ukuran antara 3×2 dan 4×2</string>
     <string name="wave_widget_recently_played">\"Baru saja diputar\"</string>
     <string name="wave_widget_coming_next">\"Yang akan datang\"</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">\"Baru saja\"</string>
     <string name="wave_widget_playlist_most_played">\"Yang sering didengarkan\"</string>
     <string name="wave_widget_preview_title">\"Midnight Current\"</string>
-    <string name="wave_widget_preview_artist">\"LastWave Radio\"</string>
+    <string name="wave_widget_preview_artist">\"SoundDrop Radio\"</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -51,7 +51,7 @@
     <string name="update_available">Pembaruan tersedia</string>
     <string name="update">Perbarui</string>
     <string name="dismiss_update">Abaikan pembaruan</string>
-    <string name="update_ready_to_install">LastWave v%1$s siap dipasang</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s siap dipasang</string>
     <!-- Settings -->
     <string name="settings">Pengaturan</string>
     <string name="settings_section_language">Bahasa</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">\"Default\"</string>
     <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal Asli</string>
     <string name="app_icon_desktop">Desktop</string>
-    <string name="app_icon_desktop_sub">Edisi LastWave Desktop Player</string>
+    <string name="app_icon_desktop_sub">Edisi SoundDrop Desktop Player</string>
     <string name="app_icon_white">Putih Murni</string>
     <string name="app_icon_white_sub">Logo putih dengan garis strip hitam</string>
     <string name="app_icon_black">\"hitam obsidia\"</string>
     <string name="app_icon_black_sub">Logo hitam dengan garis strip putih</string>
-    <string name="settings_lastwave_theme">Tema Khas LastWave</string>
+    <string name="settings_lastwave_theme">Tema Khas SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Palet logo khusus • Electric Lime &amp; Obsidian Teal</string>
     <string name="settings_amoled">Mode AMOLED</string>
     <string name="settings_amoled_sub">Latar hitam pekat</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Jaga Layar Tetap Terjaga pada Lirik</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Cegah layar mati saat melihat lirik</string>
     <string name="settings_stop_on_recents">Hentikan Pemutaran Saat Ditutup dari Terbaru</string>
-    <string name="settings_stop_on_recents_on">Menghapus LastWave dari Terbaru akan menghentikan pemutaran</string>
+    <string name="settings_stop_on_recents_on">Menghapus SoundDrop dari Terbaru akan menghentikan pemutaran</string>
     <string name="settings_stop_on_recents_off">Pemutaran berlanjut di latar belakang setelah menutup dari Terbaru</string>
     <string name="settings_pause_on_zero_volume">Jeda Pemutaran Saat Volume 0</string>
     <string name="settings_pause_on_zero_volume_desc">\"Jeda pemutaran secara otomatis saat volume media mencapai 0\"</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">Terakhir dibersihkan %1$s • %2$s dibebaskan</string>
     <string name="storage_cache_limit">Batas ukuran cache</string>
     <string name="storage_cache_limit_summary">Batas cache dipilih: %1$s • Maksimum tersedia: %2$s. Item cache terlama akan dihapus seperlunya; unduhan dikecualikan.</string>
-    <string name="storage_quality_note">Sampul menggunakan thumbnail lebih kecil saat memakai data seluler. Jika sampul resolusi tinggi sudah ada di cache, LastWave menggunakannya kembali tanpa mengunduh ulang.</string>
+    <string name="storage_quality_note">Sampul menggunakan thumbnail lebih kecil saat memakai data seluler. Jika sampul resolusi tinggi sudah ada di cache, SoundDrop menggunakannya kembali tanpa mengunduh ulang.</string>
     <string name="storage_clear_cache">Bersihkan cache</string>
     <string name="storage_clear_cache_title">Bersihkan cache sampul dan audio?</string>
     <string name="storage_clear_cache_message">Tindakan ini menghapus cache sampul dan audio streaming. Musik yang diunduh tetap tersimpan di perangkat Anda.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">Periksa pembaruan</string>
     <string name="settings_source_code">Kode sumber</string>
     <string name="settings_desktop_app">Unduh Aplikasi Desktop</string>
-    <string name="about_made_by">Dibuat oleh Tim LastWave</string>
+    <string name="about_made_by">Dibuat oleh Tim SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Batal</string>
     <string name="common_done">Selesai</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">Ini menghapus kredensial, playlist, dan data cache. Tidak dapat dibatalkan.</string>
     <string name="dialog_clear_all_confirm">Hapus semua</string>
     <string name="dialog_disconnect_yt_title">Putuskan YouTube Music?</string>
-    <string name="dialog_disconnect_yt_text">Playlist yang sudah dicerminkan ke akun tetap ada, tetapi LastWave berhenti menyinkronkan dan melupakan koneksi.</string>
+    <string name="dialog_disconnect_yt_text">Playlist yang sudah dicerminkan ke akun tetap ada, tetapi SoundDrop berhenti menyinkronkan dan melupakan koneksi.</string>
     <string name="dialog_logout_title">Keluar dari Last.fm?</string>
     <string name="dialog_logout_text">Playlist dan data cache Anda tetap disimpan.</string>
     <!-- Settings Search -->
@@ -721,7 +721,7 @@
     <string name="menu_start_mix_short">Mulai mix</string>
     <string name="menu_audio_details">Detail audio</string>
     <string name="menu_cast_short">Cast</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Dengarkan bersama secara real-time \u2022 Buat atau gabung dengan kode</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Yang terbaru dulu</string>
@@ -1093,7 +1093,7 @@
     <string name="set_yt_hist_off">Nonaktif • mendengarkan di SoundDrop tetap berada di luar riwayat YouTube Music Anda</string>
     <string name="set_discord_title">Kehadiran Kaya Perselisihan</string>
     <string name="set_discord_on">Di • trek, kualitas, dan sampul Anda ditampilkan di profil Discord Anda</string>
-    <string name="set_discord_off">Nonaktif • LastWave tetap berada di luar profil Discord Anda</string>
+    <string name="set_discord_off">Nonaktif • SoundDrop tetap berada di luar profil Discord Anda</string>
     <string name="set_discord_paused_title">Tampilkan Saat Dijeda</string>
     <string name="set_discord_paused_on">Aktif • kartu Dijeda tetap tampil hingga 10 menit</string>
     <string name="set_discord_paused_off">Nonaktif • kartu langsung hilang saat Anda menjeda</string>
@@ -1491,8 +1491,8 @@
     <string name="autoeq_gain_label">Gain (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Koreksi diterapkan oleh LastWave (mengubah sampel, mixer Android tetap dilewati)</string>
-    <string name="signal_verdict_direct_eq">Mixer Android dilewati. LastWave menerapkan koreksi AutoEQ Anda, lalu sampel langsung dikirim ke HAL.</string>
+    <string name="signal_detail_autoeq">Koreksi diterapkan oleh SoundDrop (mengubah sampel, mixer Android tetap dilewati)</string>
+    <string name="signal_verdict_direct_eq">Mixer Android dilewati. SoundDrop menerapkan koreksi AutoEQ Anda, lalu sampel langsung dikirim ke HAL.</string>
     <string name="signal_direct_eq">DIRECT + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Rekomendasi</string>
@@ -1517,7 +1517,7 @@
     <string name="recognize_identifying">Mengidentifikasi…</string>
     <string name="recognize_cancel">Batal</string>
     <string name="recognize_close">Tutup</string>
-    <string name="recognize_search">Cari di LastWave</string>
+    <string name="recognize_search">Cari di SoundDrop</string>
     <string name="recognize_error_playback">Lagu ini tidak dapat dibuka. Periksa koneksi Anda dan coba lagi.</string>
     <string name="recognize_retry">Coba lagi</string>
     <string name="recognize_open_settings">Buka pengaturan</string>

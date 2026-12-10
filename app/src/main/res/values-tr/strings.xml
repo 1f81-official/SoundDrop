@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">LastWave Oynatıcı</string>
+    <string name="widget_name">SoundDrop Oynatıcı</string>
     <string name="widget_description">Tüm medya uygulamaları için kapak, parça bilgisi ve oynatma kontrolleri</string>
-    <string name="widget_obsidian_name">LastWave Obsidiyen Cam</string>
+    <string name="widget_obsidian_name">SoundDrop Obsidian Glass</string>
     <string name="widget_obsidian_description">Yarı saydam derinlikli ve kristal çerçeveli buzlu obsidyen cam oynatıcı</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave Şerit · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Şerit · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Beğen, önceki, oynat, sonraki ve karıştır düğmeli tam kapaklı oynatıcı; 3×1 ile 4×1 arasında boyutlandırın</string>
-    <string name="wave_widget_glass_name">LastWave Cam · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop Cam · 2×2</string>
     <string name="wave_widget_glass_description">Kapak renkleri, ilerleme çubuğu ve oynatma kontrolleri sunan sabit kare cam oynatıcı</string>
-    <string name="wave_widget_circular_name">LastWave Dairesel Dalga · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Dairesel Dalga · 2×2</string>
     <string name="wave_widget_circular_description">Dalga halkalı ve önceki, oynat, sonraki kontrollü sabit dairesel kapak</string>
-    <string name="wave_widget_library_name">LastWave Kitaplık Izgarası</string>
+    <string name="wave_widget_library_name">SoundDrop Kitaplık Izgarası</string>
     <string name="wave_widget_library_description">Şimdi çalınan, son dört parça ve hızlı erişim; 3×2 ile 4×2 arasında boyutlandırın</string>
     <string name="wave_widget_recently_played">Son çalınanlar</string>
     <string name="wave_widget_coming_next">Sıradaki</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Son çalınanlar</string>
     <string name="wave_widget_playlist_most_played">En çok çalınanlar</string>
     <string name="wave_widget_preview_title">Gece Akıntısı</string>
-    <string name="wave_widget_preview_artist">LastWave Radyo</string>
+    <string name="wave_widget_preview_artist">SoundDrop Radyo</string>
     <string name="wave_widget_preview_next_one">Alacakaranlık &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Çekilme &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Sinyal Çiçeği &#183; Arc</string>
@@ -51,7 +51,7 @@
     <string name="update_available">Güncelleme Mevcut</string>
     <string name="update">Güncelle</string>
     <string name="dismiss_update">Güncellemeyi kapat</string>
-    <string name="update_ready_to_install">LastWave v%1$s kurulmaya hazır</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s kurulmaya hazır</string>
     <!-- Settings -->
     <string name="settings">Ayarlar</string>
     <string name="settings_section_language">Dil</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">Varsayılan</string>
     <string name="app_icon_default_sub">Orijinal Elektrik Limonu &amp; Obsidiyen Petrol</string>
     <string name="app_icon_desktop">Masaüstü</string>
-    <string name="app_icon_desktop_sub">LastWave Masaüstü Oynatıcı sürümü</string>
+    <string name="app_icon_desktop_sub">SoundDrop Masaüstü Oynatıcı sürümü</string>
     <string name="app_icon_white">Saf Beyaz</string>
     <string name="app_icon_white_sub">Siyah şerit çizgili beyaz logo</string>
     <string name="app_icon_black">Obsidiyen Siyah</string>
     <string name="app_icon_black_sub">Beyaz şerit çizgili siyah logo</string>
-    <string name="settings_lastwave_theme">LastWave İmza Teması</string>
+    <string name="settings_lastwave_theme">SoundDrop İmza Teması</string>
     <string name="settings_lastwave_theme_sub">Özel logo paleti • Elektrik Limonu &amp; Obsidiyen Petrol</string>
     <string name="settings_amoled">AMOLED Modu</string>
     <string name="settings_amoled_sub">Saf siyah arka plan (yalnızca Koyu modda)</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Şarkı Sözlerinde Ekranı Açık Tut</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Şarkı sözlerine bakarken ekranın kapanmasını engelle</string>
     <string name="settings_stop_on_recents">Son Uygulamalardan Kaydırıldığında Oynatmayı Durdur</string>
-    <string name="settings_stop_on_recents_on">LastWave’i Son Uygulamalar’dan kaldırmak oynatmayı durdurur</string>
+    <string name="settings_stop_on_recents_on">SoundDrop’i Son Uygulamalar’dan kaldırmak oynatmayı durdurur</string>
     <string name="settings_stop_on_recents_off">Son Uygulamalar’dan ayrıldıktan sonra oynatma arka planda devam eder</string>
     <string name="settings_pause_on_zero_volume">Ses Seviyesi 0 Olduğunda Oynatmayı Duraklat</string>
     <string name="settings_pause_on_zero_volume_desc">Medya ses seviyesi 0’a ulaştığında oynatmayı otomatik olarak duraklat</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">Son temizleme: %1$s • %2$s yer açıldı</string>
     <string name="storage_cache_limit">Önbellek boyutu sınırı</string>
     <string name="storage_cache_limit_summary">Seçilen önbellek sınırı: %1$s • Kullanılabilir en fazla: %2$s. Gerektiğinde en eski önbellek öğeleri kaldırılır; indirilenler hariç tutulur.</string>
-    <string name="storage_quality_note">Kapak görselleri mobil veride daha küçük önizlemeler kullanır. Yüksek çözünürlüklü bir kapak zaten önbellekteyse LastWave bunu yeniden indirmeden tekrar kullanır.</string>
+    <string name="storage_quality_note">Kapak görselleri mobil veride daha küçük önizlemeler kullanır. Yüksek çözünürlüklü bir kapak zaten önbellekteyse SoundDrop bunu yeniden indirmeden tekrar kullanır.</string>
     <string name="storage_clear_cache">Önbelleği temizle</string>
     <string name="storage_clear_cache_title">Önbelleğe alınan kapak görselleri ve sesler temizlensin mi?</string>
     <string name="storage_clear_cache_message">Bu işlem önbelleğe alınan kapak görsellerini ve akış seslerini kaldırır. İndirilen müzikler cihazınızda kalır.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">Güncellemeleri Denetle</string>
     <string name="settings_source_code">Kaynak Kodu</string>
     <string name="settings_desktop_app">Masaüstü Uygulamasını İndir</string>
-    <string name="about_made_by">LastWave Ekibi tarafından geliştirildi</string>
+    <string name="about_made_by">SoundDrop Ekibi tarafından geliştirildi</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Vazgeç</string>
     <string name="common_done">Bitti</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">Kimlik bilgileriniz, listeleriniz, indirilen şarkılarınız ve önbelleğe alınmış veriler kaldırılır. Bu işlem geri alınamaz.</string>
     <string name="dialog_clear_all_confirm">Her Şeyi Temizle</string>
     <string name="dialog_disconnect_yt_title">YouTube Music bağlantısı kesilsin mi?</string>
-    <string name="dialog_disconnect_yt_text">Hesabınıza yansıtılan listeler orada kalır, ancak LastWave eşitlemeyi durdurur ve bağlantıyı unutur.</string>
+    <string name="dialog_disconnect_yt_text">Hesabınıza yansıtılan listeler orada kalır, ancak SoundDrop eşitlemeyi durdurur ve bağlantıyı unutur.</string>
     <string name="dialog_logout_title">Last.fm\'den çıkış yapılsın mı?</string>
     <string name="dialog_logout_text">Listeleriniz ve önbelleğe alınmış verileriniz korunur.</string>
     <!-- Settings Search -->
@@ -722,7 +722,7 @@
     <string name="menu_start_mix_short">Miks başlat</string>
     <string name="menu_audio_details">Ses ayrıntıları</string>
     <string name="menu_cast_short">Yayınla</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Gerçek zamanlı birlikte dinleyin \u2022 Oturum başlatın veya kodla katılın</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Önce en yeniler</string>
@@ -1094,7 +1094,7 @@
     <string name="set_yt_hist_off">Kapalı • SoundDrop dinlemeleri YouTube Music geçmişine işlenmez</string>
     <string name="set_discord_title">Discord Zengin Durum</string>
     <string name="set_discord_on">Açık • parçanız, kalite ve kapak Discord profilinizde görünür</string>
-    <string name="set_discord_off">Kapalı • LastWave Discord profilinizde görünmez</string>
+    <string name="set_discord_off">Kapalı • SoundDrop Discord profilinizde görünmez</string>
     <string name="set_discord_paused_title">Duraklatıldığında Göster</string>
     <string name="set_discord_paused_on">Açık • Duraklatıldı kartı 10 dakikaya kadar görünür kalır</string>
     <string name="set_discord_paused_off">Kapalı • duraklattığınız anda kart temizlenir</string>
@@ -1492,8 +1492,8 @@
     <string name="autoeq_gain_label">Kazanç (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">LastWave tarafından düzeltme uygulandı (örnekleri değiştirir, Android mikseri yine atlanır)</string>
-    <string name="signal_verdict_direct_eq">Android mikseri atlandı. LastWave AutoEQ düzeltmenizi uygular, ardından örnekler doğrudan HAL\'e gider.</string>
+    <string name="signal_detail_autoeq">SoundDrop tarafından düzeltme uygulandı (örnekleri değiştirir, Android mikseri yine atlanır)</string>
+    <string name="signal_verdict_direct_eq">Android mikseri atlandı. SoundDrop AutoEQ düzeltmenizi uygular, ardından örnekler doğrudan HAL\'e gider.</string>
     <string name="signal_direct_eq">DOĞRUDAN + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Öneriler</string>
@@ -1518,7 +1518,7 @@
     <string name="recognize_identifying">Tanımlanıyor…</string>
     <string name="recognize_cancel">İptal</string>
     <string name="recognize_close">Kapat</string>
-    <string name="recognize_search">LastWave\'de ara</string>
+    <string name="recognize_search">SoundDrop\'de ara</string>
     <string name="recognize_error_playback">Bu şarkı açılamadı. Bağlantınızı kontrol edip tekrar deneyin.</string>
     <string name="recognize_retry">Tekrar dene</string>
     <string name="recognize_open_settings">Ayarları aç</string>

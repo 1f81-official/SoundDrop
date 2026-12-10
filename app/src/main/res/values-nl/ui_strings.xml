@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Indië"</string>
     <string name="player_intensity" formatted="false">"Intensiteit"</string>
     <string name="profile_join_support" formatted="false">"Aansluiten bij ondersteuning"</string>
-    <string name="set_sync_library_sub" formatted="false">"Houd je YT Music bibliotheek gesynchroniseerd met LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Houd je YT Music bibliotheek gesynchroniseerd met SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm kan alleen scrobben door een ondertekende sessie, en de enige manier om er een te krijgen zonder een browser is met uw wachtwoord. Het wordt eenmaal verzonden, rechtstreeks naar Last.fm boven HTTPS, en nooit opgeslagen."</string>
     <string name="set_sync_retry" formatted="false">"Laatste pas mislukt - zal automatisch opnieuw proberen"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Leadzangfrasering · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • waarschijnlijke wedstrijd"</string>
     <string name="player_linked" formatted="false">"Gekoppeld"</string>

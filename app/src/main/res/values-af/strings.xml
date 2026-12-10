@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">Lastwave musiekspeler</string>
+    <string name="widget_name">SoundDrop musiekspeler</string>
     <string name="widget_description">Kunswerk, snit besonderhede en terugspeel en kontroles vir elke media toepassing</string>
-    <string name="widget_obsidian_name">Lastwave Obsidiaan Glas</string>
+    <string name="widget_obsidian_name">SoundDrop Obsidiaan Glas</string>
     <string name="widget_obsidian_description">Matglas obsidiaan glas musiekspeler met deurskynende diepte and kristal rim</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">Lastwave Strip • 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Strip • 3×1–4×1</string>
     <string name="wave_widget_strip_description">Volledige musiekspeler met laaik, vorige, speel, volgende en skuifel, verander grootte tussen 3×1 en 4×1</string>
-    <string name="wave_widget_glass_name">Lastwave Glas 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop Glas 2×2</string>
     <string name="wave_widget_glass_description">\'n Vaste grootte glas musiekspeler met omslagkleure, vordering en terugspeel kontrole</string>
-    <string name="wave_widget_circular_name">LastWave Golf Sirkelvormig · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Golf Sirkelvormig · 2×2</string>
     <string name="wave_widget_circular_description">-
 \'n Sirkelvormige omslaag met a golfring en vorige, speel en volgende kontrole</string>
-    <string name="wave_widget_library_name">Lastwave Biblioteek Rooster</string>
+    <string name="wave_widget_library_name">SoundDrop Biblioteek Rooster</string>
     <string name="wave_widget_library_description">Tans spelende musiek, vier onlangse snitte en vinnige toegang; verander grootte tussen 3×2 en 4×2</string>
     <string name="wave_widget_recently_played">Onlangs gespeel</string>
     <string name="wave_widget_coming_next">Volgende</string>
@@ -37,7 +37,7 @@
     <string name="wave_widget_playlist_recent">Onlangs</string>
     <string name="wave_widget_playlist_most_played">Meesgespeelde</string>
     <string name="wave_widget_preview_title">Middernagstroom</string>
-    <string name="wave_widget_preview_artist">Lastwave Radio</string>
+    <string name="wave_widget_preview_artist">SoundDrop Radio</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Nagloed &#183; Nagmaal</string>
     <string name="wave_widget_preview_next_three">Sein blom &#183; Boog</string>
@@ -52,7 +52,7 @@
     <string name="update_available">Opdatering beskikbaar</string>
     <string name="update">Dateer op</string>
     <string name="dismiss_update">Verwerp opdatering</string>
-    <string name="update_ready_to_install">LastWave v%1$s is gereed om te installeer</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s is gereed om te installeer</string>
     <!-- Settings -->
     <string name="settings">Instellings</string>
     <string name="settings_section_language">Taal</string>
@@ -105,12 +105,12 @@
     <string name="app_icon_default">Standaard</string>
     <string name="app_icon_default_sub">Oorspronklike Elektriese Lemmetjie &amp; Obsidiaan Blougroen</string>
     <string name="app_icon_desktop">Rekenaar</string>
-    <string name="app_icon_desktop_sub">Lastwave Rekenaar Speler Uitgawe</string>
+    <string name="app_icon_desktop_sub">SoundDrop Rekenaar Speler Uitgawe</string>
     <string name="app_icon_white">Suiwer Wit</string>
     <string name="app_icon_white_sub">Wit logo met swart lyne</string>
     <string name="app_icon_black">Obsidiaan swart</string>
     <string name="app_icon_black_sub">Swart logo met wit strype</string>
-    <string name="settings_lastwave_theme">Lastwave Kenmerk Tema</string>
+    <string name="settings_lastwave_theme">SoundDrop Kenmerk Tema</string>
     <string name="settings_lastwave_theme_sub">Pasgemaakte logo kleurpallet • Elektriese Lemmetjie &amp; Obsidiaan Blougroen</string>
     <string name="settings_amoled">AMOLED Modus</string>
     <string name="settings_amoled_sub">Suiwer swart agtergrond (Slegs Swartmodus)</string>
@@ -222,7 +222,7 @@
     <string name="settings_keep_lyrics_screen_awake">Hou skerm wakker op lirieke</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Verhoed dat die skerm afskakel terwyl lirieke bekyk word</string>
     <string name="settings_stop_on_recents">Stop terugspeel wanneer weggevee</string>
-    <string name="settings_stop_on_recents_on">As jy LastWave uit Onlangse programme verwyder, stop terugspeel</string>
+    <string name="settings_stop_on_recents_on">As jy SoundDrop uit Onlangse programme verwyder, stop terugspeel</string>
     <string name="settings_stop_on_recents_off">Terugspeel gaan in die agtergrond voort nadat Onlangse programme verlaat is</string>
     <string name="settings_pause_on_zero_volume">Laat terugspeel pouseer by volume 0</string>
     <string name="settings_pause_on_zero_volume_desc">Laat terugspeel outomaties pouseer wanneer mediavolume 0 bereik</string>
@@ -257,7 +257,7 @@
     <string name="storage_cache_last_cleared">Laas uitgevee %1$s • %2$s vrygestel</string>
     <string name="storage_cache_limit">Kasgrootte-limiet</string>
     <string name="storage_cache_limit_summary">Geselekteerde kaslimiet: %1$s • Maksimum beskikbaar: %2$s. Oudste gekasde items word verwyder soos nodig; aflaaie is uitgesluit.</string>
-    <string name="storage_quality_note">Kunswerk gebruik kleiner duimnaels op mobiele data. As \'n hoë-resolusie-omslag reeds gekas is, hergebruik LastWave dit sonder om dit weer af te laai.</string>
+    <string name="storage_quality_note">Kunswerk gebruik kleiner duimnaels op mobiele data. As \'n hoë-resolusie-omslag reeds gekas is, hergebruik SoundDrop dit sonder om dit weer af te laai.</string>
     <string name="storage_clear_cache">Vee kas uit</string>
     <string name="storage_clear_cache_title">Vee gekasde kunswerk en oudio uit?</string>
     <string name="storage_clear_cache_message">Dit verwyder gekasde kunswerk en gestroomde oudio. Afgelaaide musiek sal op jou toestel bly.</string>
@@ -284,7 +284,7 @@
     <string name="settings_check_updates">Kyk vir bywerkings</string>
     <string name="settings_source_code">Bronkode</string>
     <string name="settings_desktop_app">Laai rekenaarprogram af</string>
-    <string name="about_made_by">Gemaak deur die LastWave-span</string>
+    <string name="about_made_by">Gemaak deur die SoundDrop-span</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Kanselleer</string>
     <string name="common_done">Klaar</string>
@@ -487,7 +487,7 @@
     <string name="dialog_clear_all_text">Dit verwyder jou aanmeldbesonderhede, snitlyste, afgelaaide liedjies en gekasde data. Dit kan nie ontdoen word nie.</string>
     <string name="dialog_clear_all_confirm">Vee alles uit</string>
     <string name="dialog_disconnect_yt_title">Ontkoppel YouTube Music?</string>
-    <string name="dialog_disconnect_yt_text">Snitlyste wat reeds na jou rekening gespieël is bly daar, maar LastWave hou op sinkroniseer en vergeet die verbinding.</string>
+    <string name="dialog_disconnect_yt_text">Snitlyste wat reeds na jou rekening gespieël is bly daar, maar SoundDrop hou op sinkroniseer en vergeet die verbinding.</string>
     <string name="dialog_logout_title">Teken uit by Last.fm?</string>
     <string name="dialog_logout_text">Jou snitlyste en gekasde data sal behou word.</string>
     <!-- Settings Search -->
@@ -723,7 +723,7 @@
     <string name="menu_start_mix_short">Begin \'n mengsel</string>
     <string name="menu_audio_details">Oudiobesonderhede</string>
     <string name="menu_cast_short">Saai uit</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Luister saam in reële tyd \u2022 Bied aan of sluit aan met kode</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Nuutste eerste</string>
@@ -1044,7 +1044,7 @@
     <string name="set_lfm_disc_title">Ontkoppel Last.fm?</string>
     <string name="set_lfm_disc_text">Wêreldwye scrobbles pouse. Jou statistieke skakel oor na plaaslike luistergeskiedenis – niks word uitgevee nie.</string>
     <string name="set_lfm_disc_btn">Ontkoppel</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Pasgemaakte kleur</string>
     <string name="set_hue">Tint</string>
     <string name="set_sat">Versadiging</string>
@@ -1053,7 +1053,7 @@
     <string name="set_eq_enable">Aktiveer gelykmaker</string>
     <string name="set_eq_custom">Pasgemaak</string>
     <string name="set_yt_channel">YouTube-kanaal</string>
-    <string name="set_yt_channel_sub">Kies watter kanaal se biblioteek, hou van &amp;-geskiedenis wat LastWave gebruik</string>
+    <string name="set_yt_channel_sub">Kies watter kanaal se biblioteek, hou van &amp;-geskiedenis wat SoundDrop gebruik</string>
     <string name="set_yt_loading">Laai tans kanale…</string>
     <string name="set_yt_empty_title">Geen kanale gevind nie</string>
     <string name="set_yt_empty_sub">Gaan jou verbinding na en probeer dan weer.</string>
@@ -1091,8 +1091,8 @@
     <string name="set_usb_old">Vereis Android 10 of nuwer</string>
     <string name="set_usb_on">Rig usbdevfs na die DAC • Bit-Perfect betrek dit outomaties</string>
     <string name="set_usb_off">Af • Benodig \'n USB DAC en Bit-Perfect (of hierdie skakelaar)</string>
-    <string name="set_yt_hist_on">Op • liedjies waarna jy in LastWave luister, insluitend verlieslose &amp;-aflaaie, verskyn in jou YouTube Music-geskiedenis</string>
-    <string name="set_yt_hist_off">Af • luister in LastWave bly buite jou YouTube Music-geskiedenis</string>
+    <string name="set_yt_hist_on">Op • liedjies waarna jy in SoundDrop luister, insluitend verlieslose &amp;-aflaaie, verskyn in jou YouTube Music-geskiedenis</string>
+    <string name="set_yt_hist_off">Af • luister in SoundDrop bly buite jou YouTube Music-geskiedenis</string>
     <string name="set_discord_title">Discord Ryk Teenwoordigheid</string>
     <string name="set_discord_on">Op • jou baan, wys kwaliteit en voorblad op jou Discord-profiel</string>
     <string name="set_discord_off">Af • LastWave bly van jou Discord-profiel af</string>
@@ -1124,9 +1124,9 @@
     <string name="toast_sync_fail">Snitlyssinkronisering het misluk: %1$s</string>
     <string name="toast_synced">Gesinkroniseerde %1$d-snitlys(e) vanaf plaaslike JSON</string>
     <string name="toast_restored">Herstelde %1$d-snitlys(e) %2$s</string>
-    <string name="toast_newer_backup">Hierdie rugsteun is gemaak met \'n nuwer weergawe van LastWave</string>
-    <string name="toast_not_backup">Daardie lêer lyk nie soos \'n LastWave-rugsteun nie</string>
-    <string name="toast_not_json">Dit is nie \'n LastWave-rugsteun of snitlys JSON nie</string>
+    <string name="toast_newer_backup">Hierdie rugsteun is gemaak met \'n nuwer weergawe van SoundDrop</string>
+    <string name="toast_not_backup">Daardie lêer lyk nie soos \'n SoundDrop-rugsteun nie</string>
+    <string name="toast_not_json">Dit is nie \'n SoundDrop-rugsteun of snitlys JSON nie</string>
     <string name="toast_empty_file">Geselekteerde lêer is leeg of onleesbaar</string>
     <string name="toast_restore_fail">Herstel misluk: %1$s</string>
     <string name="toast_restore_read">Herstel leesfout: %1$s</string>
@@ -1356,7 +1356,7 @@
     <string name="lyshare_mode_lyrics">Lirieke</string>
     <string name="lyshare_action_share">Deel</string>
     <string name="lyshare_action_save">Stoor</string>
-    <string name="lyshare_saved_to_gallery">Gestoor in Prente/LastWave</string>
+    <string name="lyshare_saved_to_gallery">Gestoor in Prente/SoundDrop</string>
     <string name="lyshare_save_failed">Kon nie prent stoor nie</string>
     <string name="lyshare_share_failed">Kon nie prent deel nie</string>
     <string name="lyshare_button_cd">Deel lirieke</string>
@@ -1371,7 +1371,7 @@
     <string name="lyshare_color_white">Wit</string>
     <string name="lyshare_color_black">Swart</string>
     <string name="lyshare_color_accent">Aksent</string>
-    <string name="lyshare_color_brand">LastWave Kalk</string>
+    <string name="lyshare_color_brand">SoundDrop Kalk</string>
     <string name="lyshare_accessibility_line_selected">Gekies, lyn %1$d van %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Lyn %1$d van %2$d</string>
     <!-- Remaining screen strings -->
@@ -1493,8 +1493,8 @@
     <string name="autoeq_gain_label">Wins (dB)</string>
     <string name="autoeq_q_label">V</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Regstelling toegepas deur LastWave (verander die monsters, Android-menger steeds omseil)</string>
-    <string name="signal_verdict_direct_eq">Android-menger omseil. LastWave pas jou AutoEQ regstelling toe, dan gaan die monsters reguit na die HAL.</string>
+    <string name="signal_detail_autoeq">Regstelling toegepas deur SoundDrop (verander die monsters, Android-menger steeds omseil)</string>
+    <string name="signal_verdict_direct_eq">Android-menger omseil. SoundDrop pas jou AutoEQ regstelling toe, dan gaan die monsters reguit na die HAL.</string>
     <string name="signal_direct_eq">DIREK + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Aanbevelings</string>
@@ -1519,7 +1519,7 @@
     <string name="recognize_identifying">Identifiseer tans…</string>
     <string name="recognize_cancel">Kanselleer</string>
     <string name="recognize_close">Maak toe</string>
-    <string name="recognize_search">Soek in LastWave</string>
+    <string name="recognize_search">Soek in SoundDrop</string>
     <string name="recognize_error_playback">Hierdie liedjie kon nie oopgemaak word nie. Gaan jou verbinding na en probeer weer.</string>
     <string name="recognize_retry">Probeer weer</string>
     <string name="recognize_open_settings">Maak instellings oop</string>

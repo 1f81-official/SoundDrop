@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Indien"</string>
     <string name="player_intensity" formatted="false">"Intensitet"</string>
     <string name="profile_join_support" formatted="false">"Gå med i support"</string>
-    <string name="set_sync_library_sub" formatted="false">"Håll ditt YT Music-bibliotek i synk med LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Håll ditt YT Music-bibliotek i synk med SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICKA CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm tillåter bara scrobbling genom en signerad session, och det enda sättet att få en utan en webbläsare är med ditt lösenord. Den skickas en gång, direkt till Last.fm över HTTPS, och lagras aldrig."</string>
     <string name="set_sync_retry" formatted="false">"Senaste passeringen misslyckades — försöker automatiskt igen"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Ledande röstfras · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • sannolikt match"</string>
     <string name="player_linked" formatted="false">"Länkad"</string>

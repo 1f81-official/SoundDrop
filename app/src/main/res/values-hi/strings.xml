@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">LastWave प्लेयर</string>
+    <string name="widget_name">SoundDrop प्लेयर</string>
     <string name="widget_description">सभी मीडिया ऐप्स के लिए कवर, गाने की जानकारी और प्लेबैक नियंत्रण</string>
-    <string name="widget_obsidian_name">LastWave ओब्सीडियन ग्लास</string>
+    <string name="widget_obsidian_name">SoundDrop ओब्सीडियन ग्लास</string>
     <string name="widget_obsidian_description">पारभासी गहराई और क्रिस्टल रिम के साथ फ्रॉस्टेड ओब्सीडियन ग्लास प्लेयर</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave स्ट्रिप · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop स्ट्रिप · 3×1–4×1</string>
     <string name="wave_widget_strip_description">लाइक, पिछला, प्ले, अगला और शफ़ल के साथ फ़ुल-कवर प्लेयर; 3×1 और 4×1 के बीच आकार बदलें</string>
-    <string name="wave_widget_glass_name">LastWave ग्लास · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop ग्लास · 2×2</string>
     <string name="wave_widget_glass_description">कवर के रंगों, प्रोग्रेस और प्लेबैक नियंत्रणों वाला एक निश्चित चौकोर ग्लास प्लेयर</string>
-    <string name="wave_widget_circular_name">LastWave वेव सर्कुलर · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop वेव सर्कुलर · 2×2</string>
     <string name="wave_widget_circular_description">वेव रिंग और पिछला, प्ले तथा अगला नियंत्रणों के साथ एक निश्चित गोलाकार कवर</string>
-    <string name="wave_widget_library_name">LastWave लाइब्रेरी ग्रिड</string>
+    <string name="wave_widget_library_name">SoundDrop लाइब्रेरी ग्रिड</string>
     <string name="wave_widget_library_description">अभी चल रहा है, चार हालिया ट्रैक और त्वरित पहुंच; 3×2 और 4×2 के बीच आकार बदलें</string>
     <string name="wave_widget_recently_played">हाल ही में चलाए गए</string>
     <string name="wave_widget_coming_next">आगे आ रहा है</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">हालिया</string>
     <string name="wave_widget_playlist_most_played">सबसे ज़्यादा चलाए गए</string>
     <string name="wave_widget_preview_title">मिडनाइट करंट</string>
-    <string name="wave_widget_preview_artist">LastWave रेडियो</string>
+    <string name="wave_widget_preview_artist">SoundDrop रेडियो</string>
     <string name="wave_widget_preview_next_one">आफ़्टरग्लो &#183; ल्यूमेन</string>
     <string name="wave_widget_preview_next_two">लो टाइड &#183; नॉक्टर्न</string>
     <string name="wave_widget_preview_next_three">सिग्नल ब्लूम &#183; आर्क</string>
@@ -51,7 +51,7 @@
     <string name="update_available">अपडेट उपलब्ध</string>
     <string name="update">अपडेट करें</string>
     <string name="dismiss_update">अपडेट हटाएँ</string>
-    <string name="update_ready_to_install">LastWave v%1$s इंस्टॉल के लिए तैयार</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s इंस्टॉल के लिए तैयार</string>
     <!-- Settings -->
     <string name="settings">सेटिंग्स</string>
     <string name="settings_section_language">भाषा</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">डिफ़ॉल्ट</string>
     <string name="app_icon_default_sub">मूल इलेक्ट्रिक लाइम &amp; ऑब्सीडियन टील</string>
     <string name="app_icon_desktop">डेस्कटॉप</string>
-    <string name="app_icon_desktop_sub">LastWave डेस्कटॉप प्लेयर संस्करण</string>
+    <string name="app_icon_desktop_sub">SoundDrop डेस्कटॉप प्लेयर संस्करण</string>
     <string name="app_icon_white">शुद्ध सफ़ेद</string>
     <string name="app_icon_white_sub">काली पट्टी रेखाओं के साथ सफ़ेद लोगो</string>
     <string name="app_icon_black">ऑब्सीडियन ब्लैक</string>
     <string name="app_icon_black_sub">सफ़ेद पट्टी रेखाओं के साथ काला लोगो</string>
-    <string name="settings_lastwave_theme">लास्टवेव सिग्नेचर थीम</string>
+    <string name="settings_lastwave_theme">SoundDrop सिग्नेचर थीम</string>
     <string name="settings_lastwave_theme_sub">लोगो आइकन के रंगों पर आधारित स्पेशल थीम • इलेक्ट्रिक लाइम और टील</string>
     <string name="settings_amoled">AMOLED मोड</string>
     <string name="settings_amoled_sub">शुद्ध काली पृष्ठभूमि</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">गीत के बोल पर स्क्रीन को जागृत रखें</string>
     <string name="settings_keep_lyrics_screen_awake_desc">गीत देखते समय स्क्रीन को बंद होने से रोकें</string>
     <string name="settings_stop_on_recents">स्वाइप करके हटाने पर प्लेबैक रोकें</string>
-    <string name="settings_stop_on_recents_on">रीसेंट्स से LastWave को हटाने पर प्लेबैक रुक जाता है</string>
+    <string name="settings_stop_on_recents_on">रीसेंट्स से SoundDrop को हटाने पर प्लेबैक रुक जाता है</string>
     <string name="settings_stop_on_recents_off">रीसेंट्स से हटाने के बाद भी बैकग्राउंड में प्लेबैक जारी रहता है</string>
     <string name="settings_pause_on_zero_volume">वॉल्यूम 0 होने पर प्लेबैक रोकें</string>
     <string name="settings_pause_on_zero_volume_desc">मीडिया वॉल्यूम 0 पर पहुंचने पर प्लेबैक अपने आप रोकें</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">पिछली बार %1$s साफ़ किया गया • %2$s खाली हुआ</string>
     <string name="storage_cache_limit">कैश आकार सीमा</string>
     <string name="storage_cache_limit_summary">चयनित कैश सीमा: %1$s • अधिकतम उपलब्ध: %2$s। आवश्यकतानुसार सबसे पुराने कैश आइटम हटा दिए जाते हैं; डाउनलोड इसमें शामिल नहीं हैं।</string>
-    <string name="storage_quality_note">मोबाइल डेटा पर आर्टवर्क छोटे थंबनेल का उपयोग करता है। यदि उच्च-रिज़ॉल्यूशन कवर पहले से कैश में है, तो LastWave इसे दोबारा डाउनलोड किए बिना पुनः उपयोग करता है।</string>
+    <string name="storage_quality_note">मोबाइल डेटा पर आर्टवर्क छोटे थंबनेल का उपयोग करता है। यदि उच्च-रिज़ॉल्यूशन कवर पहले से कैश में है, तो SoundDrop इसे दोबारा डाउनलोड किए बिना पुनः उपयोग करता है।</string>
     <string name="storage_clear_cache">कैश साफ़ करें</string>
     <string name="storage_clear_cache_title">कैश किया गया आर्टवर्क और ऑडियो साफ़ करें?</string>
     <string name="storage_clear_cache_message">इससे कैश किया गया आर्टवर्क और स्ट्रीम किया गया ऑडियो हट जाएगा। डाउनलोड किया गया संगीत आपके डिवाइस पर बना रहेगा।</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">अपडेट जाँचें</string>
     <string name="settings_source_code">स्रोत कोड</string>
     <string name="settings_desktop_app">डेस्कटॉप ऐप डाउनलोड करें</string>
-    <string name="about_made_by">LastWave टीम द्वारा निर्मित</string>
+    <string name="about_made_by">SoundDrop टीम द्वारा निर्मित</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">रद्द करें</string>
     <string name="common_done">पूर्ण</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">इससे क्रेडेंशियल, प्लेलिस्ट और कैश डेटा हट जाएगा। पूर्ववत नहीं होगा।</string>
     <string name="dialog_clear_all_confirm">सब मिटाएँ</string>
     <string name="dialog_disconnect_yt_title">YouTube Music डिस्कनेक्ट करें?</string>
-    <string name="dialog_disconnect_yt_text">खाते में प्रतिबिंबित प्लेलिस्ट वहीं रहेंगी, पर LastWave सिंक बंद कर देगा और कनेक्शन भूल जाएगा।</string>
+    <string name="dialog_disconnect_yt_text">खाते में प्रतिबिंबित प्लेलिस्ट वहीं रहेंगी, पर SoundDrop सिंक बंद कर देगा और कनेक्शन भूल जाएगा।</string>
     <string name="dialog_logout_title">Last.fm से लॉग आउट करें?</string>
     <string name="dialog_logout_text">आपकी प्लेलिस्ट और कैश डेटा रखा जाएगा।</string>
     <!-- Settings Search -->
@@ -722,7 +722,7 @@
     <string name="menu_start_mix_short">मिक्स शुरू करें</string>
     <string name="menu_audio_details">ऑडियो विवरण</string>
     <string name="menu_cast_short">कास्ट</string>
-    <string name="settings_jam_title">LastWave जैम</string>
+    <string name="settings_jam_title">SoundDrop जैम</string>
     <string name="settings_jam_sub">रीयल-टाइम में साथ सुनें \u2022 होस्ट करें या कोड से जुड़ें</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">सबसे पहले नवीनतम</string>
@@ -1094,7 +1094,7 @@
     <string name="set_yt_hist_off">बंद • SoundDrop में सुनना आपके YouTube Music इतिहास से बाहर रहता है</string>
     <string name="set_discord_title">कलह समृद्ध उपस्थिति</string>
     <string name="set_discord_on">• आपका ट्रैक, गुणवत्ता और कवर आपके डिस्कॉर्ड प्रोफ़ाइल पर दिखाई देता है</string>
-    <string name="set_discord_off">बंद • LastWave आपकी डिस्कॉर्ड प्रोफ़ाइल से दूर रहता है</string>
+    <string name="set_discord_off">बंद • SoundDrop आपकी डिस्कॉर्ड प्रोफ़ाइल से दूर रहता है</string>
     <string name="set_discord_paused_title">पॉज़ होने पर दिखाएं</string>
     <string name="set_discord_paused_on">चालू • पॉज़ किया गया कार्ड 10 मिनट तक दिखता रहता है</string>
     <string name="set_discord_paused_off">बंद • पॉज़ करते ही कार्ड हट जाता है</string>
@@ -1492,8 +1492,8 @@
     <string name="autoeq_gain_label">गेन (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">LastWave द्वारा लागू किया गया सुधार (सैंपल्स को बदलता है, Android मिक्सर अभी भी बायपास है)</string>
-    <string name="signal_verdict_direct_eq">Android मिक्सर बायपास है। LastWave आपका AutoEQ सुधार लागू करता है, फिर सैंपल्स सीधे HAL पर जाते हैं।</string>
+    <string name="signal_detail_autoeq">SoundDrop द्वारा लागू किया गया सुधार (सैंपल्स को बदलता है, Android मिक्सर अभी भी बायपास है)</string>
+    <string name="signal_verdict_direct_eq">Android मिक्सर बायपास है। SoundDrop आपका AutoEQ सुधार लागू करता है, फिर सैंपल्स सीधे HAL पर जाते हैं।</string>
     <string name="signal_direct_eq">डायरेक्ट + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">सिफारिशें</string>
@@ -1518,7 +1518,7 @@
     <string name="recognize_identifying">पहचान रहा है…</string>
     <string name="recognize_cancel">रद्द करें</string>
     <string name="recognize_close">बंद करें</string>
-    <string name="recognize_search">LastWave में खोजें</string>
+    <string name="recognize_search">SoundDrop में खोजें</string>
     <string name="recognize_error_playback">यह गाना खोला नहीं जा सका. अपना कनेक्शन जांचें और पुनः प्रयास करें।</string>
     <string name="recognize_retry">पुनः प्रयास करें</string>
     <string name="recognize_open_settings">सेटिंग्स खोलें</string>

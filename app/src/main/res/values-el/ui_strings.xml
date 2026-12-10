@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Ινδία"</string>
     <string name="player_intensity" formatted="false">"Ένταση"</string>
     <string name="profile_join_support" formatted="false">"Υποστήριξη Συμμετοχής"</string>
-    <string name="set_sync_library_sub" formatted="false">"Κρατήστε τη βιβλιοθήκη YT Music συγχρονισμένη με το LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Κρατήστε τη βιβλιοθήκη YT Music συγχρονισμένη με το SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Το Last.fm επιτρέπει μόνο scrobbling μέσω υπογεγραμμένης συνεδρίας και ο μόνος τρόπος για να αποκτήσετε ένα χωρίς πρόγραμμα περιήγησης είναι με τον κωδικό πρόσβασής σας. Αποστέλλεται μία φορά, απευθείας στο Last.fm μέσω HTTPS, και δεν αποθηκεύτηκε ποτέ."</string>
     <string name="set_sync_retry" formatted="false">"Το τελευταίο πέρασμα απέτυχε - θα ξαναπροσπαθήσει αυτόματα"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Φράση κύριων φωνητικών · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • πιθανό ταίριασμα"</string>
     <string name="player_linked" formatted="false">"Συνδεδεμένο"</string>

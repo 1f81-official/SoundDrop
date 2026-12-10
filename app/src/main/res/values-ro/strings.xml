@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">Player LastWave</string>
+    <string name="widget_name">Player SoundDrop</string>
     <string name="widget_description">Artwork, detalii melodie și controale de redare pentru fiecare aplicație media</string>
-    <string name="widget_obsidian_name">Sticlă Obsidian LastWave</string>
+    <string name="widget_obsidian_name">Sticlă Obsidian SoundDrop</string>
     <string name="widget_obsidian_description">Jucător din sticlă obsidian îndoit, cu adâncime translucidă şi margine cristal</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave Strip · 3×1-4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Strip · 3×1-4×1</string>
     <string name="wave_widget_strip_description">Jucător acoperit complet cu ceva de genul anterior, redare, următoarea și amestecare; redimensionează între 3×1 și 4×1</string>
-    <string name="wave_widget_glass_name">Sticlă LastWave · 2×2</string>
+    <string name="wave_widget_glass_name">Sticlă SoundDrop · 2×2</string>
     <string name="wave_widget_glass_description">Un jucător de sticlă pătrat fix cu culori acoperitoare, progres și comenzi de redare</string>
-    <string name="wave_widget_circular_name">Circular Wave LastWave · 2×2</string>
+    <string name="wave_widget_circular_name">Circular Wave SoundDrop · 2×2</string>
     <string name="wave_widget_circular_description">O copertă circulară fixă cu un inel de valuri și cu un inel anterior, joc și comenzi următoare</string>
-    <string name="wave_widget_library_name">Grid Librărie LastWave</string>
+    <string name="wave_widget_library_name">Grid Librărie SoundDrop</string>
     <string name="wave_widget_library_description">Redă acum, patru piese recente și acces rapid; redimensionează între 3×2 și 4×2</string>
     <string name="wave_widget_recently_played">Redat recent</string>
     <string name="wave_widget_coming_next">Urmează</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Recente</string>
     <string name="wave_widget_playlist_most_played">Cele mai redate</string>
     <string name="wave_widget_preview_title">Miezul nopții curente</string>
-    <string name="wave_widget_preview_artist">Radio LastWave</string>
+    <string name="wave_widget_preview_artist">Radio SoundDrop</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Listă mică &#183; Nocturnă</string>
     <string name="wave_widget_preview_next_three">Semnalul Bloom &#183; Arc</string>
@@ -51,7 +51,7 @@
     <string name="update_available">Actualizare disponibilă</string>
     <string name="update">Actualizare</string>
     <string name="dismiss_update">Renunțați la actualizare</string>
-    <string name="update_ready_to_install">LastWave v%1$s este gata să fie instalat</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s este gata să fie instalat</string>
     <!-- Settings -->
     <string name="settings">Setări</string>
     <string name="settings_section_language">Limba</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">Implicit</string>
     <string name="app_icon_default_sub">Limita electrică originală &amp; Teal Obsidian</string>
     <string name="app_icon_desktop">Birou</string>
-    <string name="app_icon_desktop_sub">Ediție desktop Player LastWave</string>
+    <string name="app_icon_desktop_sub">Ediție desktop Player SoundDrop</string>
     <string name="app_icon_white">Albă pură</string>
     <string name="app_icon_white_sub">Logo alb cu linii de benzi negre</string>
     <string name="app_icon_black">Negru Obsidian</string>
     <string name="app_icon_black_sub">Logo negru cu linii de benzi albe</string>
-    <string name="settings_lastwave_theme">Tema semnături LastWave</string>
+    <string name="settings_lastwave_theme">Tema semnături SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Paletă pentru logo-ul Bespoke • Electric Lime &amp; Teal Obsidian</string>
     <string name="settings_amoled">Mod AMOLED</string>
     <string name="settings_amoled_sub">Fundal negru pur (doar modul Arc)</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Păstraţi ecranul activ pe versuri</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Împiedicați oprirea ecranului în timp ce vizualizați versurile</string>
     <string name="settings_stop_on_recents">Oprește redarea când este glisată în deplasare</string>
-    <string name="settings_stop_on_recents_on">Eliminarea LastWave din aplicațiile recente oprește redarea</string>
+    <string name="settings_stop_on_recents_on">Eliminarea SoundDrop din aplicațiile recente oprește redarea</string>
     <string name="settings_stop_on_recents_off">Redarea continuă în fundal după ce părăsește Recente</string>
     <string name="settings_pause_on_zero_volume">Pauză redare la volumul 0</string>
     <string name="settings_pause_on_zero_volume_desc">Oprește automat redarea atunci când volumul media ajunge la 0</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">Ultima ștergere %1$s • %2$s a fost eliberată</string>
     <string name="storage_cache_limit">Limită dimensiune geocutie</string>
     <string name="storage_cache_limit_summary">Limita geocutiei selectate: %1$s • Maximul disponibil: %2$s. Cele mai vechi articole din cache sunt eliminate la nevoie; descărcările sunt excluse.</string>
-    <string name="storage_quality_note">Artwork folosește miniaturi mai mici pe datele mobile. Dacă o copertă de înaltă rezoluție este deja geocutie, LastWave o reutilizează fără a o descărca din nou.</string>
+    <string name="storage_quality_note">Artwork folosește miniaturi mai mici pe datele mobile. Dacă o copertă de înaltă rezoluție este deja geocutie, SoundDrop o reutilizează fără a o descărca din nou.</string>
     <string name="storage_clear_cache">Golește memoria cache</string>
     <string name="storage_clear_cache_title">Ștergeți lucrările de artă și audio din cache?</string>
     <string name="storage_clear_cache_message">Acest lucru elimină opera de artă din cache și sunetul din streaming. Muzica descărcată va rămâne pe dispozitivul dvs.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">Verifică pentru actualizări</string>
     <string name="settings_source_code">Cod sursă</string>
     <string name="settings_desktop_app">Descarcă aplicația pentru desktop</string>
-    <string name="about_made_by">Făcut de echipa LastWave</string>
+    <string name="about_made_by">Făcut de echipa SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Anulează</string>
     <string name="common_done">Terminat</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">Aceasta elimină credențialele, listele de redare, melodiile descărcate și datele stocate în cache. Acest lucru nu poate fi anulat.</string>
     <string name="dialog_clear_all_confirm">Șterge tot</string>
     <string name="dialog_disconnect_yt_title">Deconectează muzica YouTube?</string>
-    <string name="dialog_disconnect_yt_text">Listele de redare deja oglindite în contul tău stând acolo, dar LastWave oprește sincronizarea și uită conexiunea.</string>
+    <string name="dialog_disconnect_yt_text">Listele de redare deja oglindite în contul tău stând acolo, dar SoundDrop oprește sincronizarea și uită conexiunea.</string>
     <string name="dialog_logout_title">Deconectați-vă de la Last.fm?</string>
     <string name="dialog_logout_text">Listele tale de redare și datele din cache vor fi păstrate.</string>
     <!-- Settings Search -->
@@ -723,7 +723,7 @@
     <string name="menu_start_mix_short">Începe un amestec</string>
     <string name="menu_audio_details">Detalii audio</string>
     <string name="menu_cast_short">Transmite</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Ascultă împreună în timp real \u2022 Gazdă sau alătură-te cu codul</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Cele mai noi</string>
@@ -1044,7 +1044,7 @@
     <string name="set_lfm_disc_title">Deconectați Last.fm?</string>
     <string name="set_lfm_disc_text">Întreruperea scrobble globale. Statisticile tale trec la istoricul ascultării locale - nimic nu se elimină.</string>
     <string name="set_lfm_disc_btn">Deconectare</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Culoare personalizată</string>
     <string name="set_hue">Nuanță</string>
     <string name="set_sat">Saturație</string>
@@ -1053,7 +1053,7 @@
     <string name="set_eq_enable">Activează egalizatorul</string>
     <string name="set_eq_custom">Personalizat</string>
     <string name="set_yt_channel">Canal YouTube</string>
-    <string name="set_yt_channel_sub">Alegeți biblioteca canalului, ca de exemplu &amp; Istoricul utilizează LastWave</string>
+    <string name="set_yt_channel_sub">Alegeți biblioteca canalului, ca de exemplu &amp; Istoricul utilizează SoundDrop</string>
     <string name="set_yt_loading">Se încarcă canalele…</string>
     <string name="set_yt_empty_title">Niciun canal găsit</string>
     <string name="set_yt_empty_sub">Verificaţi conexiunea şi apoi încercaţi din nou.</string>
@@ -1091,8 +1091,8 @@
     <string name="set_usb_old">Necesită Android 10 sau mai nou</string>
     <string name="set_usb_on">Directă usbdevfs către DAC • Bit-Perfect se angajează automat</string>
     <string name="set_usb_off">Dezactivat • Necesită un DAC USB și Bit-Perfect (sau acest toggle)</string>
-    <string name="set_yt_hist_on">Pe • melodiile pe care le ascultați în LastWave, inclusiv descărcările fără pierderi &amp; apar în istoricul muzicii YouTube</string>
-    <string name="set_yt_hist_off">• ascultarea în LastWave rămâne în afara istoricului de muzică YouTube</string>
+    <string name="set_yt_hist_on">Pe • melodiile pe care le ascultați în SoundDrop, inclusiv descărcările fără pierderi &amp; apar în istoricul muzicii YouTube</string>
+    <string name="set_yt_hist_off">• ascultarea în SoundDrop rămâne în afara istoricului de muzică YouTube</string>
     <string name="set_discord_title">Prezență Discord Rich</string>
     <string name="set_discord_on">• Piesa ta, calitatea și coperta arată pe profilul tău Discord</string>
     <string name="set_discord_off">Oprire • LastWave rămâne pe profilul tău Discord</string>
@@ -1124,9 +1124,9 @@
     <string name="toast_sync_fail">Sincronizarea listei de redare a eșuat: %1$s</string>
     <string name="toast_synced">Sincronizează lista de redare %1$d din JSON local</string>
     <string name="toast_restored">Restaurat %1$d list(e)%2$s</string>
-    <string name="toast_newer_backup">Această copie de rezervă a fost făcută cu o versiune mai nouă de LastWave</string>
-    <string name="toast_not_backup">Acel fișier nu arată ca un backup LastWave</string>
-    <string name="toast_not_json">Aceasta nu este o copie de rezervă LastWave sau o listă de redare JSON</string>
+    <string name="toast_newer_backup">Această copie de rezervă a fost făcută cu o versiune mai nouă de SoundDrop</string>
+    <string name="toast_not_backup">Acel fișier nu arată ca un backup SoundDrop</string>
+    <string name="toast_not_json">Aceasta nu este o copie de rezervă SoundDrop sau o listă de redare JSON</string>
     <string name="toast_empty_file">Fișierul selectat este gol sau ilizibil</string>
     <string name="toast_restore_fail">Restaurare eșuată: %1$s</string>
     <string name="toast_restore_read">Restaurare eroare de citire: %1$s</string>
@@ -1356,7 +1356,7 @@
     <string name="lyshare_mode_lyrics">Versuri</string>
     <string name="lyshare_action_share">Distribuie</string>
     <string name="lyshare_action_save">Salvează</string>
-    <string name="lyshare_saved_to_gallery">Salvat în imagini/LastWave</string>
+    <string name="lyshare_saved_to_gallery">Salvat în imagini/SoundDrop</string>
     <string name="lyshare_save_failed">Nu s-a putut salva imaginea</string>
     <string name="lyshare_share_failed">Nu s-a putut partaja imaginea</string>
     <string name="lyshare_button_cd">Distribuie versurile</string>
@@ -1371,7 +1371,7 @@
     <string name="lyshare_color_white">Alb</string>
     <string name="lyshare_color_black">Negru</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">Limita LastWave</string>
+    <string name="lyshare_color_brand">Limita SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">Selectat, linia %1$d din %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Linia %1$d din %2$d</string>
     <!-- Remaining screen strings -->
@@ -1493,8 +1493,8 @@
     <string name="autoeq_gain_label">Amplificare (dB)</string>
     <string name="autoeq_q_label">C</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Corecție aplicată de LastWave (schimbă eșantioanele, mixerul Android încă ocolit)</string>
-    <string name="signal_verdict_direct_eq">Amestecul Android a trecut. LastWave aplică corecția AutoEQ, apoi eșantioanele merg direct la HAL.</string>
+    <string name="signal_detail_autoeq">Corecție aplicată de SoundDrop (schimbă eșantioanele, mixerul Android încă ocolit)</string>
+    <string name="signal_verdict_direct_eq">Amestecul Android a trecut. SoundDrop aplică corecția AutoEQ, apoi eșantioanele merg direct la HAL.</string>
     <string name="signal_direct_eq">DIRECT + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Recomandări</string>
@@ -1519,7 +1519,7 @@
     <string name="recognize_identifying">Identificare…</string>
     <string name="recognize_cancel">Anulează</string>
     <string name="recognize_close">Inchide</string>
-    <string name="recognize_search">Caută în LastWave</string>
+    <string name="recognize_search">Caută în SoundDrop</string>
     <string name="recognize_error_playback">Această melodie nu a putut fi deschisă. Verificați conexiunea și încercați din nou.</string>
     <string name="recognize_retry">Încercați din nou</string>
     <string name="recognize_open_settings">Deschideți setările</string>

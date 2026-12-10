@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"भारत"</string>
     <string name="player_intensity" formatted="false">"तीव्रता"</string>
     <string name="profile_join_support" formatted="false">"समर्थन से जुड़ें"</string>
-    <string name="set_sync_library_sub" formatted="false">"अपनी YT म्यूजिक लाइब्रेरी को LastWave के साथ समन्वयित रखें"</string>
+    <string name="set_sync_library_sub" formatted="false">"अपनी YT म्यूजिक लाइब्रेरी को SoundDrop के साथ समन्वयित रखें"</string>
     <string name="player_kick_cue_value_ms">"किक क्यू +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm केवल एक हस्ताक्षरित सत्र के माध्यम से स्क्रॉल करने की अनुमति देता है, और ब्राउज़र के बिना इसे प्राप्त करने का एकमात्र तरीका आपका पासवर्ड है। इसे HTTPS पर सीधे Last.fm पर एक बार भेजा जाता है, और कभी संग्रहीत नहीं किया जाता है।"</string>
     <string name="set_sync_retry" formatted="false">"अंतिम पास विफल - स्वचालित रूप से पुनः प्रयास करेगा"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"लीड स्वर वाक्यांश · 300-3,200 हर्ट्ज़"</string>
     <string name="player_likely_match" formatted="false">" • संभावित मिलान"</string>
     <string name="player_linked" formatted="false">"जुड़ा हुआ"</string>

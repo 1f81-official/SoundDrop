@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">LastWave Плеер</string>
+    <string name="widget_name">SoundDrop Плеер</string>
     <string name="widget_description">Обложка, информация о треке и управление воспроизведением для всех медиаприложений</string>
-    <string name="widget_obsidian_name">LastWave Обсидиановое стекло</string>
+    <string name="widget_obsidian_name">SoundDrop Обсидиановое стекло</string>
     <string name="widget_obsidian_description">Плеер из матового обсидианового стекла с полупрозрачной глубиной и хрустальной оправой.</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">Последняя волна · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Полноценный проигрыватель со схожим, предыдущим, играющим, следующим, перемешиванием; размер от 3×1 до 4×1</string>
-    <string name="wave_widget_glass_name">LastWave стекло · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop стекло · 2×2</string>
     <string name="wave_widget_glass_description">Фиксированный квадратный стеклянный плеер с цветами покрытия, индикаторами прогресса и контроля воспроизведения</string>
-    <string name="wave_widget_circular_name">LastWave Круг Волны · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Круг Волны · 2×2</string>
     <string name="wave_widget_circular_description">Фиксированная обложка с волновым кольцом и предыдущим, а также последующим управлением</string>
-    <string name="wave_widget_library_name">LastWave сетка библиотеки</string>
+    <string name="wave_widget_library_name">SoundDrop сетка библиотеки</string>
     <string name="wave_widget_library_description">Проигрывайте, четыре последних трека и быстрый доступ; изменяйте размер от 3×2 до 4×2</string>
     <string name="wave_widget_recently_played">Недавно прослушанные</string>
     <string name="wave_widget_coming_next">Следующий</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Недавние</string>
     <string name="wave_widget_playlist_most_played">Самые популярные</string>
     <string name="wave_widget_preview_title">Полуночный ток</string>
-    <string name="wave_widget_preview_artist">Радио LastWave</string>
+    <string name="wave_widget_preview_artist">Радио SoundDrop</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Низкий уровень привязки &#183; ноктурн</string>
     <string name="wave_widget_preview_next_three">Сигнальный Цветок &#183; дуга</string>
@@ -51,7 +51,7 @@
     <string name="update_available">Доступно обновление</string>
     <string name="update">Обновить</string>
     <string name="dismiss_update">Скрыть обновление</string>
-    <string name="update_ready_to_install">LastWave v%1$s готова к установке</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s готова к установке</string>
     <!-- Settings -->
     <string name="settings">Настройки</string>
     <string name="settings_section_language">Язык</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">По умолчанию</string>
     <string name="app_icon_default_sub">Оригинальный электрический лайм &amp; обсидиановый бирюзовый</string>
     <string name="app_icon_desktop">Рабочий стол</string>
-    <string name="app_icon_desktop_sub">Редактор LastWave Desktop Player</string>
+    <string name="app_icon_desktop_sub">Редактор SoundDrop Desktop Player</string>
     <string name="app_icon_white">Чистый белый</string>
     <string name="app_icon_white_sub">Белый логотип с черной полосой</string>
     <string name="app_icon_black">Обсидиановый черный</string>
     <string name="app_icon_black_sub">Черный логотип с белыми полосами</string>
-    <string name="settings_lastwave_theme">Тема подписи LastWave</string>
+    <string name="settings_lastwave_theme">Тема подписи SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo Палитра • Electric Lime &amp; Обсидиан Teal</string>
     <string name="settings_amoled">Режим AMOLED</string>
     <string name="settings_amoled_sub">Чисто чёрный фон</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Keep Screen Awake на текстах песен</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Запретить выключение экрана при просмотре текста песни</string>
     <string name="settings_stop_on_recents">Остановить воспроизведение при смахивании</string>
-    <string name="settings_stop_on_recents_on">Удаление LastWave из недавних прекращает воспроизведение</string>
+    <string name="settings_stop_on_recents_on">Удаление SoundDrop из недавних прекращает воспроизведение</string>
     <string name="settings_stop_on_recents_off">Воспроизведение продолжается в фоновом режиме после выхода из недавних</string>
     <string name="settings_pause_on_zero_volume">Приостановить воспроизведение в томе 0</string>
     <string name="settings_pause_on_zero_volume_desc">Автоматически приостанавливать воспроизведение, когда громкость медиа достигнет 0</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">Last cleared %1$s • %2$s freed</string>
     <string name="storage_cache_limit">Лимит размера кэша</string>
     <string name="storage_cache_limit_summary">Выбранный предел кэша: %1$s • Максимальный доступ: %2$s. Самые старые файлы удаляются по необходимости; загрузки исключаются.</string>
-    <string name="storage_quality_note">Исполнитель использует меньшие миниатюры для мобильных данных. Если крышка с высоким разрешением уже кэширована, LastWave повторно использует её без повторной загрузки.</string>
+    <string name="storage_quality_note">Исполнитель использует меньшие миниатюры для мобильных данных. Если крышка с высоким разрешением уже кэширована, SoundDrop повторно использует её без повторной загрузки.</string>
     <string name="storage_clear_cache">Очистить кэш</string>
     <string name="storage_clear_cache_title">Очистить кэш файлов и аудио?</string>
     <string name="storage_clear_cache_message">Это удаляет кэшированные файлы и звук потока. Загруженная музыка останется на вашем устройстве.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">Проверить обновления</string>
     <string name="settings_source_code">Исходный код</string>
     <string name="settings_desktop_app">Скачать приложение для рабочего стола</string>
-    <string name="about_made_by">Сделано LastWave командой</string>
+    <string name="about_made_by">Сделано SoundDrop командой</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Отмена</string>
     <string name="common_done">Готово</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">Это удалит ваши учётные данные, плейлисты и кэшированные данные. Действие необратимо.</string>
     <string name="dialog_clear_all_confirm">Удалить всё</string>
     <string name="dialog_disconnect_yt_title">Отключить YouTube Music?</string>
-    <string name="dialog_disconnect_yt_text">Плейлисты, уже отражённые в вашем аккаунте, останутся, но LastWave прекратит синхронизацию и забудет подключение.</string>
+    <string name="dialog_disconnect_yt_text">Плейлисты, уже отражённые в вашем аккаунте, останутся, но SoundDrop прекратит синхронизацию и забудет подключение.</string>
     <string name="dialog_logout_title">Выйти из Last.fm?</string>
     <string name="dialog_logout_text">Ваши плейлисты и кэшированные данные сохранятся.</string>
     <!-- Settings Search -->
@@ -724,7 +724,7 @@
     <string name="menu_start_mix_short">Начать микс</string>
     <string name="menu_audio_details">Детали аудио</string>
     <string name="menu_cast_short">Сдача</string>
-    <string name="settings_jam_title">Jam LastWave</string>
+    <string name="settings_jam_title">Jam SoundDrop</string>
     <string name="settings_jam_sub">Слушайте вместе в реальном времени \u2022 хост или присоединяйтесь к коду</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Сначала самые новые</string>
@@ -1045,7 +1045,7 @@
     <string name="set_lfm_disc_title">Отключить Last.fm?</string>
     <string name="set_lfm_disc_text">Глобальные скробблы приостанавливаются. Ваша статистика переключается на локальную историю прослушивания — ничего не удаляется.</string>
     <string name="set_lfm_disc_btn">Отключить</string>
-    <string name="set_about_title">Последняя волна</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Пользовательский цвет</string>
     <string name="set_hue">Хюэ</string>
     <string name="set_sat">Насыщенность</string>
@@ -1096,7 +1096,7 @@
     <string name="set_yt_hist_off">Выкл. • прослушивание в SoundDrop не входит в историю YouTube Music.</string>
     <string name="set_discord_title">Богатое присутствие Discord</string>
     <string name="set_discord_on">Включите • ваш трек, качество и обложку в вашем профиле Discord.</string>
-    <string name="set_discord_off">Выкл. • LastWave остается вне вашего профиля Discord.</string>
+    <string name="set_discord_off">Выкл. • SoundDrop остается вне вашего профиля Discord.</string>
     <string name="set_discord_paused_title">Показать при паузе</string>
     <string name="set_discord_paused_on">На • Пауза карта остается до 10 минут</string>
     <string name="set_discord_paused_off">Выкл • карта очищается, как только вы приостановите</string>
@@ -1494,8 +1494,8 @@
     <string name="autoeq_gain_label">Увеличение (дБ)</string>
     <string name="autoeq_q_label">П</string>
     <string name="signal_label_autoeq">Автоэквалайзер</string>
-    <string name="signal_detail_autoeq">Коррекция, применяемая LastWave (меняет образцы, Android микшер все еще не выполнен)</string>
-    <string name="signal_verdict_direct_eq">Андроид микшер обходится. LastWave применяет коррекцию AutoEQ, затем образцы попадают прямо в HAL.</string>
+    <string name="signal_detail_autoeq">Коррекция, применяемая SoundDrop (меняет образцы, Android микшер все еще не выполнен)</string>
+    <string name="signal_verdict_direct_eq">Андроид микшер обходится. SoundDrop применяет коррекцию AutoEQ, затем образцы попадают прямо в HAL.</string>
     <string name="signal_direct_eq">ПРЕКАТЬ + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Рекомендации</string>
@@ -1520,7 +1520,7 @@
     <string name="recognize_identifying">Определение…</string>
     <string name="recognize_cancel">Отмена</string>
     <string name="recognize_close">Закрыть</string>
-    <string name="recognize_search">Поиск в LastWave</string>
+    <string name="recognize_search">Поиск в SoundDrop</string>
     <string name="recognize_error_playback">Эта песня не может быть открыта. Проверьте подключение и повторите попытку.</string>
     <string name="recognize_retry">Попробовать еще раз</string>
     <string name="recognize_open_settings">Открыть настройки</string>

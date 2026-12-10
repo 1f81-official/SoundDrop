@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"选择一个或多个播放列表"</string>
     <string name="set_quality_hint" formatted="false">"选择此网络连接的首选音质"</string>
     <string name="player_choose_video" formatted="false">"选择视频"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"Telegram 上的 @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects 支持"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"关闭视频"</string>
     <string name="player_close_video_show_album_art" formatted="false">"关闭视频，显示专辑封面"</string>
     <string name="profile_community_and_discussions" formatted="false">"社区与讨论"</string>
@@ -190,14 +190,14 @@
     <string name="player_in_app_volume" formatted="false">"应用内音量"</string>
     <string name="set_jam_session_info">"当前会话：#%1$s • %2$s 人一起听"</string>
     <string name="player_pitch_sub" formatted="false">"独立调整速度与音高"</string>
-    <string name="set_india" formatted="false">"印度"</string>
+    <string name="set_india" formatted="false">"Bangladesh"</string>
     <string name="player_intensity" formatted="false">"强度"</string>
     <string name="profile_join_support" formatted="false">"加入支持社区"</string>
-    <string name="set_sync_library_sub" formatted="false">"让 YouTube Music 资料库与 LastWave 保持同步"</string>
+    <string name="set_sync_library_sub" formatted="false">"让 YouTube Music 资料库与 SoundDrop 保持同步"</string>
     <string name="player_kick_cue_value_ms">"底鼓起始点 +%1$s 毫秒"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm 仅允许通过已签名的会话提交听歌记录；不使用浏览器时，需要密码获取会话。密码仅通过 HTTPS 直接发送给 Last.fm 一次，绝不会保存。"</string>
     <string name="set_sync_retry" formatted="false">"上次同步失败，将自动重试"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord 社区"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"主唱乐句 · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • 可能匹配"</string>
     <string name="player_linked" formatted="false">"已关联"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"低通：20 kHz 开放"</string>
     <string name="player_lyrics_options" formatted="false">"歌词选项"</string>
     <string name="common_lyrics_style" formatted="false">"歌词样式"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material You 应用"</string>
-    <string name="profile_material_you_channel" formatted="false">"Material You 频道"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"最小化到正在播放"</string>
     <string name="set_more_from_us" formatted="false">"我们的更多项目"</string>
     <string name="common_music_haptics" formatted="false">"音乐触感"</string>
