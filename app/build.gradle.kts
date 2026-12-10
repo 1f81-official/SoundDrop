@@ -244,7 +244,7 @@ android {
     val vivoOrigin = (project.findProperty("vivoOrigin") as? String)?.toBoolean() == true
 
     defaultConfig {
-        applicationId = if (vivoOrigin) "com.tencent.qqmusic" else "com.lastwave.app"
+        applicationId = if (vivoOrigin) "com.tencent.qqmusic" else "com.sounddrop.music"
         buildConfigField("boolean", "VIVO_ORIGIN", vivoOrigin.toString())
         // Sentry project per app: the TV build reports to its own project. SENTRY_DSN overrides.
         val sentryDsn = System.getenv("SENTRY_DSN")?.takeIf { it.isNotBlank() }
