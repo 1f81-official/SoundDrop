@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">SoundDrop</string>
-    <string name="widget_name">SoundDrop Player</string>
+    <string name="app_name" translatable="false">LastWave</string>
+    <string name="widget_name">LastWave Player</string>
     <string name="widget_description">Artwork, track details and playback controls for every media app</string>
     <string name="widget_obsidian_name">SoundDrop Obsidian Glass</string>
     <string name="widget_obsidian_description">Frosted obsidian glass player with translucent depth and crystal rim</string>

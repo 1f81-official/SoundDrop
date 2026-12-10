@@ -144,6 +144,9 @@ class SettingsViewModel @Inject constructor(
     val watchSyncedPlaylistIds by lazy {
         settingsPreferences.watchSyncedPlaylistIds.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptySet())
     }
+    val watchSyncedPlaylistIdsSelection by lazy {
+        settingsPreferences.watchSyncedPlaylistIdsSelection.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+    }
     private val _availableWatchPlaylists = MutableStateFlow<List<com.lastwave.core.sync.WearPlaylistItem>>(emptyList())
     val availableWatchPlaylists = _availableWatchPlaylists.asStateFlow()
 
@@ -882,10 +885,6 @@ class SettingsViewModel @Inject constructor(
         launchSettingsAction("update stop playback on recents setting") {
             settingsPreferences.setStopPlaybackOnTaskRemoved(enabled)
         }
-    fun setPauseOnZeroVolume(enabled: Boolean) =
-        launchSettingsAction("update pause on zero volume setting") {
-            settingsPreferences.setPauseOnZeroVolume(enabled)
-        }
     val persistentShuffle: StateFlow<Boolean> = settingsPreferences.settings
         .map { it.persistentShuffle }
         .withSettingsFallback("persistent shuffle", false)
@@ -1326,8 +1325,24 @@ class SettingsViewModel @Inject constructor(
         sb.appendLine(readCrashReports())
         sb.appendLine("---- startup trail (how far the last launches got) ----")
         sb.appendLine(runCatching { com.lastwave.app.StartupTrail.readTail(context) }.getOrDefault("(startup trail unavailable)"))
-        sb.appendLine("---- logcat (this process) ----")
-        sb.append(readOwnLogcat())
+        // Kept in memory for the whole process, unlike the phone's small logcat buffer,
+        // so a mid-song stop/reload still shows here minutes later.
+        sb.appendLine("---- playback journal (stalls, errors, re-resolves, stream swaps) ----")
+        sb.appendLine(
+            com.lastwave.app.playback.PlaybackDiagnostics.snapshot().joinToString("\n").ifBlank { "(no playback events)" },
+        )
+        val recorded = com.lastwave.app.diagnostics.LogcatRecorder.files(context)
+        if (recorded.isEmpty()) {
+            sb.appendLine("---- logcat (this process) ----")
+            sb.append(readOwnLogcat())
+        } else {
+            // Recorded continuously, so nothing has rotated out of the phone's small buffer.
+            sb.appendLine("---- logcat (recorded continuously, oldest first, earlier launches included) ----")
+            recorded.forEach { file ->
+                sb.appendLine("=== ${file.name} ===")
+                sb.appendLine(runCatching { file.readText(Charsets.UTF_8) }.getOrElse { "(unreadable: ${it.message})" })
+            }
+        }
         sb.appendLine("---- end ----")
         sb.toString()
     }
