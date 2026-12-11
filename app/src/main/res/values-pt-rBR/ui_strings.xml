@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Escolha uma ou mais playlists"</string>
     <string name="set_quality_hint" formatted="false">"Escolha a qualidade preferida para esta conexão"</string>
     <string name="player_choose_video" formatted="false">"Selecionar vídeo"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashProjetos no Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Suporte ao ClashProjects"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Fechar vídeo"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Fechar vídeo, mostrar a arte do álbum"</string>
     <string name="profile_community_and_discussions" formatted="false">"Comunidade &amp; discussões"</string>
@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Índia"</string>
     <string name="player_intensity" formatted="false">"Intensidade"</string>
     <string name="profile_join_support" formatted="false">"Junte-se a Suporte"</string>
-    <string name="set_sync_library_sub" formatted="false">"Mantenha sua biblioteca de Música YT em sincronia com a LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Mantenha sua biblioteca de Música YT em sincronia com a SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"EXPULSAR%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm só permite scrobbling através de uma sessão assinada, e a única maneira de obter um sem um navegador é com sua senha. É enviado uma vez, diretamente para Last.fm sobre HTTPS, e nunca armazenado."</string>
     <string name="set_sync_retry" formatted="false">"Última falha — tentará automaticamente"</string>
-    <string name="profile_lastwave_discord" formatted="false">"Discórdia da última onda"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Frase de voz principal · 300-3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • provável que corresponda"</string>
     <string name="player_linked" formatted="false">"Relacionado"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Opções de letras"</string>
     <string name="common_lyrics_style" formatted="false">"Estilo da letra"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material Você Aplica"</string>
-    <string name="profile_material_you_channel" formatted="false">"Material de seu canal"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimizar para Reproduzindo Agora"</string>
     <string name="set_more_from_us" formatted="false">"Mais de nós"</string>
     <string name="common_music_haptics" formatted="false">"Hápticos de música"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Ativo e conectado</string>
     <string name="addon_active_connected_info">Ativo e conectado • %1$s</string>
     <string name="lyrics_contribute">Contribuir com letras</string>
-    <string name="lyrics_contribute_on">Compartilhe letras sincronizadas e códigos de música que o aplicativo encontrar com a LastWave Lyrics</string>
+    <string name="lyrics_contribute_on">Compartilhe letras sincronizadas e códigos de música que o aplicativo encontrar com a SoundDrop Lyrics</string>
     <string name="lyrics_contribute_off">Nada é compartilhado</string>
     <string name="jiosaavn_enabled_sub">Habilitado • fallback nativo de JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Desativado • JioSaavn não será usado</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Dados locais</string>
     <string name="stats_import_hint">Importe seu ListenBrainz escuta diretamente as estatísticas locais.</string>
     <string name="stats_empty">Sua próxima escuta começa a história</string>
-    <string name="stats_empty_local">Reproduzir música na LastWave, ou salvar seu histórico de Ouvintes Brainz em Configurações -&gt; Scrobblers -&gt; Ouvir Brainz.</string>
+    <string name="stats_empty_local">Reproduzir música na SoundDrop, ou salvar seu histórico de Ouvintes Brainz em Configurações -&gt; Scrobblers -&gt; Ouvir Brainz.</string>
     <string name="stats_empty_remote">Não há notícias datadas neste intervalo. Experimente todo o tempo ou escolha outra fonte.</string>
     <string name="stats_timeline">Timeline de escuta</string>
     <string name="stats_bar_hint">Toque em uma barra para ver o valor</string>

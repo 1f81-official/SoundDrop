@@ -57,7 +57,7 @@ data class CacheClearHistory(
  *  proper nouns — no localization needed. */
 enum class LyricsProvider(val id: String, val title: String, val subtitle: String) {
     AUTO("auto", "Auto", "Fastest word-sync wins, LRCLIB fallback"),
-    LASTWAVE("lastwave", "LastWave Originals", "Word & line-synced lyrics from the official LastWave API"),
+    LASTWAVE("lastwave", "SoundDrop Originals", "Word & line-synced lyrics from the official SoundDrop API"),
     LRC_RED("lrc_red", "lrc.red", "ISRC-indexed syllable TTML & LRC first"),
     APPLE_MUSIC("apple_music", "Apple Music", "Syllable-synced Apple Music lyrics first"),
     BETTER_LYRICS("better_lyrics", "BetterLyrics", "Word-synced lyrics first"),
@@ -118,7 +118,7 @@ enum class SeekbarStyle(val id: String) {
                 return entries.firstOrNull { it.id == id }
                     ?: if (legacyWavyEnabled == true) WAVY else DEFAULT
             }
-            return if (legacyWavyEnabled == true) WAVY else DEFAULT
+            return if (legacyWavyEnabled == false) DEFAULT else WAVY
         }
     }
 }
@@ -290,7 +290,7 @@ data class MiscSettings(
     val crossfadeSeconds: Int = 5,
     /** Player seekbar visual style (Default, Wavy, Waveform). */
     val lyricsStyle: LyricsStyle = LyricsStyle.WAVE,
-    val seekbarStyle: SeekbarStyle = SeekbarStyle.DEFAULT,
+    val seekbarStyle: SeekbarStyle = SeekbarStyle.WAVY,
     /** Animated wavy seekbar in the player (kept for backward compatibility). */
     val wavySeekbarEnabled: Boolean = (seekbarStyle == SeekbarStyle.WAVY),
     val rotatingBackgroundEnabled: Boolean = true,
@@ -332,7 +332,7 @@ data class MiscSettings(
     /** In-app language override tag: "system" (default), "en", "tr", "zh-Hans". */
     val appLanguageTag: String = AppLanguage.SYSTEM.tag,
     /** Subfolder name under public Music/ where downloads are saved.
-     *  Default "LastWave" -> Music/LastWave. Scoped storage (API 29+)
+     *  Default "SoundDrop" -> Music/SoundDrop. Scoped storage (API 29+)
      *  forbids arbitrary paths, so only the leaf folder name is configurable. */
     val downloadFolder: String = DEFAULT_DOWNLOAD_FOLDER,
     /** User-chosen SAF tree Uri (ACTION_OPEN_DOCUMENT_TREE) for downloads,
@@ -373,20 +373,20 @@ data class MiscSettings(
     /** When true, portrait motion artwork is displayed edge-to-edge behind player controls. */
     val canvasFullBleed: Boolean = true,
     /** When true, canvas video loops melt into ambient background gradients with a bottom fade. */
-    val canvasGradientBlurEnabled: Boolean = false,
+    val canvasGradientBlurEnabled: Boolean = true,
     /** When true, canvas video loops may be fetched over cellular data. */
     val canvasOverCellular: Boolean = true,
     /** When false, podcast shelves, screens and episode search stay hidden.
      *  Existing progress is preserved so re-enabling resumes where you left off. */
     val podcastsEnabled: Boolean = true,
-    /** When true (default), removing LastWave from Recents stops playback and
+    /** When true (default), removing SoundDrop from Recents stops playback and
      *  tears down the playback service. When false, playback keeps running in
      *  the background after the task is removed. */
     val stopPlaybackOnTaskRemoved: Boolean = false,
     val persistentShuffle: Boolean = false,
     val suppressYouTubeLoginPrompt: Boolean = false,
     val hasDismissedJoinSupportPrompt: Boolean = false,
-    /** Display name used in LastWave Jam sessions. */
+    /** Display name used in SoundDrop Jam sessions. */
     val jamDisplayName: String = "",
     /** Custom Jam WebSocket server URL. */
     val jamServerUrl: String = "wss://jam.clashgram.org/ws",
@@ -509,8 +509,8 @@ enum class DownloadFolderStructure(val id: String, val titleRes: Int, val exampl
     }
 }
 
-/** Default subfolder under Music/ for offline tracks (Music/LastWave). */
-const val DEFAULT_DOWNLOAD_FOLDER = "LastWave"
+/** Default subfolder under Music/ for offline tracks (Music/SoundDrop). */
+const val DEFAULT_DOWNLOAD_FOLDER = "SoundDrop"
 
 /** Sanitize a user-entered download folder to a safe single path segment:
  *  no separators, no traversal, max 40 chars, fallback to default. */
@@ -764,7 +764,7 @@ class SettingsPreferences @Inject constructor(
                 addonRace = p.readSafely(Keys.ADDON_RACE) ?: true,
                 canvasEnabled = p.readSafely(Keys.CANVAS_ENABLED) ?: true,
                 canvasFullBleed = p.readSafely(Keys.CANVAS_FULL_BLEED) ?: true,
-                canvasGradientBlurEnabled = p.readSafely(Keys.CANVAS_GRADIENT_BLUR_ENABLED) ?: false,
+                canvasGradientBlurEnabled = p.readSafely(Keys.CANVAS_GRADIENT_BLUR_ENABLED) ?: true,
                 canvasOverCellular = p.readSafely(Keys.CANVAS_OVER_CELLULAR) ?: true,
                 podcastsEnabled = p.readSafely(Keys.PODCASTS_ENABLED) ?: true,
                 stopPlaybackOnTaskRemoved = p.readSafely(Keys.STOP_PLAYBACK_ON_TASK_REMOVED) ?: false,

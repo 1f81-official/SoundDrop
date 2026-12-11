@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Alege una sau mai multe liste de redare"</string>
     <string name="set_quality_hint" formatted="false">"Alegeți calitatea preferată pentru această conexiune"</string>
     <string name="player_choose_video" formatted="false">"Alege videoclipul"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@ciocnire pe Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Suport proiecte ClashProjects"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Închide videoclipul"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Închide video, arată coperta de album"</string>
     <string name="profile_community_and_discussions" formatted="false">"Comunitatea &amp; discuții"</string>
@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"India"</string>
     <string name="player_intensity" formatted="false">"Intensitate"</string>
     <string name="profile_join_support" formatted="false">"Alătură-te suportului"</string>
-    <string name="set_sync_library_sub" formatted="false">"Păstrează-ți biblioteca de muzică YT sincronizată cu LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Păstrează-ți biblioteca de muzică YT sincronizată cu SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm permite doar scrobbling printr-o sesiune semnată, iar singura modalitate de a obține unul fără browser este parola ta. Este trimis o singură dată, direct la Last.fm peste HTTPS, și nu a fost niciodată stocat."</string>
     <string name="set_sync_retry" formatted="false">"Ultima trecere a eșuat — se va reîncerca automat"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Frazare vocală principală · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • potrivire probabilă"</string>
     <string name="player_linked" formatted="false">"Legat"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Opțiuni versuri"</string>
     <string name="common_lyrics_style" formatted="false">"Stil versuri"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material Aplicații"</string>
-    <string name="profile_material_you_channel" formatted="false">"Materiale pe care le canalizezi"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimizează la redarea acum"</string>
     <string name="set_more_from_us" formatted="false">"Mai multe de la noi"</string>
     <string name="common_music_haptics" formatted="false">"Haptice muzicale"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Activ și conectat</string>
     <string name="addon_active_connected_info">Activ și conectat • %1$s</string>
     <string name="lyrics_contribute">Contribuie versuri</string>
-    <string name="lyrics_contribute_on">Partajează versuri sincronizate și codurile cântecului găsite de aplicație cu Versuri LastWave</string>
+    <string name="lyrics_contribute_on">Partajează versuri sincronizate și codurile cântecului găsite de aplicație cu Versuri SoundDrop</string>
     <string name="lyrics_contribute_off">Nimic nu este partajat</string>
     <string name="jiosaavn_enabled_sub">Activat • cădere autohtonă JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Dezactivat • JioSaavn nu va fi utilizat</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">Ascultare Brainz -&gt; Date locale</string>
     <string name="stats_import_hint">Importă ascultarea ta de către AscenBrainz direct în statisticile locale.</string>
     <string name="stats_empty">Următoarea ascultare începe povestirea</string>
-    <string name="stats_empty_local">Redă muzica în LastWave, sau salvează-ți istoria ListenBrainz din Setări -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Redă muzica în SoundDrop, sau salvează-ți istoria ListenBrainz din Setări -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Nu există ascultări datate în acest interval. Încercați tot timpul sau alegeți o altă sursă.</string>
     <string name="stats_timeline">Calendar de ascultare</string>
     <string name="stats_bar_hint">Atingeți o bară pentru a-i vedea valoarea</string>

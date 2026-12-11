@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">LastWave 播放器</string>
+    <string name="widget_name">SoundDrop 播放器</string>
     <string name="widget_description">所有媒体应用的封面、曲目信息和播放控制</string>
-    <string name="widget_obsidian_name">LastWave 黑曜石玻璃</string>
+    <string name="widget_obsidian_name">SoundDrop 黑曜石玻璃</string>
     <string name="widget_obsidian_description">磨砂黑曜石玻璃播放器，具有半透明深度和水晶边缘</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave 条形 · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop 条形 · 3×1–4×1</string>
     <string name="wave_widget_strip_description">全封面播放器，带喜欢、上一首、播放、下一首和随机播放；支持 3×1 至 4×1 缩放</string>
-    <string name="wave_widget_glass_name">LastWave 玻璃拟态 · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop 玻璃拟态 · 2×2</string>
     <string name="wave_widget_glass_description">固定方形玻璃质感播放器，显示封面色彩、进度和播放控制</string>
-    <string name="wave_widget_circular_name">LastWave 圆形波浪 · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop 圆形波浪 · 2×2</string>
     <string name="wave_widget_circular_description">固定圆形封面，带波浪环以及上一首、播放和下一首控制</string>
-    <string name="wave_widget_library_name">LastWave 音乐库网格</string>
+    <string name="wave_widget_library_name">SoundDrop 音乐库网格</string>
     <string name="wave_widget_library_description">正在播放、四首最近播放和快速访问；支持 3×2 至 4×2 缩放</string>
     <string name="wave_widget_recently_played">最近播放</string>
     <string name="wave_widget_coming_next">接下来播放</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">最近播放</string>
     <string name="wave_widget_playlist_most_played">播放最多</string>
     <string name="wave_widget_preview_title">午夜潜流</string>
-    <string name="wave_widget_preview_artist">LastWave 电台</string>
+    <string name="wave_widget_preview_artist">SoundDrop 电台</string>
     <string name="wave_widget_preview_next_one">余晖 · Lumen</string>
     <string name="wave_widget_preview_next_two">低潮 · Nocturne</string>
     <string name="wave_widget_preview_next_three">信号绽放 · Arc</string>
@@ -51,7 +51,7 @@
     <string name="update_available">有可用更新</string>
     <string name="update">更新</string>
     <string name="dismiss_update">忽略更新</string>
-    <string name="update_ready_to_install">LastWave v%1$s 已就绪，可安装</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s 已就绪，可安装</string>
     <!-- Settings -->
     <string name="settings">设置</string>
     <string name="settings_section_language">语言</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">默认</string>
     <string name="app_icon_default_sub">原版电光绿与曜石青</string>
     <string name="app_icon_desktop">桌面版</string>
-    <string name="app_icon_desktop_sub">LastWave 桌面播放器特别版</string>
+    <string name="app_icon_desktop_sub">SoundDrop 桌面播放器特别版</string>
     <string name="app_icon_white">纯白</string>
     <string name="app_icon_white_sub">白色图标搭配黑条纹</string>
     <string name="app_icon_black">曜石黑</string>
     <string name="app_icon_black_sub">黑色图标搭配白条纹</string>
-    <string name="settings_lastwave_theme">LastWave 标志性主题</string>
+    <string name="settings_lastwave_theme">SoundDrop 标志性主题</string>
     <string name="settings_lastwave_theme_sub">专属图标配色方案 • 电光绿与曜石青</string>
     <string name="settings_amoled">AMOLED 模式</string>
     <string name="settings_amoled_sub">纯黑背景</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">歌词界面保持亮屏</string>
     <string name="settings_keep_lyrics_screen_awake_desc">防止在查看歌词时关闭屏幕</string>
     <string name="settings_stop_on_recents">从最近任务移除时停止播放</string>
-    <string name="settings_stop_on_recents_on">在多任务中划掉 LastWave 时将停止音乐播放</string>
+    <string name="settings_stop_on_recents_on">在多任务中划掉 SoundDrop 时将停止音乐播放</string>
     <string name="settings_stop_on_recents_off">在多任务中划掉后继续在后台播放音乐</string>
     <string name="settings_pause_on_zero_volume">音量为 0 时暂停播放</string>
     <string name="settings_pause_on_zero_volume_desc">媒体音量降至 0 时自动暂停播放</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">上次清理于 %1$s • 释放了 %2$s</string>
     <string name="storage_cache_limit">缓存大小上限</string>
     <string name="storage_cache_limit_summary">已选缓存上限：%1$s • 最大可用：%2$s。超出时将按需移除最旧缓存；离线下载不受影响。</string>
-    <string name="storage_quality_note">移动数据网络下封面将使用较小缩略图。如已缓存高分辨率封面，LastWave 会直接复用而不重新下载。</string>
+    <string name="storage_quality_note">移动数据网络下封面将使用较小缩略图。如已缓存高分辨率封面，SoundDrop 会直接复用而不重新下载。</string>
     <string name="storage_clear_cache">清除缓存</string>
     <string name="storage_clear_cache_title">清除已缓存封面和音频？</string>
     <string name="storage_clear_cache_message">这将删除已缓存的封面图像和流媒体音频。已下载到本地的音乐将保留。</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">检查更新</string>
     <string name="settings_source_code">源代码</string>
     <string name="settings_desktop_app">下载桌面版应用</string>
-    <string name="about_made_by">由 LastWave 团队精心制作</string>
+    <string name="about_made_by">由 SoundDrop 团队精心制作</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">取消</string>
     <string name="common_done">完成</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">这将删除您的凭据、歌单和缓存数据，且无法撤销。</string>
     <string name="dialog_clear_all_confirm">全部清除</string>
     <string name="dialog_disconnect_yt_title">断开 YouTube Music？</string>
-    <string name="dialog_disconnect_yt_text">已同步到您账号的歌单会保留，但 LastWave 将停止同步并忘记该连接。</string>
+    <string name="dialog_disconnect_yt_text">已同步到您账号的歌单会保留，但 SoundDrop 将停止同步并忘记该连接。</string>
     <string name="dialog_logout_title">退出 Last.fm？</string>
     <string name="dialog_logout_text">您的歌单和缓存数据将被保留。</string>
     <!-- Settings Search -->
@@ -721,7 +721,7 @@
     <string name="menu_start_mix_short">开始混音</string>
     <string name="menu_audio_details">音频详情</string>
     <string name="menu_cast_short">投屏</string>
-    <string name="settings_jam_title">LastWave Jam 一起听</string>
+    <string name="settings_jam_title">SoundDrop Jam 一起听</string>
     <string name="settings_jam_sub">实时同屏听歌 • 创建房间或输入邀请码加入</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">最新的优先</string>
@@ -1042,7 +1042,7 @@
     <string name="set_lfm_disc_title">断开Last.fm？</string>
     <string name="set_lfm_disc_text">Last.fm 全局听歌记录已暂停。统计数据将改用本地收听历史；已有记录不会删除。</string>
     <string name="set_lfm_disc_btn">断开连接</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">定制颜色</string>
     <string name="set_hue">色调</string>
     <string name="set_sat">饱和度</string>
@@ -1051,7 +1051,7 @@
     <string name="set_eq_enable">启用均衡器</string>
     <string name="set_eq_custom">定制</string>
     <string name="set_yt_channel">YouTube 频道</string>
-    <string name="set_yt_channel_sub">选择 LastWave 使用哪个频道的库、喜欢和历史记录</string>
+    <string name="set_yt_channel_sub">选择 SoundDrop 使用哪个频道的库、喜欢和历史记录</string>
     <string name="set_yt_loading">正在加载频道...</string>
     <string name="set_yt_empty_title">没有找到频道</string>
     <string name="set_yt_empty_sub">检查您的连接，然后重试。</string>
@@ -1089,18 +1089,18 @@
     <string name="set_usb_old">需要 Android 10 或更高版本</string>
     <string name="set_usb_on">将usbdevfs 直接连接到DAC • Bit-Perfect 自动启用此功能</string>
     <string name="set_usb_off">关 • 需要 USB DAC 和 Bit-Perfect（或此切换）</string>
-    <string name="set_yt_hist_on">• 您在LastWave 中收听的歌曲（包括无损歌曲和下载歌曲）会出现在您的YouTube Music 历史记录中</string>
-    <string name="set_yt_hist_off">关闭 • 在 LastWave 中收听不会出现在您的 YouTube Music 历史记录中</string>
+    <string name="set_yt_hist_on">• 您在SoundDrop 中收听的歌曲（包括无损歌曲和下载歌曲）会出现在您的YouTube Music 历史记录中</string>
+    <string name="set_yt_hist_off">关闭 • 在 SoundDrop 中收听不会出现在您的 YouTube Music 历史记录中</string>
     <string name="set_discord_title">不和谐丰富的存在</string>
     <string name="set_discord_on">• 您的曲目、质量和封面显示在您的 Discord 个人资料上</string>
-    <string name="set_discord_off">关闭 • LastWave 远离您的 Discord 个人资料</string>
+    <string name="set_discord_off">关闭 • SoundDrop 远离您的 Discord 个人资料</string>
     <string name="set_discord_paused_title">暂停时显示状态</string>
     <string name="set_discord_paused_on">开启 • 暂停状态卡片最多保留 10 分钟</string>
     <string name="set_discord_paused_off">关闭 • 暂停播放后立即清除状态卡片</string>
-    <string name="set_tg_sub">在 Telegram 上加入 @clashprojects</string>
+    <string name="set_tg_sub">在 Telegram 上加入 @xaero_community</string>
     <string name="set_discord_support">不和谐支持</string>
     <string name="set_discord_support_sub">加入我们的 Discord 社区</string>
-    <string name="set_more_apps_sub">在 Telegram 上加入 @MaterialYouApp</string>
+    <string name="set_more_apps_sub">在 Telegram 上加入 Kurogane Labs</string>
     <string name="toast_no_browser_tg">没有可用的兼容浏览器或 Telegram 应用程序</string>
     <string name="toast_no_browser">没有可用的兼容浏览器</string>
     <string name="toast_no_browser_plain">没有可用的浏览器</string>
@@ -1122,9 +1122,9 @@
     <string name="toast_sync_fail">播放列表同步失败：%1$s</string>
     <string name="toast_synced">从本地 JSON 同步了 %1$d 播放列表</string>
     <string name="toast_restored">已恢复 %1$d 播放列表%2$s</string>
-    <string name="toast_newer_backup">此备份是使用较新版本的 LastWave 制作的</string>
-    <string name="toast_not_backup">该文件看起来不像 LastWave 备份</string>
-    <string name="toast_not_json">这不是 LastWave 备份或播放列表 JSON</string>
+    <string name="toast_newer_backup">此备份是使用较新版本的 SoundDrop 制作的</string>
+    <string name="toast_not_backup">该文件看起来不像 SoundDrop 备份</string>
+    <string name="toast_not_json">这不是 SoundDrop 备份或播放列表 JSON</string>
     <string name="toast_empty_file">所选文件为空或无法读取</string>
     <string name="toast_restore_fail">恢复失败：%1$s</string>
     <string name="toast_restore_read">恢复读取错误：%1$s</string>
@@ -1354,7 +1354,7 @@
     <string name="lyshare_mode_lyrics">歌词</string>
     <string name="lyshare_action_share">分享</string>
     <string name="lyshare_action_save">保存</string>
-    <string name="lyshare_saved_to_gallery">已保存至 Pictures/LastWave</string>
+    <string name="lyshare_saved_to_gallery">已保存至 Pictures/SoundDrop</string>
     <string name="lyshare_save_failed">保存图片失败</string>
     <string name="lyshare_share_failed">分享图片失败</string>
     <string name="lyshare_button_cd">分享歌词</string>
@@ -1369,7 +1369,7 @@
     <string name="lyshare_color_white">白色</string>
     <string name="lyshare_color_black">黑色</string>
     <string name="lyshare_color_accent">强调色</string>
-    <string name="lyshare_color_brand">LastWave 青柠</string>
+    <string name="lyshare_color_brand">SoundDrop 青柠</string>
     <string name="lyshare_accessibility_line_selected">已选中，第 %1$d 行（共 %2$d 行）</string>
     <string name="lyshare_accessibility_line_unselected">第 %1$d 行（共 %2$d 行）</string>
     <!-- Remaining screen strings -->
@@ -1491,8 +1491,8 @@
     <string name="autoeq_gain_label">增益 (dB)</string>
     <string name="autoeq_q_label">Q 值</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">由 LastWave 应用的校准（修改采样，仍绕过 Android 混音器）</string>
-    <string name="signal_verdict_direct_eq">已绕过 Android 混音器。LastWave 应用你的 AutoEQ 校准后，音频流直达硬件抽象层 (HAL)。</string>
+    <string name="signal_detail_autoeq">由 SoundDrop 应用的校准（修改采样，仍绕过 Android 混音器）</string>
+    <string name="signal_verdict_direct_eq">已绕过 Android 混音器。SoundDrop 应用你的 AutoEQ 校准后，音频流直达硬件抽象层 (HAL)。</string>
     <string name="signal_direct_eq">直通 + 均衡器</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">推荐</string>
@@ -1517,7 +1517,7 @@
     <string name="recognize_identifying">正在识别…</string>
     <string name="recognize_cancel">取消</string>
     <string name="recognize_close">关闭</string>
-    <string name="recognize_search">在 LastWave 中搜索</string>
+    <string name="recognize_search">在 SoundDrop 中搜索</string>
     <string name="recognize_error_playback">无法打开这首歌曲。请检查网络连接后重试。</string>
     <string name="recognize_retry">再试一次</string>
     <string name="recognize_open_settings">打开系统设置</string>

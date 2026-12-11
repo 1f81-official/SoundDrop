@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">LastWave 플레이어</string>
+    <string name="widget_name">SoundDrop 플레이어</string>
     <string name="widget_description">모든 미디어 앱의 앨범아트, 곡 정보 및 재생 컨트롤</string>
-    <string name="widget_obsidian_name">LastWave 흑요석 유리</string>
+    <string name="widget_obsidian_name">SoundDrop 흑요석 유리</string>
     <string name="widget_obsidian_description">반투명한 깊이와 크리스탈 테두리를 갖춘 반투명 흑요석 유리 플레이어</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave 스트립 · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop 스트립 · 3×1–4×1</string>
     <string name="wave_widget_strip_description">좋아요, 이전, 재생, 다음, 셔플 버튼이 있는 전체 커버 플레이어 (3×1~4×1 크기 조절 가능)</string>
-    <string name="wave_widget_glass_name">LastWave 글래스 · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop 글래스 · 2×2</string>
     <string name="wave_widget_glass_description">커버 색상, 재생 진행률, 재생 컨트롤이 포함된 고정 정사각형 글래스 플레이어</string>
-    <string name="wave_widget_circular_name">LastWave 웨이브 원형 · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop 웨이브 원형 · 2×2</string>
     <string name="wave_widget_circular_description">웨이브 링과 이전, 재생, 다음 컨트롤이 포함된 고정 원형 커버</string>
-    <string name="wave_widget_library_name">LastWave 라이브러리 그리드</string>
+    <string name="wave_widget_library_name">SoundDrop 라이브러리 그리드</string>
     <string name="wave_widget_library_description">현재 재생 중, 최근 트랙 4곡 및 빠른 액세스 (3×2~4×2 크기 조절 가능)</string>
     <string name="wave_widget_recently_played">최근 재생한 항목</string>
     <string name="wave_widget_coming_next">다음 재생</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">최근 재생</string>
     <string name="wave_widget_playlist_most_played">최다 재생</string>
     <string name="wave_widget_preview_title">Midnight Current</string>
-    <string name="wave_widget_preview_artist">LastWave 라디오</string>
+    <string name="wave_widget_preview_artist">SoundDrop 라디오</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -51,7 +51,7 @@
     <string name="update_available">업데이트 있음</string>
     <string name="update">업데이트</string>
     <string name="dismiss_update">업데이트 닫기</string>
-    <string name="update_ready_to_install">LastWave v%1$s를 설치할 수 있습니다</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s를 설치할 수 있습니다</string>
     <!-- Settings -->
     <string name="settings">설정</string>
     <string name="settings_section_language">언어</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">기본</string>
     <string name="app_icon_default_sub">오리지널 일렉트릭 라임 &amp; 옵시디언 틸</string>
     <string name="app_icon_desktop">데스크톱</string>
-    <string name="app_icon_desktop_sub">LastWave 데스크톱 플레이어 에디션</string>
+    <string name="app_icon_desktop_sub">SoundDrop 데스크톱 플레이어 에디션</string>
     <string name="app_icon_white">퓨어 화이트</string>
     <string name="app_icon_white_sub">검은색 스트립 라인이 있는 흰색 로고</string>
     <string name="app_icon_black">옵시디언 블랙</string>
     <string name="app_icon_black_sub">흰색 스트립 라인이 있는 검은색 로고</string>
-    <string name="settings_lastwave_theme">LastWave 시그니처 테마</string>
+    <string name="settings_lastwave_theme">SoundDrop 시그니처 테마</string>
     <string name="settings_lastwave_theme_sub">전용 로고 팔레트 • 일렉트릭 라임 &amp; 옵시디언 틸</string>
     <string name="settings_amoled">AMOLED 모드</string>
     <string name="settings_amoled_sub">순수 검은 배경</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">가사에서 화면을 깨우도록 유지</string>
     <string name="settings_keep_lyrics_screen_awake_desc">가사를 보는 동안 화면이 꺼지는 것을 방지</string>
     <string name="settings_stop_on_recents">최근 앱에서 제거 시 재생 중지</string>
-    <string name="settings_stop_on_recents_on">최근 앱 목록에서 LastWave를 제거하면 재생이 중지됩니다</string>
+    <string name="settings_stop_on_recents_on">최근 앱 목록에서 SoundDrop를 제거하면 재생이 중지됩니다</string>
     <string name="settings_stop_on_recents_off">최근 앱 목록에서 제거한 후에도 백그라운드에서 재생이 계속됩니다</string>
     <string name="settings_pause_on_zero_volume">볼륨 0에서 재생 일시정지</string>
     <string name="settings_pause_on_zero_volume_desc">미디어 볼륨이 0이 되면 자동으로 재생 일시정지</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">마지막 정리: %1$s • %2$s 확보됨</string>
     <string name="storage_cache_limit">캐시 크기 제한</string>
     <string name="storage_cache_limit_summary">선택한 캐시 제한: %1$s • 최대 사용 가능: %2$s. 필요 시 가장 오래된 캐시 항목부터 삭제되며, 다운로드 항목은 제외됩니다.</string>
-    <string name="storage_quality_note">모바일 데이터 사용 시 아트워크는 더 작은 썸네일을 사용합니다. 고해상도 커버가 이미 캐시되어 있는 경우, LastWave는 다시 다운로드하지 않고 재사용합니다.</string>
+    <string name="storage_quality_note">모바일 데이터 사용 시 아트워크는 더 작은 썸네일을 사용합니다. 고해상도 커버가 이미 캐시되어 있는 경우, SoundDrop는 다시 다운로드하지 않고 재사용합니다.</string>
     <string name="storage_clear_cache">캐시 지우기</string>
     <string name="storage_clear_cache_title">캐시된 아트워크와 오디오를 지우시겠습니까?</string>
     <string name="storage_clear_cache_message">캐시된 아트워크와 스트리밍 오디오가 삭제됩니다. 다운로드한 음악은 기기에 그대로 유지됩니다.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">업데이트 확인</string>
     <string name="settings_source_code">소스 코드</string>
     <string name="settings_desktop_app">데스크톱 앱 다운로드</string>
-    <string name="about_made_by">LastWave 팀 제작</string>
+    <string name="about_made_by">SoundDrop 팀 제작</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">취소</string>
     <string name="common_done">완료</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">로그인 정보, 플레이리스트, 캐시 데이터가 삭제됩니다. 되돌릴 수 없습니다.</string>
     <string name="dialog_clear_all_confirm">모두 지우기</string>
     <string name="dialog_disconnect_yt_title">YouTube Music 연결을 해제할까요?</string>
-    <string name="dialog_disconnect_yt_text">계정에 미러링된 플레이리스트는 유지되지만 LastWave는 동기화를 중단하고 연결을 삭제합니다.</string>
+    <string name="dialog_disconnect_yt_text">계정에 미러링된 플레이리스트는 유지되지만 SoundDrop은 동기화를 중단하고 연결을 삭제합니다.</string>
     <string name="dialog_logout_title">Last.fm에서 로그아웃할까요?</string>
     <string name="dialog_logout_text">플레이리스트와 캐시 데이터는 유지됩니다.</string>
     <!-- Settings Search -->
@@ -721,7 +721,7 @@
     <string name="menu_start_mix_short">믹스 시작</string>
     <string name="menu_audio_details">오디오 세부 정보</string>
     <string name="menu_cast_short">전송</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">실시간으로 함께 듣기 \u2022 코드로 호스트하거나 참여하기</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">최신순</string>
@@ -1042,7 +1042,7 @@
     <string name="set_lfm_disc_title">Last.fm을 연결 해제하시겠습니까?</string>
     <string name="set_lfm_disc_text">전역 스크롤이 일시 중지됩니다. 통계가 로컬 청취 기록으로 전환되며 아무것도 삭제되지 않습니다.</string>
     <string name="set_lfm_disc_btn">연결 끊기</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">사용자 정의 색상</string>
     <string name="set_hue">색조</string>
     <string name="set_sat">채도</string>
@@ -1051,7 +1051,7 @@
     <string name="set_eq_enable">이퀄라이저 활성화</string>
     <string name="set_eq_custom">맞춤</string>
     <string name="set_yt_channel">유튜브 채널</string>
-    <string name="set_yt_channel_sub">LastWave에서 사용할 채널의 라이브러리, 좋아요 및 기록을 선택하세요.</string>
+    <string name="set_yt_channel_sub">SoundDrop에서 사용할 채널의 라이브러리, 좋아요 및 기록을 선택하세요.</string>
     <string name="set_yt_loading">채널 로드 중…</string>
     <string name="set_yt_empty_title">채널을 찾을 수 없습니다</string>
     <string name="set_yt_empty_sub">연결을 확인한 후 다시 시도하세요.</string>
@@ -1089,18 +1089,18 @@
     <string name="set_usb_old">Android 10 이상이 필요합니다.</string>
     <string name="set_usb_on">usbdevfs을 DAC에 직접 연결 • Bit-Perfect은 이를 자동으로 실행합니다.</string>
     <string name="set_usb_off">꺼짐 • USB DAC 및 Bit-Perfect(또는 이 토글)이 필요합니다.</string>
-    <string name="set_yt_hist_on">켜기 • 무손실 및 다운로드를 포함하여 LastWave에서 듣는 노래가 YouTube Music 기록에 표시됩니다.</string>
-    <string name="set_yt_hist_off">꺼짐 • LastWave에서 듣는 것은 YouTube Music 기록에 남지 않습니다.</string>
+    <string name="set_yt_hist_on">켜기 • 무손실 및 다운로드를 포함하여 SoundDrop에서 듣는 노래가 YouTube Music 기록에 표시됩니다.</string>
+    <string name="set_yt_hist_off">꺼짐 • SoundDrop에서 듣는 것은 YouTube Music 기록에 남지 않습니다.</string>
     <string name="set_discord_title">불일치의 풍부한 존재</string>
     <string name="set_discord_on">켜짐 • 트랙, 품질, 커버가 Discord 프로필에 표시됩니다.</string>
-    <string name="set_discord_off">꺼짐 • LastWave이(가) Discord 프로필에서 제외됩니다.</string>
+    <string name="set_discord_off">꺼짐 • SoundDrop이(가) Discord 프로필에서 제외됩니다.</string>
     <string name="set_discord_paused_title">일시정지 시 표시</string>
     <string name="set_discord_paused_on">켜짐 • 일시정지 카드가 최대 10분간 유지됩니다</string>
     <string name="set_discord_paused_off">꺼짐 • 일시정지하는 즉시 카드가 사라집니다</string>
-    <string name="set_tg_sub">텔레그램에서 @clashprojects에 가입하세요</string>
+    <string name="set_tg_sub">텔레그램에서 @xaero_community에 가입하세요</string>
     <string name="set_discord_support">불일치 지원</string>
     <string name="set_discord_support_sub">Discord 커뮤니티에 참여하세요</string>
-    <string name="set_more_apps_sub">텔레그램에서 @MaterialYouApp에 가입하세요</string>
+    <string name="set_more_apps_sub">텔레그램에서 Kurogane Labs에 가입하세요</string>
     <string name="toast_no_browser_tg">호환되는 브라우저나 Telegram 앱을 사용할 수 없습니다.</string>
     <string name="toast_no_browser">호환되는 브라우저가 없습니다.</string>
     <string name="toast_no_browser_plain">사용할 수 있는 브라우저가 없습니다.</string>
@@ -1122,9 +1122,9 @@
     <string name="toast_sync_fail">재생목록 동기화 실패: %1$s</string>
     <string name="toast_synced">로컬 JSON에서 동기화된 %1$d 재생 목록</string>
     <string name="toast_restored">%1$d 재생목록%2$s을(를) 복원했습니다.</string>
-    <string name="toast_newer_backup">이 백업은 LastWave의 최신 버전으로 만들어졌습니다.</string>
-    <string name="toast_not_backup">해당 파일은 LastWave 백업처럼 보이지 않습니다</string>
-    <string name="toast_not_json">LastWave 백업 또는 재생목록 JSON이 아닙니다.</string>
+    <string name="toast_newer_backup">이 백업은 SoundDrop의 최신 버전으로 만들어졌습니다.</string>
+    <string name="toast_not_backup">해당 파일은 SoundDrop 백업처럼 보이지 않습니다</string>
+    <string name="toast_not_json">SoundDrop 백업 또는 재생목록 JSON이 아닙니다.</string>
     <string name="toast_empty_file">선택한 파일이 비어 있거나 읽을 수 없습니다.</string>
     <string name="toast_restore_fail">복원 실패: %1$s</string>
     <string name="toast_restore_read">복원 읽기 오류: %1$s</string>
@@ -1354,7 +1354,7 @@
     <string name="lyshare_mode_lyrics">가사</string>
     <string name="lyshare_action_share">공유</string>
     <string name="lyshare_action_save">저장</string>
-    <string name="lyshare_saved_to_gallery">Pictures/LastWave에 저장되었습니다</string>
+    <string name="lyshare_saved_to_gallery">Pictures/SoundDrop에 저장되었습니다</string>
     <string name="lyshare_save_failed">이미지를 저장하지 못했습니다</string>
     <string name="lyshare_share_failed">이미지를 공유하지 못했습니다</string>
     <string name="lyshare_button_cd">가사 공유</string>
@@ -1369,7 +1369,7 @@
     <string name="lyshare_color_white">화이트</string>
     <string name="lyshare_color_black">블랙</string>
     <string name="lyshare_color_accent">강조 색상</string>
-    <string name="lyshare_color_brand">라스트웨이브 라임</string>
+    <string name="lyshare_color_brand">SoundDrop 라임</string>
     <string name="lyshare_accessibility_line_selected">선택됨, %2$d줄 중 %1$d번째 줄</string>
     <string name="lyshare_accessibility_line_unselected">%2$d줄 중 %1$d번째 줄</string>
     <!-- Remaining screen strings -->
@@ -1491,8 +1491,8 @@
     <string name="autoeq_gain_label">게인 (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">LastWave에서 보정이 적용됨 (샘플을 변경하며 Android 믹서는 계속 우회함)</string>
-    <string name="signal_verdict_direct_eq">Android 믹서가 우회되었습니다. LastWave가 AutoEQ 보정을 적용한 뒤 샘플을 HAL로 직접 전달합니다.</string>
+    <string name="signal_detail_autoeq">SoundDrop에서 보정이 적용됨 (샘플을 변경하며 Android 믹서는 계속 우회함)</string>
+    <string name="signal_verdict_direct_eq">Android 믹서가 우회되었습니다. SoundDrop가 AutoEQ 보정을 적용한 뒤 샘플을 HAL로 직접 전달합니다.</string>
     <string name="signal_direct_eq">DIRECT + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">추천</string>
@@ -1517,7 +1517,7 @@
     <string name="recognize_identifying">식별 중…</string>
     <string name="recognize_cancel">취소</string>
     <string name="recognize_close">닫기</string>
-    <string name="recognize_search">LastWave에서 검색</string>
+    <string name="recognize_search">SoundDrop에서 검색</string>
     <string name="recognize_error_playback">이 노래를 열 수 없습니다. 연결을 확인하고 다시 시도하세요.</string>
     <string name="recognize_retry">다시 시도</string>
     <string name="recognize_open_settings">설정 열기</string>

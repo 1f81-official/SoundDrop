@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">נגן LastWave</string>
+    <string name="widget_name">נגן SoundDrop</string>
     <string name="widget_description">עטיפת אלבום, פרטי רצועה ופקדי ניגון עבור כל אפליקציית מדיה</string>
-    <string name="widget_obsidian_name">LastWave זכוכית אובסידיאן</string>
+    <string name="widget_obsidian_name">SoundDrop זכוכית אובסידיאן</string>
     <string name="widget_obsidian_description">נגן זכוכית אובסידיאן חלבית עם עומק שקוף למחצה ומסגרת קריסטלית</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave רצועה · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop רצועה · 3×1–4×1</string>
     <string name="wave_widget_strip_description">נגן עם עטיפה מלאה וכפתורי לייק, הקודם, ניגון, הבא וערבוב; ניתן לשנות גודל בין 3×1 ל-4×1</string>
-    <string name="wave_widget_glass_name">LastWave זכוכית · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop זכוכית · 2×2</string>
     <string name="wave_widget_glass_description">נגן זכוכית מרובע בגודל קבוע עם צבעי העטיפה, מד התקדמות ופקדי ניגון</string>
-    <string name="wave_widget_circular_name">LastWave גל עגול · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop גל עגול · 2×2</string>
     <string name="wave_widget_circular_description">עטיפה עגולה בגודל קבוע עם טבעת גלים ופקדי הקודם, ניגון והבא</string>
-    <string name="wave_widget_library_name">LastWave רשת ספרייה</string>
+    <string name="wave_widget_library_name">SoundDrop רשת ספרייה</string>
     <string name="wave_widget_library_description">מתנגן כעת, ארבע רצועות אחרונות וגישה מהירה; ניתן לשנות גודל בין 3×2 ל-4×2</string>
     <string name="wave_widget_recently_played">נוגנו לאחרונה</string>
     <string name="wave_widget_coming_next">הבא בתור</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">אחרונים</string>
     <string name="wave_widget_playlist_most_played">הכי מושמעים</string>
     <string name="wave_widget_preview_title">זרם חצות</string>
-    <string name="wave_widget_preview_artist">רדיו LastWave</string>
+    <string name="wave_widget_preview_artist">רדיו SoundDrop</string>
     <string name="wave_widget_preview_next_one">זוהר אחרון &#183; לומן</string>
     <string name="wave_widget_preview_next_two">שפל &#183; נוקטורן</string>
     <string name="wave_widget_preview_next_three">פריחת אות &#183; קשת</string>
@@ -51,7 +51,7 @@
     <string name="update_available">עדכון זמין</string>
     <string name="update">עדכן</string>
     <string name="dismiss_update">התעלם מהעדכון</string>
-    <string name="update_ready_to_install">גרסה %1$s של LastWave מוכנה להתקנה</string>
+    <string name="update_ready_to_install">גרסה %1$s של SoundDrop מוכנה להתקנה</string>
     <!-- Settings -->
     <string name="settings">הגדרות</string>
     <string name="settings_section_language">שפה</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">ברירת מחדל</string>
     <string name="app_icon_default_sub">ליים חשמלי וטורקיז אובסידיאן המקוריים</string>
     <string name="app_icon_desktop">שולחן עבודה</string>
-    <string name="app_icon_desktop_sub">מהדורת נגן שולחן העבודה של LastWave</string>
+    <string name="app_icon_desktop_sub">מהדורת נגן שולחן העבודה של SoundDrop</string>
     <string name="app_icon_white">לבן טהור</string>
     <string name="app_icon_white_sub">לוגו לבן עם פסים שחורים</string>
     <string name="app_icon_black">שחור אובסידיאן</string>
     <string name="app_icon_black_sub">לוגו שחור עם פסים לבנים</string>
-    <string name="settings_lastwave_theme">ערכת הנושא הייחודית של LastWave</string>
+    <string name="settings_lastwave_theme">ערכת הנושא הייחודית של SoundDrop</string>
     <string name="settings_lastwave_theme_sub">פלטת לוגו מותאמת • ליים חשמלי וטורקיז אובסידיאן</string>
     <string name="settings_amoled">מצב AMOLED</string>
     <string name="settings_amoled_sub">רקע שחור טהור (במצב כהה בלבד)</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">השארת המסך דולק במילים</string>
     <string name="settings_keep_lyrics_screen_awake_desc">מניעת כיבוי המסך בזמן הצגת מילים</string>
     <string name="settings_stop_on_recents">עצירת ניגון בהחלקה מהאפליקציות האחרונות</string>
-    <string name="settings_stop_on_recents_on">הסרת LastWave מרשימת האחרונות תעצור את הניגון</string>
+    <string name="settings_stop_on_recents_on">הסרת SoundDrop מרשימת האחרונות תעצור את הניגון</string>
     <string name="settings_stop_on_recents_off">הניגון ממשיך ברקע לאחר היציאה מרשימת האחרונות</string>
     <string name="settings_pause_on_zero_volume">השהיית ניגון בעוצמה 0</string>
     <string name="settings_pause_on_zero_volume_desc">השהיית הניגון אוטומטית כשעוצמת המדיה מגיעה ל-0</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">נוקה לאחרונה: %1$s • פונו %2$s</string>
     <string name="storage_cache_limit">מגבלת גודל מטמון</string>
     <string name="storage_cache_limit_summary">מגבלת המטמון שנבחרה: %1$s • מקסימום זמין: %2$s. הפריטים הישנים ביותר במטמון יוסרו לפי הצורך; הורדות אינן כלולות.</string>
-    <string name="storage_quality_note">עטיפות משתמשות בתמונות ממוזערות קטנות יותר בחיבור סלולרי. אם עטיפה ברזולוציה גבוהה כבר שמורה במטמון, LastWave עושה בה שימוש חוזר מבלי להוריד אותה שוב.</string>
+    <string name="storage_quality_note">עטיפות משתמשות בתמונות ממוזערות קטנות יותר בחיבור סלולרי. אם עטיפה ברזולוציה גבוהה כבר שמורה במטמון, SoundDrop עושה בה שימוש חוזר מבלי להוריד אותה שוב.</string>
     <string name="storage_clear_cache">ניקוי מטמון</string>
     <string name="storage_clear_cache_title">לנקות את העטיפות והשמע שבמטמון?</string>
     <string name="storage_clear_cache_message">פעולה זו תסיר עטיפות ושמע שהוזרם מהמטמון. מוזיקה שהורדה תישאר במכשיר שלך.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">בדיקת עדכונים</string>
     <string name="settings_source_code">קוד מקור</string>
     <string name="settings_desktop_app">הורדת אפליקציית שולחן העבודה</string>
-    <string name="about_made_by">נוצר על ידי צוות LastWave</string>
+    <string name="about_made_by">נוצר על ידי צוות SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">ביטול</string>
     <string name="common_done">סיום</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">פעולה זו תסיר את פרטי ההתחברות, רשימות ההשמעה, השירים שהורדו ונתוני המטמון שלך. לא ניתן לבטל פעולה זו.</string>
     <string name="dialog_clear_all_confirm">נקה הכול</string>
     <string name="dialog_disconnect_yt_title">לנתק את YouTube Music?</string>
-    <string name="dialog_disconnect_yt_text">רשימות השמעה שכבר שוקפו לחשבון שלך יישארו שם, אך LastWave יפסיק לסנכרן וישכח את החיבור.</string>
+    <string name="dialog_disconnect_yt_text">רשימות השמעה שכבר שוקפו לחשבון שלך יישארו שם, אך SoundDrop יפסיק לסנכרן וישכח את החיבור.</string>
     <string name="dialog_logout_title">להתנתק מ-Last.fm?</string>
     <string name="dialog_logout_text">רשימות ההשמעה ונתוני המטמון שלך יישמרו.</string>
     <!-- Settings Search -->
@@ -723,7 +723,7 @@
     <string name="menu_start_mix_short">התחל לערבב</string>
     <string name="menu_audio_details">פרטי שמע</string>
     <string name="menu_cast_short">שחקנים</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">האזן יחד בזמן אמת \u2022 אירח או הצטרף עם קוד</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">הכי חדש ראשון</string>
@@ -1044,7 +1044,7 @@
     <string name="set_lfm_disc_title">לנתק את Last.fm?</string>
     <string name="set_lfm_disc_text">פשלות גלובליות עוצרות. הסטטיסטיקה שלך עוברת להיסטוריית האזנה מקומית - שום דבר לא נמחק.</string>
     <string name="set_lfm_disc_btn">ניתוק</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">צבע מותאם אישית</string>
     <string name="set_hue">גוון</string>
     <string name="set_sat">רוויה</string>
@@ -1053,7 +1053,7 @@
     <string name="set_eq_enable">הפעל את האקולייזר</string>
     <string name="set_eq_custom">מותאם אישית</string>
     <string name="set_yt_channel">ערוץ יוטיוב</string>
-    <string name="set_yt_channel_sub">בחר את הספרייה של הערוץ, אוהב את היסטוריית &amp; שבה משתמש LastWave</string>
+    <string name="set_yt_channel_sub">בחר את הספרייה של הערוץ, אוהב את היסטוריית &amp; שבה משתמש SoundDrop</string>
     <string name="set_yt_loading">טוען ערוצים...</string>
     <string name="set_yt_empty_title">לא נמצאו ערוצים</string>
     <string name="set_yt_empty_sub">בדוק את החיבור שלך ולאחר מכן נסה שוב.</string>
@@ -1091,18 +1091,18 @@
     <string name="set_usb_old">דורש אנדרואיד 10 ומעלה</string>
     <string name="set_usb_on">הפנה usbdevfs ל-DAC • Bit-Perfect מפעיל זאת באופן אוטומטי</string>
     <string name="set_usb_off">כבוי • צריך USB DAC ו-Bit-Perfect (או החלפת מצב זה)</string>
-    <string name="set_yt_hist_on">ב- • שירים שאתה מאזין להם ב-LastWave, כולל הורדות &amp; ללא הפסדים, יופיעו בהיסטוריית YouTube Music שלך</string>
-    <string name="set_yt_hist_off">כבוי • האזנה ב-LastWave נשארת מחוץ להיסטוריית YouTube Music שלך</string>
+    <string name="set_yt_hist_on">ב- • שירים שאתה מאזין להם ב-SoundDrop, כולל הורדות &amp; ללא הפסדים, יופיעו בהיסטוריית YouTube Music שלך</string>
+    <string name="set_yt_hist_off">כבוי • האזנה ב-SoundDrop נשארת מחוץ להיסטוריית YouTube Music שלך</string>
     <string name="set_discord_title">Discord נוכחות עשירה</string>
     <string name="set_discord_on">במסלול שלך, האיכות והכיסוי מוצגים בפרופיל Discord שלך</string>
-    <string name="set_discord_off">כבוי • LastWave נשאר מחוץ לפרופיל Discord שלך</string>
+    <string name="set_discord_off">כבוי • SoundDrop נשאר מחוץ לפרופיל Discord שלך</string>
     <string name="set_discord_paused_title">הצג כאשר מושהה</string>
     <string name="set_discord_paused_on">מופעל • כרטיס מושהה נשאר עד 10 דקות</string>
     <string name="set_discord_paused_off">כבוי • הכרטיס מתנקה ברגע שתשהה</string>
-    <string name="set_tg_sub">הצטרף ל-@clashprojects בטלגרם</string>
+    <string name="set_tg_sub">הצטרף ל-@xaero_community בטלגרם</string>
     <string name="set_discord_support">תמיכה ב-Discord</string>
     <string name="set_discord_support_sub">הצטרף לקהילת Discord שלנו</string>
-    <string name="set_more_apps_sub">הצטרף ל-@MaterialYouApp בטלגרם</string>
+    <string name="set_more_apps_sub">הצטרף ל-Kurogane Labs בטלגרם</string>
     <string name="toast_no_browser_tg">אין דפדפן תואם או אפליקציית טלגרם זמינה</string>
     <string name="toast_no_browser">אין דפדפן תואם זמין</string>
     <string name="toast_no_browser_plain">אין דפדפן זמין</string>
@@ -1124,9 +1124,9 @@
     <string name="toast_sync_fail">סנכרון רשימת השמעה נכשל: %1$s</string>
     <string name="toast_synced">רשימות השמעה של %1$d מסונכרנות מ-JSON מקומי</string>
     <string name="toast_restored">שוחזרו רשימת השמעה %1$d %2$s</string>
-    <string name="toast_newer_backup">גיבוי זה נעשה עם גרסה חדשה יותר של LastWave</string>
-    <string name="toast_not_backup">הקובץ הזה לא נראה כמו גיבוי LastWave</string>
-    <string name="toast_not_json">זה לא גיבוי LastWave או פלייליסט JSON</string>
+    <string name="toast_newer_backup">גיבוי זה נעשה עם גרסה חדשה יותר של SoundDrop</string>
+    <string name="toast_not_backup">הקובץ הזה לא נראה כמו גיבוי SoundDrop</string>
+    <string name="toast_not_json">זה לא גיבוי SoundDrop או פלייליסט JSON</string>
     <string name="toast_empty_file">הקובץ שנבחר ריק או בלתי קריא</string>
     <string name="toast_restore_fail">השחזור נכשל: %1$s</string>
     <string name="toast_restore_read">שחזור שגיאת קריאה: %1$s</string>
@@ -1356,7 +1356,7 @@
     <string name="lyshare_mode_lyrics">מילים</string>
     <string name="lyshare_action_share">שתף</string>
     <string name="lyshare_action_save">שמור</string>
-    <string name="lyshare_saved_to_gallery">נשמר בתמונות/LastWave</string>
+    <string name="lyshare_saved_to_gallery">נשמר בתמונות/SoundDrop</string>
     <string name="lyshare_save_failed">לא ניתן לשמור את התמונה</string>
     <string name="lyshare_share_failed">לא ניתן היה לשתף תמונה</string>
     <string name="lyshare_button_cd">שתף מילים</string>
@@ -1371,7 +1371,7 @@
     <string name="lyshare_color_white">לבן</string>
     <string name="lyshare_color_black">שחור</string>
     <string name="lyshare_color_accent">מבטא</string>
-    <string name="lyshare_color_brand">LastWave ליים</string>
+    <string name="lyshare_color_brand">SoundDrop ליים</string>
     <string name="lyshare_accessibility_line_selected">נבחר, שורה %1$d של %2$d</string>
     <string name="lyshare_accessibility_line_unselected">שורה %1$d של %2$d</string>
     <!-- Remaining screen strings -->
@@ -1493,8 +1493,8 @@
     <string name="autoeq_gain_label">רווח (dB)</string>
     <string name="autoeq_q_label">ש</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">תיקון שהוחל על ידי LastWave (משנה את הדגימות, מיקסר אנדרואיד עדיין עקף)</string>
-    <string name="signal_verdict_direct_eq">מיקסר אנדרואיד עקף. LastWave מחיל את תיקון AutoEQ שלך, ואז הדוגמאות עוברות ישר ל-HAL.</string>
+    <string name="signal_detail_autoeq">תיקון שהוחל על ידי SoundDrop (משנה את הדגימות, מיקסר אנדרואיד עדיין עקף)</string>
+    <string name="signal_verdict_direct_eq">מיקסר אנדרואיד עקף. SoundDrop מחיל את תיקון AutoEQ שלך, ואז הדוגמאות עוברות ישר ל-HAL.</string>
     <string name="signal_direct_eq">DIRECT + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">המלצות</string>
@@ -1519,7 +1519,7 @@
     <string name="recognize_identifying">מזהה...</string>
     <string name="recognize_cancel">בטל</string>
     <string name="recognize_close">סגור</string>
-    <string name="recognize_search">חפש ב-LastWave</string>
+    <string name="recognize_search">חפש ב-SoundDrop</string>
     <string name="recognize_error_playback">לא ניתן היה לפתוח את השיר הזה. בדוק את החיבור שלך ונסה שוב.</string>
     <string name="recognize_retry">נסה שוב</string>
     <string name="recognize_open_settings">פתח את ההגדרות</string>

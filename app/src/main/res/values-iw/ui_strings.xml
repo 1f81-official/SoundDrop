@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"בחר פלייליסט אחד או יותר"</string>
     <string name="set_quality_hint" formatted="false">"בחר את האיכות המועדפת עבור חיבור זה"</string>
     <string name="player_choose_video" formatted="false">"בחר סרטון"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects בטלגרם"</string>
-    <string name="profile_clashprojects_support" formatted="false">"תמיכה ב-ClashProjects"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"סגור סרטון"</string>
     <string name="player_close_video_show_album_art" formatted="false">"סגור סרטון, הצג את תמונת האלבום"</string>
     <string name="profile_community_and_discussions" formatted="false">"דיוני &amp; בקהילה"</string>
@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"הודו"</string>
     <string name="player_intensity" formatted="false">"אינטנסיביות"</string>
     <string name="profile_join_support" formatted="false">"הצטרף לתמיכה"</string>
-    <string name="set_sync_library_sub" formatted="false">"שמור את ספריית YT Music שלך מסונכרנת עם LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"שמור את ספריית YT Music שלך מסונכרנת עם SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm מאפשר רק סרבול דרך סשן חתום, והדרך היחידה להשיג אחד ללא דפדפן היא באמצעות הסיסמה שלך. הוא נשלח פעם אחת, ישירות אל Last.fm באמצעות HTTPS, ולעולם לא מאוחסן."</string>
     <string name="set_sync_retry" formatted="false">"המעבר האחרון נכשל - ינסה שוב אוטומטית"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"ניסוח ווקאלי מוביל · 300–3,200 הרץ"</string>
     <string name="player_likely_match" formatted="false">" • התאמה סביר"</string>
     <string name="player_linked" formatted="false">"מקושר"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz פתוח"</string>
     <string name="player_lyrics_options" formatted="false">"אפשרויות מילות השיר"</string>
     <string name="common_lyrics_style" formatted="false">"סגנון מילים"</string>
-    <string name="profile_material_you_apps" formatted="false">"חומר You Apps"</string>
-    <string name="profile_material_you_channel" formatted="false">"ערוץ החומר You"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"מזעור למשחק כעת"</string>
     <string name="set_more_from_us" formatted="false">"עוד מאיתנו"</string>
     <string name="common_music_haptics" formatted="false">"מוזיקה הפטיקה"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">פעיל ומחובר</string>
     <string name="addon_active_connected_info">פעיל ומחובר • %1$s</string>
     <string name="lyrics_contribute">תרום מילים</string>
-    <string name="lyrics_contribute_on">שתף מילים מסונכרנות וקודי שירים שהאפליקציה מוצאת עם מילות LastWave</string>
+    <string name="lyrics_contribute_on">שתף מילים מסונכרנות וקודי שירים שהאפליקציה מוצאת עם מילות SoundDrop</string>
     <string name="lyrics_contribute_off">שום דבר לא משותף</string>
     <string name="jiosaavn_enabled_sub">מופעל • Native JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">מושבת • JioSaavn לא יהיה בשימוש</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; נתונים מקומיים</string>
     <string name="stats_import_hint">ייבא את האזנות ListenBrainz שלך ישירות לסטטיסטיקה מקומית.</string>
     <string name="stats_empty">ההאזנה הבאה שלך מתחילה את הסיפור</string>
-    <string name="stats_empty_local">הפעל מוזיקה ב-LastWave, או שמור את היסטוריית ListenBrainz שלך מהגדרות -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">הפעל מוזיקה ב-SoundDrop, או שמור את היסטוריית ListenBrainz שלך מהגדרות -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">אין האזנות מתארכות בטווח הזה. נסה את כל הזמנים או בחר מקור אחר.</string>
     <string name="stats_timeline">ציר זמן האזנה</string>
     <string name="stats_bar_hint">הקש על פס כדי לראות את ערכו</string>

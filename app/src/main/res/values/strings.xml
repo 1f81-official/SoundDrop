@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">LastWave</string>
-    <string name="widget_name">LastWave Player</string>
+    <string name="app_name" translatable="false">SoundDrop</string>
+    <string name="widget_name">SoundDrop Player</string>
     <string name="widget_description">Artwork, track details and playback controls for every media app</string>
-    <string name="widget_obsidian_name">LastWave Obsidian Glass</string>
+    <string name="widget_obsidian_name">SoundDrop Obsidian Glass</string>
     <string name="widget_obsidian_description">Frosted obsidian glass player with translucent depth and crystal rim</string>
 
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave Strip · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Strip · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Full-cover player with like, previous, play, next and shuffle; resize between 3×1 and 4×1</string>
-    <string name="wave_widget_glass_name">LastWave Glass · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop Glass · 2×2</string>
     <string name="wave_widget_glass_description">A fixed square glass player with cover colors, progress and playback controls</string>
-    <string name="wave_widget_circular_name">LastWave Wave Circular · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Wave Circular · 2×2</string>
     <string name="wave_widget_circular_description">A fixed circular cover with a wave ring and previous, play and next controls</string>
-    <string name="wave_widget_library_name">LastWave Library Grid</string>
+    <string name="wave_widget_library_name">SoundDrop Library Grid</string>
     <string name="wave_widget_library_description">Now playing, four recent tracks and quick access; resize between 3×2 and 4×2</string>
     <string name="wave_widget_recently_played">Recently played</string>
     <string name="wave_widget_coming_next">Coming next</string>
@@ -38,7 +38,7 @@
     <string name="wave_widget_playlist_recent">Recent</string>
     <string name="wave_widget_playlist_most_played">Most played</string>
     <string name="wave_widget_preview_title">Midnight Current</string>
-    <string name="wave_widget_preview_artist">LastWave Radio</string>
+    <string name="wave_widget_preview_artist">SoundDrop Radio</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -54,7 +54,7 @@
     <string name="update_available">Update Available</string>
     <string name="update">Update</string>
     <string name="dismiss_update">Dismiss update</string>
-    <string name="update_ready_to_install">LastWave v%1$s is ready to install</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s is ready to install</string>
 
     <!-- Settings -->
     <string name="settings">Settings</string>
@@ -110,16 +110,16 @@
     <string name="settings_section_app_icon">App Icon</string>
     <string name="settings_app_icon_sub">Choose your home screen &amp; in-app logo</string>
     <string name="app_icon_default">Default</string>
-    <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Teal</string>
-    <string name="app_icon_desktop">Desktop</string>
-    <string name="app_icon_desktop_sub">LastWave Desktop Player edition</string>
+    <string name="app_icon_default_sub">Original Electric Violet &amp; Lavender Accent</string>
+    <string name="app_icon_desktop">Signature Gradient</string>
+    <string name="app_icon_desktop_sub">SoundDrop Signature Smooth Gradient Icon</string>
     <string name="app_icon_white">Pure White</string>
-    <string name="app_icon_white_sub">White logo with black strip lines</string>
+    <string name="app_icon_white_sub">White logo with black mascot symbol</string>
     <string name="app_icon_black">Obsidian Black</string>
-    <string name="app_icon_black_sub">Black logo with white strip lines</string>
-    <string name="settings_lastwave_theme">LastWave Signature Theme</string>
-    <string name="settings_lastwave_theme_sub">Bespoke logo palette • Electric Lime &amp; Obsidian Teal</string>
-    <string name="settings_amoled">AMOLED Mode</string>
+    <string name="app_icon_black_sub">Black logo with white mascot symbol</string>
+    <string name="settings_lastwave_theme">SoundDrop Signature Theme</string>
+    <string name="settings_lastwave_theme_sub">Bespoke logo palette • Electric Violet &amp; Lavender Accent</string>
+    <string name="settings_amoled">MIDNIGHT Mode</string>
     <string name="settings_amoled_sub">Pure black background (Dark mode only)</string>
     <string name="settings_legacy_colors">Use legacy colours</string>
     <string name="settings_legacy_colors_sub">Use authentic Material You background and surface tones instead of deep obsidian surfaces</string>
@@ -163,7 +163,7 @@
     <string name="video_quality_auto_recommended">Auto (Recommended)</string>
     <string name="settings_liquid_glass">Liquid Glass</string>
     <string name="settings_liquid_glass_sub">iOS-style translucent materials across the app</string>
-    <string name="settings_md3_nav_bar">Material 3 Navigation Bar</string>
+    <string name="settings_md3_nav_bar">Floating Navigation Bar</string>
     <string name="settings_md3_nav_bar_sub">Enable modern floating dock navigation instead of classic bottom tabs</string>
     <string name="settings_hide_nav_tabs">Hide Navigation Tabs</string>
     <string name="settings_hide_nav_tabs_sub">Completely hide navigation tabs and switch between screens using swipe gestures only</string>
@@ -231,7 +231,7 @@
     <string name="settings_keep_lyrics_screen_awake">Keep Screen Awake on Lyrics</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Prevent screen from turning off while viewing lyrics</string>
     <string name="settings_stop_on_recents">Stop Playback When Swiped Away</string>
-    <string name="settings_stop_on_recents_on">Removing LastWave from Recents stops playback</string>
+    <string name="settings_stop_on_recents_on">Removing SoundDrop from Recents stops playback</string>
     <string name="settings_stop_on_recents_off">Playback continues in the background after leaving Recents</string>
     <string name="settings_pause_on_zero_volume">Pause Playback at Volume 0</string>
     <string name="settings_pause_on_zero_volume_desc">Automatically pause playback when media volume reaches 0</string>
@@ -270,7 +270,7 @@
     <string name="storage_cache_last_cleared">Last cleared %1$s • %2$s freed</string>
     <string name="storage_cache_limit">Cache size limit</string>
     <string name="storage_cache_limit_summary">Selected cache limit: %1$s • Maximum available: %2$s. Oldest cached items are removed as needed; downloads are excluded.</string>
-    <string name="storage_quality_note">Artwork uses smaller thumbnails on mobile data. If a high-resolution cover is already cached, LastWave reuses it without downloading it again.</string>
+    <string name="storage_quality_note">Artwork uses smaller thumbnails on mobile data. If a high-resolution cover is already cached, SoundDrop reuses it without downloading it again.</string>
     <string name="storage_clear_cache">Clear cache</string>
     <string name="storage_clear_cache_title">Clear cached artwork and audio?</string>
     <string name="storage_clear_cache_message">This removes cached artwork and streamed audio. Downloaded music will stay on your device.</string>
@@ -297,8 +297,13 @@
     <string name="settings_diagnostics_sub">Share logs for troubleshooting</string>
     <string name="settings_check_updates">Check for Updates</string>
     <string name="settings_source_code">Source Code</string>
-    <string name="settings_desktop_app">Download Desktop App</string>
-    <string name="about_made_by">Made by LastWave Team</string>
+    <string name="settings_desktop_app">Launching Desktop App Soon!</string>
+    <string name="about_made_by">Made by SoundDrop Team</string>
+    <!-- SoundDrop brand text: only in this file, so every language shows it -->
+    <string name="brand_made_by" translatable="false">Developed by Kurogane Labs</string>
+    <string name="brand_flag" translatable="false">Bangladesh</string>
+    <string name="brand_midnight_mode" translatable="false">MIDNIGHT Mode</string>
+    <string name="brand_floating_nav" translatable="false">Floating Navigation Bar</string>
 
     <!-- Common dialog buttons -->
     <string name="common_cancel">Cancel</string>
@@ -507,7 +512,7 @@
     <string name="dialog_clear_all_text">This removes your credentials, playlists, downloaded songs, and cached data. This can\'t be undone.</string>
     <string name="dialog_clear_all_confirm">Clear Everything</string>
     <string name="dialog_disconnect_yt_title">Disconnect YouTube Music?</string>
-    <string name="dialog_disconnect_yt_text">Playlists already mirrored to your account stay there, but LastWave stops syncing and forgets the connection.</string>
+    <string name="dialog_disconnect_yt_text">Playlists already mirrored to your account stay there, but SoundDrop stops syncing and forgets the connection.</string>
     <string name="dialog_logout_title">Log out from Last.fm?</string>
     <string name="dialog_logout_text">Your playlists and cached data will be kept.</string>
 
@@ -746,7 +751,7 @@
     <string name="menu_start_mix_short">Start a mix</string>
     <string name="menu_audio_details">Audio details</string>
     <string name="menu_cast_short">Cast</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Listen together in real-time \u2022 Host or join with code</string>
 
     <!-- Playlists screen -->
@@ -917,13 +922,13 @@
     <string name="gen_mode_song_radio">Song Radio</string>
     <string name="gen_mode_song_radio_desc">YouTube Music radio from any song</string>
     <string name="gen_mode_sim_artists">Similar Artists</string>
-    <string name="gen_mode_sim_artists_desc">YouTube-first artist discovery</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-first artist discovery</string>
     <string name="gen_mode_tag">By Tag / Genre</string>
-    <string name="gen_mode_tag_desc">YouTube-first genre picks</string>
+    <string name="gen_mode_tag_desc">SoundDrop-first genre picks</string>
     <string name="gen_mode_mix">My Mix</string>
     <string name="gen_mode_mix_desc">Your taste, mixes &amp; local favorites</string>
     <string name="gen_mode_reco">My Recommendation</string>
-    <string name="gen_mode_reco_desc">35 YouTube-first discoveries</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-first discoveries</string>
     <string name="gen_mode_never">Never Heard</string>
     <string name="gen_mode_never_desc">Fresh discoveries you\'ve never listened to before</string>
     <string name="gen_mode_library">My Library</string>
@@ -1079,7 +1084,7 @@
     <string name="set_lfm_disc_title">Disconnect Last.fm?</string>
     <string name="set_lfm_disc_text">Global scrobbles pause. Your Stats switch to local listening history — nothing is deleted.</string>
     <string name="set_lfm_disc_btn">Disconnect</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Custom Color</string>
     <string name="set_hue">Hue</string>
     <string name="set_sat">Saturation</string>
@@ -1088,7 +1093,7 @@
     <string name="set_eq_enable">Enable Equalizer</string>
     <string name="set_eq_custom">Custom</string>
     <string name="set_yt_channel">YouTube Channel</string>
-    <string name="set_yt_channel_sub">Pick which channel\'s library, likes &amp; history LastWave uses</string>
+    <string name="set_yt_channel_sub">Pick which channel\'s library, likes &amp; history SoundDrop uses</string>
     <string name="set_yt_loading">Loading channels…</string>
     <string name="set_yt_empty_title">No channels found</string>
     <string name="set_yt_empty_sub">Check your connection, then try again.</string>
@@ -1126,18 +1131,18 @@
     <string name="set_usb_old">Requires Android 10 or newer</string>
     <string name="set_usb_on">Direct usbdevfs to the DAC • Bit-Perfect engages this automatically</string>
     <string name="set_usb_off">Off • Needs a USB DAC and Bit-Perfect (or this toggle)</string>
-    <string name="set_yt_hist_on">On • songs you listen to in LastWave, including lossless &amp; downloads, appear in your YouTube Music history</string>
-    <string name="set_yt_hist_off">Off • listening in LastWave stays out of your YouTube Music history</string>
+    <string name="set_yt_hist_on">On • songs you listen to in SoundDrop, including lossless &amp; downloads, appear in your YouTube Music history</string>
+    <string name="set_yt_hist_off">Off • listening in SoundDrop stays out of your YouTube Music history</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">On • your track, quality and cover show on your Discord profile</string>
-    <string name="set_discord_off">Off • LastWave stays off your Discord profile</string>
+    <string name="set_discord_off">Off • SoundDrop stays off your Discord profile</string>
     <string name="set_discord_paused_title">Show When Paused</string>
     <string name="set_discord_paused_on">On • a Paused card stays up for up to 10 minutes</string>
     <string name="set_discord_paused_off">Off • the card clears as soon as you pause</string>
-    <string name="set_tg_sub">Join @clashprojects on Telegram</string>
+    <string name="set_tg_sub">Join @xaero_community on Telegram</string>
     <string name="set_discord_support">Discord Support</string>
     <string name="set_discord_support_sub">Join our Discord community</string>
-    <string name="set_more_apps_sub">Join @MaterialYouApp on Telegram</string>
+    <string name="set_more_apps_sub">Developer Kurogane Labs on Telegram</string>
     <string name="toast_no_browser_tg">No compatible browser or Telegram app is available</string>
     <string name="toast_no_browser">No compatible browser is available</string>
     <string name="toast_no_browser_plain">No browser is available</string>
@@ -1159,9 +1164,9 @@
     <string name="toast_sync_fail">Playlist sync failed: %1$s</string>
     <string name="toast_synced">Synced %1$d playlist(s) from local JSON</string>
     <string name="toast_restored">Restored %1$d playlist(s)%2$s</string>
-    <string name="toast_newer_backup">This backup was made with a newer version of LastWave</string>
-    <string name="toast_not_backup">That file doesn\'t look like a LastWave backup</string>
-    <string name="toast_not_json">That isn\'t a LastWave backup or playlist JSON</string>
+    <string name="toast_newer_backup">This backup was made with a newer version of SoundDrop</string>
+    <string name="toast_not_backup">That file doesn\'t look like a SoundDrop backup</string>
+    <string name="toast_not_json">That isn\'t a SoundDrop backup or playlist JSON</string>
     <string name="toast_empty_file">Selected file is empty or unreadable</string>
     <string name="toast_restore_fail">Restore failed: %1$s</string>
     <string name="toast_restore_read">Restore read error: %1$s</string>
@@ -1401,7 +1406,7 @@
     <string name="lyshare_mode_lyrics">Lyrics</string>
     <string name="lyshare_action_share">Share</string>
     <string name="lyshare_action_save">Save</string>
-    <string name="lyshare_saved_to_gallery">Saved to Pictures/LastWave</string>
+    <string name="lyshare_saved_to_gallery">Saved to Pictures/SoundDrop</string>
     <string name="lyshare_save_failed">Couldn\'t save image</string>
     <string name="lyshare_share_failed">Couldn\'t share image</string>
     <string name="lyshare_button_cd">Share lyrics</string>
@@ -1416,7 +1421,7 @@
     <string name="lyshare_color_white">White</string>
     <string name="lyshare_color_black">Black</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">LastWave Lime</string>
+    <string name="lyshare_color_brand">SoundDrop Lime</string>
     <string name="lyshare_accessibility_line_selected">Selected, line %1$d of %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Line %1$d of %2$d</string>
     <!-- Remaining screen strings -->
@@ -1541,8 +1546,8 @@
     <string name="autoeq_gain_label">Gain (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Correction applied by LastWave (changes the samples, Android mixer still bypassed)</string>
-    <string name="signal_verdict_direct_eq">Android mixer bypassed. LastWave applies your AutoEQ correction, then the samples go straight to the HAL.</string>
+    <string name="signal_detail_autoeq">Correction applied by SoundDrop (changes the samples, Android mixer still bypassed)</string>
+    <string name="signal_verdict_direct_eq">Android mixer bypassed. SoundDrop applies your AutoEQ correction, then the samples go straight to the HAL.</string>
     <string name="signal_direct_eq">DIRECT + EQ</string>
 
     <!-- Recommendations -->
@@ -1568,7 +1573,7 @@
     <string name="recognize_identifying">Identifying…</string>
     <string name="recognize_cancel">Cancel</string>
     <string name="recognize_close">Close</string>
-    <string name="recognize_search">Search in LastWave</string>
+    <string name="recognize_search">Search in SoundDrop</string>
     <string name="recognize_error_playback">This song could not be opened. Check your connection and try again.</string>
     <string name="recognize_retry">Try again</string>
     <string name="recognize_open_settings">Open settings</string>

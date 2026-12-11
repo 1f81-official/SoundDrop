@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">Reproductor LastWave</string>
+    <string name="widget_name">Reproductor SoundDrop</string>
     <string name="widget_description">Caràtula, detalls de la pista i controls de reproducció per a cada aplicació multimèdia</string>
-    <string name="widget_obsidian_name">LastWave Vidre Obsidiana</string>
+    <string name="widget_obsidian_name">SoundDrop Vidre Obsidiana</string>
     <string name="widget_obsidian_description">Reproductor de vidre obsidiana esmerilat amb profunditat translúcida i vora de cristall</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">Franja LastWave · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">Franja SoundDrop · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Reproductor a caràtula completa amb M\'agrada, anterior, reprodueix, següent i aleatori; redimensiona entre 3×1 i 4×1</string>
-    <string name="wave_widget_glass_name">LastWave Vidre · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop Vidre · 2×2</string>
     <string name="wave_widget_glass_description">Un reproductor de vidre quadrat fix amb colors de caràtula, progrés i controls de reproducció</string>
-    <string name="wave_widget_circular_name">LastWave Ona Circular · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Ona Circular · 2×2</string>
     <string name="wave_widget_circular_description">Una caràtula circular fixa amb un anell d\'ona i controls d\'anterior, reproducció i següent</string>
-    <string name="wave_widget_library_name">Graella de biblioteca LastWave</string>
+    <string name="wave_widget_library_name">Graella de biblioteca SoundDrop</string>
     <string name="wave_widget_library_description">En reproducció, quatre pistes recents i accés ràpid; redimensiona entre 3×2 i 4×2</string>
     <string name="wave_widget_recently_played">Reproduït recentment</string>
     <string name="wave_widget_coming_next">A continuació</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Recents</string>
     <string name="wave_widget_playlist_most_played">Més reproduïdes</string>
     <string name="wave_widget_preview_title">Midnight Current</string>
-    <string name="wave_widget_preview_artist">LastWave Radio</string>
+    <string name="wave_widget_preview_artist">SoundDrop Radio</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -51,7 +51,7 @@
     <string name="update_available">Actualització disponible</string>
     <string name="update">Actualitza</string>
     <string name="dismiss_update">Descarta l\'actualització</string>
-    <string name="update_ready_to_install">LastWave v%1$s està llesta per instal·lar</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s està llesta per instal·lar</string>
     <!-- Settings -->
     <string name="settings">Configuració</string>
     <string name="settings_section_language">Idioma</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">Predeterminada</string>
     <string name="app_icon_default_sub">Electric Lime i Obsidian Teal originals</string>
     <string name="app_icon_desktop">Escriptori</string>
-    <string name="app_icon_desktop_sub">Edició LastWave Desktop Player</string>
+    <string name="app_icon_desktop_sub">Edició SoundDrop Desktop Player</string>
     <string name="app_icon_white">Blanc pur</string>
     <string name="app_icon_white_sub">Logotip blanc amb línies negres</string>
     <string name="app_icon_black">Negre obsidiana</string>
     <string name="app_icon_black_sub">Logotip negre amb línies blanques</string>
-    <string name="settings_lastwave_theme">Tema distintiu de LastWave</string>
+    <string name="settings_lastwave_theme">Tema distintiu de SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Paleta exclusiva del logotip • Electric Lime i Obsidian Teal</string>
     <string name="settings_amoled">Mode AMOLED</string>
     <string name="settings_amoled_sub">Fons negre pur (només en mode fosc)</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Mantén la pantalla encesa a les lletres</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Evita que la pantalla s\'apagui mentre veus les lletres</string>
     <string name="settings_stop_on_recents">Atura la reproducció en lliscar l\'aplicació</string>
-    <string name="settings_stop_on_recents_on">Treure LastWave de Recents atura la reproducció</string>
+    <string name="settings_stop_on_recents_on">Treure SoundDrop de Recents atura la reproducció</string>
     <string name="settings_stop_on_recents_off">La reproducció continua en segon pla després de sortir de Recents</string>
     <string name="settings_pause_on_zero_volume">Pausa la reproducció a volum 0</string>
     <string name="settings_pause_on_zero_volume_desc">Pausa automàticament la reproducció quan el volum multimèdia arriba a 0</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">Últim buidatge %1$s • %2$s alliberats</string>
     <string name="storage_cache_limit">Límit de mida de la memòria cau</string>
     <string name="storage_cache_limit_summary">Límit de memòria cau seleccionat: %1$s • Màxim disponible: %2$s. Els elements més antics s\'eliminen segons calgui; les baixades queden excloses.</string>
-    <string name="storage_quality_note">Les caràtules utilitzen miniatures més petites amb dades mòbils. Si ja hi ha una portada d\'alta resolució a la memòria cau, LastWave la reutilitza sense tornar-la a baixar.</string>
+    <string name="storage_quality_note">Les caràtules utilitzen miniatures més petites amb dades mòbils. Si ja hi ha una portada d\'alta resolució a la memòria cau, SoundDrop la reutilitza sense tornar-la a baixar.</string>
     <string name="storage_clear_cache">Buida la memòria cau</string>
     <string name="storage_clear_cache_title">Vols buidar les caràtules i l\'àudio de la memòria cau?</string>
     <string name="storage_clear_cache_message">Això elimina les caràtules i l\'àudio en línia de la memòria cau. La música baixada romandrà al dispositiu.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">Cerca actualitzacions</string>
     <string name="settings_source_code">Codi font</string>
     <string name="settings_desktop_app">Baixa l\'aplicació d\'escriptori</string>
-    <string name="about_made_by">Creat per l\'equip de LastWave</string>
+    <string name="about_made_by">Creat per l\'equip de SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Cancel·la</string>
     <string name="common_done">Fet</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">Això elimina les teves credencials, llistes de reproducció, cançons baixades i dades a la memòria cau. Això no es pot desfer.</string>
     <string name="dialog_clear_all_confirm">Esborra-ho tot</string>
     <string name="dialog_disconnect_yt_title">Vols desconnectar YouTube Music?</string>
-    <string name="dialog_disconnect_yt_text">Les llistes de reproducció ja reflectides al teu compte s\'hi quedaran, però LastWave deixarà de sincronitzar-se i oblidarà la connexió.</string>
+    <string name="dialog_disconnect_yt_text">Les llistes de reproducció ja reflectides al teu compte s\'hi quedaran, però SoundDrop deixarà de sincronitzar-se i oblidarà la connexió.</string>
     <string name="dialog_logout_title">Vols tancar la sessió de Last.fm?</string>
     <string name="dialog_logout_text">Es conservaran les teves llistes de reproducció i les dades a la memòria cau.</string>
     <!-- Settings Search -->
@@ -722,7 +722,7 @@
     <string name="menu_start_mix_short">Inicia un mix</string>
     <string name="menu_audio_details">Detalls de l\'àudio</string>
     <string name="menu_cast_short">Envia</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Escolteu junts en temps real \u2022 Crea o uneix-te amb un codi</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Més recents primer</string>
@@ -1043,7 +1043,7 @@
     <string name="set_lfm_disc_title">Vols desconnectar Last.fm?</string>
     <string name="set_lfm_disc_text">Els scrobbles globals s\'aturen temporalment. Les teves estadístiques canvien a l\'historial d\'escolta local — no s\'elimina res.</string>
     <string name="set_lfm_disc_btn">Desconnecta</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Color personalitzat</string>
     <string name="set_hue">To</string>
     <string name="set_sat">Saturació</string>
@@ -1052,7 +1052,7 @@
     <string name="set_eq_enable">Activa l\'equalitzador</string>
     <string name="set_eq_custom">Personalitzat</string>
     <string name="set_yt_channel">Canal de YouTube</string>
-    <string name="set_yt_channel_sub">Tria de quin canal fa servir LastWave la biblioteca, els m\'agrada &amp; l\'historial</string>
+    <string name="set_yt_channel_sub">Tria de quin canal fa servir SoundDrop la biblioteca, els m\'agrada &amp; l\'historial</string>
     <string name="set_yt_loading">S\'estan carregant els canals…</string>
     <string name="set_yt_empty_title">No s\'ha trobat cap canal</string>
     <string name="set_yt_empty_sub">Comprova la connexió i torna-ho a provar.</string>
@@ -1090,18 +1090,18 @@
     <string name="set_usb_old">Requereix Android 10 o posterior</string>
     <string name="set_usb_on">usbdevfs directe al DAC • Bit-Perfect l\'activa automàticament</string>
     <string name="set_usb_off">Desactivat • Requereix un USB DAC i Bit-Perfect (o aquest interruptor)</string>
-    <string name="set_yt_hist_on">Activat • les cançons que escoltes a LastWave, inclosos àudio sense pèrdua &amp; baixades, apareixen al teu historial de YouTube Music</string>
-    <string name="set_yt_hist_off">Desactivat • el que escoltes a LastWave no s\'afegeix al teu historial de YouTube Music</string>
+    <string name="set_yt_hist_on">Activat • les cançons que escoltes a SoundDrop, inclosos àudio sense pèrdua &amp; baixades, apareixen al teu historial de YouTube Music</string>
+    <string name="set_yt_hist_off">Desactivat • el que escoltes a SoundDrop no s\'afegeix al teu historial de YouTube Music</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">Activat • la pista, la qualitat i la caràtula es mostren al teu perfil de Discord</string>
-    <string name="set_discord_off">Desactivat • LastWave no es mostra al teu perfil de Discord</string>
+    <string name="set_discord_off">Desactivat • SoundDrop no es mostra al teu perfil de Discord</string>
     <string name="set_discord_paused_title">Mostra en pausa</string>
     <string name="set_discord_paused_on">Activat • la targeta d\'En pausa es manté visible fins a 10 minuts</string>
     <string name="set_discord_paused_off">Desactivat • la targeta s\'esborra tan bon punt pauses la reproducció</string>
-    <string name="set_tg_sub">Uneix-te a @clashprojects a Telegram</string>
+    <string name="set_tg_sub">Uneix-te a @xaero_community a Telegram</string>
     <string name="set_discord_support">Assistència a Discord</string>
     <string name="set_discord_support_sub">Uneix-te a la nostra comunitat de Discord</string>
-    <string name="set_more_apps_sub">Uneix-te a @MaterialYouApp a Telegram</string>
+    <string name="set_more_apps_sub">Uneix-te a Kurogane Labs a Telegram</string>
     <string name="toast_no_browser_tg">No hi ha cap navegador compatible ni aplicació de Telegram disponible</string>
     <string name="toast_no_browser">No hi ha cap navegador compatible disponible</string>
     <string name="toast_no_browser_plain">No hi ha cap navegador disponible</string>
@@ -1123,9 +1123,9 @@
     <string name="toast_sync_fail">Error en sincronitzar la llista de reproducció: %1$s</string>
     <string name="toast_synced">S\'han sincronitzat %1$d llista(es) de reproducció des del JSON local</string>
     <string name="toast_restored">S\'han restaurat %1$d llista(es) de reproducció%2$s</string>
-    <string name="toast_newer_backup">Aquesta còpia de seguretat es va crear amb una versió més recent de LastWave</string>
-    <string name="toast_not_backup">Aquest fitxer no sembla una còpia de seguretat de LastWave</string>
-    <string name="toast_not_json">Això no és una còpia de seguretat de LastWave ni un JSON de llista de reproducció</string>
+    <string name="toast_newer_backup">Aquesta còpia de seguretat es va crear amb una versió més recent de SoundDrop</string>
+    <string name="toast_not_backup">Aquest fitxer no sembla una còpia de seguretat de SoundDrop</string>
+    <string name="toast_not_json">Això no és una còpia de seguretat de SoundDrop ni un JSON de llista de reproducció</string>
     <string name="toast_empty_file">El fitxer seleccionat és buit o il·legible</string>
     <string name="toast_restore_fail">Error en restaurar: %1$s</string>
     <string name="toast_restore_read">Error de lectura en restaurar: %1$s</string>
@@ -1355,7 +1355,7 @@
     <string name="lyshare_mode_lyrics">Lletra</string>
     <string name="lyshare_action_share">Comparteix</string>
     <string name="lyshare_action_save">Desa</string>
-    <string name="lyshare_saved_to_gallery">Desat a Pictures/LastWave</string>
+    <string name="lyshare_saved_to_gallery">Desat a Pictures/SoundDrop</string>
     <string name="lyshare_save_failed">No s\'ha pogut desar la imatge</string>
     <string name="lyshare_share_failed">No s\'ha pogut compartir la imatge</string>
     <string name="lyshare_button_cd">Comparteix la lletra</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">Blanc</string>
     <string name="lyshare_color_black">Negre</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">Llima LastWave</string>
+    <string name="lyshare_color_brand">Llima SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">Seleccionada, línia %1$d de %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Línia %1$d de %2$d</string>
     <!-- Remaining screen strings -->
@@ -1492,8 +1492,8 @@
     <string name="autoeq_gain_label">Guany (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Correcció aplicada per LastWave (canvia les mostres, el mesclador d\'Android encara s\'omet)</string>
-    <string name="signal_verdict_direct_eq">S\'ha omès el mesclador d\'Android. LastWave aplica la vostra correcció AutoEQ i, a continuació, les mostres van directament al HAL.</string>
+    <string name="signal_detail_autoeq">Correcció aplicada per SoundDrop (canvia les mostres, el mesclador d\'Android encara s\'omet)</string>
+    <string name="signal_verdict_direct_eq">S\'ha omès el mesclador d\'Android. SoundDrop aplica la vostra correcció AutoEQ i, a continuació, les mostres van directament al HAL.</string>
     <string name="signal_direct_eq">DIRECTE + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Recomanacions</string>
@@ -1518,7 +1518,7 @@
     <string name="recognize_identifying">S\'està identificant…</string>
     <string name="recognize_cancel">Cancel·la</string>
     <string name="recognize_close">Tancar</string>
-    <string name="recognize_search">Cerca a LastWave</string>
+    <string name="recognize_search">Cerca a SoundDrop</string>
     <string name="recognize_error_playback">Aquesta cançó no s\'ha pogut obrir. Comprova la teva connexió i torna-ho a provar.</string>
     <string name="recognize_retry">Torna-ho a provar</string>
     <string name="recognize_open_settings">Obre la configuració</string>

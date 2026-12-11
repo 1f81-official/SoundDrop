@@ -1500,9 +1500,9 @@ fun SettingsScreen(
                                 icon = Icons.Rounded.Contrast,
                                 iconContainer = MaterialTheme.colorScheme.tertiaryContainer,
                                 iconTint = MaterialTheme.colorScheme.onTertiaryContainer,
-                                title = stringResource(R.string.settings_amoled),
+                                title = stringResource(R.string.brand_midnight_mode),
                                 subtitle = stringResource(R.string.settings_amoled_sub),
-                                checked = theme?.amoled ?: false,
+                                checked = theme?.amoled ?: true,
                                 enabled = theme?.themeMode != ThemeMode.LIGHT,
                                 onCheckedChange = viewModel::setAmoled,
                                 position = position,
@@ -1539,7 +1539,7 @@ fun SettingsScreen(
                                 icon = Icons.Rounded.Apps,
                                 iconContainer = MaterialTheme.colorScheme.tertiaryContainer,
                                 iconTint = MaterialTheme.colorScheme.onTertiaryContainer,
-                                title = stringResource(R.string.settings_md3_nav_bar),
+                                title = stringResource(R.string.brand_floating_nav),
                                 subtitle = stringResource(R.string.settings_md3_nav_bar_sub),
                                 checked = theme?.md3NavBar ?: false,
                                 onCheckedChange = viewModel::setMd3NavBar,
@@ -1574,7 +1574,7 @@ fun SettingsScreen(
                                 iconTint = MaterialTheme.colorScheme.onPrimaryContainer,
                                 title = stringResource(R.string.settings_ui_haptics),
                                 subtitle = stringResource(R.string.settings_ui_haptics_sub),
-                                checked = theme?.uiHaptics ?: true,
+                                checked = theme?.uiHaptics ?: false,
                                 onCheckedChange = viewModel::setUiHaptics,
                                 position = position,
                                 isHighlighted = (highlightedSettingId == "appearance.ui_haptics"),
@@ -2704,8 +2704,9 @@ fun SettingsScreen(
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     SectionLabel(stringResource(R.string.settings_section_about))
                     var crashReporting by remember { mutableStateOf(com.lastwave.app.diagnostics.SentryReporting.isEnabled(context)) }
-                    SettingsGroup(rowCount = 5) { index, position ->
-                        when (index) {
+                    SettingsGroup(rowCount = 4) { row, position ->
+                        // row 2 (More apps) is hidden, its code stays below
+                        when (if (row < 2) row else row + 1) {
                             0 -> SettingsActionCard(
                                 icon = Icons.AutoMirrored.Rounded.Send,
                                 iconContainer = MaterialTheme.colorScheme.primaryContainer,
@@ -2713,7 +2714,7 @@ fun SettingsScreen(
                                 title = stringResource(R.string.settings_updates_support),
                                 subtitle = stringResource(R.string.set_tg_sub),
                                 onClick = {
-                                    if (!openTelegramChannel(context, "clashprojects")) {
+                                    if (!openTelegramChannel(context, "Xaero Community")) {
                                         viewModel.showToast(context.getString(R.string.toast_no_browser_tg))
                                     }
                                 },
@@ -2727,7 +2728,7 @@ fun SettingsScreen(
                                 title = stringResource(R.string.set_discord_support),
                                 subtitle = stringResource(R.string.set_discord_support_sub),
                                 onClick = {
-                                    val discordIntent = Intent(Intent.ACTION_VIEW, Uri.parse("https://discord.gg/TMCEPSUNk2"))
+                                    val discordIntent = Intent(Intent.ACTION_VIEW, Uri.parse("https://xaero.framer.website"))
                                     if (!startActivitySafely(context, discordIntent)) {
                                         viewModel.showToast(context.getString(R.string.toast_no_browser))
                                     }
@@ -2742,7 +2743,7 @@ fun SettingsScreen(
                                 title = stringResource(R.string.settings_more_from_us),
                                 subtitle = stringResource(R.string.set_more_apps_sub),
                                 onClick = {
-                                    if (!openTelegramChannel(context, "MaterialYouApp")) {
+                                    if (!openTelegramChannel(context, "Kurogane Labs")) {
                                         viewModel.showToast(context.getString(R.string.toast_no_browser_tg))
                                     }
                                 },
@@ -2845,8 +2846,9 @@ fun SettingsScreen(
 
                     Spacer(Modifier.height(10.dp))
 
-                    SettingsGroup(rowCount = 3) { index, position ->
-                        when (index) {
+                    SettingsGroup(rowCount = 2) { row, position ->
+                        // row 1 (Source code) is hidden, its code stays below
+                        when (if (row == 0) 0 else row + 1) {
                             0 -> SettingsActionCard(
                                 icon = Icons.Rounded.CloudDownload,
                                 iconContainer = if (updateInfo.isUpdateAvailable) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.secondaryContainer,
@@ -2876,9 +2878,9 @@ fun SettingsScreen(
                                 iconContainer = MaterialTheme.colorScheme.secondaryContainer,
                                 iconTint = MaterialTheme.colorScheme.onSecondaryContainer,
                                 title = stringResource(R.string.settings_source_code),
-                                subtitle = "github.com/Clash-Projects/LastWave-native",
+                                subtitle = "github.com/1f81-official/SoundDrop",
                                 onClick = {
-                                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Clash-Projects/LastWave-native"))
+                                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/1f81-official/SoundDrop"))
                                     if (!startActivitySafely(context, intent)) {
                                         viewModel.showToast(context.getString(R.string.toast_no_browser_plain))
                                     }
@@ -2891,9 +2893,9 @@ fun SettingsScreen(
                                 iconContainer = MaterialTheme.colorScheme.secondaryContainer,
                                 iconTint = MaterialTheme.colorScheme.onSecondaryContainer,
                                 title = stringResource(R.string.settings_desktop_app),
-                                subtitle = "github.com/Clash-Projects/LastWave-Desktop",
+                                subtitle = "sounddrop.framer.website/download",
                                 onClick = {
-                                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Clash-Projects/LastWave-Desktop"))
+                                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://sounddrop.framer.website/download"))
                                     if (!startActivitySafely(context, intent)) {
                                         viewModel.showToast(context.getString(R.string.toast_no_browser_plain))
                                     }
@@ -2904,6 +2906,7 @@ fun SettingsScreen(
                         }
                     }
 
+                    if (false) { // "More from us" section hidden
                     Spacer(Modifier.height(14.dp))
                     SectionLabel(textContext.getString(R.string.set_more_from_us))
                     Spacer(Modifier.height(8.dp))
@@ -2915,6 +2918,7 @@ fun SettingsScreen(
                             }
                         }
                     )
+                    }
                 }
             }
                     }

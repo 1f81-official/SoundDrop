@@ -8,14 +8,14 @@
     <string name="companion_library_too_large">Pustaka terlalu besar untuk sinkronisasi ini.</string>
     <string name="companion_library_failed">Tidak dapat menyinkronkan perpustakaan. Coba lagi ketika kedua aplikasi terhubung.</string>
     <string name="companion_title">Jarak jauh desktop</string>
-    <string name="companion_settings_subtitle">Kontrol Desktop LastWave di jaringan lokal Anda</string>
+    <string name="companion_settings_subtitle">Kontrol Desktop SoundDrop di jaringan lokal Anda</string>
     <string name="companion_back">Kembali</string>
     <string name="companion_connected">Terhubung ke %1$s</string>
     <string name="companion_connecting">Menghubungkan ke %1$s</string>
     <string name="companion_forget">Lupakan desktop</string>
-    <string name="companion_pair_instructions">Di komputer Anda, buka Pengaturan LastWave → Integrasi → Remote desktop dan tampilkan kode QR pasangan. Hubungkan kedua perangkat ke jaringan yang sama.</string>
+    <string name="companion_pair_instructions">Di komputer Anda, buka Pengaturan SoundDrop → Integrasi → Remote desktop dan tampilkan kode QR pasangan. Hubungkan kedua perangkat ke jaringan yang sama.</string>
     <string name="companion_scan">Pindai kode QR</string>
-    <string name="companion_scan_prompt">Pindai kode QR yang ditampilkan di Desktop LastWave</string>
+    <string name="companion_scan_prompt">Pindai kode QR yang ditampilkan di Desktop SoundDrop</string>
     <string name="companion_manual_pair">Masukkan kode secara manual</string>
     <string name="companion_code">Kode berpasangan</string>
     <string name="companion_pair">Pasangkan</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Masukkan seluruh kode penyandingan yang ditampilkan di desktop Anda.</string>
     <string name="companion_expired_code">Kode ini tidak valid atau kedaluwarsa. Buat yang baru di desktop Anda.</string>
     <string name="companion_pairing_revoked">Desktop mencabut pemasangan ini. Buat kode penyandingan baru untuk menyambung kembali.</string>
-    <string name="companion_desktop_unreachable">Tidak dapat menjangkau Desktop LastWave. Pastikan terbuka dan kedua perangkat berada di jaringan yang sama.</string>
+    <string name="companion_desktop_unreachable">Tidak dapat menjangkau Desktop SoundDrop. Pastikan terbuka dan kedua perangkat berada di jaringan yang sama.</string>
     <string name="companion_certificate_changed">Identitas desktop tidak cocok dengan pasangannya. Periksa alamatnya dan pasangkan lagi dari desktop Anda sendiri.</string>
     <string name="companion_selection_changed">Pilihan ini berubah di desktop. Coba lagi dari antrean atau penelusuran yang diperbarui.</string>
     <string name="companion_up_next">Selanjutnya</string>

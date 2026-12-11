@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Bir veya daha fazla oynatma listesi seçin"</string>
     <string name="set_quality_hint" formatted="false">"Bu bağlantı için tercih edilen kaliteyi seçin"</string>
     <string name="player_choose_video" formatted="false">"Videoyu seçin"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"Telegram'da @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects Desteği"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Videoyu kapat"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Videoyu kapat, albüm resmini göster"</string>
     <string name="profile_community_and_discussions" formatted="false">"Topluluk &amp; tartışmaları"</string>
@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"Hindistan"</string>
     <string name="player_intensity" formatted="false">"Yoğunluk"</string>
     <string name="profile_join_support" formatted="false">"Desteğe Katılın"</string>
-    <string name="set_sync_library_sub" formatted="false">"YT Music kitaplığınızı LastWave ile senkronize tutun"</string>
+    <string name="set_sync_library_sub" formatted="false">"YT Music kitaplığınızı SoundDrop ile senkronize tutun"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm yalnızca imzalı bir oturumda skroplamaya izin verir ve tarayıcı olmadan oturum açmanın tek yolu şifrenizi kullanmaktır. HTTPS üzerinden doğrudan Last.fm'e bir kez gönderilir ve hiçbir zaman saklanmaz."</string>
     <string name="set_sync_retry" formatted="false">"Son geçiş başarısız oldu; otomatik olarak yeniden denenecek"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Ana vokal cümleleri · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • muhtemel eşleşme"</string>
     <string name="player_linked" formatted="false">"Bağlantılı"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Açık"</string>
     <string name="player_lyrics_options" formatted="false">"Şarkı sözü seçenekleri"</string>
     <string name="common_lyrics_style" formatted="false">"Şarkı sözü stili"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materyal Siz Uygulamaları"</string>
-    <string name="profile_material_you_channel" formatted="false">"Kanalınızdaki Malzeme"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Şimdi Yürütülüyor için Küçült"</string>
     <string name="set_more_from_us" formatted="false">"Bizden daha fazlası"</string>
     <string name="common_music_haptics" formatted="false">"Müzik Dokunuşu"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Aktif ve bağlı</string>
     <string name="addon_active_connected_info">Etkin ve bağlı • %1$s</string>
     <string name="lyrics_contribute">Şarkı sözlerine katkıda bulunun</string>
-    <string name="lyrics_contribute_on">Uygulamanın bulduğu senkronize şarkı sözlerini ve şarkı kodlarını LastWave Şarkı Sözleri ile paylaşın</string>
+    <string name="lyrics_contribute_on">Uygulamanın bulduğu senkronize şarkı sözlerini ve şarkı kodlarını SoundDrop Şarkı Sözleri ile paylaşın</string>
     <string name="lyrics_contribute_off">Hiçbir şey paylaşılmıyor</string>
     <string name="jiosaavn_enabled_sub">Etkinleştirildi • yerel JioSaavn yedeği</string>
     <string name="jiosaavn_disabled_sub">Devre Dışı • JioSaavn kullanılmayacak</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Yerel veriler</string>
     <string name="stats_import_hint">ListenBrainz dinlemelerinizi doğrudan Yerel istatistiklere aktarın.</string>
     <string name="stats_empty">Bir sonraki dinlemeniz hikayeyi başlatır</string>
-    <string name="stats_empty_local">LastWave\'te müzik çalın veya Ayarlar -&gt; Scrobblers -&gt; ListenBrainz\'ten ListenBrainz geçmişinizi kaydedin.</string>
+    <string name="stats_empty_local">SoundDrop\'te müzik çalın veya Ayarlar -&gt; Scrobblers -&gt; ListenBrainz\'ten ListenBrainz geçmişinizi kaydedin.</string>
     <string name="stats_empty_remote">Bu aralıkta tarihli dinleme yok. Tüm Zamanları Deneyin veya başka bir kaynak seçin.</string>
     <string name="stats_timeline">Dinleme zaman çizelgesi</string>
     <string name="stats_bar_hint">Değerini görmek için bir çubuğa dokunun</string>

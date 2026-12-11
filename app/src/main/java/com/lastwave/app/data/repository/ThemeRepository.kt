@@ -59,15 +59,15 @@ data class ThemeUiState(
     val md3NavBar: Boolean = false,
     val hideNavTabs: Boolean = false,
     /** Haptic feedback on taps, buttons, toggles and gestures (Settings toggle). */
-    val uiHaptics: Boolean = true,
+    val uiHaptics: Boolean = false,
     /** True when the "Dynamic Now Playing" artwork override is currently
      *  driving the schemes. LastWaveTheme uses this so S+ system dynamic
      *  (wallpaper) only takes over when no now-playing color is active:
      *  now-playing wins, wallpaper-dynamic is next, manual/mono last. */
     val isNowPlayingThemed: Boolean = false,
-    /** Dedicated LastWave Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
+    /** Dedicated SoundDrop Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
     val isLastWaveTheme: Boolean = false,
-    val useLegacyColors: Boolean = true,
+    val useLegacyColors: Boolean = false,
     val appIcon: AppIcon = AppIcon.DEFAULT,
 )
 
@@ -298,7 +298,7 @@ class ThemeRepository @Inject constructor(
             colorScheme = darkScheme,
             amoled = isAmoled,
             mode = prefs.accentMode,
-            accentColorHex = if (isLastWave) "#C9FB00" else prefs.accentColor,
+            accentColorHex = if (isLastWave) "#9581F6" else prefs.accentColor,
             useCustomFont = misc.useCustomFont,
             useBoldFont = misc.useBoldFont,
             liquidGlass = isGlass,
@@ -314,19 +314,19 @@ class ThemeRepository @Inject constructor(
         applicationScope,
         SharingStarted.Eagerly,
         ThemeUiState(
-            darkColorScheme = Md3SchemeBuilder.buildDarkScheme("#006B58", false, false, useLegacyColors = true),
-            lightColorScheme = Md3SchemeBuilder.buildLightScheme("#006B58", false),
+            darkColorScheme = Md3SchemeBuilder.buildDarkScheme("#9581F6", false, true),
+            lightColorScheme = Md3SchemeBuilder.buildLightScheme("#9581F6", true),
             themeMode = ThemeMode.SYSTEM,
-            colorScheme = Md3SchemeBuilder.buildDarkScheme("#006B58", false, false, useLegacyColors = true),
-            amoled = false,
-            mode = AccentMode.DYNAMIC,
-            accentColorHex = "#006B58",
+            colorScheme = Md3SchemeBuilder.buildDarkScheme("#9581F6", false, true),
+            amoled = true,
+            mode = AccentMode.MANUAL,
+            accentColorHex = "#9581F6",
             useCustomFont = true,
             liquidGlass = false,
             md3NavBar = false,
             hideNavTabs = false,
             isLastWaveTheme = false,
-            useLegacyColors = true,
+            useLegacyColors = false,
             appIcon = AppIcon.DEFAULT,
         ),
     )

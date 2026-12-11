@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">LastWave プレーヤー</string>
+    <string name="widget_name">SoundDrop プレーヤー</string>
     <string name="widget_description">すべてのメディアアプリのジャケット、曲情報、再生コントロール</string>
-    <string name="widget_obsidian_name">LastWave 黒曜石ガラス</string>
+    <string name="widget_obsidian_name">SoundDrop 黒曜石ガラス</string>
     <string name="widget_obsidian_description">半透明の深みとクリスタルの縁を備えた曇り黒曜石ガラスプレーヤー</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave Strip · 3×1-4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Strip · 3×1-4×1</string>
     <string name="wave_widget_strip_description">フルカバープレーヤーのような, 前, 再生, 次とシャッフル; 3×1と4×1 の間のサイズを変更</string>
-    <string name="wave_widget_glass_name">LastWave Glass · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop Glass · 2×2</string>
     <string name="wave_widget_glass_description">カバーの色、進行状況、再生コントロールを備えた正方形のガラスプレーヤー。</string>
-    <string name="wave_widget_circular_name">LastWave Wave Circular · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Wave Circular · 2×2</string>
     <string name="wave_widget_circular_description">波形リング、再生、次のコントロールを備えた固定円形カバー。</string>
-    <string name="wave_widget_library_name">LastWave Library Grid</string>
+    <string name="wave_widget_library_name">SoundDrop Library Grid</string>
     <string name="wave_widget_library_description">再生中, 4 つの最近のトラックとクイックアクセス; 3×2 と 4×2 の間でリサイズ</string>
     <string name="wave_widget_recently_played">最近プレイした曲</string>
     <string name="wave_widget_coming_next">次へ</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">最近のもの</string>
     <string name="wave_widget_playlist_most_played">最も多く再生された</string>
     <string name="wave_widget_preview_title">Midnight Current</string>
-    <string name="wave_widget_preview_artist">LastWave ラジオ</string>
+    <string name="wave_widget_preview_artist">SoundDrop ラジオ</string>
     <string name="wave_widget_preview_next_one">残光 &#183; ルーメン</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">シグナルブルーム &#183; アークを表示する</string>
@@ -51,7 +51,7 @@
     <string name="update_available">アップデートあり</string>
     <string name="update">更新</string>
     <string name="dismiss_update">アップデートを閉じる</string>
-    <string name="update_ready_to_install">LastWave v%1$s をインストールできます</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s をインストールできます</string>
     <!-- Settings -->
     <string name="settings">設定</string>
     <string name="settings_section_language">言語</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">デフォルト</string>
     <string name="app_icon_default_sub">元の電動ライム &amp; 黒曜石</string>
     <string name="app_icon_desktop">デスクトップ</string>
-    <string name="app_icon_desktop_sub">LastWave デスクトップ プレーヤー版</string>
+    <string name="app_icon_desktop_sub">SoundDrop デスクトップ プレーヤー版</string>
     <string name="app_icon_white">純粋な白</string>
     <string name="app_icon_white_sub">黒いストリップラインのある白いロゴ</string>
     <string name="app_icon_black">黒曜石</string>
     <string name="app_icon_black_sub">白いストリップラインの黒のロゴ</string>
-    <string name="settings_lastwave_theme">LastWave 署名のテーマ</string>
+    <string name="settings_lastwave_theme">SoundDrop 署名のテーマ</string>
     <string name="settings_lastwave_theme_sub">オーダーメイドのロゴパレット • エレクトリックライム &amp; 黒曜石</string>
     <string name="settings_amoled">AMOLED モード</string>
     <string name="settings_amoled_sub">純黒の背景</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">歌詞で画面を起動したままにする</string>
     <string name="settings_keep_lyrics_screen_awake_desc">歌詞表示中に画面がオフになるのを防ぐ</string>
     <string name="settings_stop_on_recents">Swiped Away で再生を停止</string>
-    <string name="settings_stop_on_recents_on">アプリ履歴から LastWave を削除すると再生が停止します</string>
+    <string name="settings_stop_on_recents_on">アプリ履歴から SoundDrop を削除すると再生が停止します</string>
     <string name="settings_stop_on_recents_off">アプリ履歴から離れた後もバックグラウンドで再生を続けます</string>
     <string name="settings_pause_on_zero_volume">ボリューム 0 で再生を一時停止</string>
     <string name="settings_pause_on_zero_volume_desc">メディア音量が 0 になったときに自動的に再生を一時停止する</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">%1$s • %2$s が解放されました</string>
     <string name="storage_cache_limit">キャッシュサイズ制限</string>
     <string name="storage_cache_limit_summary">選択したキャッシュ制限: %1$s • 最大利用可能: %2$s。必要に応じて古いキャッシュされたアイテムが削除され、ダウンロードは除外されます。</string>
-    <string name="storage_quality_note">アートワークはモバイルデータで小さいサムネイルを使用します。高解像度のカバーがすでにキャッシュされている場合、LastWave は再度ダウンロードせずに再利用します。</string>
+    <string name="storage_quality_note">アートワークはモバイルデータで小さいサムネイルを使用します。高解像度のカバーがすでにキャッシュされている場合、SoundDrop は再度ダウンロードせずに再利用します。</string>
     <string name="storage_clear_cache">キャッシュをクリア</string>
     <string name="storage_clear_cache_title">キャッシュされたアートワークとオーディオをクリアしますか？</string>
     <string name="storage_clear_cache_message">これはキャッシュされたアートワークとストリーミングオーディオを削除します。ダウンロードされた音楽はあなたのデバイス上に残ります。</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">アップデートを確認</string>
     <string name="settings_source_code">ソースコード</string>
     <string name="settings_desktop_app">デスクトップアプリをダウンロード</string>
-    <string name="about_made_by">Made by LastWave Team</string>
+    <string name="about_made_by">Made by SoundDrop Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">キャンセル</string>
     <string name="common_done">完了</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">認証情報、プレイリスト、キャッシュデータが削除されます。元に戻せません。</string>
     <string name="dialog_clear_all_confirm">すべて消去</string>
     <string name="dialog_disconnect_yt_title">YouTube Music を切断しますか?</string>
-    <string name="dialog_disconnect_yt_text">アカウントにミラー済みのプレイリストは残りますが、LastWave は同期を停止し接続を忘れます。</string>
+    <string name="dialog_disconnect_yt_text">アカウントにミラー済みのプレイリストは残りますが、SoundDrop は同期を停止し接続を忘れます。</string>
     <string name="dialog_logout_title">Last.fm からログアウトしますか?</string>
     <string name="dialog_logout_text">プレイリストとキャッシュデータは保持されます。</string>
     <!-- Settings Search -->
@@ -721,7 +721,7 @@
     <string name="menu_start_mix_short">ミックスを開始</string>
     <string name="menu_audio_details">音声の詳細</string>
     <string name="menu_cast_short">キャスト</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">リアルタイムで \u2022 ホストまたはコードで参加する</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">新しい順</string>
@@ -1042,7 +1042,7 @@
     <string name="set_lfm_disc_title">Last.fm を切断しますか?</string>
     <string name="set_lfm_disc_text">グローバル スクロブルは一時停止します。統計情報はローカルのリスニング履歴に切り替わります。何も削除されません。</string>
     <string name="set_lfm_disc_btn">切断する</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">カスタムカラー</string>
     <string name="set_hue">色相</string>
     <string name="set_sat">彩度</string>
@@ -1051,7 +1051,7 @@
     <string name="set_eq_enable">イコライザーを有効にする</string>
     <string name="set_eq_custom">カスタム</string>
     <string name="set_yt_channel">YouTube チャンネル</string>
-    <string name="set_yt_channel_sub">LastWave が使用するチャンネルのライブラリ、いいね、履歴を選択してください</string>
+    <string name="set_yt_channel_sub">SoundDrop が使用するチャンネルのライブラリ、いいね、履歴を選択してください</string>
     <string name="set_yt_loading">チャンネルを読み込み中…</string>
     <string name="set_yt_empty_title">チャンネルが見つかりません</string>
     <string name="set_yt_empty_sub">接続を確認してから、もう一度試してください。</string>
@@ -1089,18 +1089,18 @@
     <string name="set_usb_old">Android 10以降が必要です</string>
     <string name="set_usb_on">usbdevfs を DAC に直接接続します。 • Bit-Perfect がこれを自動的に実行します。</string>
     <string name="set_usb_off">オフ • USB DAC と Bit-Perfect (またはこのトグル) が必要です</string>
-    <string name="set_yt_hist_on">オン • LastWave で聴いた曲 (ロスレスやダウンロードを含む) が YouTube Music の履歴に表示されます。</string>
-    <string name="set_yt_hist_off">オフ • LastWave でのリスニングは YouTube Music 履歴から除外されます</string>
+    <string name="set_yt_hist_on">オン • SoundDrop で聴いた曲 (ロスレスやダウンロードを含む) が YouTube Music の履歴に表示されます。</string>
+    <string name="set_yt_hist_off">オフ • SoundDrop でのリスニングは YouTube Music 履歴から除外されます</string>
     <string name="set_discord_title">Discord のリッチなプレゼンス</string>
     <string name="set_discord_on">オン • トラック、品質、カバーが Discord プロフィールに表示されます</string>
-    <string name="set_discord_off">オフ • LastWave は Discord プロフィールから除外されます</string>
+    <string name="set_discord_off">オフ • SoundDrop は Discord プロフィールから除外されます</string>
     <string name="set_discord_paused_title">一時停止時に表示</string>
     <string name="set_discord_paused_on">• 一時停止されたカードは 10 分まで残ります</string>
     <string name="set_discord_paused_off">• 一時停止後すぐにカードがクリアされます</string>
-    <string name="set_tg_sub">Telegram で @clashprojects に参加してください</string>
+    <string name="set_tg_sub">Telegram で @xaero_community に参加してください</string>
     <string name="set_discord_support">Discordのサポート</string>
     <string name="set_discord_support_sub">Discord コミュニティに参加してください</string>
-    <string name="set_more_apps_sub">Telegram で @MaterialYouApp に参加してください</string>
+    <string name="set_more_apps_sub">Telegram で Kurogane Labs に参加してください</string>
     <string name="toast_no_browser_tg">互換性のあるブラウザまたは Telegram アプリが利用できません</string>
     <string name="toast_no_browser">対応するブラウザがありません</string>
     <string name="toast_no_browser_plain">使用できるブラウザがありません</string>
@@ -1122,9 +1122,9 @@
     <string name="toast_sync_fail">プレイリストの同期に失敗しました: %1$s</string>
     <string name="toast_synced">ローカル JSON から同期された %1$d プレイリスト</string>
     <string name="toast_restored">%1$d プレイリスト%2$s を復元しました</string>
-    <string name="toast_newer_backup">このバックアップは、新しいバージョンの LastWave を使用して作成されました。</string>
-    <string name="toast_not_backup">そのファイルは LastWave バックアップのようには見えません</string>
-    <string name="toast_not_json">それは LastWave バックアップまたはプレイリスト JSON ではありません</string>
+    <string name="toast_newer_backup">このバックアップは、新しいバージョンの SoundDrop を使用して作成されました。</string>
+    <string name="toast_not_backup">そのファイルは SoundDrop バックアップのようには見えません</string>
+    <string name="toast_not_json">それは SoundDrop バックアップまたはプレイリスト JSON ではありません</string>
     <string name="toast_empty_file">選択したファイルは空であるか、読み取ることができません</string>
     <string name="toast_restore_fail">復元に失敗しました: %1$s</string>
     <string name="toast_restore_read">復元読み取りエラー: %1$s</string>
@@ -1354,7 +1354,7 @@
     <string name="lyshare_mode_lyrics">歌詞</string>
     <string name="lyshare_action_share">共有</string>
     <string name="lyshare_action_save">保存</string>
-    <string name="lyshare_saved_to_gallery">Pictures/LastWave に保存しました</string>
+    <string name="lyshare_saved_to_gallery">Pictures/SoundDrop に保存しました</string>
     <string name="lyshare_save_failed">画像を保存できませんでした</string>
     <string name="lyshare_share_failed">画像を共有できませんでした</string>
     <string name="lyshare_button_cd">歌詞を共有</string>
@@ -1369,7 +1369,7 @@
     <string name="lyshare_color_white">ホワイト</string>
     <string name="lyshare_color_black">ブラック</string>
     <string name="lyshare_color_accent">アクセント</string>
-    <string name="lyshare_color_brand">LastWave ライム</string>
+    <string name="lyshare_color_brand">SoundDrop ライム</string>
     <string name="lyshare_accessibility_line_selected">選択中、%1$d / %2$d 行目</string>
     <string name="lyshare_accessibility_line_unselected">%1$d / %2$d 行目</string>
     <!-- Remaining screen strings -->
@@ -1491,8 +1491,8 @@
     <string name="autoeq_gain_label">ゲイン (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">LastWave で適用される修正（サンプルが変更されます。Android ミキサーはまだバイパスされます）</string>
-    <string name="signal_verdict_direct_eq">Androidのミキサーがバイパスされました。LastWaveがAutoEQ補正を適用し、サンプルがHALに直接移動します。</string>
+    <string name="signal_detail_autoeq">SoundDrop で適用される修正（サンプルが変更されます。Android ミキサーはまだバイパスされます）</string>
+    <string name="signal_verdict_direct_eq">Androidのミキサーがバイパスされました。SoundDropがAutoEQ補正を適用し、サンプルがHALに直接移動します。</string>
     <string name="signal_direct_eq">DIRECT + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">おすすめ</string>
@@ -1517,7 +1517,7 @@
     <string name="recognize_identifying">Identifying…</string>
     <string name="recognize_cancel">キャンセル</string>
     <string name="recognize_close">閉じる</string>
-    <string name="recognize_search">LastWave で検索</string>
+    <string name="recognize_search">SoundDrop で検索</string>
     <string name="recognize_error_playback">この曲を開けませんでした。接続を確認して再度お試し下さい。</string>
     <string name="recognize_retry">もう一度やり直してください</string>
     <string name="recognize_open_settings">設定を開く</string>

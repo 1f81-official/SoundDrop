@@ -61,7 +61,7 @@ class LastWaveLyricsApi @Inject constructor(private val okHttpClient: OkHttpClie
         videoId?.takeIf { it.isNotBlank() }?.let { url.addQueryParameter("yt_id", it) }
         val request = Request.Builder()
             .url(url.build())
-            .header("User-Agent", "LastWave/${BuildConfig.VERSION_NAME} (https://github.com/Clash-Projects/LastWave-Native)")
+            .header("User-Agent", "SoundDrop/${BuildConfig.VERSION_NAME} (https://github.com/Clash-Projects/LastWave-Native)")
             .header("Accept", "application/json")
             .get()
             .build()
@@ -128,7 +128,7 @@ class LastWaveLyricsApi @Inject constructor(private val okHttpClient: OkHttpClie
             isSynced = true,
             isWordSynced = wordSynced,
             plainLyrics = lines.joinToString("\n") { it.text },
-            source = if (wordSynced) "LastWave Originals (Word-Sync)" else "LastWave Originals (Line-Sync)",
+            source = if (wordSynced) "SoundDrop Originals (Word-Sync)" else "SoundDrop Originals (Line-Sync)",
         )
     }
 }

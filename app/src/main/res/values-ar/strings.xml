@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">مشغّل LastWave</string>
+    <string name="widget_name">مشغّل SoundDrop</string>
     <string name="widget_description">الغلاف وتفاصيل المقطوعة وعناصر التحكم بالتشغيل لجميع تطبيقات الوسائط</string>
-    <string name="widget_obsidian_name">LastWave زجاج السج</string>
+    <string name="widget_obsidian_name">SoundDrop زجاج السج</string>
     <string name="widget_obsidian_description">مشغل زجاج سبج بلوري بعمق شفاف وحافة كريستالية</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">شريط لاست ويڤ · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">شريط SoundDrop · 3×1–4×1</string>
     <string name="wave_widget_strip_description">مشغل بغلاف كامل مع الإعجاب والسابق والتشغيل والتالي والتشغيل العشوائي; يمكن تغيير حجمه بين 3×1 و 4×1</string>
-    <string name="wave_widget_glass_name">لاست ويڤ الزجاجي · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop الزجاجي · 2×2</string>
     <string name="wave_widget_glass_description">مشغل زجاجي مربع ثابت بألوان الغلاف وشريط التقدم وأزرار التحكم في التشغيل</string>
-    <string name="wave_widget_circular_name">لاست ويڤ الدائري · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop الدائري · 2×2</string>
     <string name="wave_widget_circular_description">غطاء دائري ثابت مع حلقة الموجة و سابقة، اللعب و التحكم التالي</string>
-    <string name="wave_widget_library_name">مكتبة لاست ويڤ</string>
+    <string name="wave_widget_library_name">مكتبة SoundDrop</string>
     <string name="wave_widget_library_description">قيد التشغيل الآن وأربعة مقاطع حديثة ووصول سريع; يمكن تغيير حجمه بين 3×2 و 4×2</string>
     <string name="wave_widget_recently_played">تم تشغيلها مؤخرًا</string>
     <string name="wave_widget_coming_next">التالي</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">الأخيرة</string>
     <string name="wave_widget_playlist_most_played">الأكثر تشغيلًا</string>
     <string name="wave_widget_preview_title">Midnight Current</string>
-    <string name="wave_widget_preview_artist">راديو لاست ويڤ</string>
+    <string name="wave_widget_preview_artist">راديو SoundDrop</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -51,7 +51,7 @@
     <string name="update_available">يتوفر تحديث</string>
     <string name="update">تحديث</string>
     <string name="dismiss_update">إغلاق التحديث</string>
-    <string name="update_ready_to_install">LastWave v%1$s جاهز للتثبيت</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s جاهز للتثبيت</string>
     <!-- Settings -->
     <string name="settings">الإعدادات</string>
     <string name="settings_section_language">اللغة</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">الافتراضي</string>
     <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal الأصلي</string>
     <string name="app_icon_desktop">سطح المكتب</string>
-    <string name="app_icon_desktop_sub">إصدار مشغل سطح المكتب من لاست ويڤ</string>
+    <string name="app_icon_desktop_sub">إصدار مشغل سطح المكتب من SoundDrop</string>
     <string name="app_icon_white">أبيض نقي</string>
     <string name="app_icon_white_sub">شعار أبيض بخطوط شريطية سوداء</string>
     <string name="app_icon_black">أسود سبجي</string>
     <string name="app_icon_black_sub">شعار أسود بخطوط شريطية بيضاء</string>
-    <string name="settings_lastwave_theme">سمة لاست ويڤ المميزة</string>
+    <string name="settings_lastwave_theme">سمة SoundDrop المميزة</string>
     <string name="settings_lastwave_theme_sub">لوحة ألوان مخصصة للشعار • Electric Lime &amp; Obsidian Teal</string>
     <string name="settings_amoled">وضع AMOLED</string>
     <string name="settings_amoled_sub">خلفية سوداء خالصة</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">إبقاء الشاشة مستيقظة على كلمات الأغاني</string>
     <string name="settings_keep_lyrics_screen_awake_desc">منع الشاشة من الانطفاء أثناء عرض كلمات الأغاني</string>
     <string name="settings_stop_on_recents">إيقاف التشغيل عند السحب بعيدًا</string>
-    <string name="settings_stop_on_recents_on">إزالة لاست ويڤ من التطبيقات الأخيرة يوقف التشغيل</string>
+    <string name="settings_stop_on_recents_on">إزالة SoundDrop من التطبيقات الأخيرة يوقف التشغيل</string>
     <string name="settings_stop_on_recents_off">يستمر التشغيل في الخلفية بعد مغادرة التطبيقات الأخيرة</string>
     <string name="settings_pause_on_zero_volume">إيقاف التشغيل مؤقتًا عند مستوى الصوت 0</string>
     <string name="settings_pause_on_zero_volume_desc">إيقاف التشغيل مؤقتًا تلقائيًا عندما يصل مستوى صوت الوسائط إلى 0</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">آخر مسح %1$s • تم تحرير %2$s</string>
     <string name="storage_cache_limit">حد حجم ذاكرة التخزين المؤقت</string>
     <string name="storage_cache_limit_summary">حد ذاكرة التخزين المؤقت المحدد: %1$s • الحد الأقصى المتاح: %2$s. تُزال أقدم العناصر المخزنة مؤقتًا عند الحاجة; ولا تشمل التنزيلات.</string>
-    <string name="storage_quality_note">تستخدم صور الأغلفة صورًا مصغرة أصغر على بيانات الجوال. إذا كان الغلاف عالي الدقة مخزنًا مؤقتًا بالفعل، يعيد لاست ويڤ استخدامه دون تنزيله مرة أخرى.</string>
+    <string name="storage_quality_note">تستخدم صور الأغلفة صورًا مصغرة أصغر على بيانات الجوال. إذا كان الغلاف عالي الدقة مخزنًا مؤقتًا بالفعل، يعيد SoundDrop استخدامه دون تنزيله مرة أخرى.</string>
     <string name="storage_clear_cache">مسح ذاكرة التخزين المؤقت</string>
     <string name="storage_clear_cache_title">هل تريد مسح صور الأغلفة والصوت المخزنة مؤقتًا؟</string>
     <string name="storage_clear_cache_message">يؤدي هذا إلى إزالة صور الأغلفة والصوت المبثوث المخزنة مؤقتًا. ستبقى الموسيقى التي تم تنزيلها على جهازك.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">التحقق من التحديثات</string>
     <string name="settings_source_code">الشيفرة المصدرية</string>
     <string name="settings_desktop_app">تنزيل تطبيق سطح المكتب</string>
-    <string name="about_made_by">من إعداد فريق لاست ويڤ</string>
+    <string name="about_made_by">من إعداد فريق SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">إلغاء</string>
     <string name="common_done">تم</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">سيؤدي هذا إلى إزالة بيانات الاعتماد والقوائم والبيانات المخزنة. لا يمكن التراجع.</string>
     <string name="dialog_clear_all_confirm">مسح الكل</string>
     <string name="dialog_disconnect_yt_title">قطع اتصال YouTube Music؟</string>
-    <string name="dialog_disconnect_yt_text">القوائم المنعكسة في حسابك تبقى، لكن LastWave يتوقف عن المزامنة وينسى الاتصال.</string>
+    <string name="dialog_disconnect_yt_text">القوائم المنعكسة في حسابك تبقى، لكن SoundDrop يتوقف عن المزامنة وينسى الاتصال.</string>
     <string name="dialog_logout_title">تسجيل الخروج من Last.fm؟</string>
     <string name="dialog_logout_text">ستبقى قوائمك وبياناتك المخزنة.</string>
     <!-- Settings Search -->
@@ -726,7 +726,7 @@
     <string name="menu_start_mix_short">بدء مزيج</string>
     <string name="menu_audio_details">تفاصيل الصوت</string>
     <string name="menu_cast_short">بث</string>
-    <string name="settings_jam_title">لاست ويڤ Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">استمعوا معًا في الوقت الفعلي \u2022 استضف أو انضم باستخدام رمز</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">الأحدث أولاً</string>
@@ -1047,7 +1047,7 @@
     <string name="set_lfm_disc_title">هل تريد قطع الاتصال بـ Last.fm؟</string>
     <string name="set_lfm_disc_text">توقف الخربشات العالمية. تتحول إحصائياتك إلى سجل الاستماع المحلي - ولا يتم حذف أي شيء.</string>
     <string name="set_lfm_disc_btn">قطع الاتصال</string>
-    <string name="set_about_title">لاست ويڤ</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">لون مخصص</string>
     <string name="set_hue">هوى</string>
     <string name="set_sat">التشبع</string>
@@ -1056,7 +1056,7 @@
     <string name="set_eq_enable">تمكين المعادل</string>
     <string name="set_eq_custom">مخصص</string>
     <string name="set_yt_channel">قناة يوتيوب</string>
-    <string name="set_yt_channel_sub">اختر مكتبة القناة والإعجابات والسجل الذي يستخدمه LastWave</string>
+    <string name="set_yt_channel_sub">اختر مكتبة القناة والإعجابات والسجل الذي يستخدمه SoundDrop</string>
     <string name="set_yt_loading">جارٍ تحميل القنوات…</string>
     <string name="set_yt_empty_title">لم يتم العثور على قنوات</string>
     <string name="set_yt_empty_sub">تحقق من اتصالك، ثم حاول مرة أخرى.</string>
@@ -1094,18 +1094,18 @@
     <string name="set_usb_old">يتطلب أندرويد 10 أو أحدث</string>
     <string name="set_usb_on">قم بتوجيه usbdevfs إلى DAC • يقوم Bit-Perfect بتشغيل هذا تلقائيًا</string>
     <string name="set_usb_off">متوقف • يحتاج إلى USB DAC وBit-Perfect (أو هذا التبديل)</string>
-    <string name="set_yt_hist_on">في • الأغاني التي تستمع إليها في LastWave، بما في ذلك الأغاني التي لا تفقد البيانات والتنزيلات، تظهر في سجل YouTube Music الخاص بك</string>
-    <string name="set_yt_hist_off">متوقف • يبقى الاستماع في LastWave خارج سجل YouTube Music الخاص بك</string>
+    <string name="set_yt_hist_on">في • الأغاني التي تستمع إليها في SoundDrop، بما في ذلك الأغاني التي لا تفقد البيانات والتنزيلات، تظهر في سجل YouTube Music الخاص بك</string>
+    <string name="set_yt_hist_off">متوقف • يبقى الاستماع في SoundDrop خارج سجل YouTube Music الخاص بك</string>
     <string name="set_discord_title">وجود الخلاف الغني</string>
     <string name="set_discord_on">على • عرض المسار والجودة والغلاف الخاص بك على ملف تعريف Discord الخاص بك</string>
-    <string name="set_discord_off">متوقف • يظل LastWave خارج ملفك الشخصي على Discord</string>
+    <string name="set_discord_off">متوقف • يظل SoundDrop خارج ملفك الشخصي على Discord</string>
     <string name="set_discord_paused_title">العرض عند الإيقاف المؤقت</string>
     <string name="set_discord_paused_on">مفعّل • تبقى بطاقة الإيقاف المؤقت ظاهرة لمدة تصل إلى 10 دقائق</string>
     <string name="set_discord_paused_off">متوقف • تختفي البطاقة بمجرد الإيقاف المؤقت</string>
-    <string name="set_tg_sub">انضم إلى @clashprojects على Telegram</string>
+    <string name="set_tg_sub">انضم إلى @xaero_community على Telegram</string>
     <string name="set_discord_support">دعم الخلاف</string>
     <string name="set_discord_support_sub">انضم إلى مجتمع Discord الخاص بنا</string>
-    <string name="set_more_apps_sub">انضم إلى @MaterialYouApp على Telegram</string>
+    <string name="set_more_apps_sub">انضم إلى Kurogane Labs على Telegram</string>
     <string name="toast_no_browser_tg">لا يتوفر متصفح متوافق أو تطبيق Telegram</string>
     <string name="toast_no_browser">لا يوجد متصفح متوافق متاح</string>
     <string name="toast_no_browser_plain">لا يوجد متصفح متاح</string>
@@ -1127,9 +1127,9 @@
     <string name="toast_sync_fail">فشلت مزامنة قائمة التشغيل: %1$s</string>
     <string name="toast_synced">قائمة (قوائم) التشغيل %1$d التي تمت مزامنتها من JSON المحلي</string>
     <string name="toast_restored">تمت استعادة %1$d قائمة (قوائم) التشغيل%2$s</string>
-    <string name="toast_newer_backup">تم إنشاء هذه النسخة الاحتياطية باستخدام إصدار أحدث من LastWave</string>
-    <string name="toast_not_backup">لا يبدو هذا الملف كنسخة احتياطية LastWave</string>
-    <string name="toast_not_json">هذه ليست نسخة احتياطية LastWave أو قائمة تشغيل JSON</string>
+    <string name="toast_newer_backup">تم إنشاء هذه النسخة الاحتياطية باستخدام إصدار أحدث من SoundDrop</string>
+    <string name="toast_not_backup">لا يبدو هذا الملف كنسخة احتياطية SoundDrop</string>
+    <string name="toast_not_json">هذه ليست نسخة احتياطية SoundDrop أو قائمة تشغيل JSON</string>
     <string name="toast_empty_file">الملف المحدد فارغ أو غير قابل للقراءة</string>
     <string name="toast_restore_fail">فشلت الاستعادة: %1$s</string>
     <string name="toast_restore_read">خطأ في استعادة القراءة: %1$s</string>
@@ -1359,7 +1359,7 @@
     <string name="lyshare_mode_lyrics">كلمات</string>
     <string name="lyshare_action_share">مشاركة</string>
     <string name="lyshare_action_save">حفظ</string>
-    <string name="lyshare_saved_to_gallery">تم الحفظ في Pictures/LastWave</string>
+    <string name="lyshare_saved_to_gallery">تم الحفظ في Pictures/SoundDrop</string>
     <string name="lyshare_save_failed">تعذر حفظ الصورة</string>
     <string name="lyshare_share_failed">تعذر مشاركة الصورة</string>
     <string name="lyshare_button_cd">مشاركة الكلمات</string>
@@ -1374,7 +1374,7 @@
     <string name="lyshare_color_white">أبيض</string>
     <string name="lyshare_color_black">أسود</string>
     <string name="lyshare_color_accent">لون مميز</string>
-    <string name="lyshare_color_brand">ليموني LastWave</string>
+    <string name="lyshare_color_brand">ليموني SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">محدد، السطر %1$d من %2$d</string>
     <string name="lyshare_accessibility_line_unselected">السطر %1$d من %2$d</string>
     <!-- Remaining screen strings -->
@@ -1496,8 +1496,8 @@
     <string name="autoeq_gain_label">الكسب (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">موازن الصوت التلقائي</string>
-    <string name="signal_detail_autoeq">تصحيح يطبقه لاست ويڤ (يغير العينات، مع استمرار تجاوز مازج اندرويد)</string>
-    <string name="signal_verdict_direct_eq">تم تجاوز مازج اندرويد. يطبق لاست ويڤ تصحيح موازن الصوت التلقائي الخاص بك، ثم تذهب العينات مباشرة إلى HAL.</string>
+    <string name="signal_detail_autoeq">تصحيح يطبقه SoundDrop (يغير العينات، مع استمرار تجاوز مازج اندرويد)</string>
+    <string name="signal_verdict_direct_eq">تم تجاوز مازج اندرويد. يطبق SoundDrop تصحيح موازن الصوت التلقائي الخاص بك، ثم تذهب العينات مباشرة إلى HAL.</string>
     <string name="signal_direct_eq">مباشر + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">التوصيات</string>
@@ -1522,7 +1522,7 @@
     <string name="recognize_identifying">جارٍ التعرف…</string>
     <string name="recognize_cancel">إلغاء</string>
     <string name="recognize_close">إغلاق</string>
-    <string name="recognize_search">البحث في لاست ويڤ</string>
+    <string name="recognize_search">البحث في SoundDrop</string>
     <string name="recognize_error_playback">تعذّر فتح هذه الأغنية. تحقّق من اتصالك وحاول مرة أخرى.</string>
     <string name="recognize_retry">حاول مرة أخرى</string>
     <string name="recognize_open_settings">فتح الإعدادات</string>

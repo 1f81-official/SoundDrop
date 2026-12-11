@@ -140,7 +140,7 @@ internal class PlaybackLibraryCallback(
                                             .build(),
                                         MediaBrowserCompat.MediaItem.FLAG_PLAYABLE,
                                     )
-                                }.let { OriginOsMusicCard.singlePage(it, "Nothing playing", "Play something in LastWave") }
+                                }.let { OriginOsMusicCard.singlePage(it, "Nothing playing", "Play something in SoundDrop") }
                                 OriginOsMusicCard.LIST_FAVORITE -> OriginOsMusicCard.singlePage(
                                     withContext(Dispatchers.IO) {
                                         service.androidAutoLibrary.loadChildren(AndroidAutoMediaLibrary.PLAYLISTS_ID, state)
@@ -153,7 +153,7 @@ internal class PlaybackLibraryCallback(
                                         service.androidAutoLibrary.loadChildren(AndroidAutoMediaLibrary.DOWNLOADS_ID, state)
                                     },
                                     "No downloads",
-                                    "Music downloaded in LastWave shows here",
+                                    "Music downloaded in SoundDrop shows here",
                                 )
                             }
                         }

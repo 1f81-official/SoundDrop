@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"یک یا چند لیست پخش را انتخاب کنید"</string>
     <string name="set_quality_hint" formatted="false">"کیفیت مورد نظر را برای این اتصال انتخاب کنید"</string>
     <string name="player_choose_video" formatted="false">"ویدیو را انتخاب کنید"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects در تلگرام"</string>
-    <string name="profile_clashprojects_support" formatted="false">"پشتیبانی از ClashProjects"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"بستن ویدیو"</string>
     <string name="player_close_video_show_album_art" formatted="false">"بستن ویدیو، نمایش هنر آلبوم"</string>
     <string name="profile_community_and_discussions" formatted="false">"بحث های انجمن &amp;"</string>
@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"هندوستان"</string>
     <string name="player_intensity" formatted="false">"شدت"</string>
     <string name="profile_join_support" formatted="false">"به پشتیبانی بپیوندید"</string>
-    <string name="set_sync_library_sub" formatted="false">"کتابخانه YT Music خود را با LastWave همگام نگه دارید"</string>
+    <string name="set_sync_library_sub" formatted="false">"کتابخانه YT Music خود را با SoundDrop همگام نگه دارید"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm فقط اجازه می دهد تا از طریق یک جلسه امضا شده اسکروب کنید، و تنها راه برای دریافت آن بدون مرورگر، رمز عبور است. یک بار، مستقیماً از طریق HTTPS به Last.fm ارسال می‌شود و هرگز ذخیره نمی‌شود."</string>
     <string name="set_sync_retry" formatted="false">"آخرین پاس ناموفق - به طور خودکار دوباره امتحان می شود"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"عبارت آوازی اصلی · 300–3200 هرتز"</string>
     <string name="player_likely_match" formatted="false">" • تطابق احتمالی"</string>
     <string name="player_linked" formatted="false">"پیوند داده شده است"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20 کیلوهرتز باز"</string>
     <string name="player_lyrics_options" formatted="false">"گزینه های متن ترانه"</string>
     <string name="common_lyrics_style" formatted="false">"سبک شعر"</string>
-    <string name="profile_material_you_apps" formatted="false">"برنامه های Material You"</string>
-    <string name="profile_material_you_channel" formatted="false">"کانال متریال شما"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"به حداقل رساندن به Now Playing"</string>
     <string name="set_more_from_us" formatted="false">"بیشتر از ما"</string>
     <string name="common_music_haptics" formatted="false">"موسیقی هپتیک"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">فعال و متصل</string>
     <string name="addon_active_connected_info">فعال و متصل • %1$s</string>
     <string name="lyrics_contribute">مشارکت در اشعار</string>
-    <string name="lyrics_contribute_on">اشعار و کد آهنگ های همگام سازی شده را که برنامه پیدا می کند با متن ترانه LastWave به اشتراک بگذارید</string>
+    <string name="lyrics_contribute_on">اشعار و کد آهنگ های همگام سازی شده را که برنامه پیدا می کند با متن ترانه SoundDrop به اشتراک بگذارید</string>
     <string name="lyrics_contribute_off">هیچ چیز مشترک نیست</string>
     <string name="jiosaavn_enabled_sub">فعال • بازگشتی اصلی JioSaavn</string>
     <string name="jiosaavn_disabled_sub">غیر فعال • JioSaavn استفاده نخواهد شد</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">داده های محلی ListenBrainz -&gt;</string>
     <string name="stats_import_hint">گوش های ListenBrainz خود را مستقیماً به آمار محلی وارد کنید.</string>
     <string name="stats_empty">گوش دادن بعدی شما داستان را شروع می کند</string>
-    <string name="stats_empty_local">موسیقی را با LastWave پخش کنید یا تاریخچه ListenBrainz خود را از تنظیمات -&gt; Scrobblers -&gt; ListenBrainz ذخیره کنید.</string>
+    <string name="stats_empty_local">موسیقی را با SoundDrop پخش کنید یا تاریخچه ListenBrainz خود را از تنظیمات -&gt; Scrobblers -&gt; ListenBrainz ذخیره کنید.</string>
     <string name="stats_empty_remote">در این محدوده هیچ گوشه‌ای با تاریخ وجود ندارد. همه زمان ها را امتحان کنید یا منبع دیگری را انتخاب کنید.</string>
     <string name="stats_timeline">جدول زمانی گوش دادن</string>
     <string name="stats_bar_hint">روی یک نوار ضربه بزنید تا ارزش آن را ببینید</string>

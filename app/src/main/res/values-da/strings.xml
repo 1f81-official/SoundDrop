@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">LastWave Afspiller</string>
+    <string name="widget_name">SoundDrop Afspiller</string>
     <string name="widget_description">Artwork, spordetaljer og afspilningskontrol for hver medieapp</string>
-    <string name="widget_obsidian_name">LastWave Obsidiansk Glas</string>
+    <string name="widget_obsidian_name">SoundDrop Obsidiansk Glas</string>
     <string name="widget_obsidian_description">Frosted obsidian glas spiller med gennemskinnelig dybde og krystal rand</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave Strip · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Strip · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Full-cover spiller med lignende, tidligere, spille, næste og shuffle; ændre størrelse mellem 3×1 og 4×1</string>
-    <string name="wave_widget_glass_name">LastWave Glas · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop Glas · 2×2</string>
     <string name="wave_widget_glass_description">En firkantet glasafspiller med dækfarver, fremskridt og afspilningskontrol</string>
-    <string name="wave_widget_circular_name">LastWave Wave Cirkulær · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Wave Cirkulær · 2×2</string>
     <string name="wave_widget_circular_description">En fast cirkulær dækning med en bølge ring og tidligere, spille og næste kontrol</string>
-    <string name="wave_widget_library_name">LastWave Biblioteks Gitter</string>
+    <string name="wave_widget_library_name">SoundDrop Biblioteks Gitter</string>
     <string name="wave_widget_library_description">Nu spiller, fire nyere spor og hurtig adgang; ændre størrelse mellem 3×2 og 4×2</string>
     <string name="wave_widget_recently_played">Senest afspillet</string>
     <string name="wave_widget_coming_next">Kommer næste</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Seneste</string>
     <string name="wave_widget_playlist_most_played">Mest spillede</string>
     <string name="wave_widget_preview_title">Midnat Aktuel</string>
-    <string name="wave_widget_preview_artist">LastWave Radio</string>
+    <string name="wave_widget_preview_artist">SoundDrop Radio</string>
     <string name="wave_widget_preview_next_one">Efterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Lav Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Bue</string>
@@ -51,7 +51,7 @@
     <string name="update_available">Opdatering Tilgængelig</string>
     <string name="update">Opdater</string>
     <string name="dismiss_update">Afvis opdatering</string>
-    <string name="update_ready_to_install">LastWave v%1$s er klar til at installere</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s er klar til at installere</string>
     <!-- Settings -->
     <string name="settings">Indstillinger</string>
     <string name="settings_section_language">Sprog</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">Standard</string>
     <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Teal</string>
     <string name="app_icon_desktop">Skrivebord</string>
-    <string name="app_icon_desktop_sub">LastWave Desktop afspiller udgave</string>
+    <string name="app_icon_desktop_sub">SoundDrop Desktop afspiller udgave</string>
     <string name="app_icon_white">Ren Hvid</string>
     <string name="app_icon_white_sub">Hvid logo med sorte strimler linjer</string>
     <string name="app_icon_black">Obsidisk Sort</string>
     <string name="app_icon_black_sub">Sort logo med hvide strimler linjer</string>
-    <string name="settings_lastwave_theme">LastWave Signaturtema</string>
+    <string name="settings_lastwave_theme">SoundDrop Signaturtema</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo palet • Electric Lime &amp; Obsidian Teal</string>
     <string name="settings_amoled">AMOLED Tilstand</string>
     <string name="settings_amoled_sub">Ren sort baggrund (kun ark tilstand)</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Hold skærmen vågen på sangtekster</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Forhindre skærmen i at slukke under visning af sangtekster</string>
     <string name="settings_stop_on_recents">Stop Afspilning Når Drejet Væk</string>
-    <string name="settings_stop_on_recents_on">Fjernelse af LastWave fra Seneste stopper afspilning</string>
+    <string name="settings_stop_on_recents_on">Fjernelse af SoundDrop fra Seneste stopper afspilning</string>
     <string name="settings_stop_on_recents_off">Afspilning fortsætter i baggrunden efter at have forladt de seneste</string>
     <string name="settings_pause_on_zero_volume">Pause afspilning ved lydstyrke 0</string>
     <string name="settings_pause_on_zero_volume_desc">Afbryd automatisk afspilning når medielydningen når 0</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">Senest ryddet %1$s • %2$s frigjort</string>
     <string name="storage_cache_limit">Cache størrelse grænse</string>
     <string name="storage_cache_limit_summary">Valgte cache grænse: %1$s • Maksimal tilgængelig: %2$s. Ældste cachede elementer fjernes efter behov; downloads er ekskluderet.</string>
-    <string name="storage_quality_note">Artwork bruger mindre miniaturer på mobildata. Hvis et højtopløseligt cover allerede er cached, genbruger LastWave det uden at downloade det igen.</string>
+    <string name="storage_quality_note">Artwork bruger mindre miniaturer på mobildata. Hvis et højtopløseligt cover allerede er cached, genbruger SoundDrop det uden at downloade det igen.</string>
     <string name="storage_clear_cache">Ryd cache</string>
     <string name="storage_clear_cache_title">Ryd cachelagrede illustrationer og lyd?</string>
     <string name="storage_clear_cache_message">Dette fjerner cachede illustrationer og streamet lyd. Downloadet musik vil forblive på din enhed.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">Søg efter opdateringer</string>
     <string name="settings_source_code">Kilde Kode</string>
     <string name="settings_desktop_app">Download Desktopapp</string>
-    <string name="about_made_by">Lavet af LastWave Team</string>
+    <string name="about_made_by">Lavet af SoundDrop Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Annuller</string>
     <string name="common_done">Udført</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">Dette fjerner dine legitimationsoplysninger, spillelister, downloadede sange og cachede data. Dette kan ikke fortrydes.</string>
     <string name="dialog_clear_all_confirm">Ryd Alt</string>
     <string name="dialog_disconnect_yt_title">Afbryd YouTube-Music?</string>
-    <string name="dialog_disconnect_yt_text">Afspilningslister er allerede spejlet til din konto, men LastWave holder op med at synkronisere og glemmer forbindelsen.</string>
+    <string name="dialog_disconnect_yt_text">Afspilningslister er allerede spejlet til din konto, men SoundDrop holder op med at synkronisere og glemmer forbindelsen.</string>
     <string name="dialog_logout_title">Log ud fra Last.fm?</string>
     <string name="dialog_logout_text">Dine afspilningslister og cachelagrede data vil blive gemt.</string>
     <!-- Settings Search -->
@@ -722,7 +722,7 @@
     <string name="menu_start_mix_short">Start et mix</string>
     <string name="menu_audio_details">Lyd detaljer</string>
     <string name="menu_cast_short">Cast</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Lyt sammen i realtid \u2022 Host eller deltag med kode</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Nyeste først</string>
@@ -1043,7 +1043,7 @@
     <string name="set_lfm_disc_title">Afbryd Last.fm?</string>
     <string name="set_lfm_disc_text">Global scrobbles pause. Din statistik skifter til lokal lyttehistorik - intet slettes.</string>
     <string name="set_lfm_disc_btn">Afbryd</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Brugerdefineret Farve</string>
     <string name="set_hue">Farvetone</string>
     <string name="set_sat">Farvemætning</string>
@@ -1052,7 +1052,7 @@
     <string name="set_eq_enable">Aktiver Equalizer</string>
     <string name="set_eq_custom">Tilpasset</string>
     <string name="set_yt_channel">YouTube Kanal</string>
-    <string name="set_yt_channel_sub">Vælg hvilken kanal bibliotek, kan lide &amp; historie LastWave bruger</string>
+    <string name="set_yt_channel_sub">Vælg hvilken kanal bibliotek, kan lide &amp; historie SoundDrop bruger</string>
     <string name="set_yt_loading">Indlæser kanal…</string>
     <string name="set_yt_empty_title">Ingen kanaler fundet</string>
     <string name="set_yt_empty_sub">Tjek din forbindelse, og prøv igen.</string>
@@ -1090,15 +1090,15 @@
     <string name="set_usb_old">Kræver Android 10 eller nyere</string>
     <string name="set_usb_on">Direkte usbdevfs til DAC • Bit-Perfect engagerer dette automatisk</string>
     <string name="set_usb_off">Slukket • Har brug for en USB DAC og Bit-Perfect (eller dette skifter)</string>
-    <string name="set_yt_hist_on">På • sange du lytter til i LastWave, herunder tabsfri &amp; downloads, vises i din YouTube-musikhistorie</string>
-    <string name="set_yt_hist_off">Slukket • lytter i LastWave forbliver ud af din YouTube Musik historie</string>
+    <string name="set_yt_hist_on">På • sange du lytter til i SoundDrop, herunder tabsfri &amp; downloads, vises i din YouTube-musikhistorie</string>
+    <string name="set_yt_hist_off">Slukket • lytter i SoundDrop forbliver ud af din YouTube Musik historie</string>
     <string name="set_discord_title">Discord Rig Tilstedeværelse</string>
     <string name="set_discord_on">På • dit spor, kvalitet og omslag på din Discord profil</string>
-    <string name="set_discord_off">Slukket • LastWave forbliver fra din Discord profil</string>
+    <string name="set_discord_off">Slukket • SoundDrop forbliver fra din Discord profil</string>
     <string name="set_discord_paused_title">Vis Når Pause</string>
     <string name="set_discord_paused_on">På • et Pauset kort forbliver op i op til 10 minutter</string>
     <string name="set_discord_paused_off">Slukket • kortet ryddes, så snart du holder pause</string>
-    <string name="set_tg_sub">Tilmeld dig @clashprojects på Telegram</string>
+    <string name="set_tg_sub">Tilmeld dig @xaero_community på Telegram</string>
     <string name="set_discord_support">Discord Support</string>
     <string name="set_discord_support_sub">Tilmeld dig vores Discord fællesskab</string>
     <string name="set_more_apps_sub">Tilmeld dig @MaterialeYouApp på Telegram</string>
@@ -1123,9 +1123,9 @@
     <string name="toast_sync_fail">Synkronisering af spilleliste mislykkedes: %1$s</string>
     <string name="toast_synced">Synkroniserede %1$d afspilningsliste(r) fra lokal JSON</string>
     <string name="toast_restored">Gendannede %1$d playlist(er)%2$s</string>
-    <string name="toast_newer_backup">Denne sikkerhedskopi blev lavet med en nyere version af LastWave</string>
-    <string name="toast_not_backup">Den fil ligner ikke en LastWave backup</string>
-    <string name="toast_not_json">Det er ikke en LastWave backup eller afspilningsliste JSON</string>
+    <string name="toast_newer_backup">Denne sikkerhedskopi blev lavet med en nyere version af SoundDrop</string>
+    <string name="toast_not_backup">Den fil ligner ikke en SoundDrop backup</string>
+    <string name="toast_not_json">Det er ikke en SoundDrop backup eller afspilningsliste JSON</string>
     <string name="toast_empty_file">Valgte fil er tom eller ulæselig</string>
     <string name="toast_restore_fail">Gendannelse mislykkedes: %1$s</string>
     <string name="toast_restore_read">Gendan læsefejl: %1$s</string>
@@ -1355,7 +1355,7 @@
     <string name="lyshare_mode_lyrics">Sangtekster</string>
     <string name="lyshare_action_share">Del</string>
     <string name="lyshare_action_save">Gem</string>
-    <string name="lyshare_saved_to_gallery">Gemt i billeder/LastWave</string>
+    <string name="lyshare_saved_to_gallery">Gemt i billeder/SoundDrop</string>
     <string name="lyshare_save_failed">Billedet kunne ikke gemmes</string>
     <string name="lyshare_share_failed">Kunne ikke dele billede</string>
     <string name="lyshare_button_cd">Del sangtekster</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">Hvid</string>
     <string name="lyshare_color_black">Sort</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">Lime Af LastWave</string>
+    <string name="lyshare_color_brand">Lime Af SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">Valgt, linje %1$d af %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Linje %1$d af %2$d</string>
     <!-- Remaining screen strings -->
@@ -1492,8 +1492,8 @@
     <string name="autoeq_gain_label">Forstærkning (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Korrektion anvendt af LastWave (ændrer prøverne, Android mixer stadig omgået)</string>
-    <string name="signal_verdict_direct_eq">Android mixer omgået. LastWave anvender din AutoEQ korrektion, så prøverne går direkte til HAL.</string>
+    <string name="signal_detail_autoeq">Korrektion anvendt af SoundDrop (ændrer prøverne, Android mixer stadig omgået)</string>
+    <string name="signal_verdict_direct_eq">Android mixer omgået. SoundDrop anvender din AutoEQ korrektion, så prøverne går direkte til HAL.</string>
     <string name="signal_direct_eq">DIREKTE + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Anbefalinger</string>
@@ -1518,7 +1518,7 @@
     <string name="recognize_identifying">Identifikation…</string>
     <string name="recognize_cancel">Annuller</string>
     <string name="recognize_close">Luk</string>
-    <string name="recognize_search">Søg i LastWave</string>
+    <string name="recognize_search">Søg i SoundDrop</string>
     <string name="recognize_error_playback">Denne sang kunne ikke åbnes. Tjek din forbindelse og prøv igen.</string>
     <string name="recognize_retry">Prøv igen</string>
     <string name="recognize_open_settings">Åbn indstillinger</string>

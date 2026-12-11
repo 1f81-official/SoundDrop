@@ -129,7 +129,7 @@ fun WrappedHeader(
             if (showChapter) {
                 Image(
                     painter = painterResource(R.drawable.wrapped_logo_default),
-                    contentDescription = "LastWave",
+                    contentDescription = "SoundDrop",
                     modifier = Modifier.size(26.dp),
                 )
                 Text(

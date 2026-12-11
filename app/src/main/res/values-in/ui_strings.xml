@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Pilih satu atau lebih daftar putar"</string>
     <string name="set_quality_hint" formatted="false">"Pilih kualitas yang diinginkan untuk koneksi ini"</string>
     <string name="player_choose_video" formatted="false">"Pilih video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects di Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Dukungan Proyek Clash"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Tutup videonya"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Tutup video, tampilkan sampul album"</string>
     <string name="profile_community_and_discussions" formatted="false">"Diskusi komunitas &amp;"</string>
@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"India"</string>
     <string name="player_intensity" formatted="false">"Intensitas"</string>
     <string name="profile_join_support" formatted="false">"Bergabunglah dengan Dukungan"</string>
-    <string name="set_sync_library_sub" formatted="false">"Jaga agar perpustakaan Musik YT Anda tetap sinkron dengan LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Jaga agar perpustakaan Musik YT Anda tetap sinkron dengan SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm hanya memungkinkan scrobbling melalui sesi yang ditandatangani, dan satu-satunya cara untuk mendapatkannya tanpa browser adalah dengan kata sandi Anda. Itu dikirim sekali, langsung ke Last.fm melalui HTTPS, dan tidak pernah disimpan."</string>
     <string name="set_sync_retry" formatted="false">"Pass terakhir gagal — akan mencoba lagi secara otomatis"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Frase vokal utama · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • kemungkinan besar cocok"</string>
     <string name="player_linked" formatted="false">"Tertaut"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Terbuka"</string>
     <string name="player_lyrics_options" formatted="false">"Pilihan lirik"</string>
     <string name="common_lyrics_style" formatted="false">"Gaya lirik"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materi Aplikasi Anda"</string>
-    <string name="profile_material_you_channel" formatted="false">"Materi yang Anda Saluran"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimalkan ke Sedang Diputar"</string>
     <string name="set_more_from_us" formatted="false">"Lebih banyak dari kami"</string>
     <string name="common_music_haptics" formatted="false">"Haptik Musik"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Aktif dan terhubung</string>
     <string name="addon_active_connected_info">Aktif dan terhubung • %1$s</string>
     <string name="lyrics_contribute">Sumbang lirik</string>
-    <string name="lyrics_contribute_on">Bagikan lirik dan kode lagu yang disinkronkan yang ditemukan aplikasi dengan Lirik LastWave</string>
+    <string name="lyrics_contribute_on">Bagikan lirik dan kode lagu yang disinkronkan yang ditemukan aplikasi dengan Lirik SoundDrop</string>
     <string name="lyrics_contribute_off">Tidak ada yang dibagikan</string>
     <string name="jiosaavn_enabled_sub">Diaktifkan • penggantian JioSaavn asli</string>
     <string name="jiosaavn_disabled_sub">Dinonaktifkan • JioSaavn tidak akan digunakan</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Data lokal</string>
     <string name="stats_import_hint">Impor pendengaran ListenBrainz Anda langsung ke statistik Lokal.</string>
     <string name="stats_empty">Mendengarkan Anda berikutnya akan memulai ceritanya</string>
-    <string name="stats_empty_local">Putar musik di LastWave, atau simpan riwayat ListenBrainz Anda dari Pengaturan -&gt; Scrobbler -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Putar musik di SoundDrop, atau simpan riwayat ListenBrainz Anda dari Pengaturan -&gt; Scrobbler -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Tidak ada lagu yang didengarkan bertanggal dalam rentang ini. Coba Sepanjang Waktu atau pilih sumber lain.</string>
     <string name="stats_timeline">Garis waktu mendengarkan</string>
     <string name="stats_bar_hint">Ketuk bilah untuk melihat nilainya</string>

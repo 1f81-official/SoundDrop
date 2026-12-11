@@ -22,20 +22,20 @@ class NowPlayingComplicationService : SuspendingComplicationDataSourceService() 
         val icon = MonochromaticImage.Builder(Icon.createWithResource(this, R.drawable.ic_tile_music)).build()
         return when (type) {
             ComplicationType.SHORT_TEXT -> ShortTextComplicationData.Builder(
-                text = PlainComplicationText.Builder("LastWave").build(),
-                contentDescription = PlainComplicationText.Builder("LastWave Now Playing").build(),
+                text = PlainComplicationText.Builder("SoundDrop").build(),
+                contentDescription = PlainComplicationText.Builder("SoundDrop Now Playing").build(),
             ).setMonochromaticImage(icon).build()
 
             ComplicationType.LONG_TEXT -> LongTextComplicationData.Builder(
-                text = PlainComplicationText.Builder("LastWave").build(),
-                contentDescription = PlainComplicationText.Builder("LastWave Now Playing").build(),
+                text = PlainComplicationText.Builder("SoundDrop").build(),
+                contentDescription = PlainComplicationText.Builder("SoundDrop Now Playing").build(),
             ).setTitle(PlainComplicationText.Builder("Now Playing").build())
                 .setMonochromaticImage(icon)
                 .build()
 
             ComplicationType.MONOCHROMATIC_IMAGE -> MonochromaticImageComplicationData.Builder(
                 monochromaticImage = icon,
-                contentDescription = PlainComplicationText.Builder("LastWave").build(),
+                contentDescription = PlainComplicationText.Builder("SoundDrop").build(),
             ).build()
 
             else -> null
@@ -51,7 +51,7 @@ class NowPlayingComplicationService : SuspendingComplicationDataSourceService() 
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
         val icon = MonochromaticImage.Builder(Icon.createWithResource(this, R.drawable.ic_tile_music)).build()
-        val titleText = if (state.title.isNotBlank()) state.title else "LastWave"
+        val titleText = if (state.title.isNotBlank()) state.title else "SoundDrop"
         val artistText = if (state.artist.isNotBlank()) state.artist else "Tap to open"
 
         return when (request.complicationType) {
@@ -74,7 +74,7 @@ class NowPlayingComplicationService : SuspendingComplicationDataSourceService() 
 
             ComplicationType.MONOCHROMATIC_IMAGE -> MonochromaticImageComplicationData.Builder(
                 monochromaticImage = icon,
-                contentDescription = PlainComplicationText.Builder("Open LastWave").build(),
+                contentDescription = PlainComplicationText.Builder("Open SoundDrop").build(),
             )
                 .setTapAction(tapIntent)
                 .build()

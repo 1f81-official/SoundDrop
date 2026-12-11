@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"재생목록을 하나 이상 선택하세요"</string>
     <string name="set_quality_hint" formatted="false">"이 연결에 선호하는 음질을 선택하세요"</string>
     <string name="player_choose_video" formatted="false">"동영상 선택"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"Telegram의 @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects 지원"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"동영상 닫기"</string>
     <string name="player_close_video_show_album_art" formatted="false">"동영상 닫고 앨범 아트 표시"</string>
     <string name="profile_community_and_discussions" formatted="false">"커뮤니티 &amp; 토론"</string>
@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"인도"</string>
     <string name="player_intensity" formatted="false">"강도"</string>
     <string name="profile_join_support" formatted="false">"지원에 참여하세요"</string>
-    <string name="set_sync_library_sub" formatted="false">"YT Music 라이브러리를 LastWave와 동기화 상태로 유지하세요"</string>
+    <string name="set_sync_library_sub" formatted="false">"YT Music 라이브러리를 SoundDrop와 동기화 상태로 유지하세요"</string>
     <string name="player_kick_cue_value_ms">"킥 큐 +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm는 서명된 세션을 통한 스크롤만 허용하며, 브라우저 없이 이를 얻을 수 있는 유일한 방법은 비밀번호를 사용하는 것입니다. HTTPS를 통해 Last.fm로 직접 한 번 전송되며 저장되지 않습니다."</string>
     <string name="set_sync_retry" formatted="false">"마지막 패스 실패 — 자동으로 다시 시도합니다."</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"리드 보컬 프레이징 · 300~3,200Hz"</string>
     <string name="player_likely_match" formatted="false">" • 일치할 가능성이 높음"</string>
     <string name="player_linked" formatted="false">"연결됨"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz 개방"</string>
     <string name="player_lyrics_options" formatted="false">"가사 옵션"</string>
     <string name="common_lyrics_style" formatted="false">"가사 스타일"</string>
-    <string name="profile_material_you_apps" formatted="false">"머티리얼 당신 앱"</string>
-    <string name="profile_material_you_channel" formatted="false">"자료 당신 채널"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"지금 재생 중으로 최소화"</string>
     <string name="set_more_from_us" formatted="false">"우리에게서 더 많은 것"</string>
     <string name="common_music_haptics" formatted="false">"음악 햅틱"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">활성 및 연결됨</string>
     <string name="addon_active_connected_info">활성 및 연결됨 • %1$s</string>
     <string name="lyrics_contribute">가사 제공</string>
-    <string name="lyrics_contribute_on">앱이 찾은 동기화된 가사와 노래 코드를 LastWave 가사와 공유하세요</string>
+    <string name="lyrics_contribute_on">앱이 찾은 동기화된 가사와 노래 코드를 SoundDrop 가사와 공유하세요</string>
     <string name="lyrics_contribute_off">공유된 내용이 없습니다.</string>
     <string name="jiosaavn_enabled_sub">사용 설정됨 • 기본 JioSaavn 대체</string>
     <string name="jiosaavn_disabled_sub">비활성화됨 • JioSaavn이 사용되지 않습니다.</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; 로컬 데이터</string>
     <string name="stats_import_hint">ListenBrainz 청취를 로컬 통계로 직접 가져오세요.</string>
     <string name="stats_empty">다음번에 들으면 이야기가 시작됩니다</string>
-    <string name="stats_empty_local">LastWave에서 음악을 재생하거나 설정 -&gt; Scrobblers -&gt; ListenBrainz에서 ListenBrainz 기록을 저장하세요.</string>
+    <string name="stats_empty_local">SoundDrop에서 음악을 재생하거나 설정 -&gt; Scrobblers -&gt; ListenBrainz에서 ListenBrainz 기록을 저장하세요.</string>
     <string name="stats_empty_remote">이 범위에는 날짜가 지정된 청취가 없습니다. All Time을 시도하거나 다른 소스를 선택하세요.</string>
     <string name="stats_timeline">청취 타임라인</string>
     <string name="stats_bar_hint">막대를 탭하여 값을 확인하세요.</string>

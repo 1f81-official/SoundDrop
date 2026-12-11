@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"এক বা একাধিক প্লেলিস্ট বেছে নিন"</string>
     <string name="set_quality_hint" formatted="false">"এই সংযোগের জন্য পছন্দের কোয়ালিটি বেছে নিন"</string>
     <string name="player_choose_video" formatted="false">"ভিডিও বেছে নিন"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"Telegram-এ @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects সাপোর্ট"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"ভিডিও বন্ধ করুন"</string>
     <string name="player_close_video_show_album_art" formatted="false">"ভিডিও বন্ধ করুন, অ্যালবাম আর্ট দেখান"</string>
     <string name="profile_community_and_discussions" formatted="false">"কমিউনিটি ও আলোচনা"</string>
@@ -193,11 +193,11 @@
     <string name="set_india" formatted="false">"ভারত"</string>
     <string name="player_intensity" formatted="false">"তীব্রতা"</string>
     <string name="profile_join_support" formatted="false">"সাপোর্টে যোগ দিন"</string>
-    <string name="set_sync_library_sub" formatted="false">"আপনার YT Music লাইব্রেরি LastWave-এর সাথে সিঙ্ক রাখুন"</string>
+    <string name="set_sync_library_sub" formatted="false">"আপনার YT Music লাইব্রেরি SoundDrop-এর সাথে সিঙ্ক রাখুন"</string>
     <string name="player_kick_cue_value_ms">"কিক কিউ +%1$s মিলিসেকেন্ড"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm শুধুমাত্র সাইন-ইন করা সেশনের মাধ্যমে স্ক্রবলিং অনুমোদন করে, এবং ব্রাউজার ছাড়া এটি পাওয়ার একমাত্র উপায় হলো আপনার পাসওয়ার্ড ব্যবহার করা। এটি HTTPS-এর মাধ্যমে সরাসরি Last.fm-এ একবারই পাঠানো হয় এবং কোথাও সংরক্ষণ করা হয় না।"</string>
     <string name="set_sync_retry" formatted="false">"সর্বশেষ প্রচেষ্টা ব্যর্থ হয়েছে — স্বয়ংক্রিয়ভাবে পুনরায় চেষ্টা করা হবে"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"মূল কণ্ঠের ফ্রেজিং · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • সম্ভাব্য মিল"</string>
     <string name="player_linked" formatted="false">"সংযুক্ত"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz ওপেন"</string>
     <string name="player_lyrics_options" formatted="false">"লিরিক্স অপশন"</string>
     <string name="common_lyrics_style" formatted="false">"লিরিক্সের স্টাইল"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material You অ্যাপস"</string>
-    <string name="profile_material_you_channel" formatted="false">"Material You চ্যানেল"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"নাউ প্লেয়িং-এ মিনিমাইজ করুন"</string>
     <string name="set_more_from_us" formatted="false">"আমাদের কাছ থেকে আরও"</string>
     <string name="common_music_haptics" formatted="false">"মিউজিক হ্যাপটিক্স"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">সক্রিয় এবং সংযুক্ত</string>
     <string name="addon_active_connected_info">সক্রিয় এবং সংযুক্ত • %1$s</string>
     <string name="lyrics_contribute">লিরিক্স যুক্ত করুন</string>
-    <string name="lyrics_contribute_on">অ্যাপটি যে সিঙ্ক করা লিরিক্স এবং গানের কোড খুঁজে পায় তা LastWave Lyrics-এর সাথে শেয়ার করুন</string>
+    <string name="lyrics_contribute_on">অ্যাপটি যে সিঙ্ক করা লিরিক্স এবং গানের কোড খুঁজে পায় তা SoundDrop Lyrics-এর সাথে শেয়ার করুন</string>
     <string name="lyrics_contribute_off">কিছুই শেয়ার করা হয় না</string>
     <string name="jiosaavn_enabled_sub">সক্রিয় • নেটিভ JioSaavn ফলব্যাক</string>
     <string name="jiosaavn_disabled_sub">নিষ্ক্রিয় • JioSaavn ব্যবহার করা হবে না</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; লোকাল ডেটা</string>
     <string name="stats_import_hint">আপনার ListenBrainz-এর শোনার ইতিহাস সরাসরি লোকাল পরিসংখ্যানে ইম্পোর্ট করুন।</string>
     <string name="stats_empty">আপনার পরবর্তী শোনা গান থেকেই গল্পের শুরু</string>
-    <string name="stats_empty_local">LastWave-এ গান চালান, অথবা সেটিংস -&gt; স্ক্রবলার্স -&gt; ListenBrainz থেকে আপনার ListenBrainz ইতিহাস সংরক্ষণ করুন।</string>
+    <string name="stats_empty_local">SoundDrop-এ গান চালান, অথবা সেটিংস -&gt; স্ক্রবলার্স -&gt; ListenBrainz থেকে আপনার ListenBrainz ইতিহাস সংরক্ষণ করুন।</string>
     <string name="stats_empty_remote">এই সময়সীমার মধ্যে কোনো তারিখযুক্ত শোনার তথ্য নেই। সব সময় (All Time) নির্বাচন করে দেখুন অথবা অন্য কোনো উৎস বেছে নিন।</string>
     <string name="stats_timeline">শোনার টাইমলাইন</string>
     <string name="stats_bar_hint">মান দেখতে যেকোনো বারে ট্যাপ করুন</string>

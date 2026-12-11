@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">LastWave pleyeri</string>
+    <string name="widget_name">SoundDrop pleyeri</string>
     <string name="widget_description">Har bir media ilovasi uchun muqova, trek tafsilotlari va ijro boshqaruvlari</string>
-    <string name="widget_obsidian_name">LastWave Obsidian shishasi</string>
+    <string name="widget_obsidian_name">SoundDrop Obsidian shishasi</string>
     <string name="widget_obsidian_description">Yarim shaffof chuqurlik va billur hoshiyali xira obsidian shisha pleyer</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave Tasma · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Tasma · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Yoqtirish, oldingi, ijro, keyingi va aralashtirish tugmalariga ega to‘liq muqovali pleyer; o‘lchamini 3×1 dan 4×1 gacha o‘zgartirish mumkin</string>
-    <string name="wave_widget_glass_name">LastWave Shisha · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop Shisha · 2×2</string>
     <string name="wave_widget_glass_description">Muqova ranglari, jarayon chizig‘i va ijro boshqaruvlariga ega o‘zgarmas kvadrat shisha pleyer</string>
-    <string name="wave_widget_circular_name">LastWave Wave Aylana · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Wave Aylana · 2×2</string>
     <string name="wave_widget_circular_description">To‘lqinli halqa va oldingi, ijro va keyingi boshqaruv elementlari bilan mahkamlangan dumaloq muqova</string>
-    <string name="wave_widget_library_name">LastWave kutubxona katagi</string>
+    <string name="wave_widget_library_name">SoundDrop kutubxona katagi</string>
     <string name="wave_widget_library_description">Hozir ijro etilmoqda, to‘rtta oxirgi trek va tezkor kirish; o‘lchamini 3×2 va 4×2 qilib belgilang</string>
     <string name="wave_widget_recently_played">Oxirgi ijrolar</string>
     <string name="wave_widget_coming_next">Keyingilar</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Eng oxirgi</string>
     <string name="wave_widget_playlist_most_played"></string>
     <string name="wave_widget_preview_title"></string>
-    <string name="wave_widget_preview_artist">LastWave Radiosi</string>
+    <string name="wave_widget_preview_artist">SoundDrop Radiosi</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -51,7 +51,7 @@
     <string name="update_available">Yangilanish mavjud</string>
     <string name="update">Yangilash</string>
     <string name="dismiss_update">Yangilanishni yopish</string>
-    <string name="update_ready_to_install">LastWave v%1$s o‘rnatishga tayyor</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s o‘rnatishga tayyor</string>
     <!-- Settings -->
     <string name="settings">Sozlamalar</string>
     <string name="settings_section_language">Til</string>
@@ -104,12 +104,12 @@
     <string name="app_icon_default">Standart</string>
     <string name="app_icon_default_sub">Asl Elektr laym &amp; Obsidian moviy</string>
     <string name="app_icon_desktop">Ish stoli</string>
-    <string name="app_icon_desktop_sub">LastWave Ish stoli pleyeri talqini</string>
+    <string name="app_icon_desktop_sub">SoundDrop Ish stoli pleyeri talqini</string>
     <string name="app_icon_white">Sof oq</string>
     <string name="app_icon_white_sub">Qora chiziqli oq logotip</string>
     <string name="app_icon_black">Obsidian qora</string>
     <string name="app_icon_black_sub">Oq chiziqli qora logotip</string>
-    <string name="settings_lastwave_theme">LastWave maxsus mavzusi</string>
+    <string name="settings_lastwave_theme">SoundDrop maxsus mavzusi</string>
     <string name="settings_lastwave_theme_sub">Maxsus logotip palitrasi • Electric Lime &amp; Obsidian Teal</string>
     <string name="settings_amoled">AMOLED rejimi</string>
     <string name="settings_amoled_sub">Sof qora fon (faqat qorong‘i rejimda)</string>
@@ -221,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Qo\'shiq matnida ekranni yoniq saqlash</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Qo\'shiq matnini ko\'rayotganda ekran o\'chib qolishining oldini olish</string>
     <string name="settings_stop_on_recents">Surib yopilganda ijroni to\'xtatish</string>
-    <string name="settings_stop_on_recents_on">LastWave ilovasini oxirgi ilovalardan olib tashlash ijroni to\'xtatadi</string>
+    <string name="settings_stop_on_recents_on">SoundDrop ilovasini oxirgi ilovalardan olib tashlash ijroni to\'xtatadi</string>
     <string name="settings_stop_on_recents_off">Oxirgi ilovalardan chiqarilgandan keyin ham ijro fonda davom etadi</string>
     <string name="settings_pause_on_zero_volume">Ovoz 0 bo\'lganda ijroni pauza qilish</string>
     <string name="settings_pause_on_zero_volume_desc">Media ovozi 0 ga yetganda ijroni avtomatik pauza qilish</string>
@@ -256,7 +256,7 @@
     <string name="storage_cache_last_cleared">Oxirgi tozalash: %1$s • %2$s bo\'shatildi</string>
     <string name="storage_cache_limit">Kesh hajmi chegarasi</string>
     <string name="storage_cache_limit_summary">Tanlangan kesh chegarasi: %1$s • Mavjud maksimum: %2$s. Zaruratga ko\'ra eng eski keshlangan elementlar o\'chiriladi; yuklanmalar bundan mustasno.</string>
-    <string name="storage_quality_note">Mobil internetda muqova uchun kichikroq eskizlar ishlatiladi. Agar yuqori aniqlikdagi muqova allaqachon keshlangan bo\'lsa, LastWave uni qayta yuklab olmasdan ishlatadi.</string>
+    <string name="storage_quality_note">Mobil internetda muqova uchun kichikroq eskizlar ishlatiladi. Agar yuqori aniqlikdagi muqova allaqachon keshlangan bo\'lsa, SoundDrop uni qayta yuklab olmasdan ishlatadi.</string>
     <string name="storage_clear_cache">Keshni tozalash</string>
     <string name="storage_clear_cache_title">Keshlangan muqova va audio tozalansinmi?</string>
     <string name="storage_clear_cache_message">Bu keshlangan muqova va strim qilingan audioni o\'chiradi. Yuklab olingan musiqa qurilmangizda qoladi.</string>
@@ -283,7 +283,7 @@
     <string name="settings_check_updates">Yangilanishlarni tekshirish</string>
     <string name="settings_source_code">Manba kodi</string>
     <string name="settings_desktop_app">Kompyuter ilovasini yuklab olish</string>
-    <string name="about_made_by">LastWave jamoasi tomonidan yaratilgan</string>
+    <string name="about_made_by">SoundDrop jamoasi tomonidan yaratilgan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Bekor qilish</string>
     <string name="common_done">Tayyor</string>
@@ -486,7 +486,7 @@
     <string name="dialog_clear_all_text">Bu kirish ma’lumotlaringiz, pleylistlar, yuklab olingan qo‘shiqlar va keshlangan ma’lumotlarni o‘chirib tashlaydi. Bu amalni ortga qaytarib bo‘lmaydi.</string>
     <string name="dialog_clear_all_confirm">Hammasini tozalash</string>
     <string name="dialog_disconnect_yt_title">YouTube Music uzilsinmi?</string>
-    <string name="dialog_disconnect_yt_text">Hisobingizga allaqachon aks ettirilgan pleylistlar o‘z joyida qoladi, lekin LastWave sinxronlashni to‘xtatadi va ulanishni unutadi.</string>
+    <string name="dialog_disconnect_yt_text">Hisobingizga allaqachon aks ettirilgan pleylistlar o‘z joyida qoladi, lekin SoundDrop sinxronlashni to‘xtatadi va ulanishni unutadi.</string>
     <string name="dialog_logout_title">Last.fm dan chiqilsinmi?</string>
     <string name="dialog_logout_text">Pleylistlaringiz va keshlangan ma’lumotlaringiz saqlanib qoladi.</string>
     <!-- Settings Search -->
@@ -722,7 +722,7 @@
     <string name="menu_start_mix_short">Aralashmani boshlang</string>
     <string name="menu_audio_details">Audio tafsilotlar</string>
     <string name="menu_cast_short">Cast</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Haqiqiy vaqtda birga tinglang \u2022 Xost yoki kod bilan qoʻshiling</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Eng yangi birinchi</string>
@@ -1043,7 +1043,7 @@
     <string name="set_lfm_disc_title">Disconnect Last.fm?</string>
     <string name="set_lfm_disc_text">Global scrobbles pauza. Statistikalaringiz mahalliy tinglash tarixiga o\'tadi - hech narsa o\'chirilmaydi.</string>
     <string name="set_lfm_disc_btn">Ulanishni uzing</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Maxsus rang</string>
     <string name="set_hue">Hue</string>
     <string name="set_sat">To\'yinganlik</string>
@@ -1052,7 +1052,7 @@
     <string name="set_eq_enable">Ekvalayzerni yoqing</string>
     <string name="set_eq_custom">Maxsus</string>
     <string name="set_yt_channel">YouTube kanali</string>
-    <string name="set_yt_channel_sub">LastWave foydalanadigan &amp; tarixini yoqtiradigan kanal kutubxonasini tanlang</string>
+    <string name="set_yt_channel_sub">SoundDrop foydalanadigan &amp; tarixini yoqtiradigan kanal kutubxonasini tanlang</string>
     <string name="set_yt_loading">Kanallar yuklanmoqda…</string>
     <string name="set_yt_empty_title">Hech qanday kanal topilmadi</string>
     <string name="set_yt_empty_sub">Ulanishingizni tekshiring, keyin qayta urinib ko\'ring.</string>
@@ -1090,18 +1090,18 @@
     <string name="set_usb_old">Android 10 yoki undan yangiroq versiyasini talab qiladi</string>
     <string name="set_usb_on">DAC ga to\'g\'ridan-to\'g\'ri usbdevfs • Bit-Perfect buni avtomatik ravishda amalga oshiradi</string>
     <string name="set_usb_off">Oʻchiq • USB DAC va Bit-Perfect (yoki bu almashtirish) kerak</string>
-    <string name="set_yt_hist_on">• LastWave da tinglagan qoʻshiqlar, jumladan, yoʻqolmagan &amp; yuklab olishlar YouTube Music tarixida paydo boʻladi.</string>
-    <string name="set_yt_hist_off">Oʻchiq • LastWave-da tinglash YouTube Music tarixidan tashqarida qoladi</string>
+    <string name="set_yt_hist_on">• SoundDrop da tinglagan qoʻshiqlar, jumladan, yoʻqolmagan &amp; yuklab olishlar YouTube Music tarixida paydo boʻladi.</string>
+    <string name="set_yt_hist_off">Oʻchiq • SoundDrop-da tinglash YouTube Music tarixidan tashqarida qoladi</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">Yonida • Discord profilingizda trekingiz, sifatingiz va muqova namoyishi</string>
-    <string name="set_discord_off">Oʻchiq • LastWave Discord profilingizdan tashqarida qoladi</string>
+    <string name="set_discord_off">Oʻchiq • SoundDrop Discord profilingizdan tashqarida qoladi</string>
     <string name="set_discord_paused_title">To\'xtatilganda ko\'rsatish</string>
     <string name="set_discord_paused_on">Yoqilgan • Pauza qilingan karta 10 daqiqagacha ishlaydi</string>
     <string name="set_discord_paused_off">Oʻchirilgan • toʻxtatib turishingiz bilan karta tozalanadi</string>
-    <string name="set_tg_sub">Telegramda @clashprojects ga qo\'shiling</string>
+    <string name="set_tg_sub">Telegramda @xaero_community ga qo\'shiling</string>
     <string name="set_discord_support">Discord qo\'llab-quvvatlash</string>
     <string name="set_discord_support_sub">Join our Discord community</string>
-    <string name="set_more_apps_sub">Telegramda @MaterialYouApp-ga qo\'shiling</string>
+    <string name="set_more_apps_sub">Telegramda Kurogane Labs-ga qo\'shiling</string>
     <string name="toast_no_browser_tg">Hech qanday mos brauzer yoki Telegram ilovasi mavjud emas</string>
     <string name="toast_no_browser">Hech qanday mos brauzer mavjud emas</string>
     <string name="toast_no_browser_plain">Hech qanday brauzer mavjud emas</string>
@@ -1123,9 +1123,9 @@
     <string name="toast_sync_fail">Pleylist sinxronlashtirilmadi: %1$s</string>
     <string name="toast_synced">Mahalliy JSONdan sinxronlangan %1$d pleylist(lar).</string>
     <string name="toast_restored">%1$d pleylist(lar)i %2$s tiklandi</string>
-    <string name="toast_newer_backup">Bu zahira LastWave ning yangiroq versiyasi bilan qilingan</string>
-    <string name="toast_not_backup">Bu fayl LastWave zaxira nusxasiga o\'xshamaydi</string>
-    <string name="toast_not_json">Bu LastWave zaxira nusxasi yoki JSON pleylist emas</string>
+    <string name="toast_newer_backup">Bu zahira SoundDrop ning yangiroq versiyasi bilan qilingan</string>
+    <string name="toast_not_backup">Bu fayl SoundDrop zaxira nusxasiga o\'xshamaydi</string>
+    <string name="toast_not_json">Bu SoundDrop zaxira nusxasi yoki JSON pleylist emas</string>
     <string name="toast_empty_file">Tanlangan fayl boʻsh yoki oʻqib boʻlmaydi</string>
     <string name="toast_restore_fail">Qayta tiklash amalga oshmadi: %1$s</string>
     <string name="toast_restore_read">O\'qishni tiklash xatosi: %1$s</string>
@@ -1355,7 +1355,7 @@
     <string name="lyshare_mode_lyrics">Qo\'shiq matni</string>
     <string name="lyshare_action_share">Ulashish</string>
     <string name="lyshare_action_save">Saqlash</string>
-    <string name="lyshare_saved_to_gallery">Rasmlar/LastWave-ga saqlangan</string>
+    <string name="lyshare_saved_to_gallery">Rasmlar/SoundDrop-ga saqlangan</string>
     <string name="lyshare_save_failed">Rasm saqlanmadi</string>
     <string name="lyshare_share_failed">Rasmni ulashib bo‘lmadi</string>
     <string name="lyshare_button_cd">Qo\'shiq matnlarini baham ko\'ring</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">Oq</string>
     <string name="lyshare_color_black">Qora</string>
     <string name="lyshare_color_accent">Urg\'u</string>
-    <string name="lyshare_color_brand">LastWave Ohak</string>
+    <string name="lyshare_color_brand">SoundDrop Ohak</string>
     <string name="lyshare_accessibility_line_selected">%2$dning %1$d qatori tanlandi</string>
     <string name="lyshare_accessibility_line_unselected">%2$dning %1$d qatori</string>
     <!-- Remaining screen strings -->
@@ -1492,8 +1492,8 @@
     <string name="autoeq_gain_label">Daromad (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">LastWave tomonidan qo\'llaniladigan tuzatish (namunalarni o\'zgartiradi, Android mikseri hali ham chetlab o\'tiladi)</string>
-    <string name="signal_verdict_direct_eq">Android mikseri chetlab o\'tildi. LastWave sizning AutoEQ tuzatishingizni qo\'llaydi, keyin namunalar to\'g\'ridan-to\'g\'ri HALga o\'tadi.</string>
+    <string name="signal_detail_autoeq">SoundDrop tomonidan qo\'llaniladigan tuzatish (namunalarni o\'zgartiradi, Android mikseri hali ham chetlab o\'tiladi)</string>
+    <string name="signal_verdict_direct_eq">Android mikseri chetlab o\'tildi. SoundDrop sizning AutoEQ tuzatishingizni qo\'llaydi, keyin namunalar to\'g\'ridan-to\'g\'ri HALga o\'tadi.</string>
     <string name="signal_direct_eq">DIRECT + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Tavsiyalar</string>
@@ -1518,7 +1518,7 @@
     <string name="recognize_identifying">Aniqlanmoqda…</string>
     <string name="recognize_cancel">Bekor qilish</string>
     <string name="recognize_close">Yopish</string>
-    <string name="recognize_search">LastWave da qidiring</string>
+    <string name="recognize_search">SoundDrop da qidiring</string>
     <string name="recognize_error_playback">Bu qoʻshiqni ochib boʻlmadi. Ulanishingizni tekshiring va qaytadan urining.</string>
     <string name="recognize_retry">Qayta urinib koʻring</string>
     <string name="recognize_open_settings">Sozlamalarni oching</string>

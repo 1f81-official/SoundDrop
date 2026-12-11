@@ -520,7 +520,7 @@ class MusicPlaybackService : MediaLibraryService() {
             } else {
                 @Suppress("DEPRECATION") Notification.Builder(this)
             }.setSmallIcon(R.drawable.ic_launcher_logo)
-             .setContentTitle(musicPlayer.state.value.current?.title ?: "LastWave")
+             .setContentTitle(musicPlayer.state.value.current?.title ?: "SoundDrop")
              .setContentText(musicPlayer.state.value.current?.artist ?: "Music player")
              .setOnlyAlertOnce(true)
              .build()
@@ -553,7 +553,7 @@ class MusicPlaybackService : MediaLibraryService() {
             WaveWidgetActionReceiver.EXTRA_WAVE_WIDGET,
             false,
         ) == true
-        // Voice search (Google Assistant / Gemini "play X on LastWave") and
+        // Voice search (Google Assistant / Gemini "play X on SoundDrop") and
         // media buttons arrive through startForegroundService while nothing
         // plays yet. Not promoting them crashed the app ~5s later with
         // ForegroundServiceDidNotStartInTimeException; if nothing ends up
