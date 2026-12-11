@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Kies een of meer snitlyste"</string>
     <string name="set_quality_hint" formatted="false">"Kies die voorkeurkwaliteit vir hierdie verbinding"</string>
     <string name="player_choose_video" formatted="false">"Kies video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects op Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects Ondersteuning"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Maak video toe"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Maak video toe, wys albumkuns"</string>
     <string name="profile_community_and_discussions" formatted="false">"Gemeenskap &amp; besprekings"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz oop"</string>
     <string name="player_lyrics_options" formatted="false">"Lirieke opsies"</string>
     <string name="common_lyrics_style" formatted="false">"Lirieke styl"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materiaal Jy Apps"</string>
-    <string name="profile_material_you_channel" formatted="false">"Materiaal wat jy kanaliseer"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimaliseer tot nou speel"</string>
     <string name="set_more_from_us" formatted="false">"Meer van ons"</string>
     <string name="common_music_haptics" formatted="false">"Musiek Haptics"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Aktief en verbind</string>
     <string name="addon_active_connected_info">Aktief en gekoppel • %1$s</string>
     <string name="lyrics_contribute">Dra lirieke by</string>
-    <string name="lyrics_contribute_on">Deel gesinkroniseerde lirieke en liedjiekodes wat die toepassing vind met LastWave-lirieke</string>
+    <string name="lyrics_contribute_on">Deel gesinkroniseerde lirieke en liedjiekodes wat die toepassing vind met SoundDrop-lirieke</string>
     <string name="lyrics_contribute_off">Niks word gedeel nie</string>
     <string name="jiosaavn_enabled_sub">Geaktiveer • oorspronklike JioSaavn-terugval</string>
     <string name="jiosaavn_disabled_sub">Gedeaktiveer • JioSaavn sal nie gebruik word nie</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Plaaslike data</string>
     <string name="stats_import_hint">Voer jou ListenBrainz luister direk in plaaslike statistieke in.</string>
     <string name="stats_empty">Jou volgende luister begin die storie</string>
-    <string name="stats_empty_local">Speel musiek in LastWave, of stoor jou ListenBrainz-geskiedenis van Instellings -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Speel musiek in SoundDrop, of stoor jou ListenBrainz-geskiedenis van Instellings -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Daar is geen gedateerde luister in hierdie reeks nie. Probeer All Time of kies \'n ander bron.</string>
     <string name="stats_timeline">Luister tydlyn</string>
     <string name="stats_bar_hint">Tik \'n balk om die waarde daarvan te sien</string>

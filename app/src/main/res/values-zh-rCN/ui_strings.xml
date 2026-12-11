@@ -335,7 +335,7 @@
     <string name="addon_active_connected">已启用并连接</string>
     <string name="addon_active_connected_info">已启用并连接 · %1$s</string>
     <string name="lyrics_contribute">贡献歌词</string>
-    <string name="lyrics_contribute_on">向 LastWave Lyrics 分享应用找到的同步歌词和歌曲代码</string>
+    <string name="lyrics_contribute_on">向 SoundDrop Lyrics 分享应用找到的同步歌词和歌曲代码</string>
     <string name="lyrics_contribute_off">不分享任何内容</string>
     <string name="jiosaavn_enabled_sub">已启用 · 使用内置 JioSaavn 备用音源</string>
     <string name="jiosaavn_disabled_sub">已关闭 · 不使用 JioSaavn</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; 本地数据</string>
     <string name="stats_import_hint">将 ListenBrainz 的播放记录直接导入本地统计。</string>
     <string name="stats_empty">播放一首歌，开启你的听歌记录</string>
-    <string name="stats_empty_local">在 LastWave 播放音乐，或前往「设置 -&gt; 播放记录服务 -&gt; ListenBrainz」保存播放记录。</string>
+    <string name="stats_empty_local">在 SoundDrop 播放音乐，或前往「设置 -&gt; 播放记录服务 -&gt; ListenBrainz」保存播放记录。</string>
     <string name="stats_empty_remote">这段时间内没有带日期的播放记录。请选择「全部时间」或切换数据来源。</string>
     <string name="stats_timeline">播放时间线</string>
     <string name="stats_bar_hint">点按柱形查看数值</string>

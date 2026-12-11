@@ -1094,11 +1094,11 @@
     <string name="set_yt_hist_off">Slukket • lytter i SoundDrop forbliver ud af din YouTube Musik historie</string>
     <string name="set_discord_title">Discord Rig Tilstedeværelse</string>
     <string name="set_discord_on">På • dit spor, kvalitet og omslag på din Discord profil</string>
-    <string name="set_discord_off">Slukket • LastWave forbliver fra din Discord profil</string>
+    <string name="set_discord_off">Slukket • SoundDrop forbliver fra din Discord profil</string>
     <string name="set_discord_paused_title">Vis Når Pause</string>
     <string name="set_discord_paused_on">På • et Pauset kort forbliver op i op til 10 minutter</string>
     <string name="set_discord_paused_off">Slukket • kortet ryddes, så snart du holder pause</string>
-    <string name="set_tg_sub">Tilmeld dig @clashprojects på Telegram</string>
+    <string name="set_tg_sub">Tilmeld dig @xaero_community på Telegram</string>
     <string name="set_discord_support">Discord Support</string>
     <string name="set_discord_support_sub">Tilmeld dig vores Discord fællesskab</string>
     <string name="set_more_apps_sub">Tilmeld dig @MaterialeYouApp på Telegram</string>

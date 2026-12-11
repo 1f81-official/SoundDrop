@@ -1097,10 +1097,10 @@
     <string name="set_discord_paused_title">一時停止時に表示</string>
     <string name="set_discord_paused_on">• 一時停止されたカードは 10 分まで残ります</string>
     <string name="set_discord_paused_off">• 一時停止後すぐにカードがクリアされます</string>
-    <string name="set_tg_sub">Telegram で @clashprojects に参加してください</string>
+    <string name="set_tg_sub">Telegram で @xaero_community に参加してください</string>
     <string name="set_discord_support">Discordのサポート</string>
     <string name="set_discord_support_sub">Discord コミュニティに参加してください</string>
-    <string name="set_more_apps_sub">Telegram で @MaterialYouApp に参加してください</string>
+    <string name="set_more_apps_sub">Telegram で Kurogane Labs に参加してください</string>
     <string name="toast_no_browser_tg">互換性のあるブラウザまたは Telegram アプリが利用できません</string>
     <string name="toast_no_browser">対応するブラウザがありません</string>
     <string name="toast_no_browser_plain">使用できるブラウザがありません</string>

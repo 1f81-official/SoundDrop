@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"اختر قائمة تشغيل واحدة أو أكثر"</string>
     <string name="set_quality_hint" formatted="false">"اختر الجودة المفضلة لهذا الاتصال"</string>
     <string name="player_choose_video" formatted="false">"اختيار الفيديو"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects على Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"دعم ClashProjects"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"إغلاق الفيديو"</string>
     <string name="player_close_video_show_album_art" formatted="false">"إغلاق الفيديو وعرض صورة الألبوم"</string>
     <string name="profile_community_and_discussions" formatted="false">"المجتمع &amp; النقاشات"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz مفتوح"</string>
     <string name="player_lyrics_options" formatted="false">"خيارات كلمات الأغاني"</string>
     <string name="common_lyrics_style" formatted="false">"نمط كلمات الأغاني"</string>
-    <string name="profile_material_you_apps" formatted="false">"تطبيقات Material You"</string>
-    <string name="profile_material_you_channel" formatted="false">"قناة Material You"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"تصغير إلى قيد التشغيل الآن"</string>
     <string name="set_more_from_us" formatted="false">"المزيد منا"</string>
     <string name="common_music_haptics" formatted="false">"اهتزاز الموسيقى"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">نشط ومتصل</string>
     <string name="addon_active_connected_info">نشط ومتصل • %1$s</string>
     <string name="lyrics_contribute">المساهمة بكلمات الأغاني</string>
-    <string name="lyrics_contribute_on">مشاركة كلمات الأغاني المتزامنة ورموز الأغاني التي يعثر عليها التطبيق مع خدمة كلمات لاست ويڤ</string>
+    <string name="lyrics_contribute_on">مشاركة كلمات الأغاني المتزامنة ورموز الأغاني التي يعثر عليها التطبيق مع خدمة كلمات SoundDrop</string>
     <string name="lyrics_contribute_off">لا تتم مشاركة أي شيء</string>
     <string name="jiosaavn_enabled_sub">مفعّل • استخدام JioSaavn كبديل أصلي</string>
     <string name="jiosaavn_disabled_sub">معطّل • لن يتم استخدام JioSaavn</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; البيانات المحلية</string>
     <string name="stats_import_hint">استورد عمليات الاستماع من ListenBrainz مباشرة إلى الإحصائيات المحلية.</string>
     <string name="stats_empty">استماعك القادم يبدأ الحكاية</string>
-    <string name="stats_empty_local">شغّل الموسيقى في لاست ويڤ، أو احفظ سجل ListenBrainz من الإعدادات -&gt; خدمات Scrobbling -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">شغّل الموسيقى في SoundDrop، أو احفظ سجل ListenBrainz من الإعدادات -&gt; خدمات Scrobbling -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">لا توجد عمليات استماع مؤرخة في هذا النطاق. جرّب كل الأوقات أو اختر مصدرًا آخر.</string>
     <string name="stats_timeline">الخط الزمني للاستماع</string>
     <string name="stats_bar_hint">انقر على عمود لعرض قيمته</string>

@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"1つ以上のプレイリストを選択してください"</string>
     <string name="set_quality_hint" formatted="false">"この接続に適した品質を選択してください"</string>
     <string name="player_choose_video" formatted="false">"動画を選択"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"Telegram で @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects サポート"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"ビデオを閉じる"</string>
     <string name="player_close_video_show_album_art" formatted="false">"ビデオを閉じる、アルバムアートを表示"</string>
     <string name="profile_community_and_discussions" formatted="false">"コミュニティ &amp; ディスカッション"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"歌詞のオプション"</string>
     <string name="common_lyrics_style" formatted="false">"歌詞のスタイル"</string>
-    <string name="profile_material_you_apps" formatted="false">"あなたのアプリの素材"</string>
-    <string name="profile_material_you_channel" formatted="false">"自分のチャンネルの素材"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"再生中に最小化する"</string>
     <string name="set_more_from_us" formatted="false">"私たちからもっと見る"</string>
     <string name="common_music_haptics" formatted="false">"音楽ハプティックス"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">アクティブと接続</string>
     <string name="addon_active_connected_info">アクティブで接続済み• %1$s</string>
     <string name="lyrics_contribute">歌詞を投稿する</string>
-    <string name="lyrics_contribute_on">アプリが見つけた同期した歌詞と曲コードをLastWave Lyricsと共有する</string>
+    <string name="lyrics_contribute_on">アプリが見つけた同期した歌詞と曲コードをSoundDrop Lyricsと共有する</string>
     <string name="lyrics_contribute_off">何も共有されていません</string>
     <string name="jiosaavn_enabled_sub">有効化された • ネイティブの JioSaavn フォールバック</string>
     <string name="jiosaavn_disabled_sub">無効 • JioSaavn は使用されません</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; ローカルデータ</string>
     <string name="stats_import_hint">ListenBrainzをローカル統計に直接インポートします。</string>
     <string name="stats_empty">次のリスニングはストーリーを開始します</string>
-    <string name="stats_empty_local">LastWaveで音楽を再生するか、設定からListenBrainzの履歴を保存します -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">SoundDropで音楽を再生するか、設定からListenBrainzの履歴を保存します -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">この範囲には日付がありません。すべての時間を試すか、別のソースを選択してください。</string>
     <string name="stats_timeline">タイムラインを再生中</string>
     <string name="stats_bar_hint">バーをタップして値を表示</string>

@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Valitse yksi tai useampi soittolista"</string>
     <string name="set_quality_hint" formatted="false">"Valitse haluamasi laatu tälle yhteydelle"</string>
     <string name="player_choose_video" formatted="false">"Valitse video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects Telegramissa"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects -tuki"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Sulje video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Sulje video, näytä albumin kansikuva"</string>
     <string name="profile_community_and_discussions" formatted="false">"Yhteisö &amp; keskustelut"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Sanoitusten asetukset"</string>
     <string name="common_lyrics_style" formatted="false">"Sanoitusten tyyli"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materiaali Sovellukset"</string>
-    <string name="profile_material_you_channel" formatted="false">"Kanava Materiaali"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Pienennä pelaamiseen"</string>
     <string name="set_more_from_us" formatted="false">"Lisää meistä"</string>
     <string name="common_music_haptics" formatted="false">"Musiikin Haptiikka"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Aktiivinen ja yhdistetty</string>
     <string name="addon_active_connected_info">Aktiivinen ja yhdistetty • %1$s</string>
     <string name="lyrics_contribute">Edistä sanoituksia</string>
-    <string name="lyrics_contribute_on">Jaa synkronoidut sanoitukset ja kappaleen koodit sovelluksen löydöille LastWave sanoitusten kanssa</string>
+    <string name="lyrics_contribute_on">Jaa synkronoidut sanoitukset ja kappaleen koodit sovelluksen löydöille SoundDrop sanoitusten kanssa</string>
     <string name="lyrics_contribute_off">Mitään ei jaeta</string>
     <string name="jiosaavn_enabled_sub">Käytössä • natiivi JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">Poistettu käytöstä • JioSaavn ei käytetä</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Paikalliset tiedot</string>
     <string name="stats_import_hint">Tuo ListenBrainz kuuntelee suoraan paikallisiin tilastoihin.</string>
     <string name="stats_empty">Seuraava kuuntelemasi aloittaa tarinan</string>
-    <string name="stats_empty_local">Toista musiikkia LastWavessa tai tallenna ListenBrainzin historia Asetuksista -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Toista musiikkia SoundDrop tai tallenna ListenBrainzin historia Asetuksista -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Tällä alueella ei ole päivättyjä kuunteluja. Kokeile Koko aikaa tai valitse toinen lähde.</string>
     <string name="stats_timeline">Kuuntelu aikajanalla</string>
     <string name="stats_bar_hint">Napauta palkkia nähdäksesi sen arvon</string>

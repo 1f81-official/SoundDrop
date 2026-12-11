@@ -668,7 +668,7 @@ object SettingsSearchIndex {
             add(
                 SettingsEntry(
                     id = "appearance.md3_nav_bar",
-                    title = "Material 3 Navigation Bar",
+                    title = "Floating Navigation Bar",
                     subtitle = "Compact floating dock with a label beside the selected icon",
                     keywords = listOf(
                         "md3", "material 3", "navigation bar", "bottom bar", "nav bar",
@@ -1746,7 +1746,7 @@ object SettingsSearchIndex {
                     type = EntryType.ACTION,
                 )
             )
-            add(
+            if (false) add( // hidden
                 SettingsEntry(
                     id = "about.more_apps",
                     title = "More Apps from Xaero Community",
@@ -1813,7 +1813,7 @@ object SettingsSearchIndex {
                     type = EntryType.ACTION,
                 )
             )
-            add(
+            if (false) add( // hidden
                 SettingsEntry(
                     id = "about.source_code",
                     title = "Open Source Code",

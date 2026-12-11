@@ -1094,14 +1094,14 @@
     <string name="set_yt_hist_off">Av • lyttes i SoundDrop ut av din YouTube Musikkhistorie</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">På • sporet, kvaliteten og omslagsbildet ditt på Discord-profilen din</string>
-    <string name="set_discord_off">Off • LastWave forblir utenfor Discord-profilen din</string>
+    <string name="set_discord_off">Off • SoundDrop forblir utenfor Discord-profilen din</string>
     <string name="set_discord_paused_title">Vis når Pauset</string>
     <string name="set_discord_paused_on">På • et Paused kort forblir opp i opptil 10 minutter</string>
     <string name="set_discord_paused_off">Av • kortet nullstilles så snart du setter på pause</string>
-    <string name="set_tg_sub">Bli med på @clashprojects på Telegram</string>
+    <string name="set_tg_sub">Bli med på @xaero_community på Telegram</string>
     <string name="set_discord_support">Discord Støtte</string>
     <string name="set_discord_support_sub">Bli med i vårt Discord fellesskap</string>
-    <string name="set_more_apps_sub">Bli med @MaterialYouApp på Telegram</string>
+    <string name="set_more_apps_sub">Bli med Kurogane Labs på Telegram</string>
     <string name="toast_no_browser_tg">Ingen kompatibel nettleser eller Telegram-app er tilgjengelig</string>
     <string name="toast_no_browser">Ingen kompatibel nettleser</string>
     <string name="toast_no_browser_plain">Ingen nettleser er tilgjengelig</string>

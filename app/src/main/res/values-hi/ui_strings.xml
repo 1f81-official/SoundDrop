@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"एक या अधिक प्लेलिस्ट चुनें"</string>
     <string name="set_quality_hint" formatted="false">"इस कनेक्शन के लिए पसंदीदा गुणवत्ता चुनें"</string>
     <string name="player_choose_video" formatted="false">"वीडियो चुनें"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"टेलीग्राम पर @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"क्लैशप्रोजेक्ट्स समर्थन"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"वीडियो बंद करें"</string>
     <string name="player_close_video_show_album_art" formatted="false">"वीडियो बंद करें, एल्बम कला दिखाएं"</string>
     <string name="profile_community_and_discussions" formatted="false">"समुदाय &amp; चर्चाएँ"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"एलपीएफ: 20kHz खुला"</string>
     <string name="player_lyrics_options" formatted="false">"गीत के विकल्प"</string>
     <string name="common_lyrics_style" formatted="false">"गीत शैली"</string>
-    <string name="profile_material_you_apps" formatted="false">"मटेरियल यू ऐप्स"</string>
-    <string name="profile_material_you_channel" formatted="false">"मटेरियल यू चैनल"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"अभी चल रहा है तक छोटा करें"</string>
     <string name="set_more_from_us" formatted="false">"हमारी ओर से और अधिक"</string>
     <string name="common_music_haptics" formatted="false">"म्यूजिक हेप्टिक्स"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">सक्रिय और जुड़ा हुआ</string>
     <string name="addon_active_connected_info">सक्रिय और कनेक्टेड • %1$s</string>
     <string name="lyrics_contribute">गीत योगदान करें</string>
-    <string name="lyrics_contribute_on">LastWave लिरिक्स के साथ ऐप को मिले सिंक किए गए गीत और गीत कोड साझा करें</string>
+    <string name="lyrics_contribute_on">SoundDrop लिरिक्स के साथ ऐप को मिले सिंक किए गए गीत और गीत कोड साझा करें</string>
     <string name="lyrics_contribute_off">कुछ भी साझा नहीं किया गया है</string>
     <string name="jiosaavn_enabled_sub">सक्षम • देशी JioSaavn फ़ॉलबैक</string>
     <string name="jiosaavn_disabled_sub">अक्षम • JioSaavn का उपयोग नहीं किया जाएगा</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; स्थानीय डेटा</string>
     <string name="stats_import_hint">अपने ListenBrainz सुनने को सीधे स्थानीय आँकड़ों में आयात करें।</string>
     <string name="stats_empty">आपके अगले सुनने से कहानी शुरू होती है</string>
-    <string name="stats_empty_local">LastWave में संगीत चलाएं, या सेटिंग्स -&gt; स्क्रोब्लर्स -&gt; ListenBrainz से अपना ListenBrainz इतिहास सहेजें।</string>
+    <string name="stats_empty_local">SoundDrop में संगीत चलाएं, या सेटिंग्स -&gt; स्क्रोब्लर्स -&gt; ListenBrainz से अपना ListenBrainz इतिहास सहेजें।</string>
     <string name="stats_empty_remote">इस श्रेणी में कोई दिनांकित सुने नहीं गए हैं। हर समय प्रयास करें या कोई अन्य स्रोत चुनें।</string>
     <string name="stats_timeline">सुनने की समयरेखा</string>
     <string name="stats_bar_hint">किसी बार का मान देखने के लिए उसे टैप करें</string>

@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Vyberte jeden nebo více seznamů skladeb"</string>
     <string name="set_quality_hint" formatted="false">"Vyberte preferovanou kvalitu pro toto připojení"</string>
     <string name="player_choose_video" formatted="false">"Vybrat video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects na Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Podpora lashprojektů"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Zavřít video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Zavřít video, zobrazit obal alba"</string>
     <string name="profile_community_and_discussions" formatted="false">"Komunita &amp; diskuze"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Možnosti textů"</string>
     <string name="common_lyrics_style" formatted="false">"Styl textů"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materiál aplikace"</string>
-    <string name="profile_material_you_channel" formatted="false">"Materiál kanálu"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimalizovat na teď přehrávané"</string>
     <string name="set_more_from_us" formatted="false">"Více od nás"</string>
     <string name="common_music_haptics" formatted="false">"Hudební hmaty"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Aktivní a připojené</string>
     <string name="addon_active_connected_info">Aktivní a připojený • %1$s</string>
     <string name="lyrics_contribute">Přispějte k textům</string>
-    <string name="lyrics_contribute_on">Sdílejte synchronizované texty a kódy skladby, které aplikace našla s texty LastWave</string>
+    <string name="lyrics_contribute_on">Sdílejte synchronizované texty a kódy skladby, které aplikace našla s texty SoundDrop</string>
     <string name="lyrics_contribute_off">Nic není sdíleno</string>
     <string name="jiosaavn_enabled_sub">Povoleno • nativní JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Zakázáno • JioSaavn nebude použito</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Místní data</string>
     <string name="stats_import_hint">Importujte vaše ListenBrainz naslouchá přímo do místních statistik.</string>
     <string name="stats_empty">Tvůj další poslech začíná příběh</string>
-    <string name="stats_empty_local">Přehrajte hudbu v LastWave, nebo uložte historii posluchače v Nastavení -&gt; Scrobblers -&gt; Poslouchat Brainz.</string>
+    <string name="stats_empty_local">Přehrajte hudbu v SoundDrop, nebo uložte historii posluchače v Nastavení -&gt; Scrobblers -&gt; Poslouchat Brainz.</string>
     <string name="stats_empty_remote">V tomto rozsahu nejsou žádné datované posluchače. Zkuste celý čas nebo vyberte jiný zdroj.</string>
     <string name="stats_timeline">Časová osa poslechu</string>
     <string name="stats_bar_hint">Klepnutím na lištu zobrazíte její hodnotu</string>

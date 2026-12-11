@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Επιλέξτε μία ή περισσότερες λίστες αναπαραγωγής"</string>
     <string name="set_quality_hint" formatted="false">"Επιλέξτε την προτιμώμενη ποιότητα για αυτή τη σύνδεση"</string>
     <string name="player_choose_video" formatted="false">"Επιλογή βίντεο"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects στο Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Υποστήριξη ClashProjects"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Κλείσιμο βίντεο"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Κλείσιμο βίντεο, εμφάνιση εξώφυλλου άλμπουμ"</string>
     <string name="profile_community_and_discussions" formatted="false">"Community &amp; discussions"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Επιλογές στίχων"</string>
     <string name="common_lyrics_style" formatted="false">"Στυλ στίχων"</string>
-    <string name="profile_material_you_apps" formatted="false">"Υλικό Που Εφαρμογές"</string>
-    <string name="profile_material_you_channel" formatted="false">"Υλικό Κανάλι Σας"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Ελαχιστοποίηση στην αναπαραγωγή τώρα"</string>
     <string name="set_more_from_us" formatted="false">"Περισσότερα από εμάς"</string>
     <string name="common_music_haptics" formatted="false">"Απτική Μουσική"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Ενεργός και συνδεδεμένος</string>
     <string name="addon_active_connected_info">Ενεργό και συνδεδεμένο • %1$s</string>
     <string name="lyrics_contribute">Συνεισφέρετε στίχους</string>
-    <string name="lyrics_contribute_on">Μοιραστείτε συγχρονισμένους στίχους και κώδικες τραγουδιών που βρίσκει η εφαρμογή στο LastWave Lyrics</string>
+    <string name="lyrics_contribute_on">Μοιραστείτε συγχρονισμένους στίχους και κώδικες τραγουδιών που βρίσκει η εφαρμογή στο SoundDrop Lyrics</string>
     <string name="lyrics_contribute_off">Τίποτα δεν έχει κοινοποιηθεί</string>
     <string name="jiosaavn_enabled_sub">Ενεργοποιημένο • εγγενής εναλλακτική JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Απενεργοποιημένο • Το JioSaavn δεν θα χρησιμοποιηθεί</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Τοπικά δεδομένα</string>
     <string name="stats_import_hint">Εισαγάγετε ListenBrainz σας ακούει απευθείας στα τοπικά στατιστικά.</string>
     <string name="stats_empty">Η επόμενη ακρόασή σας ξεκινά την ιστορία</string>
-    <string name="stats_empty_local">Αναπαραγωγή μουσικής στο LastWave, ή αποθήκευση του ιστορικού σας ListenBrainz από τις Ρυθμίσεις -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Αναπαραγωγή μουσικής στο SoundDrop, ή αποθήκευση του ιστορικού σας ListenBrainz από τις Ρυθμίσεις -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Δεν υπάρχει καμία ημερομηνία ακρόασης σε αυτό το εύρος. Δοκιμάστε όλη την ώρα ή επιλέξτε μια άλλη πηγή.</string>
     <string name="stats_timeline">Χρονολόγιο ακρόασης</string>
     <string name="stats_bar_hint">Πατήστε μια μπάρα για να δείτε την τιμή της</string>

@@ -1098,10 +1098,10 @@
     <string name="set_discord_paused_title">Mostra In Pausa</string>
     <string name="set_discord_paused_on">Su • una carta in pausa rimane fino a 10 minuti</string>
     <string name="set_discord_paused_off">Off • la carta cancella non appena si mette in pausa</string>
-    <string name="set_tg_sub">Unisciti a @clashprojects su Telegram</string>
+    <string name="set_tg_sub">Unisciti a @xaero_community su Telegram</string>
     <string name="set_discord_support">Supporto Discord</string>
     <string name="set_discord_support_sub">Entra nella community Discord</string>
-    <string name="set_more_apps_sub">Unisciti a @MaterialYouApp su Telegram</string>
+    <string name="set_more_apps_sub">Unisciti a Kurogane Labs su Telegram</string>
     <string name="toast_no_browser_tg">Nessun browser o app Telegram compatibile disponibile</string>
     <string name="toast_no_browser">Nessun browser compatibile disponibile</string>
     <string name="toast_no_browser_plain">Nessun browser disponibile</string>

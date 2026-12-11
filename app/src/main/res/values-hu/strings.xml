@@ -1094,14 +1094,14 @@
     <string name="set_yt_hist_off">Ki • Az SoundDrop-ben történő hallgatás kimarad az YouTube Music előzményeiből</string>
     <string name="set_discord_title">Discord gazdag jelenlét</string>
     <string name="set_discord_on">A számon • a minőség és a borító megjelenik Discord profilján</string>
-    <string name="set_discord_off">Ki • Az LastWave az Discord profilon kívül marad</string>
+    <string name="set_discord_off">Ki • Az SoundDrop az Discord profilon kívül marad</string>
     <string name="set_discord_paused_title">Megjelenítés szüneteltetéskor</string>
     <string name="set_discord_paused_on">Be • A szüneteltetett kártya legfeljebb 10 percig működik</string>
     <string name="set_discord_paused_off">Ki • a kártya törlődik, amint szünetet tart</string>
-    <string name="set_tg_sub">Csatlakozz a @clashprojects programhoz a Telegramon</string>
+    <string name="set_tg_sub">Csatlakozz a @xaero_community programhoz a Telegramon</string>
     <string name="set_discord_support">Discord támogatás</string>
     <string name="set_discord_support_sub">Csatlakozz Discord közösségünkhöz</string>
-    <string name="set_more_apps_sub">Csatlakozzon a @MaterialYouApp alkalmazáshoz a Telegramon</string>
+    <string name="set_more_apps_sub">Csatlakozzon a Kurogane Labs alkalmazáshoz a Telegramon</string>
     <string name="toast_no_browser_tg">Nem érhető el kompatibilis böngésző vagy Telegram alkalmazás</string>
     <string name="toast_no_browser">Nem áll rendelkezésre kompatibilis böngésző</string>
     <string name="toast_no_browser_plain">Nem érhető el böngésző</string>

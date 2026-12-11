@@ -1097,10 +1097,10 @@
     <string name="set_discord_paused_title">Hiển thị khi tạm dừng</string>
     <string name="set_discord_paused_on">Bật • thẻ Tạm dừng hiển thị tối đa 10 phút</string>
     <string name="set_discord_paused_off">Tắt • thẻ biến mất ngay khi bạn tạm dừng</string>
-    <string name="set_tg_sub">Tham gia @clashprojects trên Telegram</string>
+    <string name="set_tg_sub">Tham gia @xaero_community trên Telegram</string>
     <string name="set_discord_support">Hỗ trợ Discord</string>
     <string name="set_discord_support_sub">Tham gia cộng đồng Discord của chúng tôi</string>
-    <string name="set_more_apps_sub">Tham gia @MaterialYouApp trên Telegram</string>
+    <string name="set_more_apps_sub">Tham gia Kurogane Labs trên Telegram</string>
     <string name="toast_no_browser_tg">Không có trình duyệt hoặc ứng dụng Telegram tương thích</string>
     <string name="toast_no_browser">Không có trình duyệt tương thích</string>
     <string name="toast_no_browser_plain">Không có trình duyệt nào</string>

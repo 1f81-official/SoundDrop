@@ -1095,14 +1095,14 @@
     <string name="set_yt_hist_off">כבוי • האזנה ב-SoundDrop נשארת מחוץ להיסטוריית YouTube Music שלך</string>
     <string name="set_discord_title">Discord נוכחות עשירה</string>
     <string name="set_discord_on">במסלול שלך, האיכות והכיסוי מוצגים בפרופיל Discord שלך</string>
-    <string name="set_discord_off">כבוי • LastWave נשאר מחוץ לפרופיל Discord שלך</string>
+    <string name="set_discord_off">כבוי • SoundDrop נשאר מחוץ לפרופיל Discord שלך</string>
     <string name="set_discord_paused_title">הצג כאשר מושהה</string>
     <string name="set_discord_paused_on">מופעל • כרטיס מושהה נשאר עד 10 דקות</string>
     <string name="set_discord_paused_off">כבוי • הכרטיס מתנקה ברגע שתשהה</string>
-    <string name="set_tg_sub">הצטרף ל-@clashprojects בטלגרם</string>
+    <string name="set_tg_sub">הצטרף ל-@xaero_community בטלגרם</string>
     <string name="set_discord_support">תמיכה ב-Discord</string>
     <string name="set_discord_support_sub">הצטרף לקהילת Discord שלנו</string>
-    <string name="set_more_apps_sub">הצטרף ל-@MaterialYouApp בטלגרם</string>
+    <string name="set_more_apps_sub">הצטרף ל-Kurogane Labs בטלגרם</string>
     <string name="toast_no_browser_tg">אין דפדפן תואם או אפליקציית טלגרם זמינה</string>
     <string name="toast_no_browser">אין דפדפן תואם זמין</string>
     <string name="toast_no_browser_plain">אין דפדפן זמין</string>

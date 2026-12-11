@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Trieu una o més llistes de reproducció"</string>
     <string name="set_quality_hint" formatted="false">"Trieu la qualitat preferida per a aquesta connexió"</string>
     <string name="player_choose_video" formatted="false">"Tria el vídeo"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects a Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Suport a ClashProjects"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Tanca el vídeo"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Tanca el vídeo, mostra la caràtula de l'àlbum"</string>
     <string name="profile_community_and_discussions" formatted="false">"Debats de la comunitat &amp;"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20 kHz obert"</string>
     <string name="player_lyrics_options" formatted="false">"Opcions de lletres"</string>
     <string name="common_lyrics_style" formatted="false">"Estil de lletres"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material You Apps"</string>
-    <string name="profile_material_you_channel" formatted="false">"Material You Channel"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimitza a Jugant ara"</string>
     <string name="set_more_from_us" formatted="false">"Més de nosaltres"</string>
     <string name="common_music_haptics" formatted="false">"Hàptica musical"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Activa i connectada</string>
     <string name="addon_active_connected_info">Activa i connectada • %1$s</string>
     <string name="lyrics_contribute">Aportar lletres</string>
-    <string name="lyrics_contribute_on">Comparteix lletres sincronitzades i codis de cançons que l\'aplicació troba amb LastWave Lyrics</string>
+    <string name="lyrics_contribute_on">Comparteix lletres sincronitzades i codis de cançons que l\'aplicació troba amb SoundDrop Lyrics</string>
     <string name="lyrics_contribute_off">No es comparteix res</string>
     <string name="jiosaavn_enabled_sub">Activat • alternativa nativa de JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Desactivat • No s\'utilitzarà JioSaavn</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Dades locals</string>
     <string name="stats_import_hint">Importa les teves escoltes ListenBrainz directament a les estadístiques locals.</string>
     <string name="stats_empty">La propera escolta comença la història</string>
-    <string name="stats_empty_local">Reprodueix música a LastWave o desa l\'historial de ListenBrainz des de Configuració -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Reprodueix música a SoundDrop o desa l\'historial de ListenBrainz des de Configuració -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">No hi ha cap escolta datada en aquest rang. Prova sempre o tria una altra font.</string>
     <string name="stats_timeline">Cronologia d\'escolta</string>
     <string name="stats_bar_hint">Toqueu una barra per veure\'n el valor</string>

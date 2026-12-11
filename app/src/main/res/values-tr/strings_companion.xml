@@ -8,14 +8,14 @@
     <string name="companion_library_too_large">Kitaplık bu senkronizasyon için çok büyük.</string>
     <string name="companion_library_failed">Kitaplık senkronize edilemedi. Her iki uygulama da bağlandığında tekrar deneyin.</string>
     <string name="companion_title">Masaüstü uzaktan kumandası</string>
-    <string name="companion_settings_subtitle">Yerel ağınızdaki LastWave Masaüstünü kontrol edin</string>
+    <string name="companion_settings_subtitle">Yerel ağınızdaki SoundDrop Masaüstünü kontrol edin</string>
     <string name="companion_back">Geri</string>
     <string name="companion_connected">%1$s\'e bağlanıldı</string>
     <string name="companion_connecting">%1$s\'e bağlanma</string>
     <string name="companion_forget">Masaüstünü unut</string>
-    <string name="companion_pair_instructions">Bilgisayarınızda LastWave Ayarlar → Entegrasyonlar → Masaüstü uzaktan kumandasını açın ve eşleştirme QR kodunu gösterin. Her iki cihazı da aynı ağa bağlayın.</string>
+    <string name="companion_pair_instructions">Bilgisayarınızda SoundDrop Ayarlar → Entegrasyonlar → Masaüstü uzaktan kumandasını açın ve eşleştirme QR kodunu gösterin. Her iki cihazı da aynı ağa bağlayın.</string>
     <string name="companion_scan">QR kodunu tarayın</string>
-    <string name="companion_scan_prompt">LastWave Masaüstünde gösterilen QR kodunu tarayın</string>
+    <string name="companion_scan_prompt">SoundDrop Masaüstünde gösterilen QR kodunu tarayın</string>
     <string name="companion_manual_pair">Kodu manuel olarak girin</string>
     <string name="companion_code">Eşleştirme kodu</string>
     <string name="companion_pair">Çift</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Masaüstünüzde gösterilen eşleştirme kodunun tamamını girin.</string>
     <string name="companion_expired_code">Bu kod geçersiz veya süresi dolmuş. Masaüstünüzde yeni bir tane oluşturun.</string>
     <string name="companion_pairing_revoked">Masaüstü bu eşleştirmeyi iptal etti. Yeniden bağlanmak için yeni bir eşleştirme kodu oluşturun.</string>
-    <string name="companion_desktop_unreachable">LastWave Masaüstüne ulaşılamadı. Açık olduğundan ve her iki cihazın da aynı ağda olduğundan emin olun.</string>
+    <string name="companion_desktop_unreachable">SoundDrop Masaüstüne ulaşılamadı. Açık olduğundan ve her iki cihazın da aynı ağda olduğundan emin olun.</string>
     <string name="companion_certificate_changed">Masaüstü kimliği eşleştirmeyle eşleşmiyor. Adresi kontrol edin ve kendi masaüstünüzden tekrar eşleştirin.</string>
     <string name="companion_selection_changed">Bu seçim masaüstünde değişti. Güncellenen kuyruktan veya aramadan tekrar deneyin.</string>
     <string name="companion_up_next">Sıradaki</string>

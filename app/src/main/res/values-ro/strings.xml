@@ -1095,14 +1095,14 @@
     <string name="set_yt_hist_off">• ascultarea în SoundDrop rămâne în afara istoricului de muzică YouTube</string>
     <string name="set_discord_title">Prezență Discord Rich</string>
     <string name="set_discord_on">• Piesa ta, calitatea și coperta arată pe profilul tău Discord</string>
-    <string name="set_discord_off">Oprire • LastWave rămâne pe profilul tău Discord</string>
+    <string name="set_discord_off">Oprire • SoundDrop rămâne pe profilul tău Discord</string>
     <string name="set_discord_paused_title">Arată când este oprit</string>
     <string name="set_discord_paused_on">Pe un card întrerupt rămâne până la 10 minute</string>
     <string name="set_discord_paused_off">Opriți • cardul se curăță imediat ce întrerupeți</string>
     <string name="set_tg_sub">Alătură-te @ciocnire pe Telegram</string>
     <string name="set_discord_support">Asistență Discord</string>
     <string name="set_discord_support_sub">Alătură-te comunității noastre Discord</string>
-    <string name="set_more_apps_sub">Alătură-te @MaterialYouApp pe Telegram</string>
+    <string name="set_more_apps_sub">Alătură-te Kurogane Labs pe Telegram</string>
     <string name="toast_no_browser_tg">Nu este disponibil niciun browser compatibil sau Telegram</string>
     <string name="toast_no_browser">Nu este disponibil niciun browser compatibil</string>
     <string name="toast_no_browser_plain">Nu este disponibil niciun browser</string>

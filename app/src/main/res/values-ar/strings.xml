@@ -1102,10 +1102,10 @@
     <string name="set_discord_paused_title">العرض عند الإيقاف المؤقت</string>
     <string name="set_discord_paused_on">مفعّل • تبقى بطاقة الإيقاف المؤقت ظاهرة لمدة تصل إلى 10 دقائق</string>
     <string name="set_discord_paused_off">متوقف • تختفي البطاقة بمجرد الإيقاف المؤقت</string>
-    <string name="set_tg_sub">انضم إلى @clashprojects على Telegram</string>
+    <string name="set_tg_sub">انضم إلى @xaero_community على Telegram</string>
     <string name="set_discord_support">دعم الخلاف</string>
     <string name="set_discord_support_sub">انضم إلى مجتمع Discord الخاص بنا</string>
-    <string name="set_more_apps_sub">انضم إلى @MaterialYouApp على Telegram</string>
+    <string name="set_more_apps_sub">انضم إلى Kurogane Labs على Telegram</string>
     <string name="toast_no_browser_tg">لا يتوفر متصفح متوافق أو تطبيق Telegram</string>
     <string name="toast_no_browser">لا يوجد متصفح متوافق متاح</string>
     <string name="toast_no_browser_plain">لا يوجد متصفح متاح</string>

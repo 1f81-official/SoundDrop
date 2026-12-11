@@ -134,7 +134,7 @@ class SoundDropApplication : Application(), ImageLoaderFactory {
         }
         applicationScope.launch(Dispatchers.IO) {
             delay(OPTIONAL_STARTUP_DELAY_MS)
-            runCatching { com.lastwave.app.data.newreleases.NewReleaseNotifications.schedule(this@LastWaveApplication) }
+            runCatching { com.lastwave.app.data.newreleases.NewReleaseNotifications.schedule(this@SoundDropApplication) }
                 .onFailure { com.lastwave.app.diagnostics.AppLog.e("LastWaveStartup", "New release notifications unavailable", it) }
         }
         // Reconcile public download directory & MediaStore with local database

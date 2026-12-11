@@ -8,14 +8,14 @@
     <string name="companion_library_too_large">Biblioteket er for stor for denne synkroniseringen.</string>
     <string name="companion_library_failed">Kunne ikke synkronisere biblioteket. Prøv igjen når begge appene er tilkoblet.</string>
     <string name="companion_title">Skrivebord fjernkontroll</string>
-    <string name="companion_settings_subtitle">Kontroller LastWave Desktop på ditt lokale nettverk</string>
+    <string name="companion_settings_subtitle">Kontroller SoundDrop Desktop på ditt lokale nettverk</string>
     <string name="companion_back">Tilbake</string>
     <string name="companion_connected">Koblet til %1$s</string>
     <string name="companion_connecting">Kobler til %1$s</string>
     <string name="companion_forget">Glem skrivebordet</string>
-    <string name="companion_pair_instructions">På datamaskinen din, åpne LastWave Innstillinger → Integrasjoner → Skrivebords fjernkontroll og vis kobler QR-koden. Koble begge enheter til det samme nettverket.</string>
+    <string name="companion_pair_instructions">På datamaskinen din, åpne SoundDrop Innstillinger → Integrasjoner → Skrivebords fjernkontroll og vis kobler QR-koden. Koble begge enheter til det samme nettverket.</string>
     <string name="companion_scan">Scan QR code</string>
-    <string name="companion_scan_prompt">Skann QR-koden som vises på LastWave-skrivebordet</string>
+    <string name="companion_scan_prompt">Skann QR-koden som vises på SoundDrop-skrivebordet</string>
     <string name="companion_manual_pair">Skriv inn koden manuelt</string>
     <string name="companion_code">Pairing code</string>
     <string name="companion_pair">Paring</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Skriv inn hele paringskoden som vises på skrivebordet.</string>
     <string name="companion_expired_code">Denne koden er ugyldig eller utløpt. Opprett en ny på skrivebordet.</string>
     <string name="companion_pairing_revoked">Skrivebordet fjernet denne paringen. Opprett en ny paringskode for å koble til på nytt.</string>
-    <string name="companion_desktop_unreachable">Kunne ikke nå LastWave Skriften. Kontroller at den er åpen og at begge enheter er på samme nettverk.</string>
+    <string name="companion_desktop_unreachable">Kunne ikke nå SoundDrop Skriften. Kontroller at den er åpen og at begge enheter er på samme nettverk.</string>
     <string name="companion_certificate_changed">Skrivebordsidentiteten samsvarer ikke med paringen. Kontroller adressen og paret på nytt fra eget skrivebord.</string>
     <string name="companion_selection_changed">Dette valget endret på skrivebordet. Prøv igjen fra oppdatert kø eller søk.</string>
     <string name="companion_up_next">Opp neste</string>

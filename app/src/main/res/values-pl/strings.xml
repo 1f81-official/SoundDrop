@@ -1096,14 +1096,14 @@
     <string name="set_yt_hist_off">Wyłączony • słuchanie SoundDrop pozostaje poza historią muzyki YouTube</string>
     <string name="set_discord_title">Wzbogacona obecność Discorda</string>
     <string name="set_discord_on">Na • twoja ścieżka, jakość i okładka pokazywane w profilu Discorda</string>
-    <string name="set_discord_off">Off • LastWave pozostaje poza Twoim profilem Discorda</string>
+    <string name="set_discord_off">Off • SoundDrop pozostaje poza Twoim profilem Discorda</string>
     <string name="set_discord_paused_title">Pokaż po wstrzymaniu</string>
     <string name="set_discord_paused_on">• Wstrzymana karta pozostaje do 10 minut</string>
     <string name="set_discord_paused_off">• Karta wyczyści się natychmiast po wstrzymaniu</string>
-    <string name="set_tg_sub">Dołącz do @clashprojects na Telegramie</string>
+    <string name="set_tg_sub">Dołącz do @xaero_community na Telegramie</string>
     <string name="set_discord_support">Wsparcie Discorda</string>
     <string name="set_discord_support_sub">Dołącz do naszej społeczności Discorda</string>
-    <string name="set_more_apps_sub">Dołącz do @MaterialYouApp na Telegramie</string>
+    <string name="set_more_apps_sub">Dołącz do Kurogane Labs na Telegramie</string>
     <string name="toast_no_browser_tg">Brak kompatybilnej przeglądarki lub aplikacji Telegram</string>
     <string name="toast_no_browser">Brak dostępnej przeglądarki</string>
     <string name="toast_no_browser_plain">Brak dostępnej przeglądarki</string>

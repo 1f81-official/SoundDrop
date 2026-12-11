@@ -299,6 +299,11 @@
     <string name="settings_source_code">Source Code</string>
     <string name="settings_desktop_app">Launching Desktop App Soon!</string>
     <string name="about_made_by">Made by SoundDrop Team</string>
+    <!-- SoundDrop brand text: only in this file, so every language shows it -->
+    <string name="brand_made_by" translatable="false">Developed by Kurogane Labs</string>
+    <string name="brand_flag" translatable="false">Bangladesh</string>
+    <string name="brand_midnight_mode" translatable="false">MIDNIGHT Mode</string>
+    <string name="brand_floating_nav" translatable="false">Floating Navigation Bar</string>
 
     <!-- Common dialog buttons -->
     <string name="common_cancel">Cancel</string>
@@ -1130,14 +1135,14 @@
     <string name="set_yt_hist_off">Off • listening in SoundDrop stays out of your YouTube Music history</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">On • your track, quality and cover show on your Discord profile</string>
-    <string name="set_discord_off">Off • LastWave stays off your Discord profile</string>
+    <string name="set_discord_off">Off • SoundDrop stays off your Discord profile</string>
     <string name="set_discord_paused_title">Show When Paused</string>
     <string name="set_discord_paused_on">On • a Paused card stays up for up to 10 minutes</string>
     <string name="set_discord_paused_off">Off • the card clears as soon as you pause</string>
-    <string name="set_tg_sub">Join @clashprojects on Telegram</string>
+    <string name="set_tg_sub">Join @xaero_community on Telegram</string>
     <string name="set_discord_support">Discord Support</string>
     <string name="set_discord_support_sub">Join our Discord community</string>
-    <string name="set_more_apps_sub">Developer @official_1f81 on Telegram</string>
+    <string name="set_more_apps_sub">Developer Kurogane Labs on Telegram</string>
     <string name="toast_no_browser_tg">No compatible browser or Telegram app is available</string>
     <string name="toast_no_browser">No compatible browser is available</string>
     <string name="toast_no_browser_plain">No browser is available</string>

@@ -1095,14 +1095,14 @@
     <string name="set_yt_hist_off">Af • luister in SoundDrop bly buite jou YouTube Music-geskiedenis</string>
     <string name="set_discord_title">Discord Ryk Teenwoordigheid</string>
     <string name="set_discord_on">Op • jou baan, wys kwaliteit en voorblad op jou Discord-profiel</string>
-    <string name="set_discord_off">Af • LastWave bly van jou Discord-profiel af</string>
+    <string name="set_discord_off">Af • SoundDrop bly van jou Discord-profiel af</string>
     <string name="set_discord_paused_title">Wys wanneer onderbreek</string>
     <string name="set_discord_paused_on">Op • \'n Gestopte kaart bly vir tot 10 minute</string>
     <string name="set_discord_paused_off">Af • die kaart word skoongemaak sodra jy pouseer</string>
-    <string name="set_tg_sub">Sluit aan by @clashprojects op Telegram</string>
+    <string name="set_tg_sub">Sluit aan by @xaero_community op Telegram</string>
     <string name="set_discord_support">Discord Ondersteuning</string>
     <string name="set_discord_support_sub">Sluit aan by ons Discord-gemeenskap</string>
-    <string name="set_more_apps_sub">Sluit aan by @MaterialYouApp op Telegram</string>
+    <string name="set_more_apps_sub">Sluit aan by Kurogane Labs op Telegram</string>
     <string name="toast_no_browser_tg">Geen versoenbare blaaier of Telegram-toepassing is beskikbaar nie</string>
     <string name="toast_no_browser">Geen versoenbare blaaier is beskikbaar nie</string>
     <string name="toast_no_browser_plain">Geen blaaier is beskikbaar nie</string>

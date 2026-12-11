@@ -1098,10 +1098,10 @@
     <string name="set_discord_paused_title">Bei Pause anzeigen</string>
     <string name="set_discord_paused_on">Auf • Eine pausierte Karte bleibt bis zu 10 Minuten lang</string>
     <string name="set_discord_paused_off">Aus • Die Karte wird gereinigt, sobald Sie pausieren</string>
-    <string name="set_tg_sub">Treten Sie @clashprojects per Telegram bei</string>
+    <string name="set_tg_sub">Treten Sie @xaero_community per Telegram bei</string>
     <string name="set_discord_support">Discord-Unterstützung</string>
     <string name="set_discord_support_sub">Treten Sie unserer Discord-Community bei</string>
-    <string name="set_more_apps_sub">Treten Sie @MaterialYouApp per Telegram bei</string>
+    <string name="set_more_apps_sub">Treten Sie Kurogane Labs per Telegram bei</string>
     <string name="toast_no_browser_tg">Es ist kein kompatibler Browser oder keine Telegram-App verfügbar</string>
     <string name="toast_no_browser">Es ist kein kompatibler Browser verfügbar</string>
     <string name="toast_no_browser_plain">Es ist kein Browser verfügbar</string>

@@ -1094,14 +1094,14 @@
     <string name="set_yt_hist_off">Desactivat • el que escoltes a SoundDrop no s\'afegeix al teu historial de YouTube Music</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">Activat • la pista, la qualitat i la caràtula es mostren al teu perfil de Discord</string>
-    <string name="set_discord_off">Desactivat • LastWave no es mostra al teu perfil de Discord</string>
+    <string name="set_discord_off">Desactivat • SoundDrop no es mostra al teu perfil de Discord</string>
     <string name="set_discord_paused_title">Mostra en pausa</string>
     <string name="set_discord_paused_on">Activat • la targeta d\'En pausa es manté visible fins a 10 minuts</string>
     <string name="set_discord_paused_off">Desactivat • la targeta s\'esborra tan bon punt pauses la reproducció</string>
-    <string name="set_tg_sub">Uneix-te a @clashprojects a Telegram</string>
+    <string name="set_tg_sub">Uneix-te a @xaero_community a Telegram</string>
     <string name="set_discord_support">Assistència a Discord</string>
     <string name="set_discord_support_sub">Uneix-te a la nostra comunitat de Discord</string>
-    <string name="set_more_apps_sub">Uneix-te a @MaterialYouApp a Telegram</string>
+    <string name="set_more_apps_sub">Uneix-te a Kurogane Labs a Telegram</string>
     <string name="toast_no_browser_tg">No hi ha cap navegador compatible ni aplicació de Telegram disponible</string>
     <string name="toast_no_browser">No hi ha cap navegador compatible disponible</string>
     <string name="toast_no_browser_plain">No hi ha cap navegador disponible</string>

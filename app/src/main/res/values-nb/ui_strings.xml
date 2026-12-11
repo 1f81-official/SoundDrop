@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Velg en eller flere spillelister"</string>
     <string name="set_quality_hint" formatted="false">"Velg foretrukket kvalitet for denne tilkoblingen"</string>
     <string name="player_choose_video" formatted="false">"Velg video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects på Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects Støtte"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Lukk video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Lukk video, vis albumgrafikk"</string>
     <string name="profile_community_and_discussions" formatted="false">"Samfunnet &amp; diskusjoner"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Tekst alternativer"</string>
     <string name="common_lyrics_style" formatted="false">"Stil for sangtekst"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materiale Du Apper"</string>
-    <string name="profile_material_you_channel" formatted="false">"Material din kanal"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimer til nå spilling"</string>
     <string name="set_more_from_us" formatted="false">"Mer fra oss"</string>
     <string name="common_music_haptics" formatted="false">"Musikk sam"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Aktiv og tilkoblet</string>
     <string name="addon_active_connected_info">Aktiv og tilkoblet • %1$s</string>
     <string name="lyrics_contribute">Bidra med sangtekster</string>
-    <string name="lyrics_contribute_on">Del synkroniserte tekster og sangkoder appen funn med LastWave Lyrics</string>
+    <string name="lyrics_contribute_on">Del synkroniserte tekster og sangkoder appen funn med SoundDrop Lyrics</string>
     <string name="lyrics_contribute_off">Ingenting deles</string>
     <string name="jiosaavn_enabled_sub">Aktivert • nativ JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">Deaktivert • JioSaavn vil ikke bli brukt</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Lokale data</string>
     <string name="stats_import_hint">Importer dine ListenBrainz direkte til lokale stater.</string>
     <string name="stats_empty">Din neste høre starter historien</string>
-    <string name="stats_empty_local">Spill musikk i LastWave, eller lagre ListenBrainz historie fra Innstillinger -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Spill musikk i SoundDrop, eller lagre ListenBrainz historie fra Innstillinger -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Det er ingen daterte lytter i dette området. Prøv hele tiden eller velg en annen kilde.</string>
     <string name="stats_timeline">Lytter tidslinjen</string>
     <string name="stats_bar_hint">Trykk på en søyle for å se verdien</string>

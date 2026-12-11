@@ -1100,10 +1100,10 @@
     <string name="set_discord_paused_title">Показать при паузе</string>
     <string name="set_discord_paused_on">На • Пауза карта остается до 10 минут</string>
     <string name="set_discord_paused_off">Выкл • карта очищается, как только вы приостановите</string>
-    <string name="set_tg_sub">Присоединяйтесь к @clashprojects в Telegram</string>
+    <string name="set_tg_sub">Присоединяйтесь к @xaero_community в Telegram</string>
     <string name="set_discord_support">Поддержка Дискорда</string>
     <string name="set_discord_support_sub">Присоединяйтесь к нашему сообществу Discord</string>
-    <string name="set_more_apps_sub">Присоединяйтесь к @MaterialYouApp в Telegram</string>
+    <string name="set_more_apps_sub">Присоединяйтесь к Kurogane Labs в Telegram</string>
     <string name="toast_no_browser_tg">Совместимый браузер или приложение Telegram недоступны.</string>
     <string name="toast_no_browser">Совместимый браузер не доступен</string>
     <string name="toast_no_browser_plain">Браузер недоступен</string>

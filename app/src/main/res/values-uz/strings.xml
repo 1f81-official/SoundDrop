@@ -1094,14 +1094,14 @@
     <string name="set_yt_hist_off">Oʻchiq • SoundDrop-da tinglash YouTube Music tarixidan tashqarida qoladi</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">Yonida • Discord profilingizda trekingiz, sifatingiz va muqova namoyishi</string>
-    <string name="set_discord_off">Oʻchiq • LastWave Discord profilingizdan tashqarida qoladi</string>
+    <string name="set_discord_off">Oʻchiq • SoundDrop Discord profilingizdan tashqarida qoladi</string>
     <string name="set_discord_paused_title">To\'xtatilganda ko\'rsatish</string>
     <string name="set_discord_paused_on">Yoqilgan • Pauza qilingan karta 10 daqiqagacha ishlaydi</string>
     <string name="set_discord_paused_off">Oʻchirilgan • toʻxtatib turishingiz bilan karta tozalanadi</string>
-    <string name="set_tg_sub">Telegramda @clashprojects ga qo\'shiling</string>
+    <string name="set_tg_sub">Telegramda @xaero_community ga qo\'shiling</string>
     <string name="set_discord_support">Discord qo\'llab-quvvatlash</string>
     <string name="set_discord_support_sub">Join our Discord community</string>
-    <string name="set_more_apps_sub">Telegramda @MaterialYouApp-ga qo\'shiling</string>
+    <string name="set_more_apps_sub">Telegramda Kurogane Labs-ga qo\'shiling</string>
     <string name="toast_no_browser_tg">Hech qanday mos brauzer yoki Telegram ilovasi mavjud emas</string>
     <string name="toast_no_browser">Hech qanday mos brauzer mavjud emas</string>
     <string name="toast_no_browser_plain">Hech qanday brauzer mavjud emas</string>

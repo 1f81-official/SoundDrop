@@ -1098,10 +1098,10 @@
     <string name="set_discord_paused_title">Duraklatıldığında Göster</string>
     <string name="set_discord_paused_on">Açık • Duraklatıldı kartı 10 dakikaya kadar görünür kalır</string>
     <string name="set_discord_paused_off">Kapalı • duraklattığınız anda kart temizlenir</string>
-    <string name="set_tg_sub">Telegram’da @clashprojects’e katılın</string>
+    <string name="set_tg_sub">Telegram’da @xaero_community’e katılın</string>
     <string name="set_discord_support">Discord Desteği</string>
     <string name="set_discord_support_sub">Discord topluluğumuza katılın</string>
-    <string name="set_more_apps_sub">Telegram’da @MaterialYouApp’e katılın</string>
+    <string name="set_more_apps_sub">Telegram’da Kurogane Labs’e katılın</string>
     <string name="toast_no_browser_tg">Uyumlu tarayıcı veya Telegram uygulaması yok</string>
     <string name="toast_no_browser">Uyumlu tarayıcı yok</string>
     <string name="toast_no_browser_plain">Tarayıcı yok</string>

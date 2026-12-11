@@ -1094,14 +1094,14 @@
     <string name="set_yt_hist_off">Pois • kuunteleminen SoundDrop pysyy pois YouTube-musiikin historiastasi</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">On • raidan, laatu ja kansi näyttää teidän Discord-profiili</string>
-    <string name="set_discord_off">Pois päältä • LastWave pysyy pois Discord-profiilistasi</string>
+    <string name="set_discord_off">Pois päältä • SoundDrop pysyy pois Discord-profiilistasi</string>
     <string name="set_discord_paused_title">Näytä Kun Keskeytetty</string>
     <string name="set_discord_paused_on">On • keskeytetty kortti pysyy jopa 10 minuuttia</string>
     <string name="set_discord_paused_off">Pois päältä • kortti tyhjentää heti kun keskeytät</string>
-    <string name="set_tg_sub">Liity @clashprojects Telegramissa</string>
+    <string name="set_tg_sub">Liity @xaero_community Telegramissa</string>
     <string name="set_discord_support">Discordin Tuki</string>
     <string name="set_discord_support_sub">Liity Discord-yhteisöömme</string>
-    <string name="set_more_apps_sub">Liity @MaterialYouApp Telegramissa</string>
+    <string name="set_more_apps_sub">Liity Kurogane Labs Telegramissa</string>
     <string name="toast_no_browser_tg">Yhteensopivaa selainta tai Telegram-sovellusta ei ole saatavilla</string>
     <string name="toast_no_browser">Yhteensopivaa selainta ei ole saatavilla</string>
     <string name="toast_no_browser_plain">Selainta ei ole saatavilla</string>

@@ -1097,10 +1097,10 @@
     <string name="set_discord_paused_title">일시정지 시 표시</string>
     <string name="set_discord_paused_on">켜짐 • 일시정지 카드가 최대 10분간 유지됩니다</string>
     <string name="set_discord_paused_off">꺼짐 • 일시정지하는 즉시 카드가 사라집니다</string>
-    <string name="set_tg_sub">텔레그램에서 @clashprojects에 가입하세요</string>
+    <string name="set_tg_sub">텔레그램에서 @xaero_community에 가입하세요</string>
     <string name="set_discord_support">불일치 지원</string>
     <string name="set_discord_support_sub">Discord 커뮤니티에 참여하세요</string>
-    <string name="set_more_apps_sub">텔레그램에서 @MaterialYouApp에 가입하세요</string>
+    <string name="set_more_apps_sub">텔레그램에서 Kurogane Labs에 가입하세요</string>
     <string name="toast_no_browser_tg">호환되는 브라우저나 Telegram 앱을 사용할 수 없습니다.</string>
     <string name="toast_no_browser">호환되는 브라우저가 없습니다.</string>
     <string name="toast_no_browser_plain">사용할 수 있는 브라우저가 없습니다.</string>

@@ -1094,14 +1094,14 @@
     <string name="set_yt_hist_off">Desativar • ouvir na SoundDrop permanece fora do seu histórico do YouTube Music</string>
     <string name="set_discord_title">Rich Presence do Discord</string>
     <string name="set_discord_on">Em sua faixa, qualidade e exibição de capa no seu perfil do Discord</string>
-    <string name="set_discord_off">Desativado • O LastWave permanece fora do seu perfil do Discord</string>
+    <string name="set_discord_off">Desativado • O SoundDrop permanece fora do seu perfil do Discord</string>
     <string name="set_discord_paused_title">Mostrar quando pausado</string>
     <string name="set_discord_paused_on">Em • um cartão pausado fica até 10 minutos</string>
     <string name="set_discord_paused_off">Desativado• o cartão limpa assim que você pausar</string>
     <string name="set_tg_sub">Participar de @clashProjetos no Telegram</string>
     <string name="set_discord_support">Suporte do Discord</string>
     <string name="set_discord_support_sub">Junte-se à nossa comunidade do Discord</string>
-    <string name="set_more_apps_sub">Entre no @MaterialYouApp no Telegram</string>
+    <string name="set_more_apps_sub">Entre no Kurogane Labs no Telegram</string>
     <string name="toast_no_browser_tg">Nenhum navegador ou aplicativo do Telegram compatível está disponível</string>
     <string name="toast_no_browser">Nenhum navegador compatível está disponível</string>
     <string name="toast_no_browser_plain">Nenhum navegador disponível</string>

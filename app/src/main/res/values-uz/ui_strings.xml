@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Bir yoki bir nechta pleylistni tanlang"</string>
     <string name="set_quality_hint" formatted="false">"Ushbu ulanish uchun afzal sifatni tanlang"</string>
     <string name="player_choose_video" formatted="false">"Videoni tanlang"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"Telegramda @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects qo'llab-quvvatlash"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Videoni yopish"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Videoni yoping, albom rasmini ko'rsating"</string>
     <string name="profile_community_and_discussions" formatted="false">"&amp; hamjamiyat muhokamalari"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20 kHz ochiq"</string>
     <string name="player_lyrics_options" formatted="false">"Qo'shiq variantlari"</string>
     <string name="common_lyrics_style" formatted="false">"Qo'shiq uslubi"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material Siz ilovalari"</string>
-    <string name="profile_material_you_channel" formatted="false">"Kanalingiz materiallari"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"“Hozir ijro etilmoqda”ga kichraytiring"</string>
     <string name="set_more_from_us" formatted="false">"Bizdan ko'proq"</string>
     <string name="common_music_haptics" formatted="false">"Musiqa Haptika"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Faol va ulangan</string>
     <string name="addon_active_connected_info">Active and connected • %1$s</string>
     <string name="lyrics_contribute">Qo\'shiq matniga hissa qo\'shing</string>
-    <string name="lyrics_contribute_on">LastWave Lyrics bilan sinxronlangan qoʻshiq matni va ilova topadigan qoʻshiq kodlarini baham koʻring</string>
+    <string name="lyrics_contribute_on">SoundDrop Lyrics bilan sinxronlangan qoʻshiq matni va ilova topadigan qoʻshiq kodlarini baham koʻring</string>
     <string name="lyrics_contribute_off">Hech narsa ulashilmaydi</string>
     <string name="jiosaavn_enabled_sub">Yoqilgan • mahalliy JioSaavn zaxirasi</string>
     <string name="jiosaavn_disabled_sub">Oʻchirilgan • JioSaavn ishlatilmaydi</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Mahalliy ma\'lumotlar</string>
     <string name="stats_import_hint">ListenBrainz tinglashlarini bevosita mahalliy statistikaga import qiling.</string>
     <string name="stats_empty">Keyingi tinglashingiz hikoyani boshlaydi</string>
-    <string name="stats_empty_local">LastWave da musiqa tinglang yoki Sozlamalar -&gt; Scrobblers -&gt; ListenBrainz orqali ListenBrainz tarixini saqlang.</string>
+    <string name="stats_empty_local">SoundDrop da musiqa tinglang yoki Sozlamalar -&gt; Scrobblers -&gt; ListenBrainz orqali ListenBrainz tarixini saqlang.</string>
     <string name="stats_empty_remote">Bu diapazonda sanasi koʻrsatilgan tinglovlar yoʻq. Hamma vaqtni sinab ko\'ring yoki boshqa manba tanlang.</string>
     <string name="stats_timeline">Tinglash xronologiyasi</string>
     <string name="stats_bar_hint">Qiymatini ko\'rish uchun chiziq ustiga bosing</string>

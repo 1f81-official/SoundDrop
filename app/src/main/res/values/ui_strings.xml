@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Active and connected</string>
     <string name="addon_active_connected_info">Active and connected • %1$s</string>
     <string name="lyrics_contribute">Contribute lyrics</string>
-    <string name="lyrics_contribute_on">Share synced lyrics and song codes the app finds with LastWave Lyrics</string>
+    <string name="lyrics_contribute_on">Share synced lyrics and song codes the app finds with SoundDrop Lyrics</string>
     <string name="lyrics_contribute_off">Nothing is shared</string>
     <string name="jiosaavn_enabled_sub">Enabled • native JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">Disabled • JioSaavn will not be used</string>
@@ -351,7 +351,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Local data</string>
     <string name="stats_import_hint">Import your ListenBrainz listens directly into Local stats.</string>
     <string name="stats_empty">Your next listen starts the story</string>
-    <string name="stats_empty_local">Play music in LastWave, or save your ListenBrainz history from Settings -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Play music in SoundDrop, or save your ListenBrainz history from Settings -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">There are no dated listens in this range. Try All Time or choose another source.</string>
     <string name="stats_timeline">Listening timeline</string>
     <string name="stats_bar_hint">Tap a bar to see its value</string>

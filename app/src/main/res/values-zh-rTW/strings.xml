@@ -1093,14 +1093,14 @@
     <string name="set_yt_hist_off">關閉 • 在 SoundDrop 中聆聽不會出現在您的 YouTube Music 歷史記錄中</string>
     <string name="set_discord_title">Discord 豐富的存在</string>
     <string name="set_discord_on">• 您的曲目、品質和封面顯示在您的 Discord 個人資料上</string>
-    <string name="set_discord_off">關閉 • LastWave 遠離您的 Discord 設定文件</string>
+    <string name="set_discord_off">關閉 • SoundDrop 遠離您的 Discord 設定文件</string>
     <string name="set_discord_paused_title">暫停時顯示</string>
     <string name="set_discord_paused_on">開啟 • 已暫停的卡片最多可停留 10 分鐘</string>
     <string name="set_discord_paused_off">關閉 • 一旦暫停，卡片就會被清除</string>
-    <string name="set_tg_sub">在 Telegram 上加入 @clashprojects</string>
+    <string name="set_tg_sub">在 Telegram 上加入 @xaero_community</string>
     <string name="set_discord_support">Discord 支持</string>
     <string name="set_discord_support_sub">加入我們的 Discord 社區</string>
-    <string name="set_more_apps_sub">在 Telegram 加入 @MaterialYouApp</string>
+    <string name="set_more_apps_sub">在 Telegram 加入 Kurogane Labs</string>
     <string name="toast_no_browser_tg">沒有相容的瀏覽器或 Telegram 應用程式可用</string>
     <string name="toast_no_browser">沒有可用的相容瀏覽器</string>
     <string name="toast_no_browser_plain">沒有可用的瀏覽器</string>

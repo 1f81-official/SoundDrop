@@ -1096,14 +1096,14 @@
     <string name="set_yt_hist_off">При роботі з SoundDrop залишається поза Вашою історією YouTube Music</string>
     <string name="set_discord_title">Rich Presence Discord</string>
     <string name="set_discord_on">На • ваш трек, якість та публіка шоу у вашому профілі Discord</string>
-    <string name="set_discord_off">Вимкнено • LastWave вимкнути ваш профіль Discord</string>
+    <string name="set_discord_off">Вимкнено • SoundDrop вимкнути ваш профіль Discord</string>
     <string name="set_discord_paused_title">Показати коли призупинено</string>
     <string name="set_discord_paused_on">По завершенню цієї картки залишилося до 10 хвилин</string>
     <string name="set_discord_paused_off">Вимкнено • Картка знімається, як тільки ви призупините</string>
-    <string name="set_tg_sub">Приєднатися до @clashprojects в Telegram</string>
+    <string name="set_tg_sub">Приєднатися до @xaero_community в Telegram</string>
     <string name="set_discord_support">Підтримка Discord</string>
     <string name="set_discord_support_sub">Приєднайтеся до нашої спільноти Discord</string>
-    <string name="set_more_apps_sub">Приєднатися до @MaterialYouApp в Telegram</string>
+    <string name="set_more_apps_sub">Приєднатися до Kurogane Labs в Telegram</string>
     <string name="toast_no_browser_tg">Немає сумісного браузера або додатку Telegram</string>
     <string name="toast_no_browser">Немає сумісного браузера</string>
     <string name="toast_no_browser_plain">Немає доступних браузерів</string>

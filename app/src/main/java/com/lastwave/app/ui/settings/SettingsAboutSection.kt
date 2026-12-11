@@ -646,7 +646,7 @@ internal fun AboutCard(
             Spacer(Modifier.height(12.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    stringResource(R.string.about_made_by),
+                    stringResource(R.string.brand_made_by),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     textAlign = TextAlign.Center,
@@ -654,7 +654,7 @@ internal fun AboutCard(
                 Spacer(Modifier.width(6.dp))
                 Image(
                     painter = painterResource(R.drawable.ic_flag_india),
-                    contentDescription = textContext.getString(R.string.set_india),
+                    contentDescription = textContext.getString(R.string.brand_flag),
                 )
             }
             Spacer(Modifier.height(14.dp))

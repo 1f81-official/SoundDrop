@@ -1094,14 +1094,14 @@
     <string name="set_yt_hist_off">خاموش • گوش دادن در SoundDrop از سابقه YouTube Music شما خارج می شود</string>
     <string name="set_discord_title">حضور غنی Discord</string>
     <string name="set_discord_on">در • آهنگ، کیفیت و جلد شما در نمایه Discord شما نشان داده می‌شود</string>
-    <string name="set_discord_off">خاموش • LastWave از نمایه Discord شما خارج می شود</string>
+    <string name="set_discord_off">خاموش • SoundDrop از نمایه Discord شما خارج می شود</string>
     <string name="set_discord_paused_title">نمایش هنگامی که متوقف می شود</string>
     <string name="set_discord_paused_on">روشن • کارت Paused تا 10 دقیقه روشن می ماند</string>
     <string name="set_discord_paused_off">خاموش • کارت به محض مکث پاک می شود</string>
-    <string name="set_tg_sub">به @clashprojects در تلگرام بپیوندید</string>
+    <string name="set_tg_sub">به @xaero_community در تلگرام بپیوندید</string>
     <string name="set_discord_support">پشتیبانی از Discord</string>
     <string name="set_discord_support_sub">به انجمن Discord ما بپیوندید</string>
-    <string name="set_more_apps_sub">به @MaterialYouApp در تلگرام بپیوندید</string>
+    <string name="set_more_apps_sub">به Kurogane Labs در تلگرام بپیوندید</string>
     <string name="toast_no_browser_tg">هیچ مرورگر یا برنامه تلگرام سازگاری در دسترس نیست</string>
     <string name="toast_no_browser">هیچ مرورگر سازگاری در دسترس نیست</string>
     <string name="toast_no_browser_plain">هیچ مرورگری در دسترس نیست</string>

@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Виберіть один або декілька списків відтворення"</string>
     <string name="set_quality_hint" formatted="false">"Виберіть бажану якість для цього підключення"</string>
     <string name="player_choose_video" formatted="false">"Вибрати відео"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects в Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Підтримка ClashProjects Підтримує"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Закрити відео"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Закрити відео, показувати обкладинки альбому"</string>
     <string name="profile_community_and_discussions" formatted="false">"Community &amp; discussions"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Налаштування текстів пісень"</string>
     <string name="common_lyrics_style" formatted="false">"Стиль текстів"</string>
-    <string name="profile_material_you_apps" formatted="false">"Матеріал, який ви застосунки"</string>
-    <string name="profile_material_you_channel" formatted="false">"Матеріал, який ви каналу"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Згорнути до гри"</string>
     <string name="set_more_from_us" formatted="false">"Ще від нас"</string>
     <string name="common_music_haptics" formatted="false">"Художня тактика"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Активні та під\'єднані</string>
     <string name="addon_active_connected_info">Active and connected • %1$s</string>
     <string name="lyrics_contribute">Допомогти з текстом</string>
-    <string name="lyrics_contribute_on">Поділитися синхронізованими словами і кодами пісень, які знаходить додаток з LastWave текстами пісень</string>
+    <string name="lyrics_contribute_on">Поділитися синхронізованими словами і кодами пісень, які знаходить додаток з SoundDrop текстами пісень</string>
     <string name="lyrics_contribute_off">Нічого не поділене</string>
     <string name="jiosaavn_enabled_sub">Увімкнено • рідний JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">Вимкнено • JioSaavn не буде використано</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; локальні дані</string>
     <string name="stats_import_hint">Імпортуйте ваш ListenBrainz прямо у локальній статистиці.</string>
     <string name="stats_empty">Ваше наступне прослуховування розпочинає історію</string>
-    <string name="stats_empty_local">Грайте музику в LastWave, або збережіть свою історію ListenBrainz за параметрами -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Грайте музику в SoundDrop, або збережіть свою історію ListenBrainz за параметрами -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">На цьому етапі немає застарілих лих. Спробуйте весь час або виберіть інше джерело.</string>
     <string name="stats_timeline">Часова шкала</string>
     <string name="stats_bar_hint">Торкніться панелі щоб побачити його значення</string>

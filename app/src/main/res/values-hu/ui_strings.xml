@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Válasszon ki egy vagy több lejátszási listát"</string>
     <string name="set_quality_hint" formatted="false">"Válassza ki a kívánt minőséget ehhez a kapcsolathoz"</string>
     <string name="player_choose_video" formatted="false">"Válassz videót"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects a Telegramon"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects támogatás"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Videó bezárása"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Videó bezárása, albumborító megjelenítése"</string>
     <string name="profile_community_and_discussions" formatted="false">"Közösségi &amp; beszélgetések"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20 kHz nyitott"</string>
     <string name="player_lyrics_options" formatted="false">"Dalszöveg opciók"</string>
     <string name="common_lyrics_style" formatted="false">"Dalszöveg stílusa"</string>
-    <string name="profile_material_you_apps" formatted="false">"Anyag You Apps"</string>
-    <string name="profile_material_you_channel" formatted="false">"Anyag You Channel"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Csökkentse kicsinyíteni a Most játszott állapotba"</string>
     <string name="set_more_from_us" formatted="false">"Többet tőlünk"</string>
     <string name="common_music_haptics" formatted="false">"Zenei Haptics"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Aktív és csatlakoztatott</string>
     <string name="addon_active_connected_info">Aktív és csatlakoztatva • %1$s</string>
     <string name="lyrics_contribute">Közreműködj szöveggel</string>
-    <string name="lyrics_contribute_on">Ossza meg szinkronizált dalszövegeket és dalkódokat, amelyeket az alkalmazás megtalál az LastWave Lyrics segítségével</string>
+    <string name="lyrics_contribute_on">Ossza meg szinkronizált dalszövegeket és dalkódokat, amelyeket az alkalmazás megtalál az SoundDrop Lyrics segítségével</string>
     <string name="lyrics_contribute_off">Semmi sincs megosztva</string>
     <string name="jiosaavn_enabled_sub">Engedélyezve • natív JioSaavn tartalék</string>
     <string name="jiosaavn_disabled_sub">Letiltva • A JioSaavn nem használható</string>
@@ -350,7 +350,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Helyi adatok</string>
     <string name="stats_import_hint">Importálja ListenBrainz hallgatásait közvetlenül a Helyi statisztikákba.</string>
     <string name="stats_empty">Your next listen starts the story</string>
-    <string name="stats_empty_local">Játsszon zenét az LastWave alkalmazásban, vagy mentse el ListenBrainz előzményeit a Beállítások -&gt; Scrobblers -&gt; ListenBrainz menüpontban.</string>
+    <string name="stats_empty_local">Játsszon zenét az SoundDrop alkalmazásban, vagy mentse el ListenBrainz előzményeit a Beállítások -&gt; Scrobblers -&gt; ListenBrainz menüpontban.</string>
     <string name="stats_empty_remote">There are no dated listens in this range. Try All Time or choose another source.</string>
     <string name="stats_timeline">Hallgatás idővonala</string>
     <string name="stats_bar_hint">Tap a bar to see its value</string>
