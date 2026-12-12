@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Välj din hemskärm &amp; i-app-logotyp</string>
     <string name="app_icon_default">Standard</string>
     <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Kricka</string>
-    <string name="app_icon_desktop">Skrivbord</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Desktop Player edition</string>
     <string name="app_icon_white">Ren vit</string>
     <string name="app_icon_white_sub">Vit logotyp med svarta strecklinjer</string>
-    <string name="app_icon_black">Obsidian svart</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Svart logotyp med vita remsrader</string>
     <string name="settings_lastwave_theme">Tema SoundDrop Signatur</string>
     <string name="settings_lastwave_theme_sub">Anpassad logotyppalett • Elektrisk Lime &amp; Obsidian Kricka</string>

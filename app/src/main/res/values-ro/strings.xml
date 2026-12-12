@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Alegeți ecranul de pornire &amp; logo-ul în aplicație</string>
     <string name="app_icon_default">Implicit</string>
     <string name="app_icon_default_sub">Limita electrică originală &amp; Teal Obsidian</string>
-    <string name="app_icon_desktop">Birou</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Ediție desktop Player SoundDrop</string>
     <string name="app_icon_white">Albă pură</string>
     <string name="app_icon_white_sub">Logo alb cu linii de benzi negre</string>
-    <string name="app_icon_black">Negru Obsidian</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logo negru cu linii de benzi albe</string>
     <string name="settings_lastwave_theme">Tema semnături SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Paletă pentru logo-ul Bespoke • Electric Lime &amp; Teal Obsidian</string>

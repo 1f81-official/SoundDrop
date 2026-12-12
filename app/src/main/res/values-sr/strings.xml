@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Изаберите логотип за почетни екран &amp; приказ у апликацији</string>
     <string name="app_icon_default">Подразумевана</string>
     <string name="app_icon_default_sub">Оригинална електрично лимета &amp; опсидијан тиркизна</string>
-    <string name="app_icon_desktop">Десктоп</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Desktop Player издање</string>
     <string name="app_icon_white">Чисто бела</string>
     <string name="app_icon_white_sub">Бели логотип са црним пругама</string>
-    <string name="app_icon_black">Опсидијан црна</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Црни логотип са белим пругама</string>
     <string name="settings_lastwave_theme">SoundDrop препознатљива тема</string>
     <string name="settings_lastwave_theme_sub">Прилагођена палета логотипа • електрично лимета &amp; опсидијан тиркизна</string>

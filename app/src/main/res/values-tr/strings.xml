@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Ana ekran ve uygulama içi logonuzu seçin</string>
     <string name="app_icon_default">Varsayılan</string>
     <string name="app_icon_default_sub">Orijinal Elektrik Limonu &amp; Obsidiyen Petrol</string>
-    <string name="app_icon_desktop">Masaüstü</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Masaüstü Oynatıcı sürümü</string>
     <string name="app_icon_white">Saf Beyaz</string>
     <string name="app_icon_white_sub">Siyah şerit çizgili beyaz logo</string>
-    <string name="app_icon_black">Obsidiyen Siyah</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Beyaz şerit çizgili siyah logo</string>
     <string name="settings_lastwave_theme">SoundDrop İmza Teması</string>
     <string name="settings_lastwave_theme_sub">Özel logo paleti • Elektrik Limonu &amp; Obsidiyen Petrol</string>

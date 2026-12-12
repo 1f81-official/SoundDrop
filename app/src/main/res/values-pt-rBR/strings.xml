@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Escolha seu logo da tela inicial &amp; dentro do aplicativo</string>
     <string name="app_icon_default">Padrão</string>
     <string name="app_icon_default_sub">Limão Elétrico Original &amp; Verde-azulado de Obsidiana</string>
-    <string name="app_icon_desktop">Computadores</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Edição da SoundDrop Desktop Player</string>
     <string name="app_icon_white">Branco puro</string>
     <string name="app_icon_white_sub">Logotipo branco com linhas tiras pretas</string>
-    <string name="app_icon_black">Preto de Obsidiana</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logotipo preto com linhas tiras brancas</string>
     <string name="settings_lastwave_theme">Tema de Assinatura SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Paleta do logotipo Bespoke • Limão Elétrico &amp; Azul-petróleo Obsidiana</string>

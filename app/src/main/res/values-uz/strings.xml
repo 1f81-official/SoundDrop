@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Bosh ekran &amp; ilova ichidagi logotipni tanlang</string>
     <string name="app_icon_default">Standart</string>
     <string name="app_icon_default_sub">Asl Elektr laym &amp; Obsidian moviy</string>
-    <string name="app_icon_desktop">Ish stoli</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Ish stoli pleyeri talqini</string>
     <string name="app_icon_white">Sof oq</string>
     <string name="app_icon_white_sub">Qora chiziqli oq logotip</string>
-    <string name="app_icon_black">Obsidian qora</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Oq chiziqli qora logotip</string>
     <string name="settings_lastwave_theme">SoundDrop maxsus mavzusi</string>
     <string name="settings_lastwave_theme_sub">Maxsus logotip palitrasi • Electric Lime &amp; Obsidian Teal</string>

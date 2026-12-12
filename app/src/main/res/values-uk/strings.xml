@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Виберіть логотип &amp; у додатку</string>
     <string name="app_icon_default">Типово</string>
     <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Teal</string>
-    <string name="app_icon_desktop">Стільниця</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Видання програвача SoundDrop</string>
     <string name="app_icon_white">Чистий білий</string>
     <string name="app_icon_white_sub">Білий логотип з лініями чорної смуги</string>
-    <string name="app_icon_black">Обсидіан Блек</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Логотип з білими смужками</string>
     <string name="settings_lastwave_theme">Тема підпису SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo palette • Electric Lime &amp; Obsidian Teal</string>

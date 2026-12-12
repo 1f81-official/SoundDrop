@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">選擇主畫面 &amp; 應用程式內標誌</string>
     <string name="app_icon_default">預設</string>
     <string name="app_icon_default_sub">經典電光萊姆 &amp; 黑曜青</string>
-    <string name="app_icon_desktop">桌面版</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop 桌面播放器版本</string>
     <string name="app_icon_white">純淨白</string>
     <string name="app_icon_white_sub">白色標誌搭配黑色條紋線條</string>
-    <string name="app_icon_black">黑曜黑</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">黑色標誌搭配白色條紋線條</string>
     <string name="settings_lastwave_theme">SoundDrop 經典主題</string>
     <string name="settings_lastwave_theme_sub">專屬標誌配色 • 電光萊姆 &amp; 黑曜青</string>

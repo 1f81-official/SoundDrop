@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Выберите свой главный экран &amp; логотип в приложении</string>
     <string name="app_icon_default">По умолчанию</string>
     <string name="app_icon_default_sub">Оригинальный электрический лайм &amp; обсидиановый бирюзовый</string>
-    <string name="app_icon_desktop">Рабочий стол</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Редактор SoundDrop Desktop Player</string>
     <string name="app_icon_white">Чистый белый</string>
     <string name="app_icon_white_sub">Белый логотип с черной полосой</string>
-    <string name="app_icon_black">Обсидиановый черный</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Черный логотип с белыми полосами</string>
     <string name="settings_lastwave_theme">Тема подписи SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo Палитра • Electric Lime &amp; Обсидиан Teal</string>
