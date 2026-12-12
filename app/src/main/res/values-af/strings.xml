@@ -104,11 +104,11 @@
     <string name="settings_app_icon_sub">Kies jou tuisskerm &amp; in- logo</string>
     <string name="app_icon_default">Standaard</string>
     <string name="app_icon_default_sub">Oorspronklike Elektriese Lemmetjie &amp; Obsidiaan Blougroen</string>
-    <string name="app_icon_desktop">Rekenaar</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Rekenaar Speler Uitgawe</string>
     <string name="app_icon_white">Suiwer Wit</string>
     <string name="app_icon_white_sub">Wit logo met swart lyne</string>
-    <string name="app_icon_black">Obsidiaan swart</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Swart logo met wit strype</string>
     <string name="settings_lastwave_theme">SoundDrop Kenmerk Tema</string>
     <string name="settings_lastwave_theme_sub">Pasgemaakte logo kleurpallet • Elektriese Lemmetjie &amp; Obsidiaan Blougroen</string>

@@ -125,6 +125,8 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="lastwave" android:host="jam" />
                 <data android:scheme="lastwave" android:host="sync" />
+                <data android:scheme="sounddrop" android:host="jam" />
+                <data android:scheme="sounddrop" android:host="sync" />
             </intent-filter>
 
             <!-- LastWave Jam web invite deep links (https://jam.clashgram.org/?code=...) -->

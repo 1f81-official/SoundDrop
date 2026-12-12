@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Scegli il logo della schermata Home e dell\'app</string>
     <string name="app_icon_default">Predefinita</string>
     <string name="app_icon_default_sub">Electric Lime e Obsidian Teal originali</string>
-    <string name="app_icon_desktop">Desktop</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Edizione SoundDrop Desktop Player</string>
     <string name="app_icon_white">Bianco puro</string>
     <string name="app_icon_white_sub">Logo bianco con linee nere</string>
-    <string name="app_icon_black">Nero ossidiana</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logo nero con linee bianche</string>
     <string name="settings_lastwave_theme">Tema signature SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Palette del logo • Electric Lime e Obsidian Teal</string>

@@ -5,7 +5,7 @@ import com.lastwave.app.R
 
 internal object SupportLinks {
     const val GITHUB_REPO_URL = "https://github.com/1f81-official/SoundDrop"
-    const val BUY_ME_A_COFFEE_URL = "https://buymeacoffee.com/ajisth"
+    const val BUY_ME_A_COFFEE_URL = "https://sounddrop.framer.website/donate"
 
     data class CryptoNetwork(@param:StringRes val network: Int, val address: String)
 

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Ondersteuning LastWave</string>
-    <string name="support_eyebrow">Tevreden over LastWay?</string>
-    <string name="support_headline">Ondersteuning van LastWave\'s ontwikkeling!</string>
-    <string name="support_body">LastWave blijft voor altijd gratis. Een ster of elke donatie helpt om muziek te laten stromen. Bedankt om hier te zijn.</string>
+    <string name="support_title">Ondersteuning SoundDrop</string>
+    <string name="support_eyebrow">Tevreden over SoundDrop?</string>
+    <string name="support_headline">Ondersteuning van SoundDrop\'s ontwikkeling!</string>
+    <string name="support_body">SoundDrop blijft voor altijd gratis. Een ster of elke donatie helpt om muziek te laten stromen. Bedankt om hier te zijn.</string>
     <string name="support_donate">Doneren</string>
     <string name="support_star">Ster the repo</string>
     <string name="support_opt_out">Niet meer weergeven</string>
@@ -14,7 +14,7 @@
     </plurals>
     <string name="support_expand_short">Neem een kijkje</string>
     <string name="support_donate_title">Laat de golven aankomen</string>
-    <string name="support_donate_body">Kies een manier om LastWave te ondersteunen. Elk beetje betekent veel.</string>
+    <string name="support_donate_body">Kies een manier om SoundDrop te ondersteunen. Elk beetje betekent veel.</string>
     <string name="support_back">Terug naar support opties</string>
     <string name="support_coffee">Koop mij een Koffie</string>
     <string name="support_crypto">Crypto</string>

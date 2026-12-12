@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Επιλέξτε το λογότυπο της αρχικής σας οθόνης &amp; in-app</string>
     <string name="app_icon_default">Προεπιλογή</string>
     <string name="app_icon_default_sub">Αρχικό Ηλεκτρικό Lime &amp; Οψιδιανό Teal</string>
-    <string name="app_icon_desktop">Επιφάνεια Εργασίας</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Έκδοση του SoundDrop Desktop Player</string>
     <string name="app_icon_white">Καθαρό Λευκό</string>
     <string name="app_icon_white_sub">Λευκό λογότυπο με γραμμές μαύρης ταινίας</string>
-    <string name="app_icon_black">Μαύρο Οψιδιανό</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Μαύρο λογότυπο με λευκές γραμμές λωρίδων</string>
     <string name="settings_lastwave_theme">Θέμα Υπογραφής SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Bespoke λογότυπο παλέτα • Ηλεκτρικό Lime &amp; Obsidian Teal</string>

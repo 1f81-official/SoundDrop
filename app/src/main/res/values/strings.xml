@@ -111,11 +111,11 @@
     <string name="settings_app_icon_sub">Choose your home screen &amp; in-app logo</string>
     <string name="app_icon_default">Default</string>
     <string name="app_icon_default_sub">Original Electric Violet &amp; Lavender Accent</string>
-    <string name="app_icon_desktop">Signature Gradient</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Signature Smooth Gradient Icon</string>
     <string name="app_icon_white">Pure White</string>
     <string name="app_icon_white_sub">White logo with black mascot symbol</string>
-    <string name="app_icon_black">Obsidian Black</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Black logo with white mascot symbol</string>
     <string name="settings_lastwave_theme">SoundDrop Signature Theme</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo palette • Electric Violet &amp; Lavender Accent</string>

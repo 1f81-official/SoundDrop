@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Wybierz ekran główny &amp; logo w aplikacji</string>
     <string name="app_icon_default">Domyślny</string>
     <string name="app_icon_default_sub">Oryginalny wapień elektryczny &amp; Obsydian</string>
-    <string name="app_icon_desktop">Pulpit</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Edycja Playera SoundDrop</string>
     <string name="app_icon_white">Czysty biały</string>
     <string name="app_icon_white_sub">Białe logo z czarnymi liniami paskowymi</string>
-    <string name="app_icon_black">Czarny Obsydian</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Czarne logo z białymi liniami paska</string>
     <string name="settings_lastwave_theme">Motyw Podpisu SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Paleta logo Bespoe • Elektryczny wapień &amp; Obsydian Teal</string>

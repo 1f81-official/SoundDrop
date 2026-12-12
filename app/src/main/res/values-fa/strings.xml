@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">لوگوی صفحه اصلی &amp; درون‌برنامه‌ای خود را انتخاب کنید</string>
     <string name="app_icon_default">پیش‌فرض</string>
     <string name="app_icon_default_sub">لیمویی الکتریک &amp; سبزآبی ابسیدین اصلی</string>
-    <string name="app_icon_desktop">دسکتاپ</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">نسخه پخش‌کننده دسکتاپ SoundDrop</string>
     <string name="app_icon_white">سفید خالص</string>
     <string name="app_icon_white_sub">لوگوی سفید با خطوط نوار مشکی</string>
-    <string name="app_icon_black">مشکی ابسیدین</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">لوگوی مشکی با خطوط نوار سفید</string>
     <string name="settings_lastwave_theme">پوسته اختصاصی SoundDrop</string>
     <string name="settings_lastwave_theme_sub">پالت اختصاصی لوگو • لیمویی الکتریک &amp; سبزآبی ابسیدین</string>

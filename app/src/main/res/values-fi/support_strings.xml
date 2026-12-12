@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Tue LastWavea</string>
-    <string name="support_eyebrow">Pidätkö LastWavesta?</string>
-    <string name="support_headline">Tue LastWaven kehitystä!</string>
-    <string name="support_body">LastWave pysyy ikuisesti vapaana. Tähti tai mikä tahansa lahjoitus auttaa pitämään musiikin virtauksessa. Kiitos tästä.</string>
+    <string name="support_title">Tue SoundDrop</string>
+    <string name="support_eyebrow">Pidätkö SoundDrop?</string>
+    <string name="support_headline">Tue SoundDrop kehitystä!</string>
+    <string name="support_body">SoundDrop pysyy ikuisesti vapaana. Tähti tai mikä tahansa lahjoitus auttaa pitämään musiikin virtauksessa. Kiitos tästä.</string>
     <string name="support_donate">Lahjoita</string>
     <string name="support_star">Täytä repo</string>
     <string name="support_opt_out">Älä näytä uudelleen</string>
@@ -14,7 +14,7 @@
     </plurals>
     <string name="support_expand_short">Katso tarkemmin</string>
     <string name="support_donate_title">Pidä aallot tulossa</string>
-    <string name="support_donate_body">Valitse tapa tukea LastWavea. Jokainen pieni osa tarkoittaa paljon.</string>
+    <string name="support_donate_body">Valitse tapa tukea SoundDrop. Jokainen pieni osa tarkoittaa paljon.</string>
     <string name="support_back">Takaisin tukivalintoihin</string>
     <string name="support_coffee">Osta minulle kahvi</string>
     <string name="support_crypto">Crypto</string>

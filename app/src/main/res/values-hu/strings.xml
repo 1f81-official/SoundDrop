@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Kezdőképernyő &amp; alkalmazáson belüli logó kiválasztása</string>
     <string name="app_icon_default">Alapértelmezett</string>
     <string name="app_icon_default_sub">Eredeti Electric Lime &amp; Obsidian Teal</string>
-    <string name="app_icon_desktop">Asztali</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Desktop Player kiadás</string>
     <string name="app_icon_white">Tiszta fehér</string>
     <string name="app_icon_white_sub">Fehér logó fekete csíkokkal</string>
-    <string name="app_icon_black">Obszidián fekete</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Fekete logó fehér csíkokkal</string>
     <string name="settings_lastwave_theme">SoundDrop egyedi téma</string>
     <string name="settings_lastwave_theme_sub">Egyedi logó-színpaletta • Electric Lime &amp; Obsidian Teal</string>

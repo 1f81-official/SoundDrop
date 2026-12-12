@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Dukung LastWave</string>
-    <string name="support_eyebrow">Suka dengan LastWave?</string>
-    <string name="support_headline">Dukung pengembangan LastWave!</string>
-    <string name="support_body">LastWave tetap gratis selamanya. Bintang atau donasi sekecil apa pun membantu musik terus mengalir. Terima kasih sudah hadir di sini.</string>
+    <string name="support_title">Dukung SoundDrop</string>
+    <string name="support_eyebrow">Suka dengan SoundDrop?</string>
+    <string name="support_headline">Dukung pengembangan SoundDrop!</string>
+    <string name="support_body">SoundDrop tetap gratis selamanya. Bintang atau donasi sekecil apa pun membantu musik terus mengalir. Terima kasih sudah hadir di sini.</string>
     <string name="support_donate">Donasi</string>
     <string name="support_star">Beri bintang repo</string>
     <string name="support_opt_out">Jangan tampilkan lagi</string>
@@ -13,7 +13,7 @@
     </plurals>
     <string name="support_expand_short">Lihat</string>
     <string name="support_donate_title">Terus alirkan gelombangnya</string>
-    <string name="support_donate_body">Pilih cara untuk mendukung LastWave. Setiap dukungan sangat berarti.</string>
+    <string name="support_donate_body">Pilih cara untuk mendukung SoundDrop. Setiap dukungan sangat berarti.</string>
     <string name="support_back">Kembali ke opsi dukungan</string>
     <string name="support_coffee">Buy Me a Coffee</string>
     <string name="support_crypto">Kripto</string>

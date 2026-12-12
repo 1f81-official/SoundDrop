@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">अपनी होम स्क्रीन &amp; इन-ऐप लोगो चुनें</string>
     <string name="app_icon_default">डिफ़ॉल्ट</string>
     <string name="app_icon_default_sub">मूल इलेक्ट्रिक लाइम &amp; ऑब्सीडियन टील</string>
-    <string name="app_icon_desktop">डेस्कटॉप</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop डेस्कटॉप प्लेयर संस्करण</string>
     <string name="app_icon_white">शुद्ध सफ़ेद</string>
     <string name="app_icon_white_sub">काली पट्टी रेखाओं के साथ सफ़ेद लोगो</string>
-    <string name="app_icon_black">ऑब्सीडियन ब्लैक</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">सफ़ेद पट्टी रेखाओं के साथ काला लोगो</string>
     <string name="settings_lastwave_theme">SoundDrop सिग्नेचर थीम</string>
     <string name="settings_lastwave_theme_sub">लोगो आइकन के रंगों पर आधारित स्पेशल थीम • इलेक्ट्रिक लाइम और टील</string>

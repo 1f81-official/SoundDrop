@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Tria el logotip de la pantalla d\'inici i de l\'aplicació</string>
     <string name="app_icon_default">Predeterminada</string>
     <string name="app_icon_default_sub">Electric Lime i Obsidian Teal originals</string>
-    <string name="app_icon_desktop">Escriptori</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Edició SoundDrop Desktop Player</string>
     <string name="app_icon_white">Blanc pur</string>
     <string name="app_icon_white_sub">Logotip blanc amb línies negres</string>
-    <string name="app_icon_black">Negre obsidiana</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logotip negre amb línies blanques</string>
     <string name="settings_lastwave_theme">Tema distintiu de SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Paleta exclusiva del logotip • Electric Lime i Obsidian Teal</string>

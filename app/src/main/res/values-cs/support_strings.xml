@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Podpora LastWave</string>
-    <string name="support_eyebrow">Líbí se vám LastWave?</string>
-    <string name="support_headline">Podpořte vývoj LastWave!</string>
-    <string name="support_body">LastWave zůstává navždy zdarma. Hvězda nebo jakýkoli dar pomáhá udržet hudbu v pohybu. Děkujeme, že jste tady.</string>
+    <string name="support_title">Podpora SoundDrop</string>
+    <string name="support_eyebrow">Líbí se vám SoundDrop?</string>
+    <string name="support_headline">Podpořte vývoj SoundDrop!</string>
+    <string name="support_body">SoundDrop zůstává navždy zdarma. Hvězda nebo jakýkoli dar pomáhá udržet hudbu v pohybu. Děkujeme, že jste tady.</string>
     <string name="support_donate">Přispět</string>
     <string name="support_star">Označit repozitář</string>
     <string name="support_opt_out">Znovu nezobrazovat</string>
@@ -16,7 +16,7 @@
     </plurals>
     <string name="support_expand_short">Podívejte se</string>
     <string name="support_donate_title">Zachovat nadcházející vlny</string>
-    <string name="support_donate_body">Vyberte způsob, jak podpořit LastWave. Každý kousek znamená hodně.</string>
+    <string name="support_donate_body">Vyberte způsob, jak podpořit SoundDrop. Každý kousek znamená hodně.</string>
     <string name="support_back">Zpět na možnosti podpory</string>
     <string name="support_coffee">Koupit mi kávu</string>
     <string name="support_crypto">Crypto</string>

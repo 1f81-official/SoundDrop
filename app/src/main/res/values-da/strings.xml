@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Vælg dit startskærm &amp; in-app logo</string>
     <string name="app_icon_default">Standard</string>
     <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Teal</string>
-    <string name="app_icon_desktop">Skrivebord</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Desktop afspiller udgave</string>
     <string name="app_icon_white">Ren Hvid</string>
     <string name="app_icon_white_sub">Hvid logo med sorte strimler linjer</string>
-    <string name="app_icon_black">Obsidisk Sort</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Sort logo med hvide strimler linjer</string>
     <string name="settings_lastwave_theme">SoundDrop Signaturtema</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo palet • Electric Lime &amp; Obsidian Teal</string>

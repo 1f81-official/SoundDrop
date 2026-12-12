@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">LastWave का समर्थन करें</string>
-    <string name="support_eyebrow">LastWave का आनंद ले रहे हैं?</string>
-    <string name="support_headline">LastWave के विकास का समर्थन करें!</string>
-    <string name="support_body">LastWave हमेशा के लिए मुफ़्त रहता है। एक सितारा या कोई दान संगीत को प्रवाहित रखने में मदद करता है। यहाँ होने के लिए धन्यवाद।</string>
+    <string name="support_title">SoundDrop का समर्थन करें</string>
+    <string name="support_eyebrow">SoundDrop का आनंद ले रहे हैं?</string>
+    <string name="support_headline">SoundDrop के विकास का समर्थन करें!</string>
+    <string name="support_body">SoundDrop हमेशा के लिए मुफ़्त रहता है। एक सितारा या कोई दान संगीत को प्रवाहित रखने में मदद करता है। यहाँ होने के लिए धन्यवाद।</string>
     <string name="support_donate">दान करें</string>
     <string name="support_star">रेपो को तारांकित करें</string>
     <string name="support_opt_out">दोबारा मत दिखाना</string>
@@ -14,7 +14,7 @@
     </plurals>
     <string name="support_expand_short">देखिये</string>
     <string name="support_donate_title">लहरें आती रहें</string>
-    <string name="support_donate_body">LastWave का समर्थन करने का एक तरीका चुनें। हर छोटा सा अंश बहुत मायने रखता है।</string>
+    <string name="support_donate_body">SoundDrop का समर्थन करने का एक तरीका चुनें। हर छोटा सा अंश बहुत मायने रखता है।</string>
     <string name="support_back">समर्थन विकल्पों पर वापस जाएँ</string>
     <string name="support_coffee">मेरे लिए कॉफ़ी खरीदें</string>
     <string name="support_crypto">क्रिप्टो</string>

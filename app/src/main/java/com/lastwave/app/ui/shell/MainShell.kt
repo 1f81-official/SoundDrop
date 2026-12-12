@@ -1437,7 +1437,7 @@ private fun JoinSupportDialog(
                                 color = MaterialTheme.colorScheme.onSurface,
                             )
                             Text(
-                                text = "t.me/official_1f81",
+                                text = "t.me/kurogane_labs",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
@@ -1578,14 +1578,14 @@ private fun JoinSupportDialog(
 }
 
 private fun openMaterialYouChannel(context: android.content.Context) {
-    val tgIntent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("tg://resolve?domain=official_1f81")).apply {
+    val tgIntent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("tg://resolve?domain=kurogane_labs")).apply {
         setPackage("org.telegram.messenger")
         addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
     }
-    val genericTgIntent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("tg://resolve?domain=official_1f81")).apply {
+    val genericTgIntent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("tg://resolve?domain=kurogane_labs")).apply {
         addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
     }
-    val webIntent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://t.me/official_1f81")).apply {
+    val webIntent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://t.me/kurogane_labs")).apply {
         addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
     }
     val success = runCatching { context.startActivity(tgIntent); true }.getOrDefault(false) ||

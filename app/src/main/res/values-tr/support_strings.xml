@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">LastWave\'i Destekle</string>
-    <string name="support_eyebrow">LastWave\'i beğendiniz mi?</string>
-    <string name="support_headline">LastWave\'in geliştirilmesini destekleyin!</string>
-    <string name="support_body">LastWave sonsuza dek ücretsiz kalacaktır. Bir yıldız veya herhangi bir bağış müziğin akmaya devam etmesine yardımcı olur. Burada olduğunuz için teşekkürler.</string>
+    <string name="support_title">SoundDrop\'i Destekle</string>
+    <string name="support_eyebrow">SoundDrop\'i beğendiniz mi?</string>
+    <string name="support_headline">SoundDrop\'in geliştirilmesini destekleyin!</string>
+    <string name="support_body">SoundDrop sonsuza dek ücretsiz kalacaktır. Bir yıldız veya herhangi bir bağış müziğin akmaya devam etmesine yardımcı olur. Burada olduğunuz için teşekkürler.</string>
     <string name="support_donate">Bağış yap</string>
     <string name="support_star">Depoya yıldız ver</string>
     <string name="support_opt_out">Bir daha gösterme</string>
@@ -14,7 +14,7 @@
     </plurals>
     <string name="support_expand_short">Göz at</string>
     <string name="support_donate_title">Dalgalar gelmeye devam etsin</string>
-    <string name="support_donate_body">LastWave\'i desteklemek için bir yöntem seçin. Her küçük katkı bizim için çok değerli.</string>
+    <string name="support_donate_body">SoundDrop\'i desteklemek için bir yöntem seçin. Her küçük katkı bizim için çok değerli.</string>
     <string name="support_back">Destek seçeneklerine dön</string>
     <string name="support_coffee">Buy Me a Coffee</string>
     <string name="support_crypto">Kripto</string>

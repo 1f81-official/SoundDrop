@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Wählen Sie Ihr Startbildschirm &amp; In-App Logo</string>
     <string name="app_icon_default">Standard</string>
     <string name="app_icon_default_sub">Original Elektrisches Lime- &amp; Obsidianisches Teal</string>
-    <string name="app_icon_desktop">Desktop</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Desktop Player Edition</string>
     <string name="app_icon_white">Reines Weiß</string>
     <string name="app_icon_white_sub">Weißes Logo mit schwarzen Streifenlinien</string>
-    <string name="app_icon_black">Obsidian Schwarz</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Schwarzes Logo mit weißen Streifenlinien</string>
     <string name="settings_lastwave_theme">SoundDrop Signatur-Theme</string>
     <string name="settings_lastwave_theme_sub">Logo-Palette nach Maß • Elektrisches Lime- &amp; Obsidianisches Teal</string>

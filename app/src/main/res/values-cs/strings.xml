@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Vyberte si domovskou obrazovku &amp; v aplikaci logo</string>
     <string name="app_icon_default">Výchozí</string>
     <string name="app_icon_default_sub">Původní elektrický čas &amp; Obsidian Teal</string>
-    <string name="app_icon_desktop">Stolní počítače</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Edice přehrávače SoundDrop</string>
     <string name="app_icon_white">Čistě bílá</string>
     <string name="app_icon_white_sub">Bílé logo s černými pruhy</string>
-    <string name="app_icon_black">Obsidiánská čerň</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Černé logo s bílými pruhy</string>
     <string name="settings_lastwave_theme">Motiv podpisu SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Paleta s logem Bespoke • Elektrický Lime &amp; Obsidian Teal</string>

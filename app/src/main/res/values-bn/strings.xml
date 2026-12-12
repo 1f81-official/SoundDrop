@@ -105,12 +105,12 @@
     <string name="settings_app_icon_sub">আপনার হোম স্ক্রীন এবং ইন-অ্যাপ লোগো বেছে নিন</string>
     <string name="app_icon_default">ডিফল্ট</string>
     <string name="app_icon_default_sub">অরিজিনাল ইলেকট্রিক লাইম এবং অবসিডিয়ান টিল</string>
-    <string name="app_icon_desktop">ডেস্কটপ</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop ডেস্কটপ প্লেয়ার সংস্করণ</string>
     <string name="app_icon_white">বিশুদ্ধ সাদা
 কালো স্ট্রিপ লাইন সহ</string>
     <string name="app_icon_white_sub">সাদা লোগো</string>
-    <string name="app_icon_black">অবসিডিয়ান কালো</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">সাদা স্ট্রিপ লাইন সহ কালো লোগো</string>
     <string name="settings_lastwave_theme">SoundDrop স্বাক্ষর থিম</string>
     <string name="settings_lastwave_theme_sub">বেসপোক লোগো প্যালেট • ইলেকট্রিক লাইম এবং অবসিডিয়ান টিল</string>

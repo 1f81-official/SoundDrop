@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Choisissez le logo de votre écran d\'accueil &amp; dans l\'application</string>
     <string name="app_icon_default">Par défaut</string>
     <string name="app_icon_default_sub">Caux électrique d\'origine &amp; Turquoise d\'obsidienne</string>
-    <string name="app_icon_desktop">Bureau</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Édition du lecteur de bureau SoundDrop</string>
     <string name="app_icon_white">Blanc pur</string>
     <string name="app_icon_white_sub">Logo blanc avec bandes noires</string>
-    <string name="app_icon_black">Noir Obsidienne</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logo noir avec bandes blanches</string>
     <string name="settings_lastwave_theme">Thème de signature SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Palette de logo Bespoke • Verre Électrique &amp; Turquoise Obsidienne</string>

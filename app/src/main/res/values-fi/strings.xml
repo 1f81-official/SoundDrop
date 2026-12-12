@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Valitse aloitusnäyttösi &amp; sovelluksen sisäinen logo</string>
     <string name="app_icon_default">Oletus</string>
     <string name="app_icon_default_sub">Alkuperäinen Electric Lime &amp; Obsidian Teal</string>
-    <string name="app_icon_desktop">Työpöytä</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop työpöytäsoittimen painos</string>
     <string name="app_icon_white">Puhdas Valkoinen</string>
     <string name="app_icon_white_sub">Valkoinen logo mustalla kaistalla</string>
-    <string name="app_icon_black">Obsidiaani Musta</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Musta logo valkoisilla kaistaleilla</string>
     <string name="settings_lastwave_theme">SoundDrop Allekirjoitusteema</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo paletti • Electric Lime &amp; Obsidian Teal</string>

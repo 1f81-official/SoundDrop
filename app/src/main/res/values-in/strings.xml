@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">\"Pilih untuk logo di beranda &amp;\"</string>
     <string name="app_icon_default">\"Default\"</string>
     <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal Asli</string>
-    <string name="app_icon_desktop">Desktop</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Edisi SoundDrop Desktop Player</string>
     <string name="app_icon_white">Putih Murni</string>
     <string name="app_icon_white_sub">Logo putih dengan garis strip hitam</string>
-    <string name="app_icon_black">\"hitam obsidia\"</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logo hitam dengan garis strip putih</string>
     <string name="settings_lastwave_theme">Tema Khas SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Palet logo khusus • Electric Lime &amp; Obsidian Teal</string>

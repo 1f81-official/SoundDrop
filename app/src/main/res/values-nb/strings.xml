@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Velg hjemmeskjermen din &amp; i app logo</string>
     <string name="app_icon_default">Standard</string>
     <string name="app_icon_default_sub">Opprinnelig elektrisk Lime &amp; Obsidian Teal</string>
-    <string name="app_icon_desktop">Skrivebord</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Skrivebord spillerversjon</string>
     <string name="app_icon_white">Ren hvit</string>
     <string name="app_icon_white_sub">Hvit logo med svarte strimlinjer</string>
-    <string name="app_icon_black">Obsidiansk Svart</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Svart logo med hvite strimlinjer</string>
     <string name="settings_lastwave_theme">SoundDrop Signatur tema</string>
     <string name="settings_lastwave_theme_sub">Bespoke logopalett • Elektrisk Lime &amp; Obsidian Teal</string>

@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Kies je startscherm &amp; in-app logo</string>
     <string name="app_icon_default">Standaard</string>
     <string name="app_icon_default_sub">Originele Elektrisch Limoen &amp; Obsidiaan Groenblauw</string>
-    <string name="app_icon_desktop">Startscherm</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Desktop Speler editie</string>
     <string name="app_icon_white">Puur Wit</string>
     <string name="app_icon_white_sub">Witte logo met zwarte strip lijnen</string>
-    <string name="app_icon_black">Obsidiaan Zwart</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Zwart logo met witte strip lijnen</string>
     <string name="settings_lastwave_theme">SoundDrop Handtekening Thema</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo palet • Elektrisch Limoen &amp; Obsidiaan Teal</string>

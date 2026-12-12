@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">בחירת סמל מסך הבית והלוגו באפליקציה</string>
     <string name="app_icon_default">ברירת מחדל</string>
     <string name="app_icon_default_sub">ליים חשמלי וטורקיז אובסידיאן המקוריים</string>
-    <string name="app_icon_desktop">שולחן עבודה</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">מהדורת נגן שולחן העבודה של SoundDrop</string>
     <string name="app_icon_white">לבן טהור</string>
     <string name="app_icon_white_sub">לוגו לבן עם פסים שחורים</string>
-    <string name="app_icon_black">שחור אובסידיאן</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">לוגו שחור עם פסים לבנים</string>
     <string name="settings_lastwave_theme">ערכת הנושא הייחודית של SoundDrop</string>
     <string name="settings_lastwave_theme_sub">פלטת לוגו מותאמת • ליים חשמלי וטורקיז אובסידיאן</string>

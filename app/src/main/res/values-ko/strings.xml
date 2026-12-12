@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">홈 화면 &amp; 앱 내 로고 선택</string>
     <string name="app_icon_default">기본</string>
     <string name="app_icon_default_sub">오리지널 일렉트릭 라임 &amp; 옵시디언 틸</string>
-    <string name="app_icon_desktop">데스크톱</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop 데스크톱 플레이어 에디션</string>
     <string name="app_icon_white">퓨어 화이트</string>
     <string name="app_icon_white_sub">검은색 스트립 라인이 있는 흰색 로고</string>
-    <string name="app_icon_black">옵시디언 블랙</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">흰색 스트립 라인이 있는 검은색 로고</string>
     <string name="settings_lastwave_theme">SoundDrop 시그니처 테마</string>
     <string name="settings_lastwave_theme_sub">전용 로고 팔레트 • 일렉트릭 라임 &amp; 옵시디언 틸</string>

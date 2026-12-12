@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">اختر شعار الشاشة الرئيسية &amp; الشعار داخل التطبيق</string>
     <string name="app_icon_default">الافتراضي</string>
     <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal الأصلي</string>
-    <string name="app_icon_desktop">سطح المكتب</string>
+    <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">إصدار مشغل سطح المكتب من SoundDrop</string>
     <string name="app_icon_white">أبيض نقي</string>
     <string name="app_icon_white_sub">شعار أبيض بخطوط شريطية سوداء</string>
-    <string name="app_icon_black">أسود سبجي</string>
+    <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">شعار أسود بخطوط شريطية بيضاء</string>
     <string name="settings_lastwave_theme">سمة SoundDrop المميزة</string>
     <string name="settings_lastwave_theme_sub">لوحة ألوان مخصصة للشعار • Electric Lime &amp; Obsidian Teal</string>

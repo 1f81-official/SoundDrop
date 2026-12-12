@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Ủng hộ LastWave</string>
-    <string name="support_eyebrow">Bạn thích LastWave chứ?</string>
-    <string name="support_headline">Ủng hộ quá trình phát triển LastWave!</string>
-    <string name="support_body">LastWave sẽ luôn miễn phí mãi mãi. Một ngôi sao hoặc bất kỳ khoản đóng góp nào đều giúp âm nhạc tiếp tục lan tỏa. Cảm ơn bạn đã đồng hành.</string>
+    <string name="support_title">Ủng hộ SoundDrop</string>
+    <string name="support_eyebrow">Bạn thích SoundDrop chứ?</string>
+    <string name="support_headline">Ủng hộ quá trình phát triển SoundDrop!</string>
+    <string name="support_body">SoundDrop sẽ luôn miễn phí mãi mãi. Một ngôi sao hoặc bất kỳ khoản đóng góp nào đều giúp âm nhạc tiếp tục lan tỏa. Cảm ơn bạn đã đồng hành.</string>
     <string name="support_donate">Ủng hộ</string>
     <string name="support_star">Tặng sao kho mã nguồn</string>
     <string name="support_opt_out">Không hiển thị lại</string>
@@ -13,7 +13,7 @@
     </plurals>
     <string name="support_expand_short">Xem ngay</string>
     <string name="support_donate_title">Tiếp tục làn sóng âm nhạc</string>
-    <string name="support_donate_body">Chọn cách ủng hộ LastWave. Mọi đóng góp dù nhỏ đều rất đáng quý.</string>
+    <string name="support_donate_body">Chọn cách ủng hộ SoundDrop. Mọi đóng góp dù nhỏ đều rất đáng quý.</string>
     <string name="support_back">Quay lại các tùy chọn ủng hộ</string>
     <string name="support_coffee">Buy Me a Coffee</string>
     <string name="support_crypto">Tiền mã hóa</string>

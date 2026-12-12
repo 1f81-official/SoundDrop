@@ -57,7 +57,7 @@ class NowPlayingComplicationService : SuspendingComplicationDataSourceService() 
         return when (request.complicationType) {
             ComplicationType.SHORT_TEXT -> ShortTextComplicationData.Builder(
                 text = PlainComplicationText.Builder(titleText.take(10)).build(),
-                contentDescription = PlainComplicationText.Builder("LastWave: $titleText").build(),
+                contentDescription = PlainComplicationText.Builder("SoundDrop: $titleText").build(),
             )
                 .setMonochromaticImage(icon)
                 .setTapAction(tapIntent)
@@ -65,7 +65,7 @@ class NowPlayingComplicationService : SuspendingComplicationDataSourceService() 
 
             ComplicationType.LONG_TEXT -> LongTextComplicationData.Builder(
                 text = PlainComplicationText.Builder(titleText).build(),
-                contentDescription = PlainComplicationText.Builder("LastWave: $titleText by $artistText").build(),
+                contentDescription = PlainComplicationText.Builder("SoundDrop: $titleText by $artistText").build(),
             )
                 .setTitle(PlainComplicationText.Builder(artistText).build())
                 .setMonochromaticImage(icon)
