@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Originele Elektrisch Limoen &amp; Obsidiaan Groenblauw</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Desktop Speler editie</string>
-    <string name="app_icon_white">Puur Wit</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Witte logo met zwarte strip lijnen</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Zwart logo met witte strip lijnen</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">wit</string>
     <string name="lyshare_color_black">Zwart</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">SoundDrop Limoen</string>
+    <string name="lyshare_color_brand">SoundDrop Violet</string>
     <string name="lyshare_accessibility_line_selected">Geselecteerd, lijn %1$d van %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Lijn %1$d van %2$d</string>
     <!-- Remaining screen strings -->

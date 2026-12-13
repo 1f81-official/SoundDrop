@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Limita electrică originală &amp; Teal Obsidian</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Ediție desktop Player SoundDrop</string>
-    <string name="app_icon_white">Albă pură</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Logo alb cu linii de benzi negre</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logo negru cu linii de benzi albe</string>
@@ -1371,7 +1371,7 @@
     <string name="lyshare_color_white">Alb</string>
     <string name="lyshare_color_black">Negru</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">Limita SoundDrop</string>
+    <string name="lyshare_color_brand">Violet SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">Selectat, linia %1$d din %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Linia %1$d din %2$d</string>
     <!-- Remaining screen strings -->

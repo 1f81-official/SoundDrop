@@ -571,7 +571,14 @@ object SettingsSearchIndex {
                     title = "App Icon",
                     subtitle = "Choose your home screen & in-app logo",
                     keywords = listOf(
-                        "app icon", "logo", "desktop logo", "white logo", "black logo", "launcher", "icon", "theme"
+                        "app icon", "logo", "desktop logo", "white logo", "black logo", "launcher", "icon", "theme",
+                        "prism", "void", "pearl", "gradient", "violet", "purple", "default logo",
+                        "بريزم", "فويد", "بيرل", "প্রিজম", "ভয়েড", "পার্ল",
+                        "Πρίζμ", "Βόιντ", "Περλ", "پریزم", "وید", "پرل",
+                        "प्रिज़्म", "वॉयड", "पर्ल", "פריזם", "וויד", "פרל",
+                        "プリズム", "ヴォイド", "パール", "프리즘", "보이드", "펄",
+                        "Призм", "Войд", "Војд", "Перл",
+                        "普瑞兹姆", "普瑞茲姆", "沃伊德", "珀尔", "珀爾"
                     ),
                     icon = Icons.Rounded.Apps,
                     iconContainer = { MaterialTheme.colorScheme.primaryContainer },
@@ -585,10 +592,11 @@ object SettingsSearchIndex {
                 SettingsEntry(
                     id = "appearance.lastwave_theme",
                     title = "SoundDrop Signature Theme",
-                    subtitle = "Bespoke logo palette with Electric Lime and Obsidian Teal",
+                    subtitle = "Bespoke logo palette with Electric Violet and Lavender",
                     keywords = listOf(
                         "sounddrop theme", "brand theme", "special theme", "logo theme", "lime",
-                        "teal", "obsidian", "electric lime", "iconic theme", "brand colors"
+                        "teal", "obsidian", "electric lime", "iconic theme", "brand colors",
+                        "violet", "lavender", "purple", "electric violet", "signature theme", "signature"
                     ),
                     icon = Icons.Rounded.AutoAwesome,
                     iconContainer = { MaterialTheme.colorScheme.primaryContainer },
@@ -1833,11 +1841,11 @@ object SettingsSearchIndex {
             add(
                 SettingsEntry(
                     id = "about.desktop_app",
-                    title = "Download Desktop App",
+                    title = "Launching Desktop App Soon!",
                     subtitle = "Visit sounddrop.framer.website/desktop",
                     keywords = listOf(
                         "desktop", "pc", "windows", "mac", "linux", "electron", "github", "xaero community",
-                        "download"
+                        "download", "launching soon", "coming soon", "soon", "sounddrop desktop", "kurogane labs"
                     ),
                     icon = Icons.Rounded.Download,
                     iconContainer = { MaterialTheme.colorScheme.secondaryContainer },

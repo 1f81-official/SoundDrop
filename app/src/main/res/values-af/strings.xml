@@ -106,7 +106,7 @@
     <string name="app_icon_default_sub">Oorspronklike Elektriese Lemmetjie &amp; Obsidiaan Blougroen</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Rekenaar Speler Uitgawe</string>
-    <string name="app_icon_white">Suiwer Wit</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Wit logo met swart lyne</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Swart logo met wit strype</string>
@@ -1371,7 +1371,7 @@
     <string name="lyshare_color_white">Wit</string>
     <string name="lyshare_color_black">Swart</string>
     <string name="lyshare_color_accent">Aksent</string>
-    <string name="lyshare_color_brand">SoundDrop Kalk</string>
+    <string name="lyshare_color_brand">SoundDrop Pers</string>
     <string name="lyshare_accessibility_line_selected">Gekies, lyn %1$d van %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Lyn %1$d van %2$d</string>
     <!-- Remaining screen strings -->

@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Lima eléctrica y verde azulado obsidiana originales</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Edición de SoundDrop Desktop Player</string>
-    <string name="app_icon_white">Blanco puro</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Logotipo blanco con franjas negras</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logotipo negro con franjas blancas</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">Blanco</string>
     <string name="lyshare_color_black">Negro</string>
     <string name="lyshare_color_accent">Acento</string>
-    <string name="lyshare_color_brand">Lima SoundDrop</string>
+    <string name="lyshare_color_brand">Violeta SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">Seleccionada, línea %1$d de %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Línea %1$d de %2$d</string>
     <!-- Remaining screen strings -->

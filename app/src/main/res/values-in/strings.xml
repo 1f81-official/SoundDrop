@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal Asli</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Edisi SoundDrop Desktop Player</string>
-    <string name="app_icon_white">Putih Murni</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Logo putih dengan garis strip hitam</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logo hitam dengan garis strip putih</string>
@@ -1369,7 +1369,7 @@
     <string name="lyshare_color_white">Putih</string>
     <string name="lyshare_color_black">Hitam</string>
     <string name="lyshare_color_accent">Aksen</string>
-    <string name="lyshare_color_brand">SoundDrop Lime</string>
+    <string name="lyshare_color_brand">SoundDrop Ungu</string>
     <string name="lyshare_accessibility_line_selected">Dipilih, baris %1$d dari %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Baris %1$d dari %2$d</string>
     <!-- Remaining screen strings -->

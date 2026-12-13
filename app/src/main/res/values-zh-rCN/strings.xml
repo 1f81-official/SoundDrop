@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">选择主屏幕与应用内图标</string>
     <string name="app_icon_default">默认</string>
     <string name="app_icon_default_sub">原版电光绿与曜石青</string>
-    <string name="app_icon_desktop">Prism</string>
+    <string name="app_icon_desktop">普瑞兹姆</string>
     <string name="app_icon_desktop_sub">SoundDrop 桌面播放器特别版</string>
-    <string name="app_icon_white">纯白</string>
+    <string name="app_icon_white">珀尔</string>
     <string name="app_icon_white_sub">白色图标搭配黑条纹</string>
-    <string name="app_icon_black">Void</string>
+    <string name="app_icon_black">沃伊德</string>
     <string name="app_icon_black_sub">黑色图标搭配白条纹</string>
     <string name="settings_lastwave_theme">SoundDrop 标志性主题</string>
     <string name="settings_lastwave_theme_sub">专属图标配色方案 • 电光绿与曜石青</string>
@@ -1369,7 +1369,7 @@
     <string name="lyshare_color_white">白色</string>
     <string name="lyshare_color_black">黑色</string>
     <string name="lyshare_color_accent">强调色</string>
-    <string name="lyshare_color_brand">SoundDrop 青柠</string>
+    <string name="lyshare_color_brand">SoundDrop 紫罗兰</string>
     <string name="lyshare_accessibility_line_selected">已选中，第 %1$d 行（共 %2$d 行）</string>
     <string name="lyshare_accessibility_line_unselected">第 %1$d 行（共 %2$d 行）</string>
     <!-- Remaining screen strings -->

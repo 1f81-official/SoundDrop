@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Kricka</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Desktop Player edition</string>
-    <string name="app_icon_white">Ren vit</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Vit logotyp med svarta strecklinjer</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Svart logotyp med vita remsrader</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">Vit</string>
     <string name="lyshare_color_black">Svart</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">SoundDrop Lime</string>
+    <string name="lyshare_color_brand">SoundDrop Violett</string>
     <string name="lyshare_accessibility_line_selected">Vald, rad %1$d %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Rad %1$d av %2$d</string>
     <!-- Remaining screen strings -->

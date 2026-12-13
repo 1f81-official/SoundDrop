@@ -305,7 +305,7 @@ class LastWaveJamViewModel @Inject constructor(
         val shareIntent = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
             putExtra(Intent.EXTRA_SUBJECT, "Join my SoundDrop Jam session")
-            putExtra(Intent.EXTRA_TEXT, "Join my SoundDrop Jam session! Room code: $roomCode")
+            putExtra(Intent.EXTRA_TEXT, "Join my SoundDrop Jam session! Room code: $roomCode\n$inviteLink")
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
         val chooser = Intent.createChooser(shareIntent, "Share SoundDrop Jam Invite").apply {

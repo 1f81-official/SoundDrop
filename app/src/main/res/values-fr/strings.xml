@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Caux électrique d\'origine &amp; Turquoise d\'obsidienne</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Édition du lecteur de bureau SoundDrop</string>
-    <string name="app_icon_white">Blanc pur</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Logo blanc avec bandes noires</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logo noir avec bandes blanches</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">Blanc</string>
     <string name="lyshare_color_black">Noir</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">Citron vert SoundDrop</string>
+    <string name="lyshare_color_brand">Violet SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">Sélectionnée, ligne %1$d sur %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Ligne %1$d sur %2$d</string>
     <!-- Remaining screen strings -->

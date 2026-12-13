@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">Выберите свой главный экран &amp; логотип в приложении</string>
     <string name="app_icon_default">По умолчанию</string>
     <string name="app_icon_default_sub">Оригинальный электрический лайм &amp; обсидиановый бирюзовый</string>
-    <string name="app_icon_desktop">Prism</string>
+    <string name="app_icon_desktop">Призм</string>
     <string name="app_icon_desktop_sub">Редактор SoundDrop Desktop Player</string>
-    <string name="app_icon_white">Чистый белый</string>
+    <string name="app_icon_white">Перл</string>
     <string name="app_icon_white_sub">Белый логотип с черной полосой</string>
-    <string name="app_icon_black">Void</string>
+    <string name="app_icon_black">Войд</string>
     <string name="app_icon_black_sub">Черный логотип с белыми полосами</string>
     <string name="settings_lastwave_theme">Тема подписи SoundDrop</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo Палитра • Electric Lime &amp; Обсидиан Teal</string>
@@ -1372,7 +1372,7 @@
     <string name="lyshare_color_white">Белый</string>
     <string name="lyshare_color_black">Чёрный</string>
     <string name="lyshare_color_accent">Акцент</string>
-    <string name="lyshare_color_brand">Лайм SoundDrop</string>
+    <string name="lyshare_color_brand">Фиолетовый SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">Выбрана, строка %1$d из %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Строка %1$d из %2$d</string>
     <!-- Remaining screen strings -->

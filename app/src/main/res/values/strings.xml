@@ -112,11 +112,11 @@
     <string name="app_icon_default">Default</string>
     <string name="app_icon_default_sub">Original Electric Violet &amp; Lavender Accent</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">SoundDrop Signature Smooth Gradient Icon</string>
-    <string name="app_icon_white">Pure White</string>
-    <string name="app_icon_white_sub">White logo with black mascot symbol</string>
+    <string name="app_icon_desktop_sub">Prism gradient with a white logo</string>
+    <string name="app_icon_white">Pearl</string>
+    <string name="app_icon_white_sub">Pearl white with a black logo</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Black logo with white mascot symbol</string>
+    <string name="app_icon_black_sub">Void black with a white logo</string>
     <string name="settings_lastwave_theme">SoundDrop Signature Theme</string>
     <string name="settings_lastwave_theme_sub">Bespoke logo palette • Electric Violet &amp; Lavender Accent</string>
     <string name="settings_amoled">MIDNIGHT Mode</string>
@@ -1421,7 +1421,7 @@
     <string name="lyshare_color_white">White</string>
     <string name="lyshare_color_black">Black</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">SoundDrop Lime</string>
+    <string name="lyshare_color_brand">SoundDrop Violet</string>
     <string name="lyshare_accessibility_line_selected">Selected, line %1$d of %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Line %1$d of %2$d</string>
     <!-- Remaining screen strings -->

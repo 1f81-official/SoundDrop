@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Orijinal Elektrik Limonu &amp; Obsidiyen Petrol</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Masaüstü Oynatıcı sürümü</string>
-    <string name="app_icon_white">Saf Beyaz</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Siyah şerit çizgili beyaz logo</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Beyaz şerit çizgili siyah logo</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">Beyaz</string>
     <string name="lyshare_color_black">Siyah</string>
     <string name="lyshare_color_accent">Vurgu</string>
-    <string name="lyshare_color_brand">SoundDrop Limon Yeşili</string>
+    <string name="lyshare_color_brand">SoundDrop Mor</string>
     <string name="lyshare_accessibility_line_selected">Seçildi, %1$d / %2$d. satır</string>
     <string name="lyshare_accessibility_line_unselected">%1$d / %2$d. satır</string>
     <!-- Remaining screen strings -->

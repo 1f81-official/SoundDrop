@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Původní elektrický čas &amp; Obsidian Teal</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Edice přehrávače SoundDrop</string>
-    <string name="app_icon_white">Čistě bílá</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Bílé logo s černými pruhy</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Černé logo s bílými pruhy</string>
@@ -1372,7 +1372,7 @@
     <string name="lyshare_color_white">Bílý</string>
     <string name="lyshare_color_black">Černý</string>
     <string name="lyshare_color_accent">zvýraznění</string>
-    <string name="lyshare_color_brand">SoundDrop Lime</string>
+    <string name="lyshare_color_brand">SoundDrop Fialová</string>
     <string name="lyshare_accessibility_line_selected">Vybráno, řádek %1$d z %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Linka %1$d z %2$d</string>
     <!-- Remaining screen strings -->

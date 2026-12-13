@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">اختر شعار الشاشة الرئيسية &amp; الشعار داخل التطبيق</string>
     <string name="app_icon_default">الافتراضي</string>
     <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal الأصلي</string>
-    <string name="app_icon_desktop">Prism</string>
+    <string name="app_icon_desktop">بريزم</string>
     <string name="app_icon_desktop_sub">إصدار مشغل سطح المكتب من SoundDrop</string>
-    <string name="app_icon_white">أبيض نقي</string>
+    <string name="app_icon_white">بيرل</string>
     <string name="app_icon_white_sub">شعار أبيض بخطوط شريطية سوداء</string>
-    <string name="app_icon_black">Void</string>
+    <string name="app_icon_black">فويد</string>
     <string name="app_icon_black_sub">شعار أسود بخطوط شريطية بيضاء</string>
     <string name="settings_lastwave_theme">سمة SoundDrop المميزة</string>
     <string name="settings_lastwave_theme_sub">لوحة ألوان مخصصة للشعار • Electric Lime &amp; Obsidian Teal</string>
@@ -1374,7 +1374,7 @@
     <string name="lyshare_color_white">أبيض</string>
     <string name="lyshare_color_black">أسود</string>
     <string name="lyshare_color_accent">لون مميز</string>
-    <string name="lyshare_color_brand">ليموني SoundDrop</string>
+    <string name="lyshare_color_brand">SoundDrop بنفسجي</string>
     <string name="lyshare_accessibility_line_selected">محدد، السطر %1$d من %2$d</string>
     <string name="lyshare_accessibility_line_unselected">السطر %1$d من %2$d</string>
     <!-- Remaining screen strings -->

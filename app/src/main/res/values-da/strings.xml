@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Teal</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Desktop afspiller udgave</string>
-    <string name="app_icon_white">Ren Hvid</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Hvid logo med sorte strimler linjer</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Sort logo med hvide strimler linjer</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">Hvid</string>
     <string name="lyshare_color_black">Sort</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">Lime Af SoundDrop</string>
+    <string name="lyshare_color_brand">Violet Af SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">Valgt, linje %1$d af %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Linje %1$d af %2$d</string>
     <!-- Remaining screen strings -->

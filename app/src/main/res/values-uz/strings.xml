@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Asl Elektr laym &amp; Obsidian moviy</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Ish stoli pleyeri talqini</string>
-    <string name="app_icon_white">Sof oq</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Qora chiziqli oq logotip</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Oq chiziqli qora logotip</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">Oq</string>
     <string name="lyshare_color_black">Qora</string>
     <string name="lyshare_color_accent">Urg\'u</string>
-    <string name="lyshare_color_brand">SoundDrop Ohak</string>
+    <string name="lyshare_color_brand">SoundDrop Binafsha</string>
     <string name="lyshare_accessibility_line_selected">%2$dning %1$d qatori tanlandi</string>
     <string name="lyshare_accessibility_line_unselected">%2$dning %1$d qatori</string>
     <!-- Remaining screen strings -->

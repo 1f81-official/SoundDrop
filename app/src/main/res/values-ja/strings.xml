@@ -103,11 +103,11 @@
     <string name="settings_app_icon_sub">ホーム画面 &amp; アプリ内ロゴを選択</string>
     <string name="app_icon_default">デフォルト</string>
     <string name="app_icon_default_sub">元の電動ライム &amp; 黒曜石</string>
-    <string name="app_icon_desktop">Prism</string>
+    <string name="app_icon_desktop">プリズム</string>
     <string name="app_icon_desktop_sub">SoundDrop デスクトップ プレーヤー版</string>
-    <string name="app_icon_white">純粋な白</string>
+    <string name="app_icon_white">パール</string>
     <string name="app_icon_white_sub">黒いストリップラインのある白いロゴ</string>
-    <string name="app_icon_black">Void</string>
+    <string name="app_icon_black">ヴォイド</string>
     <string name="app_icon_black_sub">白いストリップラインの黒のロゴ</string>
     <string name="settings_lastwave_theme">SoundDrop 署名のテーマ</string>
     <string name="settings_lastwave_theme_sub">オーダーメイドのロゴパレット • エレクトリックライム &amp; 黒曜石</string>
@@ -1369,7 +1369,7 @@
     <string name="lyshare_color_white">ホワイト</string>
     <string name="lyshare_color_black">ブラック</string>
     <string name="lyshare_color_accent">アクセント</string>
-    <string name="lyshare_color_brand">SoundDrop ライム</string>
+    <string name="lyshare_color_brand">SoundDrop バイオレット</string>
     <string name="lyshare_accessibility_line_selected">選択中、%1$d / %2$d 行目</string>
     <string name="lyshare_accessibility_line_unselected">%1$d / %2$d 行目</string>
     <!-- Remaining screen strings -->

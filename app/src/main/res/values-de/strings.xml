@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Original Elektrisches Lime- &amp; Obsidianisches Teal</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">SoundDrop Desktop Player Edition</string>
-    <string name="app_icon_white">Reines Weiß</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Weißes Logo mit schwarzen Streifenlinien</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Schwarzes Logo mit weißen Streifenlinien</string>
@@ -1370,7 +1370,7 @@
     <string name="lyshare_color_white">Weiß</string>
     <string name="lyshare_color_black">Schwarz</string>
     <string name="lyshare_color_accent">Akzent</string>
-    <string name="lyshare_color_brand">SoundDrop Limette</string>
+    <string name="lyshare_color_brand">SoundDrop Violett</string>
     <string name="lyshare_accessibility_line_selected">Ausgewählt, Zeile %1$d von %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Zeile %1$d von %2$d</string>
     <!-- Remaining screen strings -->

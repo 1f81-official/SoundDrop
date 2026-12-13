@@ -169,7 +169,7 @@ class JamRepository @Inject constructor(
      * LastWave is installed and previews with the room code in chat apps.
      */
     fun inviteLink(code: String): String {
-        val base = serverUrl
+        val base = https://sounddrop-jam.framer.website
             .replaceFirst("wss://", "https://")
             .replaceFirst("ws://", "http://")
             .substringBefore("/ws")

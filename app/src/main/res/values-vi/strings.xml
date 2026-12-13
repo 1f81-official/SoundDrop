@@ -105,7 +105,7 @@
     <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal nguyên bản</string>
     <string name="app_icon_desktop">Prism</string>
     <string name="app_icon_desktop_sub">Phiên bản SoundDrop Desktop Player</string>
-    <string name="app_icon_white">Trắng tinh</string>
+    <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Logo trắng với các vạch đen</string>
     <string name="app_icon_black">Void</string>
     <string name="app_icon_black_sub">Logo đen với các vạch trắng</string>
@@ -1369,7 +1369,7 @@
     <string name="lyshare_color_white">Trắng</string>
     <string name="lyshare_color_black">Đen</string>
     <string name="lyshare_color_accent">Màu nhấn</string>
-    <string name="lyshare_color_brand">SoundDrop Lime</string>
+    <string name="lyshare_color_brand">SoundDrop Tím</string>
     <string name="lyshare_accessibility_line_selected">Đã chọn, dòng %1$d trên %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Dòng %1$d trên %2$d</string>
     <!-- Remaining screen strings -->
