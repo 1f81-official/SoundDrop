@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">App ikon</string>
     <string name="settings_app_icon_sub">Välj din hemskärm &amp; i-app-logotyp</string>
     <string name="app_icon_default">Standard</string>
-    <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Kricka</string>
+    <string name="app_icon_default_sub">Original Elektrisk violett &amp; lavendel-accent</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">SoundDrop Desktop Player edition</string>
+    <string name="app_icon_desktop_sub">Prism-toning med vit logotyp</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Vit logotyp med svarta strecklinjer</string>
+    <string name="app_icon_white_sub">Pearl vit med svart logotyp</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Svart logotyp med vita remsrader</string>
+    <string name="app_icon_black_sub">Void svart med vit logotyp</string>
     <string name="settings_lastwave_theme">Tema SoundDrop Signatur</string>
-    <string name="settings_lastwave_theme_sub">Anpassad logotyppalett • Elektrisk Lime &amp; Obsidian Kricka</string>
+    <string name="settings_lastwave_theme_sub">Skräddarsydd logotyppalett • Elektrisk violett &amp; lavendel-accent</string>
     <string name="settings_amoled">AMOLED-läge</string>
     <string name="settings_amoled_sub">Ren svart bakgrund (endast mörkt läge)</string>
     <string name="settings_legacy_colors">Använd äldre färger</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Dela loggar för felsökning</string>
     <string name="settings_check_updates">Sök efter uppdateringar</string>
     <string name="settings_source_code">Källkod</string>
-    <string name="settings_desktop_app">Ladda ner skrivbordsappen</string>
+    <string name="settings_desktop_app">Skrivbordsapp kommer snart!</string>
     <string name="about_made_by">Tillverkad av SoundDrop Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Avbryt</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Sång Radio</string>
     <string name="gen_mode_song_radio_desc">YouTube Musikradio från vilken låt som helst</string>
     <string name="gen_mode_sim_artists">Liknande artister</string>
-    <string name="gen_mode_sim_artists_desc">YouTube-första artist upptäckt</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-första artist upptäckt</string>
     <string name="gen_mode_tag">Efter tagg / genre</string>
-    <string name="gen_mode_tag_desc">YouTube-första genren plockar</string>
+    <string name="gen_mode_tag_desc">SoundDrop-första genren plockar</string>
     <string name="gen_mode_mix">Min mix</string>
     <string name="gen_mode_mix_desc">Din smak, blandar &amp; lokala favoriter</string>
     <string name="gen_mode_reco">Min rekommendation</string>
-    <string name="gen_mode_reco_desc">35 YouTube-första upptäckter</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-första upptäckter</string>
     <string name="gen_mode_never">Aldrig hört</string>
     <string name="gen_mode_never_desc">Nya upptäckter som du aldrig har lyssnat på tidigare</string>
     <string name="gen_mode_library">Mitt bibliotek</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Sök med röst</string>
     <string name="search_voice_prompt">Tala en låt, artist eller album för att söka</string>
     <string name="search_voice_unavailable">Röstsökning är inte tillgänglig på den här enheten.</string>
-    <string name="search_hint_yt">Sök på YouTube Musik…</string>
+    <string name="search_hint_yt">Sök i SoundDrop…</string>
     <string name="search_hint_local">Sök lokala låtar, album, artister…</string>
     <string name="search_tab_tracks">Spår</string>
     <string name="search_tab_local">Lokal</string>

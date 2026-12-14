@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"熱門歌曲"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DAC 音量模式"</string>
     <string name="search_user" formatted="false">"使用者"</string>
-    <string name="set_about_sub">"v%1$s • 語言、社群、原始碼"</string>
+    <string name="set_about_sub">"v%1$s • 語言、社群、開發者"</string>
     <string name="set_player_design">播放按鈕樣式</string>
     <string name="profile_picture_change">更改個人資料圖片</string>
     <string name="player_minimize_video_to_16_9">將影片最小化至 16:9</string>

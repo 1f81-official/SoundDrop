@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"TOP SONG"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"Režim hlasitosti USB DAC"</string>
     <string name="search_user" formatted="false">"UŽIVATEL"</string>
-    <string name="set_about_sub">"v%1$s • Jazyk, komunita, zdrojový kód"</string>
+    <string name="set_about_sub">"v%1$s • Jazyk, komunita, Vývojář"</string>
     <string name="set_player_design">Styl tlačítka přehrávání</string>
     <string name="profile_picture_change">Změnit profilový obrázek</string>
     <string name="player_minimize_video_to_16_9">Minimalizovat video na 16:9</string>

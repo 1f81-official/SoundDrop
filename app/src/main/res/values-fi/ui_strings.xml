@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"TOP KAPPALE"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"Usb Dac Äänenvoimakkuus -Tila"</string>
     <string name="search_user" formatted="false">"KÄYTTÄJA"</string>
-    <string name="set_about_sub">"v%1$s • Kieli, yhteisö, lähdekoodi"</string>
+    <string name="set_about_sub">"v%1$s • Kieli, yhteisö, Kehittäjä"</string>
     <string name="set_player_design">Toistopainikkeen Tyyli</string>
     <string name="profile_picture_change">Muuta profiilikuvaa</string>
     <string name="player_minimize_video_to_16_9">Pienennä video 16:9:ään</string>

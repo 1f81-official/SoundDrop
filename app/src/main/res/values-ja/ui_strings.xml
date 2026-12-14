@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"トップ曲"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DACボリュームモード"</string>
     <string name="search_user" formatted="false">"USER"</string>
-    <string name="set_about_sub">"v%1$s • 言語、コミュニティ、ソース コード"</string>
+    <string name="set_about_sub">"v%1$s • 言語、コミュニティ、開発者"</string>
     <string name="set_player_design">再生ボタンのスタイル</string>
     <string name="profile_picture_change">プロフィール画像を変更する</string>
     <string name="player_minimize_video_to_16_9">ビデオを16:9に最小化</string>

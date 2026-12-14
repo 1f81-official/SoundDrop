@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"शीर्ष गीत"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DAC वॉल्यूम मोड"</string>
     <string name="search_user" formatted="false">"उपयोगकर्ता"</string>
-    <string name="set_about_sub">"v%1$s • भाषा, समुदाय, स्रोत कोड"</string>
+    <string name="set_about_sub">"v%1$s • भाषा, समुदाय, डेवलपर"</string>
     <string name="set_player_design">प्लेबैक बटन शैली</string>
     <string name="profile_picture_change">प्रोफ़ाइल चित्र बदलें</string>
     <string name="player_minimize_video_to_16_9">वीडियो को छोटा करके 16:9 करें</string>

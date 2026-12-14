@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"TOP FEIL"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB-DAC volummodus"</string>
     <string name="search_user" formatted="false">"BRUKER"</string>
-    <string name="set_about_sub">"v%1$s • Språk, samfunn, kildekode"</string>
+    <string name="set_about_sub">"v%1$s • Språk, samfunn, Utvikler"</string>
     <string name="set_player_design">Stil for avspillingsknapp</string>
     <string name="profile_picture_change">Endre profilbilde</string>
     <string name="player_minimize_video_to_16_9">Minimer videoen til 16:9</string>

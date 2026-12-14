@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Εικονίδιο Εφαρμογής</string>
     <string name="settings_app_icon_sub">Επιλέξτε το λογότυπο της αρχικής σας οθόνης &amp; in-app</string>
     <string name="app_icon_default">Προεπιλογή</string>
-    <string name="app_icon_default_sub">Αρχικό Ηλεκτρικό Lime &amp; Οψιδιανό Teal</string>
+    <string name="app_icon_default_sub">Αρχικό Ηλεκτρικό Βιολετί &amp; Λεβάντα</string>
     <string name="app_icon_desktop">Πρίζμ</string>
-    <string name="app_icon_desktop_sub">Έκδοση του SoundDrop Desktop Player</string>
+    <string name="app_icon_desktop_sub">Διαβάθμιση Πρίζμ με λευκό λογότυπο</string>
     <string name="app_icon_white">Περλ</string>
-    <string name="app_icon_white_sub">Λευκό λογότυπο με γραμμές μαύρης ταινίας</string>
+    <string name="app_icon_white_sub">Λευκό Περλ με μαύρο λογότυπο</string>
     <string name="app_icon_black">Βόιντ</string>
-    <string name="app_icon_black_sub">Μαύρο λογότυπο με λευκές γραμμές λωρίδων</string>
+    <string name="app_icon_black_sub">Μαύρο Βόιντ με λευκό λογότυπο</string>
     <string name="settings_lastwave_theme">Θέμα Υπογραφής SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Bespoke λογότυπο παλέτα • Ηλεκτρικό Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Παλέτα λογοτύπου • Ηλεκτρικό Βιολετί &amp; Λεβάντα</string>
     <string name="settings_amoled">Λειτουργία AMOLED</string>
     <string name="settings_amoled_sub">Αμιγές μαύρο φόντο (μόνο λειτουργία Dark)</string>
     <string name="settings_legacy_colors">Χρήση χρωμάτων παλαιού τύπου</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Κοινή χρήση αρχείων καταγραφής για την αντιμετώπιση προβλημάτων</string>
     <string name="settings_check_updates">Έλεγχος για ενημερώσεις</string>
     <string name="settings_source_code">Πηγαίος Κωδικός</string>
-    <string name="settings_desktop_app">Λήψη Εφαρμογής Επιφάνειας Εργασίας</string>
+    <string name="settings_desktop_app">Η εφαρμογή για υπολογιστή έρχεται σύντομα!</string>
     <string name="about_made_by">Κατασκευάστηκε από την Ομάδα SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Ακύρωση</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Ραδιόφωνο Τραγουδιού</string>
     <string name="gen_mode_song_radio_desc">YouTube Music radio από οποιοδήποτε τραγούδι</string>
     <string name="gen_mode_sim_artists">Παρόμοιοι Καλλιτέχνες</string>
-    <string name="gen_mode_sim_artists_desc">YouTube-πρώτη ανακάλυψη καλλιτέχνη</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-πρώτη ανακάλυψη καλλιτέχνη</string>
     <string name="gen_mode_tag">Κατά Ετικέτα / Είδος</string>
-    <string name="gen_mode_tag_desc">YouTube-πρώτη επιλογή είδος</string>
+    <string name="gen_mode_tag_desc">SoundDrop-πρώτη επιλογή είδος</string>
     <string name="gen_mode_mix">Το Μείγμα Μου</string>
     <string name="gen_mode_mix_desc">Η γεύση σας, αναμιγνύει τα αγαπημένα &amp; τοπικών</string>
     <string name="gen_mode_reco">Οι Προτάσεις Μου</string>
-    <string name="gen_mode_reco_desc">35 YouTube-πρώτα ανακαλύψεις</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-πρώτα ανακαλύψεις</string>
     <string name="gen_mode_never">Ποτέ Ακούστε</string>
     <string name="gen_mode_never_desc">Φρέσκα ευρήματα που δεν έχετε ακούσει ποτέ πριν</string>
     <string name="gen_mode_library">Η Βιβλιοθήκη Μου</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Αναζήτηση με φωνή</string>
     <string name="search_voice_prompt">Μιλήστε ένα τραγούδι, καλλιτέχνη ή άλμπουμ για αναζήτηση</string>
     <string name="search_voice_unavailable">Η φωνητική αναζήτηση δεν είναι διαθέσιμη σε αυτήν τη συσκευή.</string>
-    <string name="search_hint_yt">Αναζήτηση Μουσικής Youtube…</string>
+    <string name="search_hint_yt">Αναζήτηση στο SoundDrop…</string>
     <string name="search_hint_local">Search local songs, albums, artists…</string>
     <string name="search_tab_tracks">Κομμάτια</string>
     <string name="search_tab_local">Τοπικό</string>

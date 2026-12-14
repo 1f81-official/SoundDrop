@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">应用图标</string>
     <string name="settings_app_icon_sub">选择主屏幕与应用内图标</string>
     <string name="app_icon_default">默认</string>
-    <string name="app_icon_default_sub">原版电光绿与曜石青</string>
+    <string name="app_icon_default_sub">原始 电光紫与薰衣草点缀</string>
     <string name="app_icon_desktop">普瑞兹姆</string>
-    <string name="app_icon_desktop_sub">SoundDrop 桌面播放器特别版</string>
+    <string name="app_icon_desktop_sub">白色标志的普瑞兹姆渐变</string>
     <string name="app_icon_white">珀尔</string>
-    <string name="app_icon_white_sub">白色图标搭配黑条纹</string>
+    <string name="app_icon_white_sub">黑色标志的珀尔白</string>
     <string name="app_icon_black">沃伊德</string>
-    <string name="app_icon_black_sub">黑色图标搭配白条纹</string>
+    <string name="app_icon_black_sub">白色标志的沃伊德黑</string>
     <string name="settings_lastwave_theme">SoundDrop 标志性主题</string>
-    <string name="settings_lastwave_theme_sub">专属图标配色方案 • 电光绿与曜石青</string>
+    <string name="settings_lastwave_theme_sub">定制标志配色 • 电光紫与薰衣草点缀</string>
     <string name="settings_amoled">AMOLED 模式</string>
     <string name="settings_amoled_sub">纯黑背景</string>
     <string name="settings_legacy_colors">使用经典配色</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">分享日志以排查问题</string>
     <string name="settings_check_updates">检查更新</string>
     <string name="settings_source_code">源代码</string>
-    <string name="settings_desktop_app">下载桌面版应用</string>
+    <string name="settings_desktop_app">桌面应用即将推出！</string>
     <string name="about_made_by">由 SoundDrop 团队精心制作</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">取消</string>
@@ -887,13 +887,13 @@
     <string name="gen_mode_song_radio">歌曲电台</string>
     <string name="gen_mode_song_radio_desc">根据任意歌曲开启 YouTube Music 电台</string>
     <string name="gen_mode_sim_artists">相似艺人</string>
-    <string name="gen_mode_sim_artists_desc">YouTube-first artist discovery</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-first artist discovery</string>
     <string name="gen_mode_tag">按标签/类型</string>
-    <string name="gen_mode_tag_desc">YouTube 优先选择的类型</string>
+    <string name="gen_mode_tag_desc">SoundDrop 优先选择的类型</string>
     <string name="gen_mode_mix">我的组合</string>
     <string name="gen_mode_mix_desc">你的音乐偏好、Mix 和本地热门歌曲</string>
     <string name="gen_mode_reco">我的推荐</string>
-    <string name="gen_mode_reco_desc">35 YouTube-first discoveries</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-first discoveries</string>
     <string name="gen_mode_never">从未听过</string>
     <string name="gen_mode_never_desc">您以前从未听过的新鲜发现</string>
     <string name="gen_mode_library">我的曲库</string>
@@ -931,7 +931,7 @@
     <string name="search_voice_cd">语音搜索</string>
     <string name="search_voice_prompt">说出歌曲、歌手或专辑以搜索</string>
     <string name="search_voice_unavailable">此设备暂不支持语音搜索。</string>
-    <string name="search_hint_yt">搜索 YouTube Music...</string>
+    <string name="search_hint_yt">在 SoundDrop 中搜索…</string>
     <string name="search_hint_local">搜索本地歌曲、专辑、艺人…</string>
     <string name="search_tab_tracks">曲目</string>
     <string name="search_tab_local">本地</string>

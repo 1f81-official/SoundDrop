@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Icona de l\'aplicació</string>
     <string name="settings_app_icon_sub">Tria el logotip de la pantalla d\'inici i de l\'aplicació</string>
     <string name="app_icon_default">Predeterminada</string>
-    <string name="app_icon_default_sub">Electric Lime i Obsidian Teal originals</string>
+    <string name="app_icon_default_sub">Original Violeta Elèctric i accent Lavanda</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Edició SoundDrop Desktop Player</string>
+    <string name="app_icon_desktop_sub">Degradat Prism amb logotip blanc</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Logotip blanc amb línies negres</string>
+    <string name="app_icon_white_sub">Blanc Pearl amb logotip negre</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Logotip negre amb línies blanques</string>
+    <string name="app_icon_black_sub">Negre Void amb logotip blanc</string>
     <string name="settings_lastwave_theme">Tema distintiu de SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Paleta exclusiva del logotip • Electric Lime i Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Paleta de logotip a mida • Violeta Elèctric i accent Lavanda</string>
     <string name="settings_amoled">Mode AMOLED</string>
     <string name="settings_amoled_sub">Fons negre pur (només en mode fosc)</string>
     <string name="settings_legacy_colors">Utilitza els colors clàssics</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Comparteix registres per solucionar problemes</string>
     <string name="settings_check_updates">Cerca actualitzacions</string>
     <string name="settings_source_code">Codi font</string>
-    <string name="settings_desktop_app">Baixa l\'aplicació d\'escriptori</string>
+    <string name="settings_desktop_app">Aplicació d\'escriptori molt aviat!</string>
     <string name="about_made_by">Creat per l\'equip de SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Cancel·la</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Ràdio de la cançó</string>
     <string name="gen_mode_song_radio_desc">Ràdio de YouTube Music a partir de qualsevol cançó</string>
     <string name="gen_mode_sim_artists">Artistes similars</string>
-    <string name="gen_mode_sim_artists_desc">Descobriment d\'artistes basat en YouTube</string>
+    <string name="gen_mode_sim_artists_desc">Descobriment d\'artistes basat en SoundDrop</string>
     <string name="gen_mode_tag">Per etiqueta / gènere</string>
-    <string name="gen_mode_tag_desc">Seleccions de gènere basades en YouTube</string>
+    <string name="gen_mode_tag_desc">Seleccions de gènere basades en SoundDrop</string>
     <string name="gen_mode_mix">El meu mix</string>
     <string name="gen_mode_mix_desc">Els teus gustos, mixos &amp; preferits locals</string>
     <string name="gen_mode_reco">La meva recomanació</string>
-    <string name="gen_mode_reco_desc">35 descobriments basats en YouTube</string>
+    <string name="gen_mode_reco_desc">35 descobriments basats en SoundDrop</string>
     <string name="gen_mode_never">Mai escoltades</string>
     <string name="gen_mode_never_desc">Nous descobriments que no has escoltat mai abans</string>
     <string name="gen_mode_library">La meva biblioteca</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Cerca per veu</string>
     <string name="search_voice_prompt">Digues una cançó, artista o àlbum per cercar</string>
     <string name="search_voice_unavailable">La cerca per veu no està disponible en aquest dispositiu.</string>
-    <string name="search_hint_yt">Cerca a YouTube Music…</string>
+    <string name="search_hint_yt">Cerca a SoundDrop…</string>
     <string name="search_hint_local">Cerca cançons, àlbums i artistes locals…</string>
     <string name="search_tab_tracks">Pistes</string>
     <string name="search_tab_local">Local</string>

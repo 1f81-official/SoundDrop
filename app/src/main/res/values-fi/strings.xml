@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Sovelluksen Kuvake</string>
     <string name="settings_app_icon_sub">Valitse aloitusnäyttösi &amp; sovelluksen sisäinen logo</string>
     <string name="app_icon_default">Oletus</string>
-    <string name="app_icon_default_sub">Alkuperäinen Electric Lime &amp; Obsidian Teal</string>
+    <string name="app_icon_default_sub">Alkuperäinen Sähköinen violetti &amp; laventeli-aksentti</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">SoundDrop työpöytäsoittimen painos</string>
+    <string name="app_icon_desktop_sub">Prism-liukuväri valkoisella logolla</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Valkoinen logo mustalla kaistalla</string>
+    <string name="app_icon_white_sub">Pearl-valkoinen mustalla logolla</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Musta logo valkoisilla kaistaleilla</string>
+    <string name="app_icon_black_sub">Void-musta valkoisella logolla</string>
     <string name="settings_lastwave_theme">SoundDrop Allekirjoitusteema</string>
-    <string name="settings_lastwave_theme_sub">Bespoke logo paletti • Electric Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Räätälöity logopaletti • Sähköinen violetti &amp; laventeli-aksentti</string>
     <string name="settings_amoled">AMOLED-tila</string>
     <string name="settings_amoled_sub">Pelkkä musta tausta (vain arkkitila)</string>
     <string name="settings_legacy_colors">Käytä vanhoja värejä</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Jaa lokit vianmääritykseen</string>
     <string name="settings_check_updates">Tarkista päivitykset</string>
     <string name="settings_source_code">Lähdekoodi</string>
-    <string name="settings_desktop_app">Lataa Työpöytäsovellus</string>
+    <string name="settings_desktop_app">Työpöytäsovellus tulossa pian!</string>
     <string name="about_made_by">SoundDrop tiimin tuottama</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Peruuta</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Kappaleen Radio</string>
     <string name="gen_mode_song_radio_desc">YouTube Music radio mistä tahansa kappaleesta</string>
     <string name="gen_mode_sim_artists">Samankaltaisia Esittäjiä</string>
-    <string name="gen_mode_sim_artists_desc">YouTuben ensimmäinen taiteilijan löytö</string>
+    <string name="gen_mode_sim_artists_desc">SoundDropn ensimmäinen taiteilijan löytö</string>
     <string name="gen_mode_tag">Tagin / Tyypin Mukaan</string>
-    <string name="gen_mode_tag_desc">YouTube-ensimmäinen genre poimii</string>
+    <string name="gen_mode_tag_desc">SoundDrop-ensimmäinen genre poimii</string>
     <string name="gen_mode_mix">Oma Mix</string>
     <string name="gen_mode_mix_desc">Sinun makusi, sekoittaa &amp; paikalliset suosikit</string>
     <string name="gen_mode_reco">Oma Suositukseni</string>
-    <string name="gen_mode_reco_desc">35 YouTuben ensimmäiset löydöt</string>
+    <string name="gen_mode_reco_desc">35 SoundDropn ensimmäiset löydöt</string>
     <string name="gen_mode_never">Älä Koskaan Kuulu</string>
     <string name="gen_mode_never_desc">Tuoreet löytöt, joita et ole koskaan aiemmin kuunnellut</string>
     <string name="gen_mode_library">Oma Kirjasto</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Hae äänellä</string>
     <string name="search_voice_prompt">Puhu kappale, esittäjä tai albumi etsiäksesi</string>
     <string name="search_voice_unavailable">Äänihaku ei ole käytettävissä tällä laitteella.</string>
-    <string name="search_hint_yt">Etsi YouTube-musiikkia…</string>
+    <string name="search_hint_yt">Etsi SoundDrop…</string>
     <string name="search_hint_local">Etsi paikallisia kappaleita, albumeja, artisteja…</string>
     <string name="search_tab_tracks">Kappaleet</string>
     <string name="search_tab_local">Paikallinen</string>

@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Іконка застосунку</string>
     <string name="settings_app_icon_sub">Виберіть логотип &amp; у додатку</string>
     <string name="app_icon_default">Типово</string>
-    <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Teal</string>
+    <string name="app_icon_default_sub">Оригінал: електрик-фіолетовий і лавандовий акцент</string>
     <string name="app_icon_desktop">Призм</string>
-    <string name="app_icon_desktop_sub">Видання програвача SoundDrop</string>
+    <string name="app_icon_desktop_sub">Градієнт Призм з білим логотипом</string>
     <string name="app_icon_white">Перл</string>
-    <string name="app_icon_white_sub">Білий логотип з лініями чорної смуги</string>
+    <string name="app_icon_white_sub">Перл білий з чорним логотипом</string>
     <string name="app_icon_black">Войд</string>
-    <string name="app_icon_black_sub">Логотип з білими смужками</string>
+    <string name="app_icon_black_sub">Войд чорний з білим логотипом</string>
     <string name="settings_lastwave_theme">Тема підпису SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Bespoke logo palette • Electric Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Фірмова палітра логотипа • електрик-фіолетовий і лавандовий акцент</string>
     <string name="settings_amoled">Режим AMOLED</string>
     <string name="settings_amoled_sub">Чистий чорний фон (тільки темний режим)</string>
     <string name="settings_legacy_colors">Використовувати збережені кольори</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Поділитися журналами для усунення несправностей</string>
     <string name="settings_check_updates">Перевірити наявність оновлень</string>
     <string name="settings_source_code">Початковий код</string>
-    <string name="settings_desktop_app">Завантажити застосунок для робочого столу</string>
+    <string name="settings_desktop_app">Додаток для ПК скоро!</string>
     <string name="about_made_by">Зроблено командою SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Скасувати</string>
@@ -890,13 +890,13 @@
     <string name="gen_mode_song_radio">Радіо пісні</string>
     <string name="gen_mode_song_radio_desc">YouTube музичне радіо з будь-якої пісні</string>
     <string name="gen_mode_sim_artists">Схожі виконавці</string>
-    <string name="gen_mode_sim_artists_desc">YouTube-перше визначення виконавця</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-перше визначення виконавця</string>
     <string name="gen_mode_tag">За тегом/жанром</string>
-    <string name="gen_mode_tag_desc">Обрання YouTube-першим жанром</string>
+    <string name="gen_mode_tag_desc">Обрання SoundDrop-першим жанром</string>
     <string name="gen_mode_mix">Моя суміш</string>
     <string name="gen_mode_mix_desc">На смак, мікшує &amp; локальне улюблене</string>
     <string name="gen_mode_reco">Моя рекомендація</string>
-    <string name="gen_mode_reco_desc">35 YouTube-перших відкриттів</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-перших відкриттів</string>
     <string name="gen_mode_never">Ніколи не слухайте</string>
     <string name="gen_mode_never_desc">Свіжі відкриття, до яких ви ніколи не слухали</string>
     <string name="gen_mode_library">Моя бібліотека</string>
@@ -934,7 +934,7 @@
     <string name="search_voice_cd">Пошук за голосом</string>
     <string name="search_voice_prompt">Говорити пісню, виконавця або альбом для пошуку</string>
     <string name="search_voice_unavailable">Голосовий пошук недоступний на цьому пристрої.</string>
-    <string name="search_hint_yt">Пошук по YouTube Music…</string>
+    <string name="search_hint_yt">Шукати в SoundDrop…</string>
     <string name="search_hint_local">Пошук локальних пісень, альбомів, виконавців…</string>
     <string name="search_tab_tracks">Доріжки</string>
     <string name="search_tab_local">Місцевий</string>

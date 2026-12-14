@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">ऐप आइकन</string>
     <string name="settings_app_icon_sub">अपनी होम स्क्रीन &amp; इन-ऐप लोगो चुनें</string>
     <string name="app_icon_default">डिफ़ॉल्ट</string>
-    <string name="app_icon_default_sub">मूल इलेक्ट्रिक लाइम &amp; ऑब्सीडियन टील</string>
+    <string name="app_icon_default_sub">मूल इलेक्ट्रिक वायलेट और लैवेंडर एक्सेंट</string>
     <string name="app_icon_desktop">प्रिज़्म</string>
-    <string name="app_icon_desktop_sub">SoundDrop डेस्कटॉप प्लेयर संस्करण</string>
+    <string name="app_icon_desktop_sub">सफ़ेद लोगो के साथ प्रिज़्म ग्रेडिएंट</string>
     <string name="app_icon_white">पर्ल</string>
-    <string name="app_icon_white_sub">काली पट्टी रेखाओं के साथ सफ़ेद लोगो</string>
+    <string name="app_icon_white_sub">काले लोगो के साथ पर्ल सफ़ेद</string>
     <string name="app_icon_black">वॉयड</string>
-    <string name="app_icon_black_sub">सफ़ेद पट्टी रेखाओं के साथ काला लोगो</string>
+    <string name="app_icon_black_sub">सफ़ेद लोगो के साथ वॉयड काला</string>
     <string name="settings_lastwave_theme">SoundDrop सिग्नेचर थीम</string>
-    <string name="settings_lastwave_theme_sub">लोगो आइकन के रंगों पर आधारित स्पेशल थीम • इलेक्ट्रिक लाइम और टील</string>
+    <string name="settings_lastwave_theme_sub">खास लोगो पैलेट • इलेक्ट्रिक वायलेट और लैवेंडर एक्सेंट</string>
     <string name="settings_amoled">AMOLED मोड</string>
     <string name="settings_amoled_sub">शुद्ध काली पृष्ठभूमि</string>
     <string name="settings_legacy_colors">पुराने रंगों का उपयोग करें</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">समस्या-निवारण हेतु लॉग साझा करें</string>
     <string name="settings_check_updates">अपडेट जाँचें</string>
     <string name="settings_source_code">स्रोत कोड</string>
-    <string name="settings_desktop_app">डेस्कटॉप ऐप डाउनलोड करें</string>
+    <string name="settings_desktop_app">डेस्कटॉप ऐप जल्द आ रहा है!</string>
     <string name="about_made_by">SoundDrop टीम द्वारा निर्मित</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">रद्द करें</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">गीत रेडियो</string>
     <string name="gen_mode_song_radio_desc">किसी भी गाने से YouTube Music रेडियो</string>
     <string name="gen_mode_sim_artists">समान कलाकार</string>
-    <string name="gen_mode_sim_artists_desc">YouTube-प्रथम कलाकार खोज</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-प्रथम कलाकार खोज</string>
     <string name="gen_mode_tag">टैग/शैली के अनुसार</string>
-    <string name="gen_mode_tag_desc">YouTube-प्रथम शैली चयन</string>
+    <string name="gen_mode_tag_desc">SoundDrop-प्रथम शैली चयन</string>
     <string name="gen_mode_mix">मेरा मिश्रण</string>
     <string name="gen_mode_mix_desc">आपका स्वाद, मिश्रण और स्थानीय पसंदीदा</string>
     <string name="gen_mode_reco">मेरी सिफ़ारिश</string>
-    <string name="gen_mode_reco_desc">35 यूट्यूब-पहली खोजें</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-पहली खोजें</string>
     <string name="gen_mode_never">कभी नहीं सुना</string>
     <string name="gen_mode_never_desc">ताज़ा खोजें जिनके बारे में आपने पहले कभी नहीं सुना होगा</string>
     <string name="gen_mode_library">मेरी लाइब्रेरी</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">आवाज़ से खोजें</string>
     <string name="search_voice_prompt">खोजने के लिए कोई गाना, कलाकार या एल्बम बोलें</string>
     <string name="search_voice_unavailable">इस डिवाइस पर वॉइस सर्च उपलब्ध नहीं है।</string>
-    <string name="search_hint_yt">खोजें YouTube Music…</string>
+    <string name="search_hint_yt">SoundDrop में खोजें…</string>
     <string name="search_hint_local">लोकल गाने, एल्बम, कलाकार खोजें…</string>
     <string name="search_tab_tracks">ट्रैक</string>
     <string name="search_tab_local">लोकल</string>

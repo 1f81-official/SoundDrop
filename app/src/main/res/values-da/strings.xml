@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">App Ikon</string>
     <string name="settings_app_icon_sub">Vælg dit startskærm &amp; in-app logo</string>
     <string name="app_icon_default">Standard</string>
-    <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Teal</string>
+    <string name="app_icon_default_sub">Original Elektrisk Violet &amp; Lavendel Accent</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">SoundDrop Desktop afspiller udgave</string>
+    <string name="app_icon_desktop_sub">Prism-gradient med hvidt logo</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Hvid logo med sorte strimler linjer</string>
+    <string name="app_icon_white_sub">Pearl hvid med sort logo</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Sort logo med hvide strimler linjer</string>
+    <string name="app_icon_black_sub">Void sort med hvidt logo</string>
     <string name="settings_lastwave_theme">SoundDrop Signaturtema</string>
-    <string name="settings_lastwave_theme_sub">Bespoke logo palet • Electric Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Skræddersyet logopalet • Elektrisk Violet &amp; Lavendel Accent</string>
     <string name="settings_amoled">AMOLED Tilstand</string>
     <string name="settings_amoled_sub">Ren sort baggrund (kun ark tilstand)</string>
     <string name="settings_legacy_colors">Brug ældre farver</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Del logs til fejlfinding</string>
     <string name="settings_check_updates">Søg efter opdateringer</string>
     <string name="settings_source_code">Kilde Kode</string>
-    <string name="settings_desktop_app">Download Desktopapp</string>
+    <string name="settings_desktop_app">Desktop-app kommer snart!</string>
     <string name="about_made_by">Lavet af SoundDrop Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Annuller</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Sang Radio</string>
     <string name="gen_mode_song_radio_desc">YouTube Musik radio fra enhver sang</string>
     <string name="gen_mode_sim_artists">Lignende Kunstnere</string>
-    <string name="gen_mode_sim_artists_desc">YouTube-første kunstneropdagelse</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-første kunstneropdagelse</string>
     <string name="gen_mode_tag">Efter Tag / Genre</string>
-    <string name="gen_mode_tag_desc">YouTube-første genre picks</string>
+    <string name="gen_mode_tag_desc">SoundDrop-første genre picks</string>
     <string name="gen_mode_mix">Mit Blanding</string>
     <string name="gen_mode_mix_desc">Din smag, blander &amp; lokale favoritter</string>
     <string name="gen_mode_reco">Min Anbefaling</string>
-    <string name="gen_mode_reco_desc">35 YouTube-første opdagelser</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-første opdagelser</string>
     <string name="gen_mode_never">Hør Aldrig</string>
     <string name="gen_mode_never_desc">Friske opdagelser, du aldrig har lyttet til før</string>
     <string name="gen_mode_library">Mit Bibliotek</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Søg efter stemme</string>
     <string name="search_voice_prompt">Læs en sang, kunstner eller album op for at søge</string>
     <string name="search_voice_unavailable">Stemmesøgning er ikke tilgængelig på denne enhed.</string>
-    <string name="search_hint_yt">Søg I YouTube Musik…</string>
+    <string name="search_hint_yt">Søg i SoundDrop…</string>
     <string name="search_hint_local">Søg efter lokale sange, albums, kunstnere…</string>
     <string name="search_tab_tracks">Spor</string>
     <string name="search_tab_local">Lokal</string>

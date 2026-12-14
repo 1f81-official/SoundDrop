@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"TOP DAL"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DAC Hangerő mód"</string>
     <string name="search_user" formatted="false">"FELHASZNÁLÓ"</string>
-    <string name="set_about_sub">"v%1$s • Nyelv, közösség, forráskód"</string>
+    <string name="set_about_sub">"v%1$s • Nyelv, közösség, Fejlesztő"</string>
     <string name="set_player_design">Lejátszás gombstílus</string>
     <string name="profile_picture_change">Profilkép módosítása</string>
     <string name="player_minimize_video_to_16_9">Minimalizálja a videót 16:9-re</string>

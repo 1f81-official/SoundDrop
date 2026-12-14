@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Iconiță aplicație</string>
     <string name="settings_app_icon_sub">Alegeți ecranul de pornire &amp; logo-ul în aplicație</string>
     <string name="app_icon_default">Implicit</string>
-    <string name="app_icon_default_sub">Limita electrică originală &amp; Teal Obsidian</string>
+    <string name="app_icon_default_sub">Original Violet electric și accent Lavandă</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Ediție desktop Player SoundDrop</string>
+    <string name="app_icon_desktop_sub">Gradient Prism cu logo alb</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Logo alb cu linii de benzi negre</string>
+    <string name="app_icon_white_sub">Alb Pearl cu logo negru</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Logo negru cu linii de benzi albe</string>
+    <string name="app_icon_black_sub">Negru Void cu logo alb</string>
     <string name="settings_lastwave_theme">Tema semnături SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Paletă pentru logo-ul Bespoke • Electric Lime &amp; Teal Obsidian</string>
+    <string name="settings_lastwave_theme_sub">Paletă de logo personalizată • Violet electric și accent Lavandă</string>
     <string name="settings_amoled">Mod AMOLED</string>
     <string name="settings_amoled_sub">Fundal negru pur (doar modul Arc)</string>
     <string name="settings_legacy_colors">Folosește culori moștenite</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Distribuie jurnalele pentru depanare</string>
     <string name="settings_check_updates">Verifică pentru actualizări</string>
     <string name="settings_source_code">Cod sursă</string>
-    <string name="settings_desktop_app">Descarcă aplicația pentru desktop</string>
+    <string name="settings_desktop_app">Aplicația desktop în curând!</string>
     <string name="about_made_by">Făcut de echipa SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Anulează</string>
@@ -889,13 +889,13 @@
     <string name="gen_mode_song_radio">Radio Melodie</string>
     <string name="gen_mode_song_radio_desc">Radio Muzica YouTube din orice melodie</string>
     <string name="gen_mode_sim_artists">Artişti similari</string>
-    <string name="gen_mode_sim_artists_desc">Descoperirea primului artist YouTube</string>
+    <string name="gen_mode_sim_artists_desc">Descoperirea primului artist SoundDrop</string>
     <string name="gen_mode_tag">După Etichetă / Gen</string>
-    <string name="gen_mode_tag_desc">Alegeri pentru primul gen YouTube</string>
+    <string name="gen_mode_tag_desc">Alegeri pentru primul gen SoundDrop</string>
     <string name="gen_mode_mix">Amestecul meu</string>
     <string name="gen_mode_mix_desc">Gustul tău, amestecă &amp; favorite locale</string>
     <string name="gen_mode_reco">Recomandarea mea</string>
-    <string name="gen_mode_reco_desc">35 Descoperiri inițiale YouTube</string>
+    <string name="gen_mode_reco_desc">35 Descoperiri inițiale SoundDrop</string>
     <string name="gen_mode_never">Nu auziți niciodată</string>
     <string name="gen_mode_never_desc">Descoperiri noi pe care nu le-ai ascultat niciodată</string>
     <string name="gen_mode_library">Biblioteca mea</string>
@@ -933,7 +933,7 @@
     <string name="search_voice_cd">Căutare după voce</string>
     <string name="search_voice_prompt">Vorbește un cântec, un artist sau un album pentru a căuta</string>
     <string name="search_voice_unavailable">Căutarea vocală nu este disponibilă pe acest dispozitiv.</string>
-    <string name="search_hint_yt">Caută muzică YouTube…</string>
+    <string name="search_hint_yt">Caută în SoundDrop…</string>
     <string name="search_hint_local">Caută melodii locale, albume, artiști…</string>
     <string name="search_tab_tracks">Șenile</string>
     <string name="search_tab_local">Local</string>

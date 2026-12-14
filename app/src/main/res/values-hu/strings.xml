@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Alkalmazásikon</string>
     <string name="settings_app_icon_sub">Kezdőképernyő &amp; alkalmazáson belüli logó kiválasztása</string>
     <string name="app_icon_default">Alapértelmezett</string>
-    <string name="app_icon_default_sub">Eredeti Electric Lime &amp; Obsidian Teal</string>
+    <string name="app_icon_default_sub">Eredeti Elektromos ibolya és levendula hangsúly</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">SoundDrop Desktop Player kiadás</string>
+    <string name="app_icon_desktop_sub">Prism színátmenet fehér logóval</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Fehér logó fekete csíkokkal</string>
+    <string name="app_icon_white_sub">Pearl fehér fekete logóval</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Fekete logó fehér csíkokkal</string>
+    <string name="app_icon_black_sub">Void fekete fehér logóval</string>
     <string name="settings_lastwave_theme">SoundDrop egyedi téma</string>
-    <string name="settings_lastwave_theme_sub">Egyedi logó-színpaletta • Electric Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Egyedi logópaletta • Elektromos ibolya és levendula hangsúly</string>
     <string name="settings_amoled">AMOLED mód</string>
     <string name="settings_amoled_sub">Tiszta fekete háttér (csak sötét módban)</string>
     <string name="settings_legacy_colors">Régi színek használata</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Naplók megosztása hibaelhárításhoz</string>
     <string name="settings_check_updates">Frissítések keresése</string>
     <string name="settings_source_code">Forráskód</string>
-    <string name="settings_desktop_app">Asztali alkalmazás letöltése</string>
+    <string name="settings_desktop_app">Asztali alkalmazás hamarosan!</string>
     <string name="about_made_by">Készítette a SoundDrop csapata</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Mégse</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Dal Rádió</string>
     <string name="gen_mode_song_radio_desc">YouTube Music rádió bármilyen dalból</string>
     <string name="gen_mode_sim_artists">Hasonló művészek</string>
-    <string name="gen_mode_sim_artists_desc">A YouTube-első előadó felfedezése</string>
+    <string name="gen_mode_sim_artists_desc">A SoundDrop-első előadó felfedezése</string>
     <string name="gen_mode_tag">Címke / műfaj szerint</string>
-    <string name="gen_mode_tag_desc">YouTube-első műfaji választások</string>
+    <string name="gen_mode_tag_desc">SoundDrop-első műfaji választások</string>
     <string name="gen_mode_mix">Saját Mix</string>
     <string name="gen_mode_mix_desc">Az Ön ízlése, keveri az &amp; helyi kedvenceket</string>
     <string name="gen_mode_reco">Az én ajánlásom</string>
-    <string name="gen_mode_reco_desc">35 YouTube-első felfedezés</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-első felfedezés</string>
     <string name="gen_mode_never">Soha nem hallottam</string>
     <string name="gen_mode_never_desc">Friss felfedezések, amelyeket még soha nem hallgattál</string>
     <string name="gen_mode_library">Saját könyvtár</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Keresés hanggal</string>
     <string name="search_voice_prompt">A kereséshez mondjon ki egy dalt, előadót vagy albumot</string>
     <string name="search_voice_unavailable">A hangalapú keresés nem érhető el ezen az eszközön.</string>
-    <string name="search_hint_yt">YouTube Music keresése…</string>
+    <string name="search_hint_yt">Keresés SoundDrop-ben…</string>
     <string name="search_hint_local">Keressen helyi dalok, albumok, előadók között…</string>
     <string name="search_tab_tracks">Pályák</string>
     <string name="search_tab_local">Helyi</string>

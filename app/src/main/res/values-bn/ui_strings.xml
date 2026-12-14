@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"শীর্ষ গান"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DAC ভলিউম মোড"</string>
     <string name="search_user" formatted="false">"ব্যবহারকারী"</string>
-    <string name="set_about_sub">"v%1$s • ভাষা, কমিউনিটি, সোর্স কোড"</string>
+    <string name="set_about_sub">"v%1$s • ভাষা, কমিউনিটি, ডেভেলপার"</string>
     <string name="set_player_design">প্লেব্যাক বাটনের স্টাইল</string>
     <string name="profile_picture_change">প্রোফাইল ছবি পরিবর্তন করুন</string>
     <string name="player_minimize_video_to_16_9">ভিডিও ১৬:৯ অনুপাতে ছোট করুন</string>

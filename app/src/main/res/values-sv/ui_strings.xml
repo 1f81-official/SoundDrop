@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"TOPPA SONG"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DAC Volymläge"</string>
     <string name="search_user" formatted="false">"ANVÄNDARE"</string>
-    <string name="set_about_sub">"v%1$s • Språk, Gemenskap, Källkod"</string>
+    <string name="set_about_sub">"v%1$s • Språk, Gemenskap, Utvecklare"</string>
     <string name="set_player_design">Stil på uppspelningsknappen</string>
     <string name="profile_picture_change">Ändra profilbild</string>
     <string name="player_minimize_video_to_16_9">Minimera video till 16:9</string>

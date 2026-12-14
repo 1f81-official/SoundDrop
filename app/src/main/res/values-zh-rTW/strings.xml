@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">應用程式圖示</string>
     <string name="settings_app_icon_sub">選擇主畫面 &amp; 應用程式內標誌</string>
     <string name="app_icon_default">預設</string>
-    <string name="app_icon_default_sub">經典電光萊姆 &amp; 黑曜青</string>
+    <string name="app_icon_default_sub">原始 電光紫與薰衣草點綴</string>
     <string name="app_icon_desktop">普瑞茲姆</string>
-    <string name="app_icon_desktop_sub">SoundDrop 桌面播放器版本</string>
+    <string name="app_icon_desktop_sub">白色標誌的普瑞茲姆漸層</string>
     <string name="app_icon_white">珀爾</string>
-    <string name="app_icon_white_sub">白色標誌搭配黑色條紋線條</string>
+    <string name="app_icon_white_sub">黑色標誌的珀爾白</string>
     <string name="app_icon_black">沃伊德</string>
-    <string name="app_icon_black_sub">黑色標誌搭配白色條紋線條</string>
+    <string name="app_icon_black_sub">白色標誌的沃伊德黑</string>
     <string name="settings_lastwave_theme">SoundDrop 經典主題</string>
-    <string name="settings_lastwave_theme_sub">專屬標誌配色 • 電光萊姆 &amp; 黑曜青</string>
+    <string name="settings_lastwave_theme_sub">訂製標誌配色 • 電光紫與薰衣草點綴</string>
     <string name="settings_amoled">AMOLED 模式</string>
     <string name="settings_amoled_sub">純黑背景（僅限深色模式）</string>
     <string name="settings_legacy_colors">使用舊版配色</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">分享紀錄檔以協助排解問題</string>
     <string name="settings_check_updates">檢查更新</string>
     <string name="settings_source_code">原始碼</string>
-    <string name="settings_desktop_app">下載桌面版應用程式</string>
+    <string name="settings_desktop_app">桌面應用程式即將推出！</string>
     <string name="about_made_by">由 SoundDrop Team 製作</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">取消</string>
@@ -887,13 +887,13 @@
     <string name="gen_mode_song_radio">歌曲電台</string>
     <string name="gen_mode_song_radio_desc">來自任何歌曲的 YouTube Music 廣播</string>
     <string name="gen_mode_sim_artists">類似的藝術家</string>
-    <string name="gen_mode_sim_artists_desc">YouTube 首個藝術家發現</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop 首個藝術家發現</string>
     <string name="gen_mode_tag">按標籤/類型</string>
-    <string name="gen_mode_tag_desc">YouTube 優先選擇的類型</string>
+    <string name="gen_mode_tag_desc">SoundDrop 優先選擇的類型</string>
     <string name="gen_mode_mix">我的組合</string>
     <string name="gen_mode_mix_desc">您的口味，混合了 &amp; 當地人的最愛</string>
     <string name="gen_mode_reco">我的推薦</string>
-    <string name="gen_mode_reco_desc">35 個 YouTube 首創發現</string>
+    <string name="gen_mode_reco_desc">35 個 SoundDrop 首創發現</string>
     <string name="gen_mode_never">從未聽過</string>
     <string name="gen_mode_never_desc">您以前從未聽過的新鮮發現</string>
     <string name="gen_mode_library">我的圖書館</string>
@@ -931,7 +931,7 @@
     <string name="search_voice_cd">透過語音搜尋</string>
     <string name="search_voice_prompt">說出歌曲、藝人或專輯進行搜索</string>
     <string name="search_voice_unavailable">此設備不支援語音搜尋。</string>
-    <string name="search_hint_yt">搜尋 YouTube Music...</string>
+    <string name="search_hint_yt">在 SoundDrop 中搜尋…</string>
     <string name="search_hint_local">搜尋本地歌曲、專輯、藝人...</string>
     <string name="search_tab_tracks">曲目</string>
     <string name="search_tab_local">本地</string>

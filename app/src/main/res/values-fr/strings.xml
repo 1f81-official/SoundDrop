@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Icône de l\'application</string>
     <string name="settings_app_icon_sub">Choisissez le logo de votre écran d\'accueil &amp; dans l\'application</string>
     <string name="app_icon_default">Par défaut</string>
-    <string name="app_icon_default_sub">Caux électrique d\'origine &amp; Turquoise d\'obsidienne</string>
+    <string name="app_icon_default_sub">Original Violet électrique et accent Lavande</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Édition du lecteur de bureau SoundDrop</string>
+    <string name="app_icon_desktop_sub">Dégradé Prism avec logo blanc</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Logo blanc avec bandes noires</string>
+    <string name="app_icon_white_sub">Blanc Pearl avec logo noir</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Logo noir avec bandes blanches</string>
+    <string name="app_icon_black_sub">Noir Void avec logo blanc</string>
     <string name="settings_lastwave_theme">Thème de signature SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Palette de logo Bespoke • Verre Électrique &amp; Turquoise Obsidienne</string>
+    <string name="settings_lastwave_theme_sub">Palette de logo sur mesure • Violet électrique et accent Lavande</string>
     <string name="settings_amoled">Mode AMOLED</string>
     <string name="settings_amoled_sub">Fond noir pur</string>
     <string name="settings_legacy_colors">Utiliser les couleurs anciennes</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Partage les journaux pour le dépannage</string>
     <string name="settings_check_updates">Vérifier les mises à jour</string>
     <string name="settings_source_code">Code source</string>
-    <string name="settings_desktop_app">Télécharger l\'application de bureau</string>
+    <string name="settings_desktop_app">Application de bureau bientôt !</string>
     <string name="about_made_by">Fabriqué par l\'équipe SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Annuler</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Chanson Radio</string>
     <string name="gen_mode_song_radio_desc">Radio YouTube Music à partir de n\'importe quelle chanson</string>
     <string name="gen_mode_sim_artists">Artistes similaires</string>
-    <string name="gen_mode_sim_artists_desc">Première découverte d\'artistes sur YouTube</string>
+    <string name="gen_mode_sim_artists_desc">Première découverte d\'artistes sur SoundDrop</string>
     <string name="gen_mode_tag">Par étiquette/genre</string>
-    <string name="gen_mode_tag_desc">Sélections de genres YouTube-first</string>
+    <string name="gen_mode_tag_desc">Sélections de genres SoundDrop-first</string>
     <string name="gen_mode_mix">Mon mélange</string>
     <string name="gen_mode_mix_desc">Vos goûts, mélanges et favoris locaux</string>
     <string name="gen_mode_reco">Ma recommandation</string>
-    <string name="gen_mode_reco_desc">35 premières découvertes sur YouTube</string>
+    <string name="gen_mode_reco_desc">35 premières découvertes sur SoundDrop</string>
     <string name="gen_mode_never">Jamais entendu</string>
     <string name="gen_mode_never_desc">De nouvelles découvertes que vous n\'avez jamais écoutées auparavant</string>
     <string name="gen_mode_library">Ma bibliothèque</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Rechercher par voix</string>
     <string name="search_voice_prompt">Parler une chanson, un artiste ou un album à rechercher</string>
     <string name="search_voice_unavailable">La recherche vocale n\'est pas disponible sur cet appareil.</string>
-    <string name="search_hint_yt">Rechercher YouTube Music…</string>
+    <string name="search_hint_yt">Rechercher dans SoundDrop…</string>
     <string name="search_hint_local">Rechercher des chansons, albums, artistes locaux…</string>
     <string name="search_tab_tracks">Pistes</string>
     <string name="search_tab_local">Locale</string>

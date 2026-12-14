@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"Топ SONG"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"Режим громкости по USB DAC"</string>
     <string name="search_user" formatted="false">"ПОЛЬЗОВАТЬ"</string>
-    <string name="set_about_sub">"v%1$s • Язык, сообщество, исходный код"</string>
+    <string name="set_about_sub">"v%1$s • Язык, сообщество, Разработчик"</string>
     <string name="set_player_design">Стиль кнопки воспроизведения</string>
     <string name="profile_picture_change">Изменить аватар</string>
     <string name="player_minimize_video_to_16_9">Минимизировать видео до 16:9</string>

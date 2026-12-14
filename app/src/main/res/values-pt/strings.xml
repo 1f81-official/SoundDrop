@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Ícone do App</string>
     <string name="settings_app_icon_sub">Escolha seu logo da tela inicial &amp; dentro do aplicativo</string>
     <string name="app_icon_default">Padrão</string>
-    <string name="app_icon_default_sub">Limão Elétrico Original &amp; Verde-azulado de Obsidiana</string>
+    <string name="app_icon_default_sub">Original Violeta Elétrico e destaque Lavanda</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Edição da SoundDrop Desktop Player</string>
+    <string name="app_icon_desktop_sub">Gradiente Prism com logo branco</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Logotipo branco com linhas tiras pretas</string>
+    <string name="app_icon_white_sub">Branco Pearl com logo preto</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Logotipo preto com linhas tiras brancas</string>
+    <string name="app_icon_black_sub">Preto Void com logo branco</string>
     <string name="settings_lastwave_theme">Tema de Assinatura SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Paleta do logotipo Bespoke • Limão Elétrico &amp; Azul-petróleo Obsidiana</string>
+    <string name="settings_lastwave_theme_sub">Paleta de logo sob medida • Violeta Elétrico e destaque Lavanda</string>
     <string name="settings_amoled">Modo AMOLED</string>
     <string name="settings_amoled_sub">Fundo preto puro (apenas no Modo escuro)</string>
     <string name="settings_legacy_colors">Use cores legadas</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Compartilhar logs para solucionar problemas</string>
     <string name="settings_check_updates">Procurar por atualizações</string>
     <string name="settings_source_code">Código fonte</string>
-    <string name="settings_desktop_app">Baixar aplicativo no computador</string>
+    <string name="settings_desktop_app">App para computador em breve!</string>
     <string name="about_made_by">Feito pela Equipe SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">cancelar</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Rádio de música</string>
     <string name="gen_mode_song_radio_desc">Rádio de música do YouTube de qualquer música</string>
     <string name="gen_mode_sim_artists">Artistas similares</string>
-    <string name="gen_mode_sim_artists_desc">Descoberta de primeiro artista do YouTube</string>
+    <string name="gen_mode_sim_artists_desc">Descoberta de primeiro artista do SoundDrop</string>
     <string name="gen_mode_tag">Por Tag / Gênero</string>
-    <string name="gen_mode_tag_desc">Escolha de primeiro gênero do YouTube</string>
+    <string name="gen_mode_tag_desc">Escolha de primeiro gênero do SoundDrop</string>
     <string name="gen_mode_mix">Minha Mix</string>
     <string name="gen_mode_mix_desc">Seu gosto, mistura &amp; favoritos locais</string>
     <string name="gen_mode_reco">Minha Recomendação</string>
-    <string name="gen_mode_reco_desc">35 descobertas no YouTube</string>
+    <string name="gen_mode_reco_desc">35 descobertas no SoundDrop</string>
     <string name="gen_mode_never">Nunca ouviu</string>
     <string name="gen_mode_never_desc">Descobertas frescas que você nunca ouviu antes</string>
     <string name="gen_mode_library">Minha biblioteca</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Pesquisar por voz</string>
     <string name="search_voice_prompt">Fale uma música, artista ou álbum para pesquisar</string>
     <string name="search_voice_unavailable">A pesquisa por voz não está disponível neste dispositivo.</string>
-    <string name="search_hint_yt">Pesquisar músicas do YouTube…</string>
+    <string name="search_hint_yt">Pesquisa no SoundDrop…</string>
     <string name="search_hint_local">Pesquisar músicas locais, álbuns, artistas…</string>
     <string name="search_tab_tracks">Acompanhamentos</string>
     <string name="search_tab_local">Localização</string>

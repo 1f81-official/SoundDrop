@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"آهنگ برتر"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"حالت صدا USB DAC"</string>
     <string name="search_user" formatted="false">"کاربر"</string>
-    <string name="set_about_sub">"v%1$s • زبان، انجمن، کد منبع"</string>
+    <string name="set_about_sub">"v%1$s • زبان، انجمن، توسعه‌دهنده"</string>
     <string name="set_player_design">سبک دکمه پخش</string>
     <string name="profile_picture_change">تغییر عکس پروفایل</string>
     <string name="player_minimize_video_to_16_9">ویدیو را به 16:9 به حداقل برسانید</string>

@@ -103,15 +103,15 @@
     <string name="settings_section_app_icon">programikoon</string>
     <string name="settings_app_icon_sub">Kies jou tuisskerm &amp; in- logo</string>
     <string name="app_icon_default">Standaard</string>
-    <string name="app_icon_default_sub">Oorspronklike Elektriese Lemmetjie &amp; Obsidiaan Blougroen</string>
+    <string name="app_icon_default_sub">Oorspronklike Elektriese Violet &amp; Laventel Aksent</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">SoundDrop Rekenaar Speler Uitgawe</string>
+    <string name="app_icon_desktop_sub">Prism-gradiënt met wit logo</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Wit logo met swart lyne</string>
+    <string name="app_icon_white_sub">Pearl-wit met swart logo</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Swart logo met wit strype</string>
+    <string name="app_icon_black_sub">Void-swart met wit logo</string>
     <string name="settings_lastwave_theme">SoundDrop Kenmerk Tema</string>
-    <string name="settings_lastwave_theme_sub">Pasgemaakte logo kleurpallet • Elektriese Lemmetjie &amp; Obsidiaan Blougroen</string>
+    <string name="settings_lastwave_theme_sub">Pasgemaakte logo-palet • Elektriese Violet &amp; Laventel Aksent</string>
     <string name="settings_amoled">AMOLED Modus</string>
     <string name="settings_amoled_sub">Suiwer swart agtergrond (Slegs Swartmodus)</string>
     <string name="settings_legacy_colors">Gebruik ou kleure</string>
@@ -283,7 +283,7 @@
     <string name="settings_diagnostics_sub">Deel logboeke vir probleemoplossing</string>
     <string name="settings_check_updates">Kyk vir bywerkings</string>
     <string name="settings_source_code">Bronkode</string>
-    <string name="settings_desktop_app">Laai rekenaarprogram af</string>
+    <string name="settings_desktop_app">Rekenaar-toepassing kom binnekort!</string>
     <string name="about_made_by">Gemaak deur die SoundDrop-span</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Kanselleer</string>
@@ -889,13 +889,13 @@
     <string name="gen_mode_song_radio">Liedjieradio</string>
     <string name="gen_mode_song_radio_desc">YouTube Music-radio vanaf enige liedjie</string>
     <string name="gen_mode_sim_artists">Soortgelyke Kunstenaars</string>
-    <string name="gen_mode_sim_artists_desc">YouTube-eerste kunstenaarsontdekking</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-eerste kunstenaarsontdekking</string>
     <string name="gen_mode_tag">Volgens Etiket / Genre</string>
-    <string name="gen_mode_tag_desc">YouTube-eerste genrekeuses</string>
+    <string name="gen_mode_tag_desc">SoundDrop-eerste genrekeuses</string>
     <string name="gen_mode_mix">My Mengsel</string>
     <string name="gen_mode_mix_desc">Jou smaak, mengsels &amp; plaaslike gunstelinge</string>
     <string name="gen_mode_reco">My Aanbeveling</string>
-    <string name="gen_mode_reco_desc">35 YouTube-eerste ontdekkings</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-eerste ontdekkings</string>
     <string name="gen_mode_never">Nooit Gehoor nie</string>
     <string name="gen_mode_never_desc">Vars ontdekkings waarna jy nog nooit vantevore geluister het nie</string>
     <string name="gen_mode_library">My Biblioteek</string>
@@ -933,7 +933,7 @@
     <string name="search_voice_cd">Soek met stem</string>
     <string name="search_voice_prompt">Praat \'n liedjie, kunstenaar of album om te soek</string>
     <string name="search_voice_unavailable">Stemsoektog is nie op hierdie toestel beskikbaar nie.</string>
-    <string name="search_hint_yt">Soek YouTube Music...</string>
+    <string name="search_hint_yt">Soek in SoundDrop…</string>
     <string name="search_hint_local">Soek plaaslike liedjies, albums, kunstenaars…</string>
     <string name="search_tab_tracks">Spore</string>
     <string name="search_tab_local">Plaaslik</string>

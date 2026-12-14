@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"BÀI HÁT HÀNG ĐẦU"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"Chế độ âm lượng USB DAC"</string>
     <string name="search_user" formatted="false">"NGƯỜI DÙNG"</string>
-    <string name="set_about_sub">"v%1$s • Ngôn ngữ, Cộng đồng, Mã nguồn"</string>
+    <string name="set_about_sub">"v%1$s • Ngôn ngữ, Cộng đồng, Nhà phát triển"</string>
     <string name="set_player_design">Kiểu nút phát lại</string>
     <string name="profile_picture_change">Thay đổi ảnh hồ sơ</string>
     <string name="player_minimize_video_to_16_9">Thu nhỏ video xuống 16:9</string>

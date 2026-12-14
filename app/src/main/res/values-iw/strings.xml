@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">סמל האפליקציה</string>
     <string name="settings_app_icon_sub">בחירת סמל מסך הבית והלוגו באפליקציה</string>
     <string name="app_icon_default">ברירת מחדל</string>
-    <string name="app_icon_default_sub">ליים חשמלי וטורקיז אובסידיאן המקוריים</string>
+    <string name="app_icon_default_sub">המקורי: סגול חשמלי ומבטא לבנדר</string>
     <string name="app_icon_desktop">פריזם</string>
-    <string name="app_icon_desktop_sub">מהדורת נגן שולחן העבודה של SoundDrop</string>
+    <string name="app_icon_desktop_sub">גרדיאנט פריזם עם לוגו לבן</string>
     <string name="app_icon_white">פרל</string>
-    <string name="app_icon_white_sub">לוגו לבן עם פסים שחורים</string>
+    <string name="app_icon_white_sub">פרל לבן עם לוגו שחור</string>
     <string name="app_icon_black">וויד</string>
-    <string name="app_icon_black_sub">לוגו שחור עם פסים לבנים</string>
+    <string name="app_icon_black_sub">וויד שחור עם לוגו לבן</string>
     <string name="settings_lastwave_theme">ערכת הנושא הייחודית של SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">פלטת לוגו מותאמת • ליים חשמלי וטורקיז אובסידיאן</string>
+    <string name="settings_lastwave_theme_sub">פלטת לוגו ייחודית • סגול חשמלי ומבטא לבנדר</string>
     <string name="settings_amoled">מצב AMOLED</string>
     <string name="settings_amoled_sub">רקע שחור טהור (במצב כהה בלבד)</string>
     <string name="settings_legacy_colors">שימוש בצבעים קודמים</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">שיתוף יומנים לפתרון תקלות</string>
     <string name="settings_check_updates">בדיקת עדכונים</string>
     <string name="settings_source_code">קוד מקור</string>
-    <string name="settings_desktop_app">הורדת אפליקציית שולחן העבודה</string>
+    <string name="settings_desktop_app">אפליקציית שולחן עבודה בקרוב!</string>
     <string name="about_made_by">נוצר על ידי צוות SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">ביטול</string>
@@ -889,13 +889,13 @@
     <string name="gen_mode_song_radio">רדיו שירים</string>
     <string name="gen_mode_song_radio_desc">רדיו YouTube Music מכל שיר</string>
     <string name="gen_mode_sim_artists">אמנים דומים</string>
-    <string name="gen_mode_sim_artists_desc">גילוי האמן הראשון ביוטיוב</string>
+    <string name="gen_mode_sim_artists_desc">גילוי האמן הראשון ב-SoundDrop</string>
     <string name="gen_mode_tag">לפי תג / ז\'אנר</string>
-    <string name="gen_mode_tag_desc">בחירות ז\'אנר ראשונות ביוטיוב</string>
+    <string name="gen_mode_tag_desc">בחירות ז\'אנר ראשונות ב-SoundDrop</string>
     <string name="gen_mode_mix">המיקס שלי</string>
     <string name="gen_mode_mix_desc">הטעם שלך, מערבב &amp; מקומיים מועדפים</string>
     <string name="gen_mode_reco">ההמלצה שלי</string>
-    <string name="gen_mode_reco_desc">35 תגליות יוטיוב ראשונות</string>
+    <string name="gen_mode_reco_desc">35 תגליות SoundDrop ראשונות</string>
     <string name="gen_mode_never">מעולם לא שמעו</string>
     <string name="gen_mode_never_desc">תגליות טריות שמעולם לא הקשבת להן</string>
     <string name="gen_mode_library">הספרייה שלי</string>
@@ -933,7 +933,7 @@
     <string name="search_voice_cd">חפש בקול</string>
     <string name="search_voice_prompt">אמור שיר, אמן או אלבום לחיפוש</string>
     <string name="search_voice_unavailable">חיפוש קולי אינו זמין במכשיר זה.</string>
-    <string name="search_hint_yt">חפש ב-YouTube Music...</string>
+    <string name="search_hint_yt">חפש ב-SoundDrop…</string>
     <string name="search_hint_local">חפש שירים, אלבומים, אמנים מקומיים...</string>
     <string name="search_tab_tracks">מסלולים</string>
     <string name="search_tab_local">מקומי</string>

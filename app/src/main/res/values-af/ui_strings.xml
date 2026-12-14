@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"TOP LIED"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DAC Volumemodus"</string>
     <string name="search_user" formatted="false">"GEBRUIKER"</string>
-    <string name="set_about_sub">"v%1$s • Taal, Gemeenskap, Bronkode"</string>
+    <string name="set_about_sub">"v%1$s • Taal, Gemeenskap, Ontwikkelaar"</string>
     <string name="set_player_design">Afspeel knoppie Styl</string>
     <string name="profile_picture_change">Verander profielfoto</string>
     <string name="player_minimize_video_to_16_9">Minimaliseer video tot 16:9</string>

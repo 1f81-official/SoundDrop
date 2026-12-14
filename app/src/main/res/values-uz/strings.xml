@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Ilova belgisi</string>
     <string name="settings_app_icon_sub">Bosh ekran &amp; ilova ichidagi logotipni tanlang</string>
     <string name="app_icon_default">Standart</string>
-    <string name="app_icon_default_sub">Asl Elektr laym &amp; Obsidian moviy</string>
+    <string name="app_icon_default_sub">Asl Elektr binafsha va lavanda</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">SoundDrop Ish stoli pleyeri talqini</string>
+    <string name="app_icon_desktop_sub">Oq logotipli Prism gradient</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Qora chiziqli oq logotip</string>
+    <string name="app_icon_white_sub">Qora logotipli Pearl oq</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Oq chiziqli qora logotip</string>
+    <string name="app_icon_black_sub">Oq logotipli Void qora</string>
     <string name="settings_lastwave_theme">SoundDrop maxsus mavzusi</string>
-    <string name="settings_lastwave_theme_sub">Maxsus logotip palitrasi • Electric Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Maxsus logo palitrasi • Elektr binafsha va lavanda</string>
     <string name="settings_amoled">AMOLED rejimi</string>
     <string name="settings_amoled_sub">Sof qora fon (faqat qorong‘i rejimda)</string>
     <string name="settings_legacy_colors">Eski ranglardan foydalanish</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Nosozliklarni bartaraf etish uchun jurnallarni ulashing</string>
     <string name="settings_check_updates">Yangilanishlarni tekshirish</string>
     <string name="settings_source_code">Manba kodi</string>
-    <string name="settings_desktop_app">Kompyuter ilovasini yuklab olish</string>
+    <string name="settings_desktop_app">Kompyuter ilovasi tez orada!</string>
     <string name="about_made_by">SoundDrop jamoasi tomonidan yaratilgan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Bekor qilish</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Qo\'shiq radio</string>
     <string name="gen_mode_song_radio_desc">YouTube Music radiosi har qanday qo\'shiqdan</string>
     <string name="gen_mode_sim_artists">O\'xshash rassomlar</string>
-    <string name="gen_mode_sim_artists_desc">YouTube - birinchi rassom kashfiyoti</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop - birinchi rassom kashfiyoti</string>
     <string name="gen_mode_tag">Teg/janr bo\'yicha</string>
-    <string name="gen_mode_tag_desc">YouTube-ning birinchi janrlari</string>
+    <string name="gen_mode_tag_desc">SoundDrop-ning birinchi janrlari</string>
     <string name="gen_mode_mix">Mening aralashmasim</string>
     <string name="gen_mode_mix_desc">Sizning didingiz, &amp; mahalliy sevimlilarini aralashtiradi</string>
     <string name="gen_mode_reco">Mening tavsiyam</string>
-    <string name="gen_mode_reco_desc">35 ta YouTube-ning birinchi kashfiyoti</string>
+    <string name="gen_mode_reco_desc">35 ta SoundDrop-ning birinchi kashfiyoti</string>
     <string name="gen_mode_never">Hech qachon eshitmagan</string>
     <string name="gen_mode_never_desc">Siz ilgari hech qachon tinglamagan yangi kashfiyotlar</string>
     <string name="gen_mode_library">Mening kutubxonam</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Ovoz orqali qidirish</string>
     <string name="search_voice_prompt">Qidirish uchun qoʻshiq, ijrochi yoki albomni ayting</string>
     <string name="search_voice_unavailable">Bu qurilmada ovozli qidiruv mavjud emas.</string>
-    <string name="search_hint_yt">YouTube Music qidiruvi…</string>
+    <string name="search_hint_yt">SoundDrop da qidiring…</string>
     <string name="search_hint_local">Mahalliy qoʻshiqlar, albomlar, ijrochilarni qidiring…</string>
     <string name="search_tab_tracks">Treklar</string>
     <string name="search_tab_local">Mahalliy</string>

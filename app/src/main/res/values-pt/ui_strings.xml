@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"CANÇÃO TOP"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"Modo de volume DAC USB"</string>
     <string name="search_user" formatted="false">"USUÁRIO"</string>
-    <string name="set_about_sub">"v%1$s • Idioma, Comunidade, Código Fonte"</string>
+    <string name="set_about_sub">"v%1$s • Idioma, Comunidade, Desenvolvedor"</string>
     <string name="set_player_design">Estilo do botão de reprodução</string>
     <string name="profile_picture_change">Alterar foto de perfil</string>
     <string name="player_minimize_video_to_16_9">Minimizar o vídeo para 16:9</string>

@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"LAGU TERATAS"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"Mode Volume USB DAC"</string>
     <string name="search_user" formatted="false">"PENGGUNA"</string>
-    <string name="set_about_sub">"v%1$s • Bahasa, Komunitas, Kode Sumber"</string>
+    <string name="set_about_sub">"v%1$s • Bahasa, Komunitas, Pengembang"</string>
     <string name="set_player_design">Gaya Tombol Pemutaran</string>
     <string name="profile_picture_change">Ubah gambar profil</string>
     <string name="player_minimize_video_to_16_9">Minimalkan video menjadi 16:9</string>

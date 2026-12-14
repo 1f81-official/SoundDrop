@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"인기 곡"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DAC 볼륨 모드"</string>
     <string name="search_user" formatted="false">"사용자"</string>
-    <string name="set_about_sub">"v%1$s • 언어, 커뮤니티, 소스 코드"</string>
+    <string name="set_about_sub">"v%1$s • 언어, 커뮤니티, 개발자"</string>
     <string name="set_player_design">재생 버튼 스타일</string>
     <string name="profile_picture_change">프로필 사진 변경</string>
     <string name="player_minimize_video_to_16_9">동영상을 16:9로 최소화</string>

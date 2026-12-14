@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">앱 아이콘</string>
     <string name="settings_app_icon_sub">홈 화면 &amp; 앱 내 로고 선택</string>
     <string name="app_icon_default">기본</string>
-    <string name="app_icon_default_sub">오리지널 일렉트릭 라임 &amp; 옵시디언 틸</string>
+    <string name="app_icon_default_sub">오리지널 일렉트릭 바이올렛 &amp; 라벤더 액센트</string>
     <string name="app_icon_desktop">프리즘</string>
-    <string name="app_icon_desktop_sub">SoundDrop 데스크톱 플레이어 에디션</string>
+    <string name="app_icon_desktop_sub">흰색 로고의 프리즘 그라데이션</string>
     <string name="app_icon_white">펄</string>
-    <string name="app_icon_white_sub">검은색 스트립 라인이 있는 흰색 로고</string>
+    <string name="app_icon_white_sub">검정 로고의 펄 화이트</string>
     <string name="app_icon_black">보이드</string>
-    <string name="app_icon_black_sub">흰색 스트립 라인이 있는 검은색 로고</string>
+    <string name="app_icon_black_sub">흰색 로고의 보이드 블랙</string>
     <string name="settings_lastwave_theme">SoundDrop 시그니처 테마</string>
-    <string name="settings_lastwave_theme_sub">전용 로고 팔레트 • 일렉트릭 라임 &amp; 옵시디언 틸</string>
+    <string name="settings_lastwave_theme_sub">맞춤 로고 팔레트 • 일렉트릭 바이올렛 &amp; 라벤더 액센트</string>
     <string name="settings_amoled">AMOLED 모드</string>
     <string name="settings_amoled_sub">순수 검은 배경</string>
     <string name="settings_legacy_colors">기존 색상 사용</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">문제 해결을 위해 로그 공유</string>
     <string name="settings_check_updates">업데이트 확인</string>
     <string name="settings_source_code">소스 코드</string>
-    <string name="settings_desktop_app">데스크톱 앱 다운로드</string>
+    <string name="settings_desktop_app">데스크톱 앱 곧 출시!</string>
     <string name="about_made_by">SoundDrop 팀 제작</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">취소</string>
@@ -887,13 +887,13 @@
     <string name="gen_mode_song_radio">노래라디오</string>
     <string name="gen_mode_song_radio_desc">YouTube Music 모든 노래의 라디오</string>
     <string name="gen_mode_sim_artists">유사 아티스트</string>
-    <string name="gen_mode_sim_artists_desc">YouTube 최초의 아티스트 발굴</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop 최초의 아티스트 발굴</string>
     <string name="gen_mode_tag">태그 / 장르별</string>
-    <string name="gen_mode_tag_desc">YouTube 우선 장르 추천</string>
+    <string name="gen_mode_tag_desc">SoundDrop 우선 장르 추천</string>
     <string name="gen_mode_mix">내 믹스</string>
     <string name="gen_mode_mix_desc">당신의 취향, 믹스, 현지 인기 메뉴</string>
     <string name="gen_mode_reco">나의 추천</string>
-    <string name="gen_mode_reco_desc">35가지 YouTube 우선 발견</string>
+    <string name="gen_mode_reco_desc">35가지 SoundDrop 우선 발견</string>
     <string name="gen_mode_never">들어본 적 없는</string>
     <string name="gen_mode_never_desc">지금까지 들어본 적 없는 신선한 발견</string>
     <string name="gen_mode_library">내 라이브러리</string>
@@ -931,7 +931,7 @@
     <string name="search_voice_cd">음성으로 검색</string>
     <string name="search_voice_prompt">검색할 곡, 아티스트 또는 앨범 이름을 말하세요</string>
     <string name="search_voice_unavailable">이 기기에서는 음성 검색을 사용할 수 없습니다.</string>
-    <string name="search_hint_yt">YouTube Music 검색…</string>
+    <string name="search_hint_yt">SoundDrop에서 검색…</string>
     <string name="search_hint_local">로컬 곡, 앨범, 아티스트 검색…</string>
     <string name="search_tab_tracks">트랙</string>
     <string name="search_tab_local">로컬</string>

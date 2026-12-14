@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Biểu tượng ứng dụng</string>
     <string name="settings_app_icon_sub">Chọn logo trên màn hình chính &amp; trong ứng dụng</string>
     <string name="app_icon_default">Mặc định</string>
-    <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal nguyên bản</string>
+    <string name="app_icon_default_sub">Bản gốc Tím điện &amp; điểm nhấn Oải hương</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Phiên bản SoundDrop Desktop Player</string>
+    <string name="app_icon_desktop_sub">Chuyển sắc Prism với logo trắng</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Logo trắng với các vạch đen</string>
+    <string name="app_icon_white_sub">Pearl trắng với logo đen</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Logo đen với các vạch trắng</string>
+    <string name="app_icon_black_sub">Void đen với logo trắng</string>
     <string name="settings_lastwave_theme">Chủ đề đặc trưng SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Bảng màu logo riêng • Electric Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Bảng màu logo riêng • Tím điện &amp; điểm nhấn Oải hương</string>
     <string name="settings_amoled">Chế độ AMOLED</string>
     <string name="settings_amoled_sub">Nền đen tuyền (chỉ ở chế độ tối)</string>
     <string name="settings_legacy_colors">Dùng bảng màu cũ</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Chia sẻ nhật ký để khắc phục sự cố</string>
     <string name="settings_check_updates">Kiểm tra cập nhật</string>
     <string name="settings_source_code">Mã nguồn</string>
-    <string name="settings_desktop_app">Tải ứng dụng Desktop</string>
+    <string name="settings_desktop_app">Ứng dụng máy tính sắp ra mắt!</string>
     <string name="about_made_by">Được tạo bởi SoundDrop Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Hủy</string>
@@ -887,13 +887,13 @@
     <string name="gen_mode_song_radio">Radio bài hát</string>
     <string name="gen_mode_song_radio_desc">Radio YouTube Music từ bất kỳ bài hát nào</string>
     <string name="gen_mode_sim_artists">Nghệ sĩ tương tự</string>
-    <string name="gen_mode_sim_artists_desc">Khám phá nghệ sĩ ưu tiên YouTube</string>
+    <string name="gen_mode_sim_artists_desc">Khám phá nghệ sĩ ưu tiên SoundDrop</string>
     <string name="gen_mode_tag">Theo thẻ / Thể loại</string>
-    <string name="gen_mode_tag_desc">Gợi ý thể loại ưu tiên YouTube</string>
+    <string name="gen_mode_tag_desc">Gợi ý thể loại ưu tiên SoundDrop</string>
     <string name="gen_mode_mix">Mix của tôi</string>
     <string name="gen_mode_mix_desc">Gu nhạc của bạn, mix &amp; bài yêu thích cục bộ</string>
     <string name="gen_mode_reco">Đề xuất của tôi</string>
-    <string name="gen_mode_reco_desc">35 khám phá ưu tiên YouTube</string>
+    <string name="gen_mode_reco_desc">35 khám phá ưu tiên SoundDrop</string>
     <string name="gen_mode_never">Chưa từng nghe</string>
     <string name="gen_mode_never_desc">Những khám phá mới mà bạn chưa từng nghe</string>
     <string name="gen_mode_library">Thư viện của tôi</string>
@@ -931,7 +931,7 @@
     <string name="search_voice_cd">Tìm bằng giọng nói</string>
     <string name="search_voice_prompt">Hãy nói tên bài hát, nghệ sĩ hoặc album để tìm kiếm</string>
     <string name="search_voice_unavailable">Thiết bị này không hỗ trợ tìm kiếm bằng giọng nói.</string>
-    <string name="search_hint_yt">Tìm trên YouTube Music…</string>
+    <string name="search_hint_yt">Tìm trong SoundDrop…</string>
     <string name="search_hint_local">Tìm bài hát, album, nghệ sĩ cục bộ…</string>
     <string name="search_tab_tracks">Bài hát</string>
     <string name="search_tab_local">Trên máy</string>

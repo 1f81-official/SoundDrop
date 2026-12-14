@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">آیکون برنامه</string>
     <string name="settings_app_icon_sub">لوگوی صفحه اصلی &amp; درون‌برنامه‌ای خود را انتخاب کنید</string>
     <string name="app_icon_default">پیش‌فرض</string>
-    <string name="app_icon_default_sub">لیمویی الکتریک &amp; سبزآبی ابسیدین اصلی</string>
+    <string name="app_icon_default_sub">اصلی: بنفش الکتریکی با تأکید اسطوخودوس</string>
     <string name="app_icon_desktop">پریزم</string>
-    <string name="app_icon_desktop_sub">نسخه پخش‌کننده دسکتاپ SoundDrop</string>
+    <string name="app_icon_desktop_sub">گرادیان پریزم با لوگوی سفید</string>
     <string name="app_icon_white">پرل</string>
-    <string name="app_icon_white_sub">لوگوی سفید با خطوط نوار مشکی</string>
+    <string name="app_icon_white_sub">پرل سفید با لوگوی مشکی</string>
     <string name="app_icon_black">وید</string>
-    <string name="app_icon_black_sub">لوگوی مشکی با خطوط نوار سفید</string>
+    <string name="app_icon_black_sub">وید مشکی با لوگوی سفید</string>
     <string name="settings_lastwave_theme">پوسته اختصاصی SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">پالت اختصاصی لوگو • لیمویی الکتریک &amp; سبزآبی ابسیدین</string>
+    <string name="settings_lastwave_theme_sub">پالت اختصاصی لوگو • بنفش الکتریکی با تأکید اسطوخودوس</string>
     <string name="settings_amoled">حالت AMOLED</string>
     <string name="settings_amoled_sub">پس‌زمینه مشکی خالص (فقط در حالت تیره)</string>
     <string name="settings_legacy_colors">استفاده از رنگ‌های قدیمی</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">اشتراک‌گذاری گزارش‌ها برای رفع مشکل</string>
     <string name="settings_check_updates">بررسی به‌روزرسانی‌ها</string>
     <string name="settings_source_code">کد منبع</string>
-    <string name="settings_desktop_app">دانلود برنامه دسکتاپ</string>
+    <string name="settings_desktop_app">برنامه دسکتاپ به‌زودی!</string>
     <string name="about_made_by">ساخته‌شده توسط تیم SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">لغو</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">رادیو آهنگ</string>
     <string name="gen_mode_song_radio_desc">رادیو YouTube Music از هر آهنگی</string>
     <string name="gen_mode_sim_artists">هنرمندان مشابه</string>
-    <string name="gen_mode_sim_artists_desc">اولین کشف هنرمند در YouTube</string>
+    <string name="gen_mode_sim_artists_desc">اولین کشف هنرمند در SoundDrop</string>
     <string name="gen_mode_tag">بر اساس برچسب / ژانر</string>
-    <string name="gen_mode_tag_desc">انتخاب های ژانر اول یوتیوب</string>
+    <string name="gen_mode_tag_desc">انتخاب های ژانر اول SoundDrop</string>
     <string name="gen_mode_mix">میکس من</string>
     <string name="gen_mode_mix_desc">سلیقه شما، موارد مورد علاقه محلی &amp; را با هم ترکیب می کند</string>
     <string name="gen_mode_reco">توصیه من</string>
-    <string name="gen_mode_reco_desc">35 اولین اکتشاف یوتیوب</string>
+    <string name="gen_mode_reco_desc">35 اولین اکتشاف SoundDrop</string>
     <string name="gen_mode_never">هرگز شنیده نشد</string>
     <string name="gen_mode_never_desc">اکتشافات جدیدی که قبلاً هرگز به آنها گوش نداده اید</string>
     <string name="gen_mode_library">کتابخانه من</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">جستجوی صوتی</string>
     <string name="search_voice_prompt">برای جستجو، آهنگ، هنرمند یا آلبومی را بیان کنید</string>
     <string name="search_voice_unavailable">جستجوی صوتی در این دستگاه در دسترس نیست.</string>
-    <string name="search_hint_yt">جستجوی YouTube Music…</string>
+    <string name="search_hint_yt">در SoundDrop جستجو کنید…</string>
     <string name="search_hint_local">جستجوی آهنگ‌ها، آلبوم‌ها، هنرمندان…</string>
     <string name="search_tab_tracks">آهنگ ها</string>
     <string name="search_tab_local">محلی</string>

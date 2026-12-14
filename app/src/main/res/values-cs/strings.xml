@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Ikona aplikace</string>
     <string name="settings_app_icon_sub">Vyberte si domovskou obrazovku &amp; v aplikaci logo</string>
     <string name="app_icon_default">Výchozí</string>
-    <string name="app_icon_default_sub">Původní elektrický čas &amp; Obsidian Teal</string>
+    <string name="app_icon_default_sub">Původní Elektrická fialová a levandulový akcent</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Edice přehrávače SoundDrop</string>
+    <string name="app_icon_desktop_sub">Přechod Prism s bílým logem</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Bílé logo s černými pruhy</string>
+    <string name="app_icon_white_sub">Pearl bílá s černým logem</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Černé logo s bílými pruhy</string>
+    <string name="app_icon_black_sub">Void černá s bílým logem</string>
     <string name="settings_lastwave_theme">Motiv podpisu SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Paleta s logem Bespoke • Elektrický Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Vlastní paleta loga • Elektrická fialová a levandulový akcent</string>
     <string name="settings_amoled">AMOLED režim</string>
     <string name="settings_amoled_sub">Čistě černé pozadí (pouze režim \"Darkem\")</string>
     <string name="settings_legacy_colors">Použít starší barvy</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Sdílet protokoly pro řešení problémů</string>
     <string name="settings_check_updates">Zkontrolovat aktualizace</string>
     <string name="settings_source_code">Zdrojový kód</string>
-    <string name="settings_desktop_app">Stáhnout desktopovou aplikaci</string>
+    <string name="settings_desktop_app">Aplikace pro počítač již brzy!</string>
     <string name="about_made_by">Vyrobeno týmem SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Zrušit</string>
@@ -890,13 +890,13 @@
     <string name="gen_mode_song_radio">Rádio skladby</string>
     <string name="gen_mode_song_radio_desc">YouTube Music rádio z jakékoliv skladby</string>
     <string name="gen_mode_sim_artists">Podobní umělci</string>
-    <string name="gen_mode_sim_artists_desc">Objev YouTube-first umělce</string>
+    <string name="gen_mode_sim_artists_desc">Objev SoundDrop-first umělce</string>
     <string name="gen_mode_tag">Podle tagu / žánru</string>
-    <string name="gen_mode_tag_desc">Výběr žánru YouTube-first</string>
+    <string name="gen_mode_tag_desc">Výběr žánru SoundDrop-first</string>
     <string name="gen_mode_mix">Můj smíšený</string>
     <string name="gen_mode_mix_desc">Tvá chuť, mísí &amp; lokální oblíbené</string>
     <string name="gen_mode_reco">Moje doporučení</string>
-    <string name="gen_mode_reco_desc">35 Objevy první na YouTubech</string>
+    <string name="gen_mode_reco_desc">35 Objevy první na SoundDropch</string>
     <string name="gen_mode_never">Nikdy srdce</string>
     <string name="gen_mode_never_desc">Čerstvé objevy, které jste nikdy předtím neposlouchali</string>
     <string name="gen_mode_library">Moje knihovna</string>
@@ -934,7 +934,7 @@
     <string name="search_voice_cd">Hledat podle hlasu</string>
     <string name="search_voice_prompt">Mluvte píseň, interpreta nebo alba pro hledání</string>
     <string name="search_voice_unavailable">Hlasové vyhledávání není na tomto zařízení dostupné.</string>
-    <string name="search_hint_yt">Hledat na YouTube Music…</string>
+    <string name="search_hint_yt">Hledat v SoundDrop…</string>
     <string name="search_hint_local">Hledat lokální skladby, alba, umělce…</string>
     <string name="search_tab_tracks">Skladby</string>
     <string name="search_tab_local">Místní</string>

@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">App pictogram</string>
     <string name="settings_app_icon_sub">Kies je startscherm &amp; in-app logo</string>
     <string name="app_icon_default">Standaard</string>
-    <string name="app_icon_default_sub">Originele Elektrisch Limoen &amp; Obsidiaan Groenblauw</string>
+    <string name="app_icon_default_sub">Origineel Elektrisch violet &amp; lavendel accent</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">SoundDrop Desktop Speler editie</string>
+    <string name="app_icon_desktop_sub">Prism-verloop met wit logo</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Witte logo met zwarte strip lijnen</string>
+    <string name="app_icon_white_sub">Pearl wit met zwart logo</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Zwart logo met witte strip lijnen</string>
+    <string name="app_icon_black_sub">Void zwart met wit logo</string>
     <string name="settings_lastwave_theme">SoundDrop Handtekening Thema</string>
-    <string name="settings_lastwave_theme_sub">Bespoke logo palet • Elektrisch Limoen &amp; Obsidiaan Teal</string>
+    <string name="settings_lastwave_theme_sub">Op maat gemaakt logopalet • Elektrisch violet &amp; lavendel accent</string>
     <string name="settings_amoled">AMOLED Modus</string>
     <string name="settings_amoled_sub">Pure zwarte achtergrond (alleen donkere modus)</string>
     <string name="settings_legacy_colors">Oude kleuren gebruiken</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Deel logs voor het oplossen van problemen</string>
     <string name="settings_check_updates">Controleren op updates</string>
     <string name="settings_source_code">Bron code</string>
-    <string name="settings_desktop_app">Download Desktop App</string>
+    <string name="settings_desktop_app">Desktop-app binnenkort beschikbaar!</string>
     <string name="about_made_by">Gemaakt door het SoundDrop Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">annuleren</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Nummer radio</string>
     <string name="gen_mode_song_radio_desc">YouTube Muziek radio van elk nummer</string>
     <string name="gen_mode_sim_artists">Vergelijkbare artiesten</string>
-    <string name="gen_mode_sim_artists_desc">YouTube-eerste artiest ontdekking</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-eerste artiest ontdekking</string>
     <string name="gen_mode_tag">Op tag / genre</string>
-    <string name="gen_mode_tag_desc">YouTube-eerste genre picks</string>
+    <string name="gen_mode_tag_desc">SoundDrop-eerste genre picks</string>
     <string name="gen_mode_mix">Mijn mixen</string>
     <string name="gen_mode_mix_desc">Jouw smaak, mixen &amp; lokale favorieten</string>
     <string name="gen_mode_reco">Mijn aanbeveling</string>
-    <string name="gen_mode_reco_desc">35 YouTube-eerste ontdekkingen</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-eerste ontdekkingen</string>
     <string name="gen_mode_never">Nooit horen</string>
     <string name="gen_mode_never_desc">Verse ontdekkingen waar je nooit eerder naar geluisterd hebt</string>
     <string name="gen_mode_library">Mijn bibliotheek</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Zoeken op stem</string>
     <string name="search_voice_prompt">Spreek een nummer, artiest, of album om te zoeken</string>
     <string name="search_voice_unavailable">Spraakzoekopdrachten zijn niet beschikbaar op dit apparaat.</string>
-    <string name="search_hint_yt">Zoek in YouTube Muziek…</string>
+    <string name="search_hint_yt">Zoeken in SoundDrop…</string>
     <string name="search_hint_local">Zoek lokale nummers, albums, artiesten…</string>
     <string name="search_tab_tracks">Nummers</string>
     <string name="search_tab_local">lokaal</string>

@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"最常听歌曲"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DAC 音量模式"</string>
     <string name="search_user" formatted="false">"用户"</string>
-    <string name="set_about_sub">"v%1$s • 语言、社区、源代码"</string>
+    <string name="set_about_sub">"v%1$s • 语言、社区、开发者"</string>
     <string name="set_player_design">播放按钮样式</string>
     <string name="profile_picture_change">更换头像</string>
     <string name="player_minimize_video_to_16_9">将视频缩小为16:9</string>

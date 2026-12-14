@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"ТОП ПІСНІ"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"Режим гучності USB ЦАП"</string>
     <string name="search_user" formatted="false">"Користувач"</string>
-    <string name="set_about_sub">"v%1$s • Мова, Спільнота, Вихідний код"</string>
+    <string name="set_about_sub">"v%1$s • Мова, Спільнота, Розробник"</string>
     <string name="set_player_design">Стиль кнопок відтворення</string>
     <string name="profile_picture_change">Змінити зображення профілю</string>
     <string name="player_minimize_video_to_16_9">Згорнути відео до 16:9</string>

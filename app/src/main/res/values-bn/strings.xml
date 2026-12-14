@@ -104,15 +104,15 @@
     <string name="settings_section_app_icon">অ্যাপ আইকন</string>
     <string name="settings_app_icon_sub">আপনার হোম স্ক্রীন এবং ইন-অ্যাপ লোগো বেছে নিন</string>
     <string name="app_icon_default">ডিফল্ট</string>
-    <string name="app_icon_default_sub">অরিজিনাল ইলেকট্রিক লাইম এবং অবসিডিয়ান টিল</string>
+    <string name="app_icon_default_sub">আসল ইলেকট্রিক ভায়োলেট ও ল্যাভেন্ডার অ্যাকসেন্ট</string>
     <string name="app_icon_desktop">প্রিজম</string>
-    <string name="app_icon_desktop_sub">SoundDrop ডেস্কটপ প্লেয়ার সংস্করণ</string>
+    <string name="app_icon_desktop_sub">সাদা লোগো সহ প্রিজম গ্রেডিয়েন্ট</string>
     <string name="app_icon_white">পার্ল</string>
-    <string name="app_icon_white_sub">সাদা লোগো</string>
+    <string name="app_icon_white_sub">কালো লোগো সহ পার্ল সাদা</string>
     <string name="app_icon_black">ভয়েড</string>
-    <string name="app_icon_black_sub">সাদা স্ট্রিপ লাইন সহ কালো লোগো</string>
+    <string name="app_icon_black_sub">সাদা লোগো সহ ভয়েড কালো</string>
     <string name="settings_lastwave_theme">SoundDrop স্বাক্ষর থিম</string>
-    <string name="settings_lastwave_theme_sub">বেসপোক লোগো প্যালেট • ইলেকট্রিক লাইম এবং অবসিডিয়ান টিল</string>
+    <string name="settings_lastwave_theme_sub">বিশেষ লোগো প্যালেট • ইলেকট্রিক ভায়োলেট ও ল্যাভেন্ডার অ্যাকসেন্ট</string>
     <string name="settings_amoled">AMOLED মোড</string>
     <string name="settings_amoled_sub">বিশুদ্ধ কালো ব্যাকগ্রাউন্ড (শুধুমাত্র ডার্ক মোড)</string>
     <string name="settings_legacy_colors">লিগ্যাসি রং ব্যবহার করুন</string>
@@ -283,7 +283,7 @@
     <string name="settings_diagnostics_sub">সমস্যা সমাধানের জন্য লগ শেয়ার করুন৷</string>
     <string name="settings_check_updates">আপডেটের জন্য চেক করুন</string>
     <string name="settings_source_code">সোর্স কোড</string>
-    <string name="settings_desktop_app">ডেস্কটপ অ্যাপ ডাউনলোড করুন</string>
+    <string name="settings_desktop_app">ডেস্কটপ অ্যাপ শীঘ্রই আসছে!</string>
     <string name="about_made_by">SoundDrop টিম দ্বারা তৈরি</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">বাতিল</string>
@@ -895,13 +895,13 @@
     <string name="gen_mode_song_radio">গানের রেডিও</string>
     <string name="gen_mode_song_radio_desc">যেকোন গান থেকে YouTube Music রেডিও</string>
     <string name="gen_mode_sim_artists">অনুরূপ শিল্পী</string>
-    <string name="gen_mode_sim_artists_desc">YouTube- প্রথম শিল্পী আবিষ্কার</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop- প্রথম শিল্পী আবিষ্কার</string>
     <string name="gen_mode_tag">ট্যাগ / জেনার দ্বারা</string>
-    <string name="gen_mode_tag_desc">YouTube-প্রথম জেনার বাছাই</string>
+    <string name="gen_mode_tag_desc">SoundDrop-প্রথম জেনার বাছাই</string>
     <string name="gen_mode_mix">আমার মিক্স</string>
     <string name="gen_mode_mix_desc">আপনার স্বাদ, মিশ্রণ এবং স্থানীয় পছন্দ</string>
     <string name="gen_mode_reco">আমার সুপারিশ</string>
-    <string name="gen_mode_reco_desc">35 YouTube-প্রথম আবিষ্কার</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-প্রথম আবিষ্কার</string>
     <string name="gen_mode_never">কখনও শুনিনি</string>
     <string name="gen_mode_never_desc">নতুন আবিষ্কার যা আপনি আগে কখনো শোনেননি</string>
     <string name="gen_mode_library">আমার লাইব্রেরি</string>
@@ -939,7 +939,7 @@
     <string name="search_voice_cd">ভয়েস দ্বারা অনুসন্ধান করুন</string>
     <string name="search_voice_prompt">অনুসন্ধান করতে একটি গান, শিল্পী বা অ্যালবাম বলুন৷</string>
     <string name="search_voice_unavailable">ভয়েস অনুসন্ধান এই ডিভাইসে উপলব্ধ নেই৷</string>
-    <string name="search_hint_yt">YouTube সঙ্গীত অনুসন্ধান করুন…</string>
+    <string name="search_hint_yt">SoundDrop এ অনুসন্ধান করুন…</string>
     <string name="search_hint_local">স্থানীয় গান, অ্যালবাম, শিল্পীদের অনুসন্ধান করুন...</string>
     <string name="search_tab_tracks">ট্র্যাক</string>
     <string name="search_tab_local">স্থানীয়</string>

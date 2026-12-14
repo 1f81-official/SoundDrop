@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"שיר מוביל"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"מצב עוצמת הקול USB DAC"</string>
     <string name="search_user" formatted="false">"USER"</string>
-    <string name="set_about_sub">"v%1$s • שפה, קהילה, קוד מקור"</string>
+    <string name="set_about_sub">"v%1$s • שפה, קהילה, מפתח"</string>
     <string name="set_player_design">סגנון לחצן השמעה</string>
     <string name="profile_picture_change">שנה תמונת פרופיל</string>
     <string name="player_minimize_video_to_16_9">צמצם את הסרטון ל-16:9</string>

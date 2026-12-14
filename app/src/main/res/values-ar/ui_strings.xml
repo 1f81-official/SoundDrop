@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"الأغنية الأبرز"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"وضع مستوى صوت USB DAC"</string>
     <string name="search_user" formatted="false">"مستخدم"</string>
-    <string name="set_about_sub">"v%1$s • اللغة، المجتمع، الشيفرة المصدرية"</string>
+    <string name="set_about_sub">"v%1$s • اللغة، المجتمع، المطور"</string>
     <string name="set_player_design">نمط زر التشغيل</string>
     <string name="profile_picture_change">تغيير صورة الملف الشخصي</string>
     <string name="player_minimize_video_to_16_9">تصغير الفيديو إلى 16:9</string>

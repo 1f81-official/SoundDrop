@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Uygulama Simgesi</string>
     <string name="settings_app_icon_sub">Ana ekran ve uygulama içi logonuzu seçin</string>
     <string name="app_icon_default">Varsayılan</string>
-    <string name="app_icon_default_sub">Orijinal Elektrik Limonu &amp; Obsidiyen Petrol</string>
+    <string name="app_icon_default_sub">Orijinal Elektrik Moru ve Lavanta Vurgusu</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">SoundDrop Masaüstü Oynatıcı sürümü</string>
+    <string name="app_icon_desktop_sub">Beyaz logolu Prism degrade</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Siyah şerit çizgili beyaz logo</string>
+    <string name="app_icon_white_sub">Siyah logolu Pearl beyaz</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Beyaz şerit çizgili siyah logo</string>
+    <string name="app_icon_black_sub">Beyaz logolu Void siyah</string>
     <string name="settings_lastwave_theme">SoundDrop İmza Teması</string>
-    <string name="settings_lastwave_theme_sub">Özel logo paleti • Elektrik Limonu &amp; Obsidiyen Petrol</string>
+    <string name="settings_lastwave_theme_sub">Özel logo paleti • Elektrik Moru ve Lavanta Vurgusu</string>
     <string name="settings_amoled">AMOLED Modu</string>
     <string name="settings_amoled_sub">Saf siyah arka plan (yalnızca Koyu modda)</string>
     <string name="settings_legacy_colors">Eski renkleri kullan</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Sorun giderme için günlükleri paylaşın</string>
     <string name="settings_check_updates">Güncellemeleri Denetle</string>
     <string name="settings_source_code">Kaynak Kodu</string>
-    <string name="settings_desktop_app">Masaüstü Uygulamasını İndir</string>
+    <string name="settings_desktop_app">Masaüstü uygulaması yakında!</string>
     <string name="about_made_by">SoundDrop Ekibi tarafından geliştirildi</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Vazgeç</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Şarkı Radyosu</string>
     <string name="gen_mode_song_radio_desc">Herhangi bir şarkıdan YouTube Music radyosu</string>
     <string name="gen_mode_sim_artists">Benzer Sanatçılar</string>
-    <string name="gen_mode_sim_artists_desc">Önce YouTube ile sanatçı keşfi</string>
+    <string name="gen_mode_sim_artists_desc">Önce SoundDrop ile sanatçı keşfi</string>
     <string name="gen_mode_tag">Etiket / Türe Göre</string>
-    <string name="gen_mode_tag_desc">Önce YouTube ile tür seçimleri</string>
+    <string name="gen_mode_tag_desc">Önce SoundDrop ile tür seçimleri</string>
     <string name="gen_mode_mix">Mix’im</string>
     <string name="gen_mode_mix_desc">Zevkiniz, mix’ler ve yerel favoriler</string>
     <string name="gen_mode_reco">Önerim</string>
-    <string name="gen_mode_reco_desc">35 YouTube öncelikli keşif</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop öncelikli keşif</string>
     <string name="gen_mode_never">Hiç Dinlenmedi</string>
     <string name="gen_mode_never_desc">Daha önce hiç dinlemediğiniz taze keşifler</string>
     <string name="gen_mode_library">Kütüphanem</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Sesli ara</string>
     <string name="search_voice_prompt">Aramak için bir şarkı, sanatçı veya albüm adı söyleyin</string>
     <string name="search_voice_unavailable">Sesli arama bu cihazda kullanılamıyor.</string>
-    <string name="search_hint_yt">YouTube Music’te ara…</string>
+    <string name="search_hint_yt">SoundDrop\'de ara…</string>
     <string name="search_hint_local">Yerel şarkı, albüm, sanatçı ara…</string>
     <string name="search_tab_tracks">Parçalar</string>
     <string name="search_tab_local">Yerel</string>

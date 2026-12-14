@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Ikona aplikacji</string>
     <string name="settings_app_icon_sub">Wybierz ekran główny &amp; logo w aplikacji</string>
     <string name="app_icon_default">Domyślny</string>
-    <string name="app_icon_default_sub">Oryginalny wapień elektryczny &amp; Obsydian</string>
+    <string name="app_icon_default_sub">Oryginalny Elektryczny fiolet i lawendowy akcent</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Edycja Playera SoundDrop</string>
+    <string name="app_icon_desktop_sub">Gradient Prism z białym logo</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Białe logo z czarnymi liniami paskowymi</string>
+    <string name="app_icon_white_sub">Pearl biały z czarnym logo</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Czarne logo z białymi liniami paska</string>
+    <string name="app_icon_black_sub">Void czarny z białym logo</string>
     <string name="settings_lastwave_theme">Motyw Podpisu SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Paleta logo Bespoe • Elektryczny wapień &amp; Obsydian Teal</string>
+    <string name="settings_lastwave_theme_sub">Dopasowana paleta logo • Elektryczny fiolet i lawendowy akcent</string>
     <string name="settings_amoled">Tryb AMOLED</string>
     <string name="settings_amoled_sub">Czyste czarne tło (tylko tryb łuku)</string>
     <string name="settings_legacy_colors">Użyj starych kolorów</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Udostępnij dzienniki do rozwiązywania problemów</string>
     <string name="settings_check_updates">Sprawdź aktualizacje</string>
     <string name="settings_source_code">Kod źródłowy</string>
-    <string name="settings_desktop_app">Pobierz aplikację pulpitową</string>
+    <string name="settings_desktop_app">Aplikacja na komputer wkrótce!</string>
     <string name="about_made_by">Wykonane przez Zespół SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Anuluj</string>
@@ -890,13 +890,13 @@
     <string name="gen_mode_song_radio">Radio piosenki</string>
     <string name="gen_mode_song_radio_desc">YouTube Music radio z dowolnej piosenki</string>
     <string name="gen_mode_sim_artists">Podobni Artyści</string>
-    <string name="gen_mode_sim_artists_desc">Odkrycie pierwszego artysty YouTube</string>
+    <string name="gen_mode_sim_artists_desc">Odkrycie pierwszego artysty SoundDrop</string>
     <string name="gen_mode_tag">Według tagów / Gatunek</string>
-    <string name="gen_mode_tag_desc">Pierwszego gatunku YouTube</string>
+    <string name="gen_mode_tag_desc">Pierwszego gatunku SoundDrop</string>
     <string name="gen_mode_mix">Mój koszyk</string>
     <string name="gen_mode_mix_desc">Twój smak, mieszka &amp; lokalne ulubione</string>
     <string name="gen_mode_reco">Moje rekomendacje</string>
-    <string name="gen_mode_reco_desc">35 Odkryć YouTube</string>
+    <string name="gen_mode_reco_desc">35 Odkryć SoundDrop</string>
     <string name="gen_mode_never">Nigdy nie słyszaj</string>
     <string name="gen_mode_never_desc">Świeże odkrycia, których nigdy wcześniej nie słuchałeś(-aś)</string>
     <string name="gen_mode_library">Moja biblioteka</string>
@@ -934,7 +934,7 @@
     <string name="search_voice_cd">Szukaj według głosu</string>
     <string name="search_voice_prompt">Porozmawiaj piosenką, artystą lub albumem, aby wyszukać</string>
     <string name="search_voice_unavailable">Wyszukiwanie głosowe nie jest dostępne na tym urządzeniu.</string>
-    <string name="search_hint_yt">Szukaj muzyki YouTube…</string>
+    <string name="search_hint_yt">Szukaj w SoundDrop…</string>
     <string name="search_hint_local">Szukaj lokalnych utworów, albumów, artystów…</string>
     <string name="search_tab_tracks">Ślady</string>
     <string name="search_tab_local">Lokalny</string>

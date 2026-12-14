@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">\"Tampilan Aplikasi\"</string>
     <string name="settings_app_icon_sub">\"Pilih untuk logo di beranda &amp;\"</string>
     <string name="app_icon_default">\"Default\"</string>
-    <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal Asli</string>
+    <string name="app_icon_default_sub">Asli Violet Elektrik &amp; Aksen Lavender</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Edisi SoundDrop Desktop Player</string>
+    <string name="app_icon_desktop_sub">Gradasi Prism dengan logo putih</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Logo putih dengan garis strip hitam</string>
+    <string name="app_icon_white_sub">Pearl putih dengan logo hitam</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Logo hitam dengan garis strip putih</string>
+    <string name="app_icon_black_sub">Void hitam dengan logo putih</string>
     <string name="settings_lastwave_theme">Tema Khas SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Palet logo khusus • Electric Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Palet logo khusus • Violet Elektrik &amp; Aksen Lavender</string>
     <string name="settings_amoled">Mode AMOLED</string>
     <string name="settings_amoled_sub">Latar hitam pekat</string>
     <string name="settings_legacy_colors">Gunakan warna lama</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Bagikan log untuk pemecahan masalah</string>
     <string name="settings_check_updates">Periksa pembaruan</string>
     <string name="settings_source_code">Kode sumber</string>
-    <string name="settings_desktop_app">Unduh Aplikasi Desktop</string>
+    <string name="settings_desktop_app">Aplikasi Desktop segera hadir!</string>
     <string name="about_made_by">Dibuat oleh Tim SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Batal</string>
@@ -887,13 +887,13 @@
     <string name="gen_mode_song_radio">Radio Lagu</string>
     <string name="gen_mode_song_radio_desc">YouTube Music radio dari lagu apa pun</string>
     <string name="gen_mode_sim_artists">Artis Serupa</string>
-    <string name="gen_mode_sim_artists_desc">Penemuan artis pertama di YouTube</string>
+    <string name="gen_mode_sim_artists_desc">Penemuan artis pertama di SoundDrop</string>
     <string name="gen_mode_tag">Berdasarkan Tag / Genre</string>
-    <string name="gen_mode_tag_desc">Pilihan genre pertama di YouTube</string>
+    <string name="gen_mode_tag_desc">Pilihan genre pertama di SoundDrop</string>
     <string name="gen_mode_mix">Campuran saya</string>
     <string name="gen_mode_mix_desc">Selera, campuran &amp; favorit lokal Anda</string>
     <string name="gen_mode_reco">Rekomendasi Saya</string>
-    <string name="gen_mode_reco_desc">35 penemuan pertama di YouTube</string>
+    <string name="gen_mode_reco_desc">35 penemuan pertama di SoundDrop</string>
     <string name="gen_mode_never">Tidak Pernah Mendengar</string>
     <string name="gen_mode_never_desc">Penemuan baru yang belum pernah Anda dengarkan sebelumnya</string>
     <string name="gen_mode_library">Perpustakaanku</string>
@@ -931,7 +931,7 @@
     <string name="search_voice_cd">Cari dengan suara</string>
     <string name="search_voice_prompt">Ucapkan lagu, artis, atau album untuk mencari</string>
     <string name="search_voice_unavailable">Pencarian suara tidak tersedia di perangkat ini.</string>
-    <string name="search_hint_yt">Cari YouTube Music…</string>
+    <string name="search_hint_yt">Cari di SoundDrop…</string>
     <string name="search_hint_local">Cari lagu, album, artis lokal…</string>
     <string name="search_tab_tracks">Trek</string>
     <string name="search_tab_local">Lokal</string>

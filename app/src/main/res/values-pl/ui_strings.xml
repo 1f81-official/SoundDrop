@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"TOP SONG"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"Tryb głośności DAC USB"</string>
     <string name="search_user" formatted="false">"UŻYTKOWNIK"</string>
-    <string name="set_about_sub">"v%1$s • Język, społeczność, kod źródłowy"</string>
+    <string name="set_about_sub">"v%1$s • Język, społeczność, Deweloper"</string>
     <string name="set_player_design">Styl przycisku odtwarzania</string>
     <string name="profile_picture_change">Zmień zdjęcie profilowe</string>
     <string name="player_minimize_video_to_16_9">Minimalizuj film do 16:9</string>

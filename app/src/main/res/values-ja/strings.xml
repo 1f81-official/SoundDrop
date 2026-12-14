@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">アプリアイコン</string>
     <string name="settings_app_icon_sub">ホーム画面 &amp; アプリ内ロゴを選択</string>
     <string name="app_icon_default">デフォルト</string>
-    <string name="app_icon_default_sub">元の電動ライム &amp; 黒曜石</string>
+    <string name="app_icon_default_sub">オリジナル エレクトリックバイオレット＆ラベンダーアクセント</string>
     <string name="app_icon_desktop">プリズム</string>
-    <string name="app_icon_desktop_sub">SoundDrop デスクトップ プレーヤー版</string>
+    <string name="app_icon_desktop_sub">白いロゴのプリズムグラデーション</string>
     <string name="app_icon_white">パール</string>
-    <string name="app_icon_white_sub">黒いストリップラインのある白いロゴ</string>
+    <string name="app_icon_white_sub">黒いロゴのパールホワイト</string>
     <string name="app_icon_black">ヴォイド</string>
-    <string name="app_icon_black_sub">白いストリップラインの黒のロゴ</string>
+    <string name="app_icon_black_sub">白いロゴのヴォイドブラック</string>
     <string name="settings_lastwave_theme">SoundDrop 署名のテーマ</string>
-    <string name="settings_lastwave_theme_sub">オーダーメイドのロゴパレット • エレクトリックライム &amp; 黒曜石</string>
+    <string name="settings_lastwave_theme_sub">ロゴ専用パレット • エレクトリックバイオレット＆ラベンダーアクセント</string>
     <string name="settings_amoled">AMOLED モード</string>
     <string name="settings_amoled_sub">純黒の背景</string>
     <string name="settings_legacy_colors">レガシーカラーを使用する</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">トラブルシューティング用にログを共有</string>
     <string name="settings_check_updates">アップデートを確認</string>
     <string name="settings_source_code">ソースコード</string>
-    <string name="settings_desktop_app">デスクトップアプリをダウンロード</string>
+    <string name="settings_desktop_app">デスクトップアプリ近日公開！</string>
     <string name="about_made_by">Made by SoundDrop Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">キャンセル</string>
@@ -887,13 +887,13 @@
     <string name="gen_mode_song_radio">ソングラジオ</string>
     <string name="gen_mode_song_radio_desc">YouTube Music あらゆる曲のラジオ</string>
     <string name="gen_mode_sim_artists">似ているアーティスト</string>
-    <string name="gen_mode_sim_artists_desc">YouTube 初のアーティスト発見</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop 初のアーティスト発見</string>
     <string name="gen_mode_tag">タグ・ジャンル別</string>
-    <string name="gen_mode_tag_desc">YouTube ファーストのジャンルのピックアップ</string>
+    <string name="gen_mode_tag_desc">SoundDrop ファーストのジャンルのピックアップ</string>
     <string name="gen_mode_mix">私のミックス</string>
     <string name="gen_mode_mix_desc">あなたの好み、ミックス、地元のお気に入り</string>
     <string name="gen_mode_reco">私のおすすめ</string>
-    <string name="gen_mode_reco_desc">YouTube で初めての 35 の発見</string>
+    <string name="gen_mode_reco_desc">SoundDrop で初めての 35 の発見</string>
     <string name="gen_mode_never">聞いたことがない</string>
     <string name="gen_mode_never_desc">これまで聴いたことのない新鮮な発見</string>
     <string name="gen_mode_library">私のライブラリ</string>
@@ -931,7 +931,7 @@
     <string name="search_voice_cd">音声で検索</string>
     <string name="search_voice_prompt">検索する曲、アーティスト、またはアルバムを話す</string>
     <string name="search_voice_unavailable">音声検索はこのデバイスでは利用できません。</string>
-    <string name="search_hint_yt">YouTube Music を検索…</string>
+    <string name="search_hint_yt">SoundDrop で検索…</string>
     <string name="search_hint_local">Search local songs, albums, artists…</string>
     <string name="search_tab_tracks">トラック</string>
     <string name="search_tab_local">ローカル</string>

@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">Icono de la app</string>
     <string name="settings_app_icon_sub">Elige el logotipo de la pantalla de inicio y de la app</string>
     <string name="app_icon_default">Predeterminado</string>
-    <string name="app_icon_default_sub">Lima eléctrica y verde azulado obsidiana originales</string>
+    <string name="app_icon_default_sub">Original Violeta Eléctrico y acento Lavanda</string>
     <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Edición de SoundDrop Desktop Player</string>
+    <string name="app_icon_desktop_sub">Degradado Prism con logotipo blanco</string>
     <string name="app_icon_white">Pearl</string>
-    <string name="app_icon_white_sub">Logotipo blanco con franjas negras</string>
+    <string name="app_icon_white_sub">Blanco Pearl con logotipo negro</string>
     <string name="app_icon_black">Void</string>
-    <string name="app_icon_black_sub">Logotipo negro con franjas blancas</string>
+    <string name="app_icon_black_sub">Negro Void con logotipo blanco</string>
     <string name="settings_lastwave_theme">Tema distintivo de SoundDrop</string>
-    <string name="settings_lastwave_theme_sub">Paleta a medida del logotipo • Lima eléctrica y verde azulado obsidiana</string>
+    <string name="settings_lastwave_theme_sub">Paleta de logotipo a medida • Violeta Eléctrico y acento Lavanda</string>
     <string name="settings_amoled">Modo AMOLED</string>
     <string name="settings_amoled_sub">Fondo negro puro (solo en modo oscuro)</string>
     <string name="settings_legacy_colors">Usar colores heredados</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">Comparte registros para solucionar problemas</string>
     <string name="settings_check_updates">Buscar actualizaciones</string>
     <string name="settings_source_code">Código fuente</string>
-    <string name="settings_desktop_app">Descargar la app de escritorio</string>
+    <string name="settings_desktop_app">¡App de escritorio muy pronto!</string>
     <string name="about_made_by">Creado por el equipo de SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Cancelar</string>
@@ -888,13 +888,13 @@
     <string name="gen_mode_song_radio">Radio Canción</string>
     <string name="gen_mode_song_radio_desc">YouTube Music radio de cualquier canción</string>
     <string name="gen_mode_sim_artists">Artistas similares</string>
-    <string name="gen_mode_sim_artists_desc">Primer descubrimiento de un artista en YouTube</string>
+    <string name="gen_mode_sim_artists_desc">Primer descubrimiento de un artista en SoundDrop</string>
     <string name="gen_mode_tag">Por etiqueta / género</string>
-    <string name="gen_mode_tag_desc">Selecciones de género primero en YouTube</string>
+    <string name="gen_mode_tag_desc">Selecciones de género primero en SoundDrop</string>
     <string name="gen_mode_mix">mi mezcla</string>
     <string name="gen_mode_mix_desc">Tus gustos, mezclas y favoritos locales.</string>
     <string name="gen_mode_reco">Mi recomendación</string>
-    <string name="gen_mode_reco_desc">35 primeros descubrimientos en YouTube</string>
+    <string name="gen_mode_reco_desc">35 primeros descubrimientos en SoundDrop</string>
     <string name="gen_mode_never">Nunca escuchado</string>
     <string name="gen_mode_never_desc">Nuevos descubrimientos que nunca antes habías escuchado</string>
     <string name="gen_mode_library">Mi biblioteca</string>
@@ -932,7 +932,7 @@
     <string name="search_voice_cd">Buscar por voz</string>
     <string name="search_voice_prompt">Di una canción, un artista o un álbum para buscar</string>
     <string name="search_voice_unavailable">La búsqueda por voz no está disponible en este dispositivo.</string>
-    <string name="search_hint_yt">Buscar YouTube Music…</string>
+    <string name="search_hint_yt">Buscar en SoundDrop…</string>
     <string name="search_hint_local">Buscar canciones locales, álbumes, artistas…</string>
     <string name="search_tab_tracks">Pistas</string>
     <string name="search_tab_local">Local</string>

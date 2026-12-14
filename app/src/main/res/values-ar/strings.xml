@@ -102,15 +102,15 @@
     <string name="settings_section_app_icon">أيقونة التطبيق</string>
     <string name="settings_app_icon_sub">اختر شعار الشاشة الرئيسية &amp; الشعار داخل التطبيق</string>
     <string name="app_icon_default">الافتراضي</string>
-    <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal الأصلي</string>
+    <string name="app_icon_default_sub">الأصلي: بنفسجي كهربائي ولمسة لافندر</string>
     <string name="app_icon_desktop">بريزم</string>
-    <string name="app_icon_desktop_sub">إصدار مشغل سطح المكتب من SoundDrop</string>
+    <string name="app_icon_desktop_sub">تدرج بريزم مع شعار أبيض</string>
     <string name="app_icon_white">بيرل</string>
-    <string name="app_icon_white_sub">شعار أبيض بخطوط شريطية سوداء</string>
+    <string name="app_icon_white_sub">بيرل أبيض مع شعار أسود</string>
     <string name="app_icon_black">فويد</string>
-    <string name="app_icon_black_sub">شعار أسود بخطوط شريطية بيضاء</string>
+    <string name="app_icon_black_sub">فويد أسود مع شعار أبيض</string>
     <string name="settings_lastwave_theme">سمة SoundDrop المميزة</string>
-    <string name="settings_lastwave_theme_sub">لوحة ألوان مخصصة للشعار • Electric Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">لوحة ألوان الشعار المخصصة • بنفسجي كهربائي ولمسة لافندر</string>
     <string name="settings_amoled">وضع AMOLED</string>
     <string name="settings_amoled_sub">خلفية سوداء خالصة</string>
     <string name="settings_legacy_colors">استخدام الألوان القديمة</string>
@@ -282,7 +282,7 @@
     <string name="settings_diagnostics_sub">مشاركة السجلات لاستكشاف الأخطاء</string>
     <string name="settings_check_updates">التحقق من التحديثات</string>
     <string name="settings_source_code">الشيفرة المصدرية</string>
-    <string name="settings_desktop_app">تنزيل تطبيق سطح المكتب</string>
+    <string name="settings_desktop_app">تطبيق سطح المكتب قريبًا!</string>
     <string name="about_made_by">من إعداد فريق SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">إلغاء</string>
@@ -892,13 +892,13 @@
     <string name="gen_mode_song_radio">راديو الأغنية</string>
     <string name="gen_mode_song_radio_desc">YouTube Music راديو من أي أغنية</string>
     <string name="gen_mode_sim_artists">فنانين مشابهين</string>
-    <string name="gen_mode_sim_artists_desc">يوتيوب أول اكتشاف للفنان</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop أول اكتشاف للفنان</string>
     <string name="gen_mode_tag">حسب العلامة / النوع</string>
-    <string name="gen_mode_tag_desc">يوتيوب النوع الأول يختار</string>
+    <string name="gen_mode_tag_desc">SoundDrop النوع الأول يختار</string>
     <string name="gen_mode_mix">مزيج بلدي</string>
     <string name="gen_mode_mix_desc">ذوقك، ويمزج والمفضلات المحلية</string>
     <string name="gen_mode_reco">توصيتي</string>
-    <string name="gen_mode_reco_desc">35 اكتشافًا لأول مرة على YouTube</string>
+    <string name="gen_mode_reco_desc">35 اكتشافًا لأول مرة على SoundDrop</string>
     <string name="gen_mode_never">لم يسمع قط</string>
     <string name="gen_mode_never_desc">اكتشافات جديدة لم تسمع بها من قبل</string>
     <string name="gen_mode_library">مكتبتي</string>
@@ -936,7 +936,7 @@
     <string name="search_voice_cd">البحث بالصوت</string>
     <string name="search_voice_prompt">انطق اسم أغنية أو فنان أو ألبوم للبحث</string>
     <string name="search_voice_unavailable">البحث الصوتي غير متاح على هذا الجهاز.</string>
-    <string name="search_hint_yt">بحث YouTube Music…</string>
+    <string name="search_hint_yt">البحث في SoundDrop…</string>
     <string name="search_hint_local">ابحث في الأغاني والألبومات والفنانين المحليين…</string>
     <string name="search_tab_tracks">المسارات</string>
     <string name="search_tab_local">محلي</string>

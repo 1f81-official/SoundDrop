@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"EN İYİ ŞARKI"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DAC Ses Modu"</string>
     <string name="search_user" formatted="false">"KULLANICI"</string>
-    <string name="set_about_sub">"v%1$s • Dil, Topluluk, Kaynak kodu"</string>
+    <string name="set_about_sub">"v%1$s • Dil, Topluluk, Geliştirici"</string>
     <string name="set_player_design">Oynatma Düğmesi Stili</string>
     <string name="profile_picture_change">Profil resmini değiştir</string>
     <string name="player_minimize_video_to_16_9">Videoyu 16:9\'a küçültün</string>
