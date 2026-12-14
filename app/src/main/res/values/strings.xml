@@ -967,7 +967,7 @@
     <string name="search_voice_cd">Search by voice</string>
     <string name="search_voice_prompt">Speak a song, artist, or album to search</string>
     <string name="search_voice_unavailable">Voice search is not available on this device.</string>
-    <string name="search_hint_yt">Search YouTube Music…</string>
+    <string name="search_hint_yt">Search in SoundDrop…</string>
     <string name="search_hint_local">Search local songs, albums, artists…</string>
     <string name="search_tab_tracks">Tracks</string>
     <string name="search_tab_local">Local</string>
