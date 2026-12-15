@@ -1134,8 +1134,8 @@
     <string name="usb_driver_dialog_hint">Choose how USB DACs stream in Bit-Perfect Mode</string>
     <string name="toast_usb_android_mixer_old">Android Bit-Perfect Mixer requires Android 14 or newer</string>
     <string name="set_usb_old">Requires Android 10 or newer</string>
-    <string name="set_yt_hist_on">On • songs you listen to in LastWave, including lossless &amp; downloads, appear in your YouTube Music history</string>
-    <string name="set_yt_hist_off">Off • listening in LastWave stays out of your YouTube Music history</string>
+    <string name="set_yt_hist_on">On • songs you listen to in SoundDrop, including lossless &amp; downloads, appear in your YouTube Music history</string>
+    <string name="set_yt_hist_off">Off • listening in SoundDrop stays out of your YouTube Music history</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">On • your track, quality and cover show on your Discord profile</string>
     <string name="set_discord_off">Off • SoundDrop stays off your Discord profile</string>

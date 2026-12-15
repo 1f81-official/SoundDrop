@@ -646,7 +646,7 @@ internal fun MusicPlaybackService.createNotificationChannel() {
                 // (DEFAULT without sound/vibration) replaces earlier channels outright.
                 nm.createNotificationChannel(
                     NotificationChannel(CHANNEL_ID, "Music playback", NotificationManager.IMPORTANCE_DEFAULT).apply {
-                        description = "Native LastWave playback controls"
+                        description = "Native SoundDrop playback controls"
                         setShowBadge(false)
                         setSound(null, null)
                         enableVibration(false)
