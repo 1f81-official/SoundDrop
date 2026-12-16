@@ -231,7 +231,7 @@ private fun TvParametricEqPanel(viewModel: AutoEqViewModel = hiltViewModel()) {
         if (state.settings.filters.size < PeqSettings.MAX_FILTERS) item(key = "add_filter") { TvButton("Add filter", { viewModel.addFilter() }, Modifier.fillMaxWidth().focusRequester(addFilter)) }
         item { TvButton("Import Equalizer APO settings", { importOpen = true }, Modifier.fillMaxWidth()) }
         item { TvButton("Share Equalizer APO settings", {
-            try { FileExportHelper(context.applicationContext).shareText(viewModel.exportSettings(), "LastWave parametric EQ") }
+            try { FileExportHelper(context.applicationContext).shareText(viewModel.exportSettings(), "SoundDrop parametric EQ") }
             catch (_: Exception) { message = "No compatible sharing app is installed on this TV." }
         }, Modifier.fillMaxWidth()) }
         message?.let { item { Text(it, style = MaterialTheme.typography.bodyLarge) } }
