@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nothing Media widget (modelled on the "Nothing Media Player 2" KWGT).
+     Left: pill with grayscale circular cover, app name (red), title and artist.
+     Right: separate circle button with a dot-matrix play/pause cut-out.
+     Colours default to theme resources (values / values-night), so the "System" widget follows
+     the device theme; the fixed Dark and Light widgets override them at runtime.
+     Fonts: NType 82 Regular / Headline, copied from the KWGT into res/font. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sd_n_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="2dp">
+
+    <FrameLayout
+        android:id="@+id/sd_n_pill"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/sd_n_pill_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:scaleType="fitXY"
+            android:src="@drawable/sd_nothing_pill_bg" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="6dp">
+
+            <ImageView
+                android:id="@+id/sd_n_cover"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:adjustViewBounds="true"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/sd_n_app"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/sd_ntype82_regular"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:text="@string/app_name"
+                    android:textColor="@color/sd_nothing_red"
+                    android:textSize="10sp" />
+
+                <TextView
+                    android:id="@+id/sd_n_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/sd_ntype82_headline"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:text="@string/sd_widget_nothing_playing"
+                    android:textColor="@color/sd_nothing_fg"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/sd_n_artist"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/sd_ntype82_regular"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:text="@string/sd_widget_tap_to_open"
+                    android:textColor="@color/sd_nothing_secondary"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Width is set to the widget height on Android 12+ so the button is a true circle;
+         fitCenter keeps it round everywhere else. -->
+    <FrameLayout
+        android:id="@+id/sd_n_button"
+        android:layout_width="66dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="6dp">
+
+        <ImageView
+            android:id="@+id/sd_n_button_icon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/desc_play_pause"
+            android:scaleType="fitCenter"
+            android:src="@drawable/sd_nothing_button_play" />
+    </FrameLayout>
+</LinearLayout>

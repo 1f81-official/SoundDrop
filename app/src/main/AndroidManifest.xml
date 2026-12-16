@@ -348,6 +348,7 @@
         <!-- Four widget designs; strip and library resize horizontally. -->
         <receiver
             android:name=".widget.wave.WaveStripWidgetProvider"
+            android:enabled="false"
             android:exported="false"
             android:label="@string/wave_widget_strip_name">
             <intent-filter>
@@ -360,6 +361,7 @@
 
         <receiver
             android:name=".widget.wave.WaveGlassWidgetProvider"
+            android:enabled="false"
             android:exported="false"
             android:label="@string/wave_widget_glass_name">
             <intent-filter>
@@ -372,6 +374,7 @@
 
         <receiver
             android:name=".widget.wave.WaveCircularWidgetProvider"
+            android:enabled="false"
             android:exported="false"
             android:label="@string/wave_widget_circular_name">
             <intent-filter>
@@ -384,6 +387,7 @@
 
         <receiver
             android:name=".widget.wave.WaveLibraryWidgetProvider"
+            android:enabled="false"
             android:exported="false"
             android:label="@string/wave_widget_library_name">
             <intent-filter>
@@ -401,6 +405,7 @@
         <!-- Classic Now Playing widget -->
         <receiver
             android:name=".widget.NowPlayingWidgetReceiver"
+            android:enabled="false"
             android:exported="false"
             android:label="@string/widget_name">
             <intent-filter>
@@ -433,6 +438,39 @@
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/sd_media_widget_normal_info" />
+        </receiver>
+        <receiver
+            android:name=".widget.sd.SdNothingDarkWidgetProvider"
+            android:exported="false"
+            android:label="@string/sd_widget_nothing_dark_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sd_nothing_widget_dark_info" />
+        </receiver>
+        <receiver
+            android:name=".widget.sd.SdNothingLightWidgetProvider"
+            android:exported="false"
+            android:label="@string/sd_widget_nothing_light_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sd_nothing_widget_light_info" />
+        </receiver>
+        <receiver
+            android:name=".widget.sd.SdNothingSystemWidgetProvider"
+            android:exported="false"
+            android:label="@string/sd_widget_nothing_system_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sd_nothing_widget_system_info" />
         </receiver>
 
         <!-- Attaches the SoundDrop widget refresh listener at process start (no data, not exported) -->

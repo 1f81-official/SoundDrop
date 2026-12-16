@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget-picker preview for Nothing Media · Light. A hairline keeps the white shapes visible. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="76dp"
+    android:viewportWidth="300"
+    android:viewportHeight="76">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M38,4H180Q214,4 214,38Q214,72 180,72H38Q4,72 4,38Q4,4 38,4Z"
+        android:strokeColor="#FFD6D6DA"
+        android:strokeWidth="1" />
+    <path
+        android:fillColor="#FF5A5A5E"
+        android:pathData="M12,38a26,26 0 1,0 52,0a26,26 0 1,0 -52,0Z" />
+    <path
+        android:fillColor="#FFD71921"
+        android:pathData="M78,17H122V21H78Z" />
+    <path
+        android:fillColor="#FF1B1B1D"
+        android:pathData="M78,30H168V36H78Z" />
+    <path
+        android:fillColor="#801B1B1D"
+        android:pathData="M78,43H138V48H78Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M230,38a34,34 0 1,0 68,0a34,34 0 1,0 -68,0ZM256.69,27.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM260.19,27.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM256.69,31.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM260.19,31.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM263.69,31.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM256.69,34.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM260.19,34.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM263.69,34.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM267.19,34.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM256.69,38.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM260.19,38.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM263.69,38.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM267.19,38.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM270.69,38.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM256.69,41.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM260.19,41.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM263.69,41.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM267.19,41.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM256.69,45.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM260.19,45.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM263.69,45.00a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM256.69,48.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0ZM260.19,48.50a1.61,1.61 0 1,0 3.22,0a1.61,1.61 0 1,0 -3.22,0Z"
+        android:strokeColor="#FFD6D6DA"
+        android:strokeWidth="1" />
+</vector>
