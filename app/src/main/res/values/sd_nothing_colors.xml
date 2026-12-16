@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nothing Media widget colours, light theme. The -night file holds the dark values, which is
+     how the "System" widget follows the device theme. Taken from the KWGT globals:
+     bg = white / #1B1B1D, fg = #1B1B1D / white, accent = fg at 50 %, primary = #D71921. -->
+<resources>
+    <color name="sd_nothing_surface">#FFFFFFFF</color>
+    <color name="sd_nothing_fg">#FF1B1B1D</color>
+    <color name="sd_nothing_secondary">#801B1B1D</color>
+    <color name="sd_nothing_red">#FFD71921</color>
+</resources>

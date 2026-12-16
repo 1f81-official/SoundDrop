@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pill behind the cover and text. Colour follows the theme (values / values-night);
+     the fixed Dark and Light widgets override it at runtime with setColorFilter. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/sd_nothing_surface" />
+    <corners android:radius="100dp" />
+</shape>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget-picker preview for SoundDrop Media · Dynamic (logo, text and tile in the cover's colour). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="150dp"
+    android:viewportWidth="300"
+    android:viewportHeight="150">
+    <path
+        android:fillColor="#FF55399E"
+        android:pathData="M24,0H276Q300,0 300,24V126Q300,150 276,150H24Q0,150 0,126V24Q0,0 24,0Z" />
+    <path
+        android:fillColor="#33C9A6FF"
+        android:pathData="M0,0H300V150H0Z" />
+    <path
+        android:fillColor="#FFD9B8FF"
+        android:pathData="M14,16H20V36H14ZM23,12H29V40H23ZM32,20H38V34H32Z" />
+    <path
+        android:fillColor="#FFF0E4FF"
+        android:pathData="M46,18H112V28H46Z" />
+    <path
+        android:fillColor="#FFF0E4FF"
+        android:pathData="M12,64H118V73H12Z" />
+    <path
+        android:fillColor="#99F0E4FF"
+        android:pathData="M12,80H84V87H12Z" />
+    <path
+        android:fillColor="#FFD9B8FF"
+        android:pathData="M252,56H270Q284,56 284,70V88Q284,102 270,102H252Q238,102 238,88V70Q238,56 252,56Z" />
+    <path
+        android:fillColor="#FF2B1F4A"
+        android:pathData="M253,70H259V88H253ZM263,70H269V88H263Z" />
+    <path
+        android:fillColor="#99F0E4FF"
+        android:pathData="M12,124H30V129H12Z" />
+    <path
+        android:fillColor="#99F0E4FF"
+        android:pathData="M270,124H288V129H270Z" />
+    <path
+        android:fillColor="#FFF0E4FF"
+        android:pathData="M44,120L52,126.5L44,133ZM41,120H43V133H41Z" />
+    <path
+        android:fillColor="#FFF0E4FF"
+        android:pathData="M258,120L250,126.5L258,133ZM259,120H261V133H259Z" />
+    <path
+        android:pathData="M72,127c4,-5 8,-5 12,0s8,5 12,0s8,-5 12,0"
+        android:strokeColor="#FFF0E4FF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5" />
+    <path
+        android:pathData="M112,127H236"
+        android:strokeColor="#55F0E4FF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#FFF0E4FF"
+        android:pathData="M107.5,120H110.5V134H107.5Z" />
+</vector>
