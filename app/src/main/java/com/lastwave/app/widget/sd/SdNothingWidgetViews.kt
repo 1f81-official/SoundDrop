@@ -21,14 +21,17 @@ internal enum class SdNothingMode {
     /** Always light (white pill, #1B1B1D text). */
     LIGHT,
 
-    /** Follows the device theme through theme-aware colour resources; nothing is overridden. */
+    /** Follows the device theme through theme-aware resources; nothing is overridden. */
     SYSTEM,
 }
 
 /**
  * Builds the Nothing Media widgets with the same RemoteViews technique as the other widgets:
- * one layout, bitmaps for what RemoteViews cannot draw (circular grayscale cover), and a size map
- * on Android 12+. The layout's colours are theme resources; DARK and LIGHT override them.
+ * one layout, bitmaps for what RemoteViews cannot draw (circular grayscale cover and all
+ * custom-font text) and a size map on Android 12+.
+ *
+ * Title and artist are drawn twice, in the light-theme and dark-theme ink; the layout's theme
+ * aware alpha shows the right one, so System mode needs no re-render when the theme flips.
  */
 internal object SdNothingWidgetViews {
     private const val BASE_HEIGHT_DP = 70f
@@ -39,10 +42,13 @@ internal object SdNothingWidgetViews {
     private const val LIGHT_SURFACE = 0xFFFFFFFF.toInt()
     private const val INK = 0xFF1B1B1D.toInt()
     private const val WHITE = 0xFFFFFFFF.toInt()
+    /** SoundDrop brand accent. */
+    private const val ACCENT = 0xFF866DFF.toInt()
     private const val SECONDARY_ALPHA = 0x80
-    private const val APP_SP = 10f
+    private const val BRAND_SP = 11f
     private const val TITLE_SP = 13f
     private const val ARTIST_SP = 11f
+    private const val BRAND_VARIATION = "'wght' 700, 'wdth' 100, 'ROND' 100, 'opsz' 32"
 
     fun build(context: Context, appWidgetId: Int, model: SdMediaModel, mode: SdNothingMode): RemoteViews {
         val art = if (model.usable) SdMediaArtResolver.resolve(model.artPath) else SdMediaArtResolver.none()
@@ -83,8 +89,10 @@ internal object SdNothingWidgetViews {
         size: SizeF,
     ): RemoteViews {
         val views = RemoteViews(context.packageName, R.layout.sd_widget_nothing_player)
-        val density = context.resources.displayMetrics.density
+        val metrics = context.resources.displayMetrics
+        val density = metrics.density
         val playing = model.usable && model.isPlaying
+        fun sp(value: Float) = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP, value, metrics)
 
         // DARK / LIGHT: fixed colours over the theme defaults. SYSTEM overrides nothing.
         val surface = when (mode) {
@@ -93,39 +101,74 @@ internal object SdNothingWidgetViews {
             SdNothingMode.SYSTEM -> null
         }
         if (surface != null) {
-            val foreground = if (mode == SdNothingMode.DARK) WHITE else INK
             views.setInt(R.id.sd_n_pill_bg, "setColorFilter", surface)
-            views.setInt(R.id.sd_n_button_icon, "setColorFilter", surface)
-            views.setTextColor(R.id.sd_n_title, foreground)
-            views.setTextColor(R.id.sd_n_artist, ColorUtils.setAlphaComponent(foreground, SECONDARY_ALPHA))
         }
 
-        // Text scales with the widget so it stays proportional like the KWGT.
+        // Ink for the light theme ("day") and the dark theme ("night").
+        val dayInk = if (mode == SdNothingMode.DARK) WHITE else INK
+        val nightInk = if (mode == SdNothingMode.LIGHT) INK else WHITE
+
+        // Layout maths, in dp: text column = pill minus cover, paddings and gaps.
         val scale = min(size.height / BASE_HEIGHT_DP, size.width / BASE_WIDTH_DP).coerceIn(0.8f, 1.8f)
-        views.setTextViewTextSize(R.id.sd_n_app, TypedValue.COMPLEX_UNIT_SP, APP_SP * scale)
-        views.setTextViewTextSize(R.id.sd_n_title, TypedValue.COMPLEX_UNIT_SP, TITLE_SP * scale)
-        views.setTextViewTextSize(R.id.sd_n_artist, TypedValue.COMPLEX_UNIT_SP, ARTIST_SP * scale)
+        val buttonDp = max(40f, size.height - 4f)
+        val pillDp = size.width - 4f - 6f - buttonDp
+        val coverDp = max(24f, size.height - 4f - 12f)
+        val textWidthPx = (max(40f, pillDp - 6f - coverDp - 12f - 14f) * density).roundToInt()
 
         val appName = context.getString(R.string.app_name)
         val open = WidgetActions.openAppPending(context)
+        val title: String
+        val artist: String
         val buttonTap = if (model.usable) {
-            views.setTextViewText(R.id.sd_n_app, model.sourceApp.ifBlank { appName })
-            views.setTextViewText(R.id.sd_n_title, label(model.title.ifBlank { context.getString(R.string.sd_widget_unknown_track) }))
-            views.setTextViewText(R.id.sd_n_artist, label(model.artist.ifBlank { context.getString(R.string.sd_widget_unknown_artist) }))
+            title = model.title.ifBlank { context.getString(R.string.sd_widget_unknown_track) }
+            artist = model.artist.ifBlank { context.getString(R.string.sd_widget_unknown_artist) }
             WidgetActions.togglePending(context, SdMediaWidgetProvider::class.java)
+        } else if (model.hasAccess) {
+            title = context.getString(R.string.sd_widget_nothing_playing)
+            artist = context.getString(R.string.sd_widget_tap_to_open)
+            open
         } else {
-            views.setTextViewText(R.id.sd_n_app, appName)
-            if (model.hasAccess) {
-                views.setTextViewText(R.id.sd_n_title, label(context.getString(R.string.sd_widget_nothing_playing)))
-                views.setTextViewText(R.id.sd_n_artist, label(context.getString(R.string.sd_widget_tap_to_open)))
-                open
-            } else {
-                views.setTextViewText(R.id.sd_n_title, label(context.getString(R.string.sd_widget_allow_access)))
-                views.setTextViewText(R.id.sd_n_artist, label(context.getString(R.string.sd_widget_allow_access_sub)))
-                WidgetActions.openAccessPending(context)
-            }
+            title = context.getString(R.string.sd_widget_allow_access)
+            artist = context.getString(R.string.sd_widget_allow_access_sub)
+            WidgetActions.openAccessPending(context)
         }
         val pillTap = if (model.usable || model.hasAccess) open else WidgetActions.openAccessPending(context)
+
+        // SoundDrop logo + wordmark in the brand accent, in place of the source app's name.
+        views.setImageViewBitmap(
+            R.id.sd_n_brand,
+            SdTextBitmap.brandLine(
+                context = context,
+                word = appName,
+                fontRes = R.font.google_sans_flex,
+                sizePx = sp(BRAND_SP * scale),
+                logoPx = (22f * scale * density).roundToInt(),
+                color = ACCENT,
+                variation = BRAND_VARIATION,
+                letterSpacingEm = -0.02f,
+                logoTint = ACCENT,
+            ),
+        )
+
+        // Title in Ndot 57, artist in NType 82 Regular, both uppercase like the KWGT.
+        val titleText = label(title)
+        val artistText = label(artist)
+        fun titleImage(color: Int) = SdTextBitmap.line(
+            context, titleText, R.font.ndot57_regular, sp(TITLE_SP * scale), sp(8f), textWidthPx, color,
+        )
+        fun artistImage(color: Int) = SdTextBitmap.line(
+            context, artistText, R.font.ntype82_regular, sp(ARTIST_SP * scale), sp(8f), textWidthPx, color,
+        )
+        views.setImageViewBitmap(R.id.sd_n_title_day, titleImage(dayInk))
+        views.setImageViewBitmap(R.id.sd_n_title_night, titleImage(nightInk))
+        views.setImageViewBitmap(
+            R.id.sd_n_artist_day, artistImage(ColorUtils.setAlphaComponent(dayInk, SECONDARY_ALPHA)),
+        )
+        views.setImageViewBitmap(
+            R.id.sd_n_artist_night, artistImage(ColorUtils.setAlphaComponent(nightInk, SECONDARY_ALPHA)),
+        )
+        views.setContentDescription(R.id.sd_n_title_day, title)
+        views.setContentDescription(R.id.sd_n_artist_day, artist)
 
         // Cover: grayscale circle sized from the widget height.
         val coverPx = (size.height * 0.8f * density).roundToInt().coerceIn(48, 240)
@@ -138,7 +181,7 @@ internal object SdNothingWidgetViews {
         )
         if (surface != null) views.setInt(R.id.sd_n_button_icon, "setColorFilter", surface)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            views.setViewLayoutWidth(R.id.sd_n_button, max(40f, size.height - 4f), TypedValue.COMPLEX_UNIT_DIP)
+            views.setViewLayoutWidth(R.id.sd_n_button, buttonDp, TypedValue.COMPLEX_UNIT_DIP)
         }
 
         views.setOnClickPendingIntent(R.id.sd_n_root, pillTap)

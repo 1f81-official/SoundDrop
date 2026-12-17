@@ -17,6 +17,8 @@ class SdWidgetInitProvider : ContentProvider() {
         runCatching {
             if (SdMediaWidgetController.hasWidgets(appContext)) {
                 SdMediaWidgetController.ensureStarted(appContext)
+                // One redraw per process start, so widgets left stale by a theme change catch up.
+                SdMediaWidgetController.requestRender(appContext)
             }
         }
         return true

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dynamic widget: opaque layer shape; the widget sets it to black or white with setColorFilter
+     and sets its strength with setImageAlpha, depending on whether the cover is dark or light. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FFFFFFFF" />
+    <corners android:radius="24dp" />
+</shape>

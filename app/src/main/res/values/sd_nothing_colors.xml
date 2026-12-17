@@ -6,5 +6,5 @@
     <color name="sd_nothing_surface">#FFFFFFFF</color>
     <color name="sd_nothing_fg">#FF1B1B1D</color>
     <color name="sd_nothing_secondary">#801B1B1D</color>
-    <color name="sd_nothing_red">#FFD71921</color>
+    <color name="sd_brand_accent">#FF866DFF</color>
 </resources>

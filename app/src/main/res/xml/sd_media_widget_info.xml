@@ -4,7 +4,7 @@
     android:initialLayout="@layout/sd_widget_media_player"
     android:maxResizeHeight="400dp"
     android:maxResizeWidth="600dp"
-    android:minHeight="110dp"
+    android:minHeight="120dp"
     android:minResizeHeight="100dp"
     android:minResizeWidth="200dp"
     android:minWidth="250dp"

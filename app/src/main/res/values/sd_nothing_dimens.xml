@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light theme: show the "day" text images, hide the "night" ones. values-night swaps them, so the
+     System widget's text switches with the theme on its own, without re-rendering. -->
+<resources>
+    <item name="sd_n_alpha_day" format="float" type="dimen">1</item>
+    <item name="sd_n_alpha_night" format="float" type="dimen">0</item>
+</resources>

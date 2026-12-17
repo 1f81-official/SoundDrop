@@ -1,8 +1,11 @@
 package com.lastwave.app.widget.sd
 
 import android.appwidget.AppWidgetManager
+import android.content.BroadcastReceiver
 import android.content.ComponentName
 import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
 import android.content.SharedPreferences
 import android.os.PowerManager
 import com.lastwave.app.widget.WidgetSnapshot
@@ -42,6 +45,7 @@ internal object SdMediaWidgetController {
     private var started = false
     // Strong reference: SharedPreferences only keeps listeners weakly.
     private var listener: SharedPreferences.OnSharedPreferenceChangeListener? = null
+    private var configReceiver: BroadcastReceiver? = null
     private var tickerJob: Job? = null
 
     private val providerClasses: List<Class<*>> = listOf(
@@ -62,6 +66,13 @@ internal object SdMediaWidgetController {
         val changeListener = SharedPreferences.OnSharedPreferenceChangeListener { _, _ -> requestRender(app) }
         listener = changeListener
         prefs.registerOnSharedPreferenceChangeListener(changeListener)
+
+        // Theme / font-size changes: redraw so baked colours (Normal text, bitmaps) match the new theme.
+        val receiver = object : BroadcastReceiver() {
+            override fun onReceive(c: Context, intent: Intent) = requestRender(app)
+        }
+        configReceiver = receiver
+        runCatching { app.registerReceiver(receiver, IntentFilter(Intent.ACTION_CONFIGURATION_CHANGED)) }
     }
 
     fun hasWidgets(context: Context): Boolean = runCatching {

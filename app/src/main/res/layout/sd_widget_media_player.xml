@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- SoundDrop Media widget (modelled on the "Material3 Expanded Media Player" KWGT design).
-     Only RemoteViews-safe classes. The card background (cover art, dim, radial tint, rounded
-     corners) and the wavy progress bar are bitmaps drawn by SdMediaGraphics; every colour on
-     top of it (text, icons, logo, tile) is applied at runtime by SdMediaStyle. -->
+     Only RemoteViews-safe classes, and no text shadows. Layers, bottom to top:
+       sd_bg      cover (or dark base), drawn by SdMediaGraphics
+       sd_overlay black/white layer over the cover (theme-aware for Normal, per-cover for Dynamic)
+       content    logo + name, title/artist, play tile, waveform row
+     Custom-font text (name, title, artist) is drawn into bitmaps by SdTextBitmap, because widget
+     layouts cannot load font resources. Only the two time labels are real TextViews. -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/sd_root"
     android:layout_width="match_parent"
@@ -16,57 +19,43 @@
         android:scaleType="fitXY"
         android:src="@drawable/sd_widget_bg_default" />
 
+    <ImageView
+        android:id="@+id/sd_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:scaleType="fitXY"
+        android:src="@drawable/sd_widget_overlay_normal" />
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
-        android:padding="12dp">
+        android:padding="10dp">
 
-        <!-- Top row: SoundDrop logo + name, same logo and font as the app's top bar -->
+        <!-- Top row: SoundDrop logo + name, same logo as the app's top bar -->
         <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="30dp"
+            android:id="@+id/sd_brand"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
-            <LinearLayout
-                android:id="@+id/sd_brand"
+            <ImageView
+                android:id="@+id/sd_logo"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_launcher_logo" />
+
+            <ImageView
+                android:id="@+id/sd_brand_name"
                 android:layout_width="wrap_content"
-                android:layout_height="match_parent"
-                android:gravity="center_vertical"
-                android:orientation="horizontal">
-
-                <ImageView
-                    android:id="@+id/sd_logo"
-                    android:layout_width="30dp"
-                    android:layout_height="30dp"
-                    android:contentDescription="@null"
-                    android:scaleType="fitCenter"
-                    android:src="@drawable/ic_launcher_logo" />
-
-                <TextView
-                    android:id="@+id/sd_brand_name"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="2dp"
-                    android:fontFamily="@font/google_sans_flex"
-                    android:fontVariationSettings="'wght' 700, 'wdth' 100, 'ROND' 100, 'opsz' 32"
-                    android:includeFontPadding="false"
-                    android:letterSpacing="-0.02"
-                    android:maxLines="1"
-                    android:shadowColor="#80000000"
-                    android:shadowDx="0"
-                    android:shadowDy="0"
-                    android:shadowRadius="8"
-                    android:text="@string/app_name"
-                    android:textColor="#FFFFFFFF"
-                    android:textSize="18sp" />
-            </LinearLayout>
-
-            <FrameLayout
-                android:layout_width="0dp"
-                android:layout_height="1dp"
-                android:layout_weight="1" />
+                android:layout_height="wrap_content"
+                android:layout_marginStart="2dp"
+                android:contentDescription="@string/app_name"
+                android:scaleType="fitStart" />
         </LinearLayout>
 
         <!-- Middle row: title / artist (left) and play-pause tile (right) -->
@@ -83,51 +72,26 @@
                 android:layout_weight="1"
                 android:orientation="vertical">
 
-                <!-- Fixed height so autosize shrinks long titles to one line instead of ellipsizing. -->
-                <TextView
+                <ImageView
                     android:id="@+id/sd_title"
-                    android:layout_width="match_parent"
-                    android:layout_height="24dp"
-                    android:autoSizeMaxTextSize="18sp"
-                    android:autoSizeMinTextSize="11sp"
-                    android:autoSizeStepGranularity="0.5sp"
-                    android:autoSizeTextType="uniform"
-                    android:fontFamily="@font/google_sans_flex"
-                    android:fontVariationSettings="'wght' 600, 'opsz' 18"
-                    android:gravity="center_vertical"
-                    android:includeFontPadding="false"
-                    android:maxLines="1"
-                    android:shadowColor="#80000000"
-                    android:shadowDx="0"
-                    android:shadowDy="0"
-                    android:shadowRadius="8"
-                    android:text="@string/sd_widget_nothing_playing"
-                    android:textColor="#FFFFFFFF"
-                    android:textSize="18sp" />
-
-                <TextView
-                    android:id="@+id/sd_artist"
-                    android:layout_width="match_parent"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:ellipsize="end"
-                    android:fontFamily="@font/google_sans_flex"
-                    android:fontVariationSettings="'wght' 400, 'opsz' 14"
-                    android:includeFontPadding="false"
-                    android:maxLines="1"
-                    android:shadowColor="#91000000"
-                    android:shadowDx="0"
-                    android:shadowDy="0"
-                    android:shadowRadius="8"
-                    android:text="@string/sd_widget_tap_to_open"
-                    android:textColor="#9AFFFFFF"
-                    android:textSize="15sp" />
+                    android:contentDescription="@null"
+                    android:scaleType="fitStart" />
+
+                <ImageView
+                    android:id="@+id/sd_artist"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:contentDescription="@null"
+                    android:scaleType="fitStart" />
             </LinearLayout>
 
             <FrameLayout
                 android:id="@+id/sd_play"
-                android:layout_width="46dp"
-                android:layout_height="46dp"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
                 android:layout_marginStart="8dp">
 
                 <ImageView
@@ -140,8 +104,8 @@
 
                 <ImageView
                     android:id="@+id/sd_play_icon"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
                     android:layout_gravity="center"
                     android:contentDescription="@string/desc_play_pause"
                     android:scaleType="fitCenter"
@@ -149,11 +113,11 @@
             </FrameLayout>
         </LinearLayout>
 
-        <!-- Bottom row: position, previous, wavy progress, next, duration -->
+        <!-- Bottom row: position, previous, waveform progress, next, duration -->
         <LinearLayout
             android:id="@+id/sd_bottom"
             android:layout_width="match_parent"
-            android:layout_height="32dp"
+            android:layout_height="36dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
@@ -161,15 +125,10 @@
                 android:id="@+id/sd_position"
                 android:layout_width="40dp"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/google_sans_flex"
-                android:fontVariationSettings="'wght' 400, 'opsz' 12"
+                android:fontFamily="sans-serif-medium"
                 android:gravity="start|center_vertical"
                 android:includeFontPadding="false"
                 android:maxLines="1"
-                android:shadowColor="#80000000"
-                android:shadowDx="0"
-                android:shadowDy="0"
-                android:shadowRadius="8"
                 android:textColor="#9AFFFFFF"
                 android:textSize="12sp" />
 
@@ -185,7 +144,7 @@
             <ImageView
                 android:id="@+id/sd_progress"
                 android:layout_width="0dp"
-                android:layout_height="24dp"
+                android:layout_height="36dp"
                 android:layout_marginHorizontal="2dp"
                 android:layout_weight="1"
                 android:contentDescription="@null"
@@ -204,15 +163,10 @@
                 android:id="@+id/sd_duration"
                 android:layout_width="40dp"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/google_sans_flex"
-                android:fontVariationSettings="'wght' 400, 'opsz' 12"
+                android:fontFamily="sans-serif-medium"
                 android:gravity="end|center_vertical"
                 android:includeFontPadding="false"
                 android:maxLines="1"
-                android:shadowColor="#80000000"
-                android:shadowDx="0"
-                android:shadowDy="0"
-                android:shadowRadius="8"
                 android:text="@string/sd_widget_no_time"
                 android:textColor="#9AFFFFFF"
                 android:textSize="12sp" />
