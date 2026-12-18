@@ -8,6 +8,7 @@ import android.graphics.Paint
 import android.graphics.PorterDuff
 import android.graphics.PorterDuffXfermode
 import android.graphics.Rect
+import android.util.LruCache
 import kotlin.math.max
 import kotlin.math.min
 
@@ -17,16 +18,16 @@ import kotlin.math.min
  */
 internal object SdNothingGraphics {
     private const val PLACEHOLDER_COLOR = 0xFF3A3A3C.toInt()
+    private const val CACHE_BYTES = 1024 * 1024
 
-    private val cache = object : LinkedHashMap<String, Bitmap>(8, 0.75f, true) {
-        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, Bitmap>?): Boolean =
-            size > 6
+    private val cache = object : LruCache<String, Bitmap>(CACHE_BYTES) {
+        override fun sizeOf(key: String, value: Bitmap): Int = value.allocationByteCount
     }
 
     /** Square-cropped, grayscale, anti-aliased circle. A plain grey disc when there is no cover. */
     fun cover(art: SdMediaArt, diameterPx: Int): Bitmap = synchronized(cache) {
         val key = "${art.key}|$diameterPx"
-        cache[key] ?: drawCover(art, diameterPx).also { cache[key] = it }
+        cache.get(key) ?: drawCover(art, diameterPx).also { cache.put(key, it) }
     }
 
     private fun drawCover(art: SdMediaArt, diameterPx: Int): Bitmap {

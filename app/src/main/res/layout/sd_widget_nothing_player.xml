@@ -68,7 +68,7 @@
                     android:fontFamily="@font/ndot57_regular"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:text="@string/sd_widget_nothing_playing"
+                    android:text="@string/sd_widget_idle_title"
                     android:textColor="@color/sd_nothing_fg"
                     android:textSize="13sp" />
 
@@ -81,7 +81,7 @@
                     android:fontFamily="@font/ntype82_regular"
                     android:includeFontPadding="false"
                     android:maxLines="1"
-                    android:text="@string/sd_widget_tap_to_open"
+                    android:text=""
                     android:textColor="@color/sd_nothing_secondary"
                     android:textSize="11sp" />
             </LinearLayout>

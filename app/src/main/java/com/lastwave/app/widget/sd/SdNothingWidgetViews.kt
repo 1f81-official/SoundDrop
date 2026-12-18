@@ -30,6 +30,7 @@ internal enum class SdNothingMode {
  * one layout, bitmaps for what RemoteViews cannot draw (circular grayscale cover, SoundDrop logo
  * and wordmark) and a size map on Android 12+. Title (Ndot 57) and artist (NType 82) are real
  * TextViews; the layout's colours are theme resources that DARK and LIGHT override.
+ * SoundDrop only: with nothing playing the widget invites you to play music and opens SoundDrop.
  */
 internal object SdNothingWidgetViews {
     private const val BASE_HEIGHT_DP = 70f
@@ -40,13 +41,14 @@ internal object SdNothingWidgetViews {
     private const val LIGHT_SURFACE = 0xFFFFFFFF.toInt()
     private const val INK = 0xFF1B1B1D.toInt()
     private const val WHITE = 0xFFFFFFFF.toInt()
-    /** SoundDrop brand accent. */
+    /** SoundDrop brand accent, used for the logo and the wordmark. */
     private const val ACCENT = 0xFF866DFF.toInt()
     private const val SECONDARY_ALPHA = 0x80
-    private const val BRAND_SP = 11f
+    /** Wordmark height and logo box beside it, before widget scaling. */
+    private const val WORDMARK_DP = 12f
+    private const val LOGO_DP = 22f
     private const val TITLE_SP = 13f
     private const val ARTIST_SP = 11f
-    private const val BRAND_VARIATION = "'wght' 700, 'wdth' 100, 'ROND' 100, 'opsz' 32"
 
     fun build(context: Context, appWidgetId: Int, model: SdMediaModel, mode: SdNothingMode): RemoteViews {
         val art = if (model.usable) SdMediaArtResolver.resolve(model.artPath) else SdMediaArtResolver.none()
@@ -87,10 +89,8 @@ internal object SdNothingWidgetViews {
         size: SizeF,
     ): RemoteViews {
         val views = RemoteViews(context.packageName, R.layout.sd_widget_nothing_player)
-        val metrics = context.resources.displayMetrics
-        val density = metrics.density
+        val density = context.resources.displayMetrics.density
         val playing = model.usable && model.isPlaying
-        fun sp(value: Float) = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP, value, metrics)
 
         // DARK / LIGHT: fixed colours over the theme defaults. SYSTEM overrides nothing.
         val surface = when (mode) {
@@ -111,39 +111,33 @@ internal object SdNothingWidgetViews {
         views.setTextViewTextSize(R.id.sd_n_artist, TypedValue.COMPLEX_UNIT_SP, ARTIST_SP * scale)
         val buttonDp = max(40f, size.height - 4f)
 
-        val appName = context.getString(R.string.app_name)
+        // Tapping anywhere opens SoundDrop; the button controls the player when it is running.
         val open = WidgetActions.openAppPending(context)
         val title: String
         val artist: String
-        val buttonTap = if (model.usable) {
+        if (model.usable) {
             title = model.title.ifBlank { context.getString(R.string.sd_widget_unknown_track) }
             artist = model.artist.ifBlank { context.getString(R.string.sd_widget_unknown_artist) }
-            WidgetActions.togglePending(context, SdMediaWidgetProvider::class.java)
-        } else if (model.hasAccess) {
-            title = context.getString(R.string.sd_widget_nothing_playing)
-            artist = context.getString(R.string.sd_widget_tap_to_open)
-            open
         } else {
-            title = context.getString(R.string.sd_widget_allow_access)
-            artist = context.getString(R.string.sd_widget_allow_access_sub)
-            WidgetActions.openAccessPending(context)
+            title = context.getString(R.string.sd_widget_idle_title)
+            artist = context.getString(R.string.sd_widget_idle_subtitle, context.getString(R.string.app_name))
         }
-        val pillTap = if (model.usable || model.hasAccess) open else WidgetActions.openAccessPending(context)
+        val buttonTap = if (model.usable && model.controllable) {
+            WidgetActions.togglePending(context, SdMediaWidgetProvider::class.java)
+        } else {
+            open
+        }
         views.setTextViewText(R.id.sd_n_title, label(title))
         views.setTextViewText(R.id.sd_n_artist, label(artist))
 
-        // SoundDrop logo + wordmark in the brand accent, in place of the source app's name.
+        // SoundDrop logo + wordmark in the brand accent.
         views.setImageViewBitmap(
             R.id.sd_n_brand,
             SdTextBitmap.brandLine(
                 context = context,
-                word = appName,
-                fontRes = R.font.google_sans_flex,
-                sizePx = sp(BRAND_SP * scale),
-                logoPx = (22f * scale * density).roundToInt(),
-                color = ACCENT,
-                variation = BRAND_VARIATION,
-                letterSpacingEm = -0.02f,
+                logoPx = (LOGO_DP * scale * density).roundToInt(),
+                wordmarkHeightPx = (WORDMARK_DP * scale * density).roundToInt(),
+                wordmarkColor = ACCENT,
                 logoTint = ACCENT,
             ),
         )
@@ -162,8 +156,8 @@ internal object SdNothingWidgetViews {
             views.setViewLayoutWidth(R.id.sd_n_button, buttonDp, TypedValue.COMPLEX_UNIT_DIP)
         }
 
-        views.setOnClickPendingIntent(R.id.sd_n_root, pillTap)
-        views.setOnClickPendingIntent(R.id.sd_n_pill, pillTap)
+        views.setOnClickPendingIntent(R.id.sd_n_root, open)
+        views.setOnClickPendingIntent(R.id.sd_n_pill, open)
         views.setOnClickPendingIntent(R.id.sd_n_button, buttonTap)
         return views
     }

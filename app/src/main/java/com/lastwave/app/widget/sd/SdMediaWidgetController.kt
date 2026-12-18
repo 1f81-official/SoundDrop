@@ -25,9 +25,12 @@ import java.util.concurrent.atomic.AtomicBoolean
  *
  * LastWave already persists every playback change into the widget snapshot (SharedPreferences).
  * This controller listens to that store, so any change (track, play/pause, progress) re-renders
- * our widgets. While something is playing and a progress-bar widget (SoundDrop Media) is placed,
- * it also re-renders every few seconds to advance the bar; the Nothing widgets have no progress
- * bar and are only rendered on real changes.
+ * our widgets. While something is playing and a progress-line widget (SoundDrop Media) is placed,
+ * it also re-renders every few seconds to advance the line; the Nothing widgets have no progress
+ * line and are only rendered on real changes.
+ *
+ * Each widget remembers what it last showed, and a render that would draw the very same thing is
+ * skipped, so nothing is rebuilt or sent to the launcher for no reason.
  *
  * Widgets: SoundDrop Media Dynamic/Normal ([SdMediaWidgetViews]) and Nothing Media
  * Dark/Light/System ([SdNothingWidgetViews]). The provider class a widget was placed from
@@ -36,17 +39,22 @@ import java.util.concurrent.atomic.AtomicBoolean
 internal object SdMediaWidgetController {
     private const val DEBOUNCE_MS = 150L
     private const val TICK_MS = 4_000L
+    /** Progress is drawn in steps of a quarter percent; finer changes are invisible. */
+    private const val PROGRESS_STEPS = 250f
 
-    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val renderMutex = Mutex()
     private val scheduled = AtomicBoolean(false)
     private val lock = Any()
 
     private var started = false
-    // Strong reference: SharedPreferences only keeps listeners weakly.
+    // Strong references: SharedPreferences only keeps listeners weakly.
     private var listener: SharedPreferences.OnSharedPreferenceChangeListener? = null
     private var configReceiver: BroadcastReceiver? = null
     private var tickerJob: Job? = null
+
+    /** What each placed widget last showed. Only touched while holding [renderMutex]. */
+    private val lastKeys = HashMap<Int, String>()
 
     private val providerClasses: List<Class<*>> = listOf(
         SdMediaWidgetProvider::class.java,
@@ -55,6 +63,11 @@ internal object SdMediaWidgetController {
         SdNothingLightWidgetProvider::class.java,
         SdNothingSystemWidgetProvider::class.java,
     )
+
+    /** Runs [block] on the shared background scope (one scope for all providers). */
+    fun launch(block: suspend () -> Unit) {
+        scope.launch { block() }
+    }
 
     fun ensureStarted(context: Context) {
         val app = context.applicationContext ?: context
@@ -93,9 +106,15 @@ internal object SdMediaWidgetController {
 
     /**
      * Renders [ids], or every placed widget when [ids] is null. With [mediaOnly] only the widgets
-     * that have a progress bar are touched (used by the progress ticker).
+     * that have a progress line are touched (used by the progress ticker). A widget whose content
+     * has not changed is skipped unless [force] is set (provider callbacks such as a resize).
      */
-    suspend fun render(context: Context, ids: IntArray?, mediaOnly: Boolean = false) = renderMutex.withLock {
+    suspend fun render(
+        context: Context,
+        ids: IntArray?,
+        mediaOnly: Boolean = false,
+        force: Boolean = false,
+    ) = renderMutex.withLock {
         val app = context.applicationContext ?: context
         val manager = AppWidgetManager.getInstance(app)
         fun idsOf(provider: Class<*>): IntArray = manager.getAppWidgetIds(ComponentName(app, provider))
@@ -109,15 +128,25 @@ internal object SdMediaWidgetController {
         val mediaPlaced = dynamicIds + normalIds
         val placed = mediaPlaced + darkIds + lightIds + systemIds
         if (placed.isEmpty()) {
+            lastKeys.clear()
             stopTicker()
             return@withLock
         }
+        lastKeys.keys.retainAll { it in placed }
 
         val pool = if (mediaOnly) mediaPlaced else placed
         val targets = if (ids == null) pool.toList() else ids.filter { it in pool }
         val model = SdMediaModel.read(app)
+        val night = SdMediaWidgetViews.isNight(app)
+        val artKey = if (model.usable) SdMediaArtResolver.resolve(model.artPath).key else "none"
+        val baseKey = "${model.usable}|${model.title}|${model.artist}|${model.isPlaying}|" +
+            "${model.controllable}|$artKey|$night"
+        val mediaKey = "$baseKey|${(model.fraction * PROGRESS_STEPS).toInt()}|${model.durationMs / 1000L}"
+
         for (id in targets) {
-            runCatching {
+            val key = if (id in mediaPlaced) mediaKey else baseKey
+            if (!force && lastKeys[id] == key) continue
+            val updated = runCatching {
                 val views = when (id) {
                     in normalIds -> SdMediaWidgetViews.build(app, id, model, SdMediaMode.NORMAL)
                     in darkIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.DARK)
@@ -126,7 +155,8 @@ internal object SdMediaWidgetController {
                     else -> SdMediaWidgetViews.build(app, id, model, SdMediaMode.DYNAMIC)
                 }
                 manager.updateAppWidget(id, views)
-            }
+            }.isSuccess
+            if (updated) lastKeys[id] = key
         }
         syncTicker(app, model.usable && model.isPlaying && mediaPlaced.isNotEmpty())
     }

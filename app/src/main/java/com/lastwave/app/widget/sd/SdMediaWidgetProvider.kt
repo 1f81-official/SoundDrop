@@ -6,21 +6,16 @@ import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import com.lastwave.app.widget.WidgetActions
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.launch
 
 /**
  * SoundDrop Media widget, Dynamic mode (4x2). Lives in its own package so LastWave updates never
- * touch it. [SdMediaWidgetNormalProvider] is the Normal-mode twin; both share this code and the
- * controller picks the colour mode from whichever provider a widget was placed from.
- * Rendering is in [SdMediaWidgetViews]; refresh scheduling is in [SdMediaWidgetController].
- * Buttons reuse LastWave's own [WidgetActions] intents, handled in [onReceive] exactly like
- * the classic Now Playing widget.
+ * touch it. [SdMediaWidgetNormalProvider] is the Normal-mode twin and the three Nothing Media
+ * providers also extend this class; all share this code, and [SdMediaWidgetController] picks the
+ * look from whichever provider a widget was placed from.
+ *
+ * The buttons control SoundDrop's own player only ([SdOwnPlayer]).
  */
 open class SdMediaWidgetProvider : AppWidgetProvider() {
-    private val ioScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
     override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
         renderAsync(context, appWidgetIds)
@@ -49,41 +44,41 @@ open class SdMediaWidgetProvider : AppWidgetProvider() {
 
     override fun onDisabled(context: Context) {
         super.onDisabled(context)
-        // The other SoundDrop widget may still be placed; the controller stops itself if none is.
+        // The other SoundDrop widgets may still be placed; the controller stops itself if none is.
         SdMediaWidgetController.requestRender(context)
     }
 
     override fun onReceive(context: Context, intent: Intent) {
-        when (intent.action) {
-            WidgetActions.ACTION_TOGGLE,
-            WidgetActions.ACTION_NEXT,
-            WidgetActions.ACTION_PREV,
-            -> {
-                val action = intent.action ?: return
-                val pending = goAsync()
-                ioScope.launch {
-                    try {
-                        when (action) {
-                            WidgetActions.ACTION_TOGGLE -> WidgetActions.performToggle(context)
-                            WidgetActions.ACTION_NEXT -> WidgetActions.performSkip(context, next = true)
-                            WidgetActions.ACTION_PREV -> WidgetActions.performSkip(context, next = false)
-                        }
-                    } finally {
-                        runCatching { pending.finish() }
+        val action = intent.action
+        if (action == WidgetActions.ACTION_TOGGLE ||
+            action == WidgetActions.ACTION_NEXT ||
+            action == WidgetActions.ACTION_PREV
+        ) {
+            val pending = goAsync()
+            SdMediaWidgetController.launch {
+                try {
+                    when (action) {
+                        WidgetActions.ACTION_TOGGLE -> SdOwnPlayer.toggle(context)
+                        WidgetActions.ACTION_NEXT -> SdOwnPlayer.skip(context, next = true)
+                        WidgetActions.ACTION_PREV -> SdOwnPlayer.skip(context, next = false)
+                        else -> Unit
                     }
+                } finally {
+                    runCatching { pending.finish() }
                 }
-                return
             }
-            else -> super.onReceive(context, intent)
+            return
         }
+        super.onReceive(context, intent)
     }
 
+    /** System callbacks (placed, resized, restored) always redraw, even if the content is unchanged. */
     private fun renderAsync(context: Context, ids: IntArray) {
         SdMediaWidgetController.ensureStarted(context)
         val pending = goAsync()
-        ioScope.launch {
+        SdMediaWidgetController.launch {
             try {
-                runCatching { SdMediaWidgetController.render(context, ids) }
+                runCatching { SdMediaWidgetController.render(context, ids, force = true) }
             } finally {
                 runCatching { pending.finish() }
             }

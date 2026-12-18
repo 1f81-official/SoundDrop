@@ -17,8 +17,9 @@ import kotlin.math.roundToInt
 
 /**
  * Builds the SoundDrop Media widgets with the same RemoteViews technique as the other widgets:
- * one layout, bitmaps for what RemoteViews cannot draw (card surface, progress line, custom-font text)
- * and a size map on Android 12+. [SdMediaMode] changes the layer over the cover and the colours.
+ * one layout, bitmaps for what RemoteViews cannot draw (card surface, progress line, wordmark,
+ * custom-font text) and a size map on Android 12+. [SdMediaMode] changes the layer over the cover
+ * and the colours. SoundDrop only: with nothing playing the widget invites you to play music.
  */
 internal object SdMediaWidgetViews {
     private const val CORNER_DP = 24f
@@ -29,13 +30,13 @@ internal object SdMediaWidgetViews {
     private const val BAR_CHROME_DP = 168f
     private const val BAR_HEIGHT_DP = 36f
     private const val MAX_SURFACE_SIDE_PX = 720f
-    private const val BRAND_SP = 17f
+    /** Height of the SoundDrop wordmark beside the logo. */
+    private const val WORDMARK_DP = 16f
     private const val TITLE_SP = 17f
     private const val ARTIST_SP = 14f
     private const val WHITE = 0xFFFFFFFF.toInt()
     private const val BLACK = 0xFF000000.toInt()
 
-    private const val BRAND_VARIATION = "'wght' 700, 'wdth' 100, 'ROND' 100, 'opsz' 32"
     private const val TITLE_VARIATION = "'wght' 600, 'opsz' 18"
     private const val ARTIST_VARIATION = "'wght' 400, 'opsz' 14"
 
@@ -116,17 +117,13 @@ internal object SdMediaWidgetViews {
             }
         }
 
-        // Brand: the same logo + name as the app's top bar.
-        val appName = context.getString(R.string.app_name)
+        // Brand: the SoundDrop logo plus the wordmark, coloured with the widget's text colour.
         val textWidthPx = (max(80f, size.width - 2 * PADDING_DP - TILE_DP - TILE_MARGIN_DP) * density).roundToInt()
         views.setImageViewResource(R.id.sd_logo, R.drawable.ic_launcher_logo)
         views.setInt(R.id.sd_logo, "setColorFilter", style.logo)
         views.setImageViewBitmap(
             R.id.sd_brand_name,
-            SdTextBitmap.line(
-                context, appName, R.font.google_sans_flex, sp(BRAND_SP), sp(BRAND_SP), textWidthPx,
-                style.foreground, BRAND_VARIATION, -0.02f,
-            ),
+            SdTextBitmap.wordmark(context, (WORDMARK_DP * density).roundToInt(), style.foreground),
         )
 
         // Play/pause tile: rounded square while playing, circle otherwise (as in the KWGT).
@@ -146,7 +143,9 @@ internal object SdMediaWidgetViews {
         views.setInt(R.id.sd_prev, "setColorFilter", style.foreground)
         views.setInt(R.id.sd_next, "setColorFilter", style.foreground)
 
+        // Tapping anywhere opens SoundDrop; the buttons control the player when it is running.
         val open = WidgetActions.openAppPending(context)
+        views.setOnClickPendingIntent(R.id.sd_root, open)
         views.setOnClickPendingIntent(R.id.sd_brand, open)
 
         val title: String
@@ -154,12 +153,9 @@ internal object SdMediaWidgetViews {
         if (model.usable) {
             title = model.title.ifBlank { context.getString(R.string.sd_widget_unknown_track) }
             artist = model.artist.ifBlank { context.getString(R.string.sd_widget_unknown_artist) }
-        } else if (model.hasAccess) {
-            title = context.getString(R.string.sd_widget_nothing_playing)
-            artist = context.getString(R.string.sd_widget_tap_to_open)
         } else {
-            title = context.getString(R.string.sd_widget_allow_access)
-            artist = context.getString(R.string.sd_widget_allow_access_sub)
+            title = context.getString(R.string.sd_widget_idle_title)
+            artist = context.getString(R.string.sd_widget_idle_subtitle, context.getString(R.string.app_name))
         }
         views.setImageViewBitmap(
             R.id.sd_title,
@@ -179,10 +175,9 @@ internal object SdMediaWidgetViews {
         views.setContentDescription(R.id.sd_artist, artist)
 
         if (!model.usable) {
+            // Nothing playing: no controls, the whole widget just opens SoundDrop.
             views.setViewVisibility(R.id.sd_bottom, View.GONE)
-            val tap = if (model.hasAccess) open else WidgetActions.openAccessPending(context)
-            views.setOnClickPendingIntent(R.id.sd_root, tap)
-            views.setOnClickPendingIntent(R.id.sd_play, tap)
+            views.setOnClickPendingIntent(R.id.sd_play, open)
             return views
         }
 
@@ -205,10 +200,19 @@ internal object SdMediaWidgetViews {
             ),
         )
 
-        views.setOnClickPendingIntent(R.id.sd_root, open)
-        views.setOnClickPendingIntent(R.id.sd_play, WidgetActions.togglePending(context, SdMediaWidgetProvider::class.java))
-        views.setOnClickPendingIntent(R.id.sd_prev, WidgetActions.prevPending(context, SdMediaWidgetProvider::class.java))
-        views.setOnClickPendingIntent(R.id.sd_next, WidgetActions.nextPending(context, SdMediaWidgetProvider::class.java))
+        // Without a running player there is nothing to control, so the buttons open the app.
+        views.setOnClickPendingIntent(
+            R.id.sd_play,
+            if (model.controllable) WidgetActions.togglePending(context, SdMediaWidgetProvider::class.java) else open,
+        )
+        views.setOnClickPendingIntent(
+            R.id.sd_prev,
+            if (model.controllable) WidgetActions.prevPending(context, SdMediaWidgetProvider::class.java) else open,
+        )
+        views.setOnClickPendingIntent(
+            R.id.sd_next,
+            if (model.controllable) WidgetActions.nextPending(context, SdMediaWidgetProvider::class.java) else open,
+        )
         return views
     }
 

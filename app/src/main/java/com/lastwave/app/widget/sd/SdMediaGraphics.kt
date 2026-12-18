@@ -9,6 +9,7 @@ import android.graphics.RadialGradient
 import android.graphics.Rect
 import android.graphics.RectF
 import android.graphics.Shader
+import android.util.LruCache
 import androidx.core.graphics.ColorUtils
 import kotlin.math.max
 
@@ -30,17 +31,18 @@ internal object SdMediaGraphics {
     private const val DOT_RADIUS_DP = 5.5f
     private const val GLOW_RADIUS_DP = 13f
     private const val GLOW_ALPHA = 0x8C
+    /** Enough for a few widget sizes at once, never more. */
+    private const val SURFACE_CACHE_BYTES = 4 * 1024 * 1024
 
-    private val surfaceCache = object : LinkedHashMap<String, Bitmap>(8, 0.75f, true) {
-        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, Bitmap>?): Boolean =
-            size > 6
+    private val surfaceCache = object : LruCache<String, Bitmap>(SURFACE_CACHE_BYTES) {
+        override fun sizeOf(key: String, value: Bitmap): Int = value.allocationByteCount
     }
 
     /** Cover (centre-cropped) on a dark base with smooth rounded corners. No tint, no dim. */
     fun surface(art: SdMediaArt, widthPx: Int, heightPx: Int, radiusPx: Float): Bitmap =
         synchronized(surfaceCache) {
             val key = "${art.key}|$widthPx|$heightPx|${radiusPx.toInt()}"
-            surfaceCache[key] ?: drawSurface(art, widthPx, heightPx, radiusPx).also { surfaceCache[key] = it }
+            surfaceCache.get(key) ?: drawSurface(art, widthPx, heightPx, radiusPx).also { surfaceCache.put(key, it) }
         }
 
     private fun drawSurface(art: SdMediaArt, widthPx: Int, heightPx: Int, radiusPx: Float): Bitmap {

@@ -4,27 +4,23 @@ import android.content.Context
 import android.media.MediaMetadata
 import android.media.session.PlaybackState
 import android.os.SystemClock
-import com.lastwave.app.widget.WidgetActions
-import com.lastwave.app.widget.WidgetViews
+import com.lastwave.app.widget.WidgetSnapshot
 
 /**
- * Everything the SoundDrop Media widget needs for one render.
+ * Everything the SoundDrop widgets need for one render.
  *
- * Reads only existing LastWave state (no new storage): the persisted
- * [com.lastwave.app.widget.WidgetSnapshot] for title/artist/art/playing, and the live
- * MediaController (same one the classic widget uses) for position + duration.
+ * SoundDrop only: the saved snapshot is written solely by SoundDrop's own player, and position and
+ * duration come from SoundDrop's own media session. Nothing here looks at other media apps.
  */
 internal data class SdMediaModel(
-    /** A session exists and the widget is allowed to show it. */
+    /** SoundDrop has a track loaded. When false the widgets show the "play music" prompt. */
     val usable: Boolean,
-    /** Notification-listener access granted (needed to detect other media apps). */
-    val hasAccess: Boolean,
     val title: String,
     val artist: String,
-    val sourceApp: String,
-    val sourcePackage: String,
     val artPath: String?,
     val isPlaying: Boolean,
+    /** SoundDrop's player is running, so play/pause/skip can be sent to it. */
+    val controllable: Boolean,
     /** Current position in ms, or -1 when unknown. */
     val positionMs: Long,
     /** Track length in ms, or 0 when unknown. */
@@ -34,24 +30,32 @@ internal data class SdMediaModel(
 ) {
     companion object {
         fun read(context: Context): SdMediaModel {
-            val resolved = WidgetViews.resolve(context)
-            val snapshot = resolved.snapshot
+            val snapshot = WidgetSnapshot.read(context)
+            val ours = snapshot.sourcePackage.isBlank() || snapshot.sourcePackage == context.packageName
+            if (!snapshot.hasSession || !ours) {
+                return SdMediaModel(
+                    usable = false, title = "", artist = "", artPath = null, isPlaying = false,
+                    controllable = false, positionMs = -1L, durationMs = 0L, fraction = 0f,
+                )
+            }
 
+            val controller = SdOwnPlayer.controller(context)
             var durationMs = 0L
             var positionMs = -1L
-            runCatching {
-                val controller = WidgetActions.resolveController(context)
-                val duration = controller?.metadata?.getLong(MediaMetadata.METADATA_KEY_DURATION) ?: 0L
-                val state = controller?.playbackState
-                if (duration > 0L && state != null) {
-                    durationMs = duration
-                    val raw = if (state.state == PlaybackState.STATE_PLAYING) {
-                        val elapsed = SystemClock.elapsedRealtime() - state.lastPositionUpdateTime
-                        state.position + (elapsed * state.playbackSpeed).toLong()
-                    } else {
-                        state.position
+            if (controller != null) {
+                runCatching {
+                    val duration = controller.metadata?.getLong(MediaMetadata.METADATA_KEY_DURATION) ?: 0L
+                    val state = controller.playbackState
+                    if (duration > 0L && state != null) {
+                        durationMs = duration
+                        val raw = if (state.state == PlaybackState.STATE_PLAYING) {
+                            val elapsed = SystemClock.elapsedRealtime() - state.lastPositionUpdateTime
+                            state.position + (elapsed * state.playbackSpeed).toLong()
+                        } else {
+                            state.position
+                        }
+                        positionMs = raw.coerceIn(0L, duration)
                     }
-                    positionMs = raw.coerceIn(0L, duration)
                 }
             }
 
@@ -62,14 +66,12 @@ internal data class SdMediaModel(
             }
 
             return SdMediaModel(
-                usable = resolved.usableSession,
-                hasAccess = resolved.hasAccess,
+                usable = true,
                 title = snapshot.title,
                 artist = snapshot.artist,
-                sourceApp = snapshot.sourceApp,
-                sourcePackage = snapshot.sourcePackage,
                 artPath = snapshot.artPath,
                 isPlaying = snapshot.isPlaying,
+                controllable = controller != null,
                 positionMs = positionMs,
                 durationMs = durationMs,
                 fraction = fraction,

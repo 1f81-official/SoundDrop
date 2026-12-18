@@ -80,7 +80,7 @@ internal object SdMediaArtResolver {
         }
         if (key == cachedKey) return cachedValue
 
-        val raw = memory ?: runCatching { BitmapFactory.decodeFile(artPath) }.getOrNull() ?: return NONE
+        val raw = memory ?: decodeSampled(artPath.orEmpty()) ?: return NONE
         val soft = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O &&
             raw.config == Bitmap.Config.HARDWARE
         ) {
@@ -105,6 +105,16 @@ internal object SdMediaArtResolver {
         cachedValue = result
         return result
     }
+
+    /** Decodes at the smallest power-of-two reduction that still covers [MAX_SIDE_PX]. */
+    private fun decodeSampled(path: String): Bitmap? = runCatching {
+        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        BitmapFactory.decodeFile(path, bounds)
+        val longest = max(bounds.outWidth, bounds.outHeight)
+        var sample = 1
+        while (longest / (sample * 2) >= MAX_SIDE_PX) sample *= 2
+        BitmapFactory.decodeFile(path, BitmapFactory.Options().apply { inSampleSize = sample })
+    }.getOrNull()
 
     private fun averageLuminance(small: Bitmap): Float {
         val pixels = IntArray(small.width * small.height)

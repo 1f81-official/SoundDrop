@@ -6,17 +6,16 @@
     <string name="sd_widget_media_description">Cover-art player. Text, icons and logo take the cover\'s colour</string>
     <string name="sd_widget_media_normal_name">SoundDrop Media · Normal</string>
     <string name="sd_widget_media_normal_description">Cover-art player. White text and logo on dark covers, black on light covers</string>
-    <string name="sd_widget_nothing_playing">Nothing playing</string>
-    <string name="sd_widget_tap_to_open">Tap to play something</string>
-    <string name="sd_widget_allow_access">Allow music access</string>
-    <string name="sd_widget_allow_access_sub">Tap to detect every media app</string>
-    <string name="sd_widget_unknown_track">Unknown track</string>
-    <string name="sd_widget_unknown_artist">Unknown artist</string>
-    <string name="sd_widget_no_time">--:--</string>
     <string name="sd_widget_nothing_dark_name">Nothing Media · Dark</string>
     <string name="sd_widget_nothing_dark_description">Dot-matrix media pill with a cut-out play button. Always dark</string>
     <string name="sd_widget_nothing_light_name">Nothing Media · Light</string>
     <string name="sd_widget_nothing_light_description">Dot-matrix media pill with a cut-out play button. Always light</string>
     <string name="sd_widget_nothing_system_name">Nothing Media · System</string>
     <string name="sd_widget_nothing_system_description">Dot-matrix media pill with a cut-out play button. Follows the system theme</string>
+    <!-- Shown when SoundDrop has nothing playing; tapping the widget opens SoundDrop. -->
+    <string name="sd_widget_idle_title">Play music</string>
+    <string name="sd_widget_idle_subtitle">on %1$s</string>
+    <string name="sd_widget_unknown_track">Unknown track</string>
+    <string name="sd_widget_unknown_artist">Unknown artist</string>
+    <string name="sd_widget_no_time">--:--</string>
 </resources>
