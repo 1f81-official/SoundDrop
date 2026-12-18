@@ -13,27 +13,44 @@ import com.lastwave.app.R
 import com.lastwave.app.widget.WidgetActions
 import java.util.Locale
 import kotlin.math.max
+import kotlin.math.min
 import kotlin.math.roundToInt
+import kotlin.math.sqrt
 
 /**
- * Builds the SoundDrop Media widgets with the same RemoteViews technique as the other widgets:
- * one layout, bitmaps for what RemoteViews cannot draw (card surface, progress line, wordmark,
- * custom-font text) and a size map on Android 12+. [SdMediaMode] changes the layer over the cover
- * and the colours. SoundDrop only: with nothing playing the widget invites you to play music.
+ * Builds the Chroma / Mono Player widgets with the same RemoteViews technique as the other widgets:
+ * one layout, bitmaps for what RemoteViews cannot draw (card surface, progress line, brand, tile,
+ * icons, custom-font text) and a size map on Android 12+. [SdMediaMode] changes the layer over the
+ * cover and the colours. SoundDrop only: with nothing playing the widget invites you to play music.
+ *
+ * Responsive: every element is sized from one factor [scaleFor] derived from the widget's size
+ * (1.0 at a 4x2 widget), so a bigger widget gets proportionally bigger padding, logo, text, tile,
+ * icons and progress line rather than the same small content floating in a large card.
  */
 internal object SdMediaWidgetViews {
+    /** The 4x2 widget the design is drawn for, in dp. */
+    private const val BASE_WIDTH_DP = 300f
+    private const val BASE_HEIGHT_DP = 120f
+    private const val MIN_SCALE = 0.85f
+    private const val MAX_SCALE = 1.8f
+    /** Text grows more slowly than the rest, so long titles still fit on a narrow, tall widget. */
+    private const val MAX_TEXT_SCALE = 1.6f
+
+    // Design sizes in dp at scale 1.
     private const val CORNER_DP = 24f
     private const val PADDING_DP = 10f
-    private const val TILE_DP = 38f
-    private const val TILE_MARGIN_DP = 8f
-    /** Padding (2 x 10) + position label 40 + prev 32 + next 32 + duration 40 + margins 4. */
-    private const val BAR_CHROME_DP = 168f
-    private const val BAR_HEIGHT_DP = 36f
-    private const val MAX_SURFACE_SIDE_PX = 720f
-    /** Height of the SoundDrop wordmark beside the logo. */
+    private const val LOGO_DP = 28f
     private const val WORDMARK_DP = 16f
+    private const val TILE_DP = 38f
+    private const val TILE_GAP_DP = 8f
+    private const val ICON_DP = 32f
+    private const val BAR_HEIGHT_DP = 36f
+    private const val TIME_SP = 12f
     private const val TITLE_SP = 17f
     private const val ARTIST_SP = 14f
+    private const val TIME_MIN_WIDTH_DP = 36f
+
+    private const val MAX_SURFACE_SIDE_PX = 720f
     private const val WHITE = 0xFFFFFFFF.toInt()
     private const val BLACK = 0xFF000000.toInt()
 
@@ -43,6 +60,10 @@ internal object SdMediaWidgetViews {
     fun isNight(context: Context): Boolean =
         (context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
             Configuration.UI_MODE_NIGHT_YES
+
+    /** One factor for the whole widget: the geometric mean of how much wider and taller it is than 4x2. */
+    private fun scaleFor(size: SizeF): Float =
+        sqrt((size.width / BASE_WIDTH_DP) * (size.height / BASE_HEIGHT_DP)).coerceIn(MIN_SCALE, MAX_SCALE)
 
     fun build(context: Context, appWidgetId: Int, model: SdMediaModel, mode: SdMediaMode): RemoteViews {
         val art = if (model.usable) SdMediaArtResolver.resolve(model.artPath) else SdMediaArtResolver.none()
@@ -62,7 +83,7 @@ internal object SdMediaWidgetViews {
         fun dimension(key: String, fallback: Float): Float =
             options.getInt(key).takeIf { it > 0 }?.toFloat() ?: fallback
         val portrait = SizeF(
-            dimension(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 300f),
+            dimension(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, BASE_WIDTH_DP),
             dimension(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 150f),
         )
         val landscape = SizeF(
@@ -87,23 +108,28 @@ internal object SdMediaWidgetViews {
         val density = metrics.density
         val style = SdMediaStyle.of(mode, art, isNight(context))
         val playing = model.usable && model.isPlaying
-        fun sp(value: Float) = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP, value, metrics)
+
+        val k = scaleFor(size)
+        val kt = min(k, MAX_TEXT_SCALE)
+        /** dp at scale 1 -> pixels for this widget. */
+        fun px(dp: Float) = max(1, (dp * k * density).roundToInt())
+        fun sp(value: Float) = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP, value * kt, metrics)
 
         // Card surface: the cover with smooth rounded corners, capped for RemoteViews memory.
-        val scale = minOf(1f, MAX_SURFACE_SIDE_PX / max(size.width * density, size.height * density))
+        val surfaceScale = minOf(1f, MAX_SURFACE_SIDE_PX / max(size.width * density, size.height * density))
         views.setImageViewBitmap(
             R.id.sd_bg,
             SdMediaGraphics.surface(
                 art = art,
-                widthPx = max(1, (size.width * density * scale).roundToInt()),
-                heightPx = max(1, (size.height * density * scale).roundToInt()),
-                radiusPx = CORNER_DP * density * scale,
+                widthPx = max(1, (size.width * density * surfaceScale).roundToInt()),
+                heightPx = max(1, (size.height * density * surfaceScale).roundToInt()),
+                radiusPx = CORNER_DP * density * surfaceScale,
             ),
         )
 
         // Layer over the cover.
-        //  Normal : theme-aware black layer from resources (strong in dark theme, light in light theme).
-        //  Dynamic: black over a dark cover, white over a light cover.
+        //  Mono   : theme-aware black layer from resources (strong in dark theme, light in light theme).
+        //  Chroma : black over a dark cover, white over a light cover.
         when (mode) {
             SdMediaMode.NORMAL -> views.setImageViewResource(R.id.sd_overlay, R.drawable.sd_widget_overlay_normal)
             SdMediaMode.DYNAMIC -> {
@@ -117,31 +143,37 @@ internal object SdMediaWidgetViews {
             }
         }
 
-        // Brand: the SoundDrop logo plus the wordmark, coloured with the widget's text colour.
-        val textWidthPx = (max(80f, size.width - 2 * PADDING_DP - TILE_DP - TILE_MARGIN_DP) * density).roundToInt()
-        views.setImageViewResource(R.id.sd_logo, R.drawable.ic_launcher_logo)
-        views.setInt(R.id.sd_logo, "setColorFilter", style.logo)
+        val pad = px(PADDING_DP)
+        views.setViewPadding(R.id.sd_content, pad, pad, pad, pad)
+
+        // Brand: the SoundDrop logo plus the wordmark, drawn as one image.
         views.setImageViewBitmap(
-            R.id.sd_brand_name,
-            SdTextBitmap.wordmark(context, (WORDMARK_DP * density).roundToInt(), style.foreground),
+            R.id.sd_brand,
+            SdTextBitmap.brandLine(
+                context = context,
+                logoPx = px(LOGO_DP),
+                wordmarkHeightPx = px(WORDMARK_DP),
+                wordmarkColor = style.foreground,
+                logoTint = style.logo,
+            ),
         )
 
-        // Play/pause tile: rounded square while playing, circle otherwise (as in the KWGT).
-        views.setImageViewResource(
-            R.id.sd_play_bg,
-            if (playing) R.drawable.sd_widget_shape_tile_square else R.drawable.sd_widget_shape_circle,
+        // Play/pause tile and the skip icons, sized with the widget.
+        views.setImageViewBitmap(
+            R.id.sd_play,
+            SdMediaIcons.playTile(context, px(TILE_DP), px(TILE_GAP_DP), playing, style.fill, style.onFill),
         )
-        views.setInt(R.id.sd_play_bg, "setColorFilter", style.fill)
-        views.setImageViewResource(
-            R.id.sd_play_icon,
-            if (playing) R.drawable.ic_widget_pause else R.drawable.ic_widget_play,
+        views.setImageViewBitmap(
+            R.id.sd_prev, SdMediaIcons.icon(context, R.drawable.ic_widget_skip_previous, px(ICON_DP), style.foreground),
         )
-        views.setInt(R.id.sd_play_icon, "setColorFilter", style.onFill)
+        views.setImageViewBitmap(
+            R.id.sd_next, SdMediaIcons.icon(context, R.drawable.ic_widget_skip_next, px(ICON_DP), style.foreground),
+        )
 
         views.setTextColor(R.id.sd_position, style.secondary)
         views.setTextColor(R.id.sd_duration, style.secondary)
-        views.setInt(R.id.sd_prev, "setColorFilter", style.foreground)
-        views.setInt(R.id.sd_next, "setColorFilter", style.foreground)
+        views.setTextViewTextSize(R.id.sd_position, TypedValue.COMPLEX_UNIT_SP, TIME_SP * kt)
+        views.setTextViewTextSize(R.id.sd_duration, TypedValue.COMPLEX_UNIT_SP, TIME_SP * kt)
 
         // Tapping anywhere opens SoundDrop; the buttons control the player when it is running.
         val open = WidgetActions.openAppPending(context)
@@ -157,6 +189,7 @@ internal object SdMediaWidgetViews {
             title = context.getString(R.string.sd_widget_idle_title)
             artist = context.getString(R.string.sd_widget_idle_subtitle, context.getString(R.string.app_name))
         }
+        val textWidthPx = (max(80f, size.width - 2f * PADDING_DP * k - (TILE_DP + TILE_GAP_DP) * k) * density).roundToInt()
         views.setImageViewBitmap(
             R.id.sd_title,
             SdTextBitmap.line(
@@ -175,7 +208,7 @@ internal object SdMediaWidgetViews {
         views.setContentDescription(R.id.sd_artist, artist)
 
         if (!model.usable) {
-            // Nothing playing: no controls, the whole widget just opens SoundDrop.
+            // Nothing playing: no progress row, the whole widget just opens SoundDrop.
             views.setViewVisibility(R.id.sd_bottom, View.GONE)
             views.setOnClickPendingIntent(R.id.sd_play, open)
             return views
@@ -187,15 +220,17 @@ internal object SdMediaWidgetViews {
         views.setChronometer(R.id.sd_position, SystemClock.elapsedRealtime() - position, null, playing)
         views.setTextViewText(R.id.sd_duration, formatTime(context, model.durationMs))
 
-        // Minimal progress line: medium track, played line, glowing dot.
-        val barWidthDp = max(60f, size.width - BAR_CHROME_DP)
+        // Minimal progress line: medium track, played line, glowing dot. Its width is what is left
+        // of the row after the padding, the two time labels and the two skip icons.
+        val timeWidthDp = max(TIME_MIN_WIDTH_DP, 31f * kt)
+        val barWidthDp = max(60f, size.width - 2f * PADDING_DP * k - 2f * timeWidthDp - 2f * ICON_DP * k - 4f)
         views.setImageViewBitmap(
             R.id.sd_progress,
             SdMediaGraphics.progressBar(
                 widthPx = (barWidthDp * density).roundToInt(),
-                heightPx = (BAR_HEIGHT_DP * density).roundToInt(),
+                heightPx = px(BAR_HEIGHT_DP),
                 fraction = model.fraction,
-                density = density,
+                density = density * k,
                 colors = style.bar,
             ),
         )

@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- SoundDrop Media widget (modelled on the "Material3 Expanded Media Player" KWGT design).
-     Only RemoteViews-safe classes, and no text shadows. Layers, bottom to top:
+<!-- Chroma / Mono Player (modelled on the "Material3 Expanded Media Player" KWGT design).
+     Only RemoteViews-safe classes and no text shadows. Layers, bottom to top:
        sd_bg      cover (or dark base), drawn by SdMediaGraphics
-       sd_overlay black/white layer over the cover (theme-aware for Normal, per-cover for Dynamic)
-       content    logo + name, title/artist, play tile, waveform row
-     Custom-font text (name, title, artist) is drawn into bitmaps by SdTextBitmap, because widget
-     layouts cannot load font resources. Only the two time labels are real TextViews. -->
+       sd_overlay black/white layer over the cover (theme-aware for Mono, per-cover for Chroma)
+       sd_content brand, title/artist, play tile, progress row
+
+     Everything inside sd_content is an image sized at runtime from the widget size (SdMediaWidgetViews
+     scales padding, logo, text, tile, icons and the progress line together), so a large widget keeps
+     the same proportions as a 4x2 one. Custom-font text is drawn into bitmaps by SdTextBitmap because
+     widget layouts cannot load font resources; only the two time labels are real TextViews. -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/sd_root"
     android:layout_width="match_parent"
@@ -28,37 +31,21 @@
         android:src="@drawable/sd_widget_overlay_normal" />
 
     <LinearLayout
+        android:id="@+id/sd_content"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
         android:padding="10dp">
 
-        <!-- Top row: SoundDrop logo + name, same logo as the app's top bar -->
-        <LinearLayout
+        <!-- Top: SoundDrop logo + wordmark in one image -->
+        <ImageView
             android:id="@+id/sd_brand"
             android:layout_width="wrap_content"
-            android:layout_height="28dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/app_name"
+            android:scaleType="fitStart" />
 
-            <ImageView
-                android:id="@+id/sd_logo"
-                android:layout_width="28dp"
-                android:layout_height="28dp"
-                android:contentDescription="@null"
-                android:scaleType="fitCenter"
-                android:src="@drawable/ic_launcher_logo" />
-
-            <ImageView
-                android:id="@+id/sd_brand_name"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="2dp"
-                android:contentDescription="@string/app_name"
-                android:scaleType="fitStart" />
-        </LinearLayout>
-
-        <!-- Middle row: title / artist (left) and play-pause tile (right) -->
+        <!-- Middle: title / artist (left) and play-pause tile (right) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="0dp"
@@ -88,63 +75,45 @@
                     android:scaleType="fitStart" />
             </LinearLayout>
 
-            <FrameLayout
+            <ImageView
                 android:id="@+id/sd_play"
-                android:layout_width="38dp"
-                android:layout_height="38dp"
-                android:layout_marginStart="8dp">
-
-                <ImageView
-                    android:id="@+id/sd_play_bg"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:contentDescription="@null"
-                    android:scaleType="fitXY"
-                    android:src="@drawable/sd_widget_shape_tile_square" />
-
-                <ImageView
-                    android:id="@+id/sd_play_icon"
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:layout_gravity="center"
-                    android:contentDescription="@string/desc_play_pause"
-                    android:scaleType="fitCenter"
-                    android:src="@drawable/ic_widget_play" />
-            </FrameLayout>
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/desc_play_pause"
+                android:scaleType="fitCenter" />
         </LinearLayout>
 
-        <!-- Bottom row: position, previous, progress line, next, duration -->
+        <!-- Bottom: position, previous, progress line, next, duration -->
         <LinearLayout
             android:id="@+id/sd_bottom"
             android:layout_width="match_parent"
-            android:layout_height="36dp"
+            android:layout_height="wrap_content"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
             <Chronometer
                 android:id="@+id/sd_position"
-                android:layout_width="40dp"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
                 android:gravity="start|center_vertical"
                 android:includeFontPadding="false"
                 android:maxLines="1"
+                android:minWidth="36dp"
                 android:textColor="#9AFFFFFF"
                 android:textSize="12sp" />
 
             <ImageView
                 android:id="@+id/sd_prev"
-                android:layout_width="32dp"
-                android:layout_height="32dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 android:contentDescription="@string/desc_previous"
-                android:padding="5dp"
-                android:scaleType="fitCenter"
-                android:src="@drawable/ic_widget_skip_previous" />
+                android:scaleType="fitCenter" />
 
             <ImageView
                 android:id="@+id/sd_progress"
                 android:layout_width="0dp"
-                android:layout_height="36dp"
+                android:layout_height="wrap_content"
                 android:layout_marginHorizontal="2dp"
                 android:layout_weight="1"
                 android:contentDescription="@null"
@@ -152,21 +121,20 @@
 
             <ImageView
                 android:id="@+id/sd_next"
-                android:layout_width="32dp"
-                android:layout_height="32dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 android:contentDescription="@string/desc_next"
-                android:padding="5dp"
-                android:scaleType="fitCenter"
-                android:src="@drawable/ic_widget_skip_next" />
+                android:scaleType="fitCenter" />
 
             <TextView
                 android:id="@+id/sd_duration"
-                android:layout_width="40dp"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="sans-serif-medium"
                 android:gravity="end|center_vertical"
                 android:includeFontPadding="false"
                 android:maxLines="1"
+                android:minWidth="36dp"
                 android:text="@string/sd_widget_no_time"
                 android:textColor="#9AFFFFFF"
                 android:textSize="12sp" />
