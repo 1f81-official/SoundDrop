@@ -5,7 +5,7 @@ import kotlin.math.min
 
 /** Which of the two SoundDrop Media widgets a placed widget is. */
 internal enum class SdMediaMode {
-    /** Text, icons, waveform and logo take tones of the cover colour. */
+    /** Text, icons, progress line and logo take tones of the cover colour. */
     DYNAMIC,
 
     /** Neutral: white on dark, black on a bright cover in light theme. */
@@ -24,14 +24,15 @@ internal class SdMediaStyle(
     val onFill: Int,
     /** SoundDrop logo. */
     val logo: Int,
-    /** Colours of the waveform progress bar. */
-    val wave: SdWaveColors,
+    /** Progress line colours. */
+    val bar: SdBarColors,
 ) {
     companion object {
         private const val WHITE = 0xFFFFFFFF.toInt()
         private const val INK = 0xFF111114.toInt()
+        private const val TRACK_ALPHA = 0x4D
 
-        /** Dark card layer over the cover (Dynamic: dark cover) / over a light cover (white layer). */
+        /** Dynamic: black layer over a dark cover, white layer over a light cover. */
         const val DYNAMIC_DARK_LAYER_ALPHA = 0x80
         const val DYNAMIC_LIGHT_LAYER_ALPHA = 0x8C
 
@@ -51,7 +52,7 @@ internal class SdMediaStyle(
                         fill = fg,
                         onFill = if (darkText) WHITE else INK,
                         logo = fg,
-                        wave = SdWaveColors(primary = fg, secondary = fg, inactive = alpha(fg, 0x38)),
+                        bar = SdBarColors(fill = fg, track = alpha(fg, TRACK_ALPHA)),
                     )
                 }
                 SdMediaMode.DYNAMIC -> {
@@ -66,11 +67,7 @@ internal class SdMediaStyle(
                             fill = fill,
                             onFill = palette.tone(min(palette.saturation, 0.50f), 0.94f),
                             logo = fill,
-                            wave = SdWaveColors(
-                                primary = palette.tone(min(palette.saturation, 0.90f), 0.32f),
-                                secondary = palette.tone(min(palette.saturation, 0.80f), 0.40f),
-                                inactive = alpha(fg, 0x38),
-                            ),
+                            bar = SdBarColors(fill = fill, track = alpha(fg, TRACK_ALPHA)),
                         )
                     } else {
                         // Black layer over a dark cover: light tones of the cover hue.
@@ -81,11 +78,7 @@ internal class SdMediaStyle(
                             fill = palette.accent,
                             onFill = palette.onAccent,
                             logo = palette.accent,
-                            wave = SdWaveColors(
-                                primary = palette.tone(min(palette.saturation, 0.90f), 0.72f),
-                                secondary = palette.tone(min(palette.saturation, 0.80f), 0.64f),
-                                inactive = alpha(fg, 0x38),
-                            ),
+                            bar = SdBarColors(fill = palette.accent, track = alpha(fg, TRACK_ALPHA)),
                         )
                     }
                 }

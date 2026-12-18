@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Nothing Media widget (modelled on the "Nothing Media Player 2" KWGT).
-     Left: pill with grayscale circular cover, SoundDrop logo + wordmark, title (Ndot 57) and
-     artist (NType 82). Right: separate circle button with a dot-matrix play/pause cut-out.
-     Text is drawn into bitmaps by SdTextBitmap because widget layouts cannot load font resources.
-     Title and artist each have a "day" and a "night" image; the alpha dimens in values /
-     values-night show only the one matching the system theme, so the System widget follows the
-     theme without re-rendering. Pill and button colours are theme resources too. -->
+     Left: pill with grayscale circular cover, SoundDrop logo + wordmark (image, brand accent),
+     title (Ndot 57) and artist (NType 82). Right: separate circle button with a dot-matrix
+     play/pause cut-out. Colours default to theme resources (values / values-night), so the
+     "System" widget follows the device theme; the fixed Dark and Light widgets override them at
+     runtime. No text shadows. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/sd_n_root"
     android:layout_width="match_parent"
@@ -60,49 +59,31 @@
                     android:contentDescription="@string/app_name"
                     android:scaleType="fitStart" />
 
-                <FrameLayout
-                    android:layout_width="wrap_content"
+                <TextView
+                    android:id="@+id/sd_n_title"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="3dp">
+                    android:layout_marginTop="3dp"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/ndot57_regular"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:text="@string/sd_widget_nothing_playing"
+                    android:textColor="@color/sd_nothing_fg"
+                    android:textSize="13sp" />
 
-                    <ImageView
-                        android:id="@+id/sd_n_title_day"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:alpha="@dimen/sd_n_alpha_day"
-                        android:contentDescription="@null"
-                        android:scaleType="fitStart" />
-
-                    <ImageView
-                        android:id="@+id/sd_n_title_night"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:alpha="@dimen/sd_n_alpha_night"
-                        android:contentDescription="@null"
-                        android:scaleType="fitStart" />
-                </FrameLayout>
-
-                <FrameLayout
-                    android:layout_width="wrap_content"
+                <TextView
+                    android:id="@+id/sd_n_artist"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="1dp">
-
-                    <ImageView
-                        android:id="@+id/sd_n_artist_day"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:alpha="@dimen/sd_n_alpha_day"
-                        android:contentDescription="@null"
-                        android:scaleType="fitStart" />
-
-                    <ImageView
-                        android:id="@+id/sd_n_artist_night"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:alpha="@dimen/sd_n_alpha_night"
-                        android:contentDescription="@null"
-                        android:scaleType="fitStart" />
-                </FrameLayout>
+                    android:layout_marginTop="1dp"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/ntype82_regular"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:text="@string/sd_widget_tap_to_open"
+                    android:textColor="@color/sd_nothing_secondary"
+                    android:textSize="11sp" />
             </LinearLayout>
         </LinearLayout>
     </FrameLayout>

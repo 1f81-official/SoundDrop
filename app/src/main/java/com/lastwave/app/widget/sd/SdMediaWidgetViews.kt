@@ -17,7 +17,7 @@ import kotlin.math.roundToInt
 
 /**
  * Builds the SoundDrop Media widgets with the same RemoteViews technique as the other widgets:
- * one layout, bitmaps for what RemoteViews cannot draw (card surface, waveform, custom-font text)
+ * one layout, bitmaps for what RemoteViews cannot draw (card surface, progress line, custom-font text)
  * and a size map on Android 12+. [SdMediaMode] changes the layer over the cover and the colours.
  */
 internal object SdMediaWidgetViews {
@@ -29,8 +29,6 @@ internal object SdMediaWidgetViews {
     private const val BAR_CHROME_DP = 168f
     private const val BAR_HEIGHT_DP = 36f
     private const val MAX_SURFACE_SIDE_PX = 720f
-    private const val WAVE_PERIOD_MS = 30_000L
-    private const val TWO_PI = 6.2831855f
     private const val BRAND_SP = 17f
     private const val TITLE_SP = 17f
     private const val ARTIST_SP = 14f
@@ -194,19 +192,16 @@ internal object SdMediaWidgetViews {
         views.setChronometer(R.id.sd_position, SystemClock.elapsedRealtime() - position, null, playing)
         views.setTextViewText(R.id.sd_duration, formatTime(context, model.durationMs))
 
-        // Waveform progress bar, drawn like the app's WaveformSlider.
+        // Minimal progress line: medium track, played line, glowing dot.
         val barWidthDp = max(60f, size.width - BAR_CHROME_DP)
-        val phase = (System.currentTimeMillis() % WAVE_PERIOD_MS).toFloat() / WAVE_PERIOD_MS * TWO_PI
         views.setImageViewBitmap(
             R.id.sd_progress,
-            SdMediaGraphics.waveform(
+            SdMediaGraphics.progressBar(
                 widthPx = (barWidthDp * density).roundToInt(),
                 heightPx = (BAR_HEIGHT_DP * density).roundToInt(),
                 fraction = model.fraction,
-                playing = playing,
-                phase = phase,
                 density = density,
-                colors = style.wave,
+                colors = style.bar,
             ),
         )
 

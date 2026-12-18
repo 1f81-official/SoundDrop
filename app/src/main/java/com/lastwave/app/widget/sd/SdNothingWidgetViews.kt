@@ -21,17 +21,15 @@ internal enum class SdNothingMode {
     /** Always light (white pill, #1B1B1D text). */
     LIGHT,
 
-    /** Follows the device theme through theme-aware resources; nothing is overridden. */
+    /** Follows the device theme through theme-aware colour resources; nothing is overridden. */
     SYSTEM,
 }
 
 /**
  * Builds the Nothing Media widgets with the same RemoteViews technique as the other widgets:
- * one layout, bitmaps for what RemoteViews cannot draw (circular grayscale cover and all
- * custom-font text) and a size map on Android 12+.
- *
- * Title and artist are drawn twice, in the light-theme and dark-theme ink; the layout's theme
- * aware alpha shows the right one, so System mode needs no re-render when the theme flips.
+ * one layout, bitmaps for what RemoteViews cannot draw (circular grayscale cover, SoundDrop logo
+ * and wordmark) and a size map on Android 12+. Title (Ndot 57) and artist (NType 82) are real
+ * TextViews; the layout's colours are theme resources that DARK and LIGHT override.
  */
 internal object SdNothingWidgetViews {
     private const val BASE_HEIGHT_DP = 70f
@@ -101,19 +99,17 @@ internal object SdNothingWidgetViews {
             SdNothingMode.SYSTEM -> null
         }
         if (surface != null) {
+            val foreground = if (mode == SdNothingMode.DARK) WHITE else INK
             views.setInt(R.id.sd_n_pill_bg, "setColorFilter", surface)
+            views.setTextColor(R.id.sd_n_title, foreground)
+            views.setTextColor(R.id.sd_n_artist, ColorUtils.setAlphaComponent(foreground, SECONDARY_ALPHA))
         }
 
-        // Ink for the light theme ("day") and the dark theme ("night").
-        val dayInk = if (mode == SdNothingMode.DARK) WHITE else INK
-        val nightInk = if (mode == SdNothingMode.LIGHT) INK else WHITE
-
-        // Layout maths, in dp: text column = pill minus cover, paddings and gaps.
+        // Text scales with the widget so it stays proportional like the KWGT.
         val scale = min(size.height / BASE_HEIGHT_DP, size.width / BASE_WIDTH_DP).coerceIn(0.8f, 1.8f)
+        views.setTextViewTextSize(R.id.sd_n_title, TypedValue.COMPLEX_UNIT_SP, TITLE_SP * scale)
+        views.setTextViewTextSize(R.id.sd_n_artist, TypedValue.COMPLEX_UNIT_SP, ARTIST_SP * scale)
         val buttonDp = max(40f, size.height - 4f)
-        val pillDp = size.width - 4f - 6f - buttonDp
-        val coverDp = max(24f, size.height - 4f - 12f)
-        val textWidthPx = (max(40f, pillDp - 6f - coverDp - 12f - 14f) * density).roundToInt()
 
         val appName = context.getString(R.string.app_name)
         val open = WidgetActions.openAppPending(context)
@@ -133,6 +129,8 @@ internal object SdNothingWidgetViews {
             WidgetActions.openAccessPending(context)
         }
         val pillTap = if (model.usable || model.hasAccess) open else WidgetActions.openAccessPending(context)
+        views.setTextViewText(R.id.sd_n_title, label(title))
+        views.setTextViewText(R.id.sd_n_artist, label(artist))
 
         // SoundDrop logo + wordmark in the brand accent, in place of the source app's name.
         views.setImageViewBitmap(
@@ -149,26 +147,6 @@ internal object SdNothingWidgetViews {
                 logoTint = ACCENT,
             ),
         )
-
-        // Title in Ndot 57, artist in NType 82 Regular, both uppercase like the KWGT.
-        val titleText = label(title)
-        val artistText = label(artist)
-        fun titleImage(color: Int) = SdTextBitmap.line(
-            context, titleText, R.font.ndot57_regular, sp(TITLE_SP * scale), sp(8f), textWidthPx, color,
-        )
-        fun artistImage(color: Int) = SdTextBitmap.line(
-            context, artistText, R.font.ntype82_regular, sp(ARTIST_SP * scale), sp(8f), textWidthPx, color,
-        )
-        views.setImageViewBitmap(R.id.sd_n_title_day, titleImage(dayInk))
-        views.setImageViewBitmap(R.id.sd_n_title_night, titleImage(nightInk))
-        views.setImageViewBitmap(
-            R.id.sd_n_artist_day, artistImage(ColorUtils.setAlphaComponent(dayInk, SECONDARY_ALPHA)),
-        )
-        views.setImageViewBitmap(
-            R.id.sd_n_artist_night, artistImage(ColorUtils.setAlphaComponent(nightInk, SECONDARY_ALPHA)),
-        )
-        views.setContentDescription(R.id.sd_n_title_day, title)
-        views.setContentDescription(R.id.sd_n_artist_day, artist)
 
         // Cover: grayscale circle sized from the widget height.
         val coverPx = (size.height * 0.8f * density).roundToInt().coerceIn(48, 240)

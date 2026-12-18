@@ -113,7 +113,7 @@
             </FrameLayout>
         </LinearLayout>
 
-        <!-- Bottom row: position, previous, waveform progress, next, duration -->
+        <!-- Bottom row: position, previous, progress line, next, duration -->
         <LinearLayout
             android:id="@+id/sd_bottom"
             android:layout_width="match_parent"
