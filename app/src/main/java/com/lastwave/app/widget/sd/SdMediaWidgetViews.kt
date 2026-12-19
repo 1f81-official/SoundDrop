@@ -19,13 +19,19 @@ import kotlin.math.sqrt
 
 /**
  * Builds the Chroma / Mono Player widgets with the same RemoteViews technique as the other widgets:
- * one layout, bitmaps for what RemoteViews cannot draw (card surface, progress line, brand, tile,
- * icons, custom-font text) and a size map on Android 12+. [SdMediaMode] changes the layer over the
- * cover and the colours. SoundDrop only: with nothing playing the widget invites you to play music.
+ * one layout, bitmaps for what RemoteViews cannot draw (card surface, brand, tile, icons,
+ * custom-font text) and a size map on Android 12+. [SdMediaMode] changes the layer over the cover
+ * and the colours. SoundDrop only: with nothing playing the widget invites you to play music.
+ *
+ * Two payloads:
+ *  - [build]: the heavy one (cover, text, tile, ...). Sent only when the track, play state, seek
+ *    target of the artwork, colours or size change.
+ *  - [buildTick]: the light one (progress level + chronometer anchor, a few dozen bytes). Sent while
+ *    playing and the screen is on. It carries no bitmap at all.
  *
  * Responsive: every element is sized from one factor [scaleFor] derived from the widget's size
- * (1.0 at a 4x2 widget), so a bigger widget gets proportionally bigger padding, logo, text, tile,
- * icons and progress line rather than the same small content floating in a large card.
+ * (1.0 at a 4x2 widget), so a bigger widget gets proportionally bigger padding, logo, text, tile
+ * and icons rather than the same small content floating in a large card.
  */
 internal object SdMediaWidgetViews {
     /** The 4x2 widget the design is drawn for, in dp. */
@@ -35,20 +41,20 @@ internal object SdMediaWidgetViews {
     private const val MAX_SCALE = 1.8f
     /** Text grows more slowly than the rest, so long titles still fit on a narrow, tall widget. */
     private const val MAX_TEXT_SCALE = 1.6f
+    /** ImageView level range; the progress drawable's played part scales over this range. */
+    private const val LEVEL_MAX = 10_000
 
     // Design sizes in dp at scale 1.
     private const val CORNER_DP = 24f
     private const val PADDING_DP = 10f
-    private const val LOGO_DP = 28f
-    private const val WORDMARK_DP = 16f
+    private const val LOGO_DP = 22f
+    private const val WORDMARK_DP = 12.5f
     private const val TILE_DP = 38f
     private const val TILE_GAP_DP = 8f
     private const val ICON_DP = 32f
-    private const val BAR_HEIGHT_DP = 36f
     private const val TIME_SP = 12f
     private const val TITLE_SP = 17f
     private const val ARTIST_SP = 14f
-    private const val TIME_MIN_WIDTH_DP = 36f
 
     private const val MAX_SURFACE_SIDE_PX = 720f
     private const val WHITE = 0xFFFFFFFF.toInt()
@@ -60,6 +66,21 @@ internal object SdMediaWidgetViews {
     fun isNight(context: Context): Boolean =
         (context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
             Configuration.UI_MODE_NIGHT_YES
+
+    /** Progress as the drawable's level (0..10000). */
+    fun progressLevel(fraction: Float): Int = (fraction.coerceIn(0f, 1f) * LEVEL_MAX).roundToInt()
+
+    /**
+     * The light payload for a progress tick. The chronometer is re-anchored to the player's real
+     * position (elapsedRealtime minus position), so any drift a launcher introduced snaps back.
+     */
+    fun buildTick(context: Context, model: SdMediaModel): RemoteViews {
+        val views = RemoteViews(context.packageName, R.layout.sd_widget_media_player)
+        views.setInt(R.id.sd_progress, "setImageLevel", progressLevel(model.fraction))
+        val position = max(0L, model.positionMs)
+        views.setChronometer(R.id.sd_position, SystemClock.elapsedRealtime() - position, null, model.isPlaying)
+        return views
+    }
 
     /** One factor for the whole widget: the geometric mean of how much wider and taller it is than 4x2. */
     private fun scaleFor(size: SizeF): Float =
@@ -214,26 +235,16 @@ internal object SdMediaWidgetViews {
             return views
         }
 
-        // Live position without a timer: a Chronometer re-based on the playback position.
+        // Position and duration. The chronometer runs by itself between ticks.
         views.setViewVisibility(R.id.sd_bottom, View.VISIBLE)
         val position = max(0L, model.positionMs)
         views.setChronometer(R.id.sd_position, SystemClock.elapsedRealtime() - position, null, playing)
         views.setTextViewText(R.id.sd_duration, formatTime(context, model.durationMs))
 
-        // Minimal progress line: medium track, played line, glowing dot. Its width is what is left
-        // of the row after the padding, the two time labels and the two skip icons.
-        val timeWidthDp = max(TIME_MIN_WIDTH_DP, 31f * kt)
-        val barWidthDp = max(60f, size.width - 2f * PADDING_DP * k - 2f * timeWidthDp - 2f * ICON_DP * k - 4f)
-        views.setImageViewBitmap(
-            R.id.sd_progress,
-            SdMediaGraphics.progressBar(
-                widthPx = (barWidthDp * density).roundToInt(),
-                heightPx = px(BAR_HEIGHT_DP),
-                fraction = model.fraction,
-                density = density * k,
-                colors = style.bar,
-            ),
-        )
+        // Progress line: a drawable tinted with the style colour and driven by its level, so it
+        // costs no bitmap here and only an integer on every tick.
+        views.setInt(R.id.sd_progress, "setColorFilter", style.bar.fill)
+        views.setInt(R.id.sd_progress, "setImageLevel", progressLevel(model.fraction))
 
         // Without a running player there is nothing to control, so the buttons open the app.
         views.setOnClickPendingIntent(

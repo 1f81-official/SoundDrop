@@ -117,7 +117,8 @@
                 android:layout_marginHorizontal="2dp"
                 android:layout_weight="1"
                 android:contentDescription="@null"
-                android:scaleType="fitXY" />
+                android:scaleType="fitXY"
+                android:src="@drawable/sd_widget_progress" />
 
             <ImageView
                 android:id="@+id/sd_next"

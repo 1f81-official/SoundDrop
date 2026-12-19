@@ -65,6 +65,13 @@ internal object SdMediaArtResolver {
 
     fun none(): SdMediaArt = NONE
 
+    /** Drops the decoded cover (about 1 MB). It is decoded again the next time it is needed. */
+    @Synchronized
+    fun clear() {
+        cachedKey = null
+        cachedValue = NONE
+    }
+
     /** Prefers the in-memory cover the player already holds, falls back to the saved file. */
     @Synchronized
     fun resolve(artPath: String?): SdMediaArt {

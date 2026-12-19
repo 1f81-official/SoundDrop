@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Progress line for the Chroma / Mono players: medium track, played line, dot with a soft glow.
+
+     It is a plain drawable, not a bitmap: the played part is a ScaleDrawable whose width follows the
+     ImageView level (0..10000), so a progress tick is just setImageLevel(int) and nothing is redrawn
+     or re-sent besides that integer. The layers are white; the widget tints the whole drawable with
+     setColorFilter, so the track (30 % alpha), line, glow and dot all take the style's colour.
+
+     The dot and glow sit at the right edge of the played part, which is the playhead. 7dp of inset
+     on both sides keeps the dot fully inside the view at 0 % and 100 %. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="7dp"
+    android:insetRight="7dp">
+    <layer-list>
+        <!-- Unplayed track -->
+        <item
+            android:height="4dp"
+            android:gravity="fill_horizontal|center_vertical">
+            <shape android:shape="rectangle">
+                <solid android:color="#4DFFFFFF" />
+                <corners android:radius="2dp" />
+            </shape>
+        </item>
+
+        <!-- Played part: grows with the level -->
+        <item>
+            <scale
+                android:scaleGravity="left"
+                android:scaleWidth="100%">
+                <layer-list>
+                    <item
+                        android:height="4dp"
+                        android:gravity="fill_horizontal|center_vertical">
+                        <shape android:shape="rectangle">
+                            <solid android:color="#FFFFFFFF" />
+                            <corners android:radius="2dp" />
+                        </shape>
+                    </item>
+                    <item
+                        android:width="26dp"
+                        android:height="26dp"
+                        android:end="-13dp"
+                        android:gravity="end|center_vertical">
+                        <shape android:shape="oval">
+                            <gradient
+                                android:centerColor="#40FFFFFF"
+                                android:endColor="#00FFFFFF"
+                                android:gradientRadius="13dp"
+                                android:startColor="#8CFFFFFF"
+                                android:type="radial" />
+                        </shape>
+                    </item>
+                    <item
+                        android:width="11dp"
+                        android:height="11dp"
+                        android:end="-5.5dp"
+                        android:gravity="end|center_vertical">
+                        <shape android:shape="oval">
+                            <solid android:color="#FFFFFFFF" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </scale>
+        </item>
+    </layer-list>
+</inset>
