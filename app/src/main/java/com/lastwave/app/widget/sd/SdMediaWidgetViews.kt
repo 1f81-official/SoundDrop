@@ -47,8 +47,8 @@ internal object SdMediaWidgetViews {
     // Design sizes in dp at scale 1.
     private const val CORNER_DP = 24f
     private const val PADDING_DP = 10f
-    private const val LOGO_DP = 22f
-    private const val WORDMARK_DP = 12.5f
+    private const val LOGO_DP = 19f
+    private const val WORDMARK_DP = 11f
     private const val TILE_DP = 38f
     private const val TILE_GAP_DP = 8f
     private const val ICON_DP = 32f

@@ -161,6 +161,7 @@ internal object SdNothingWidgetViews {
                 wordmarkHeightPx = (WORDMARK_DP * scale * density).roundToInt(),
                 wordmarkColor = ACCENT,
                 logoTint = ACCENT,
+                trimLogoInset = true,
             ),
         )
 

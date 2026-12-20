@@ -30,6 +30,8 @@ import kotlin.math.roundToInt
 internal object SdTextBitmap {
     /** Width / height of sd_wordmark.xml (1616 x 304 viewport). */
     private const val WORDMARK_ASPECT = 1616f / 304f
+    /** Empty margin left of the logo graphic inside its box (20.5 of 108 viewport units). */
+    private const val LOGO_LEFT_INSET = 0.19f
     private const val CACHE_BYTES = 384 * 1024
 
     private val typefaces = HashMap<Int, Typeface>()
@@ -120,13 +122,17 @@ internal object SdTextBitmap {
         wordmarkHeightPx: Int,
         wordmarkColor: Int,
         logoTint: Int?,
+        trimLogoInset: Boolean = false,
     ): Bitmap {
-        val key = "brand|$logoPx|$wordmarkHeightPx|$wordmarkColor|$logoTint"
+        val key = "brand|$logoPx|$wordmarkHeightPx|$wordmarkColor|$logoTint|$trimLogoInset"
         synchronized(cache) { cache.get(key)?.let { return it } }
 
         val word = wordmark(context, wordmarkHeightPx, wordmarkColor)
         val gap = (logoPx * 0.02f).roundToInt()
-        val width = max(1, logoPx + gap + word.width)
+        // With [trimLogoInset] the logo's empty left margin is cut off, so the visible mark starts
+        // exactly at the left edge and lines up with whatever text sits below it.
+        val trim = if (trimLogoInset) (logoPx * LOGO_LEFT_INSET).roundToInt() else 0
+        val width = max(1, logoPx - trim + gap + word.width)
         val height = max(1, max(logoPx, word.height))
         val bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(bitmap)
@@ -134,10 +140,10 @@ internal object SdTextBitmap {
         ContextCompat.getDrawable(context, R.drawable.ic_launcher_logo)?.mutate()?.let { logo ->
             if (logoTint != null) logo.setTint(logoTint)
             val top = (height - logoPx) / 2
-            logo.setBounds(0, top, logoPx, top + logoPx)
+            logo.setBounds(-trim, top, logoPx - trim, top + logoPx)
             logo.draw(canvas)
         }
-        canvas.drawBitmap(word, (logoPx + gap).toFloat(), (height - word.height) / 2f, null)
+        canvas.drawBitmap(word, (logoPx - trim + gap).toFloat(), (height - word.height) / 2f, null)
         synchronized(cache) { cache.put(key, bitmap) }
         return bitmap
     }
