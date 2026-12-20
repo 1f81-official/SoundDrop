@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dot Matrix Colour picker preview: the Auto preview with the cover drawn in full colour. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:width="300dp"
+        android:height="76dp"
+        android:drawable="@drawable/sd_widget_nothing_system_preview" />
+    <item
+        android:width="300dp"
+        android:height="76dp">
+        <vector xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:aapt="http://schemas.android.com/aapt"
+            android:width="300dp"
+            android:height="76dp"
+            android:viewportWidth="300"
+            android:viewportHeight="76">
+            <path android:pathData="M10,38a28,28 0 1,0 56,0a28,28 0 1,0 -56,0Z">
+                <aapt:attr name="android:fillColor">
+                    <gradient android:type="linear" android:startX="12" android:startY="12" android:endX="64" android:endY="64">
+                        <item android:color="#FF4A3AA8" android:offset="0" />
+                        <item android:color="#FFD9437F" android:offset="0.55" />
+                        <item android:color="#FFF4A15D" android:offset="1" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+            <path android:fillColor="#33000000" android:pathData="M29,38a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" />
+            <path android:fillColor="#FF1B1B1D" android:pathData="M35.8,38a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0Z" />
+        </vector>
+    </item>
+</layer-list>

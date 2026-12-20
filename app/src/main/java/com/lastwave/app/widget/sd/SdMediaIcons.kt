@@ -27,6 +27,8 @@ internal object SdMediaIcons {
         override fun sizeOf(key: String, value: Bitmap): Int = value.allocationByteCount
     }
 
+    fun clearCache() = cache.evictAll()
+
     /** A square [sizePx] bitmap with the vector [res] tinted [color] and a small inset. */
     fun icon(context: Context, @DrawableRes res: Int, sizePx: Int, color: Int): Bitmap {
         val size = max(1, sizePx)

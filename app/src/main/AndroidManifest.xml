@@ -471,6 +471,17 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/sd_nothing_widget_system_info" />
         </receiver>
+        <receiver
+            android:name=".widget.sd.SdNothingColorWidgetProvider"
+            android:exported="false"
+            android:label="@string/sd_widget_nothing_color_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sd_nothing_widget_color_info" />
+        </receiver>
 
         <!-- Attaches the SoundDrop widget refresh listener at process start (no data, not exported) -->
         <provider

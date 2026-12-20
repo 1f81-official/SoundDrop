@@ -57,7 +57,13 @@ internal object SdNothingWidgetViews {
     private const val TITLE_SP = 13f
     private const val ARTIST_SP = 11f
 
-    fun build(context: Context, appWidgetId: Int, model: SdMediaModel, mode: SdNothingMode): RemoteViews {
+    fun build(
+        context: Context,
+        appWidgetId: Int,
+        model: SdMediaModel,
+        mode: SdNothingMode,
+        grayscale: Boolean = true,
+    ): RemoteViews {
         val art = if (model.usable) SdMediaArtResolver.resolve(model.artPath) else SdMediaArtResolver.none()
         val options = AppWidgetManager.getInstance(context).getAppWidgetOptions(appWidgetId)
 
@@ -68,7 +74,7 @@ internal object SdNothingWidgetViews {
                 ?.take(4)
                 .orEmpty()
             if (sizes.isNotEmpty()) {
-                return RemoteViews(sizes.associateWith { buildSize(context, model, art, mode, it) })
+                return RemoteViews(sizes.associateWith { buildSize(context, model, art, mode, grayscale, it) })
             }
         }
 
@@ -83,8 +89,8 @@ internal object SdNothingWidgetViews {
             dimension(AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, portrait.height),
         )
         return RemoteViews(
-            buildSize(context, model, art, mode, landscape),
-            buildSize(context, model, art, mode, portrait),
+            buildSize(context, model, art, mode, grayscale, landscape),
+            buildSize(context, model, art, mode, grayscale, portrait),
         )
     }
 
@@ -93,6 +99,7 @@ internal object SdNothingWidgetViews {
         model: SdMediaModel,
         art: SdMediaArt,
         mode: SdNothingMode,
+        grayscale: Boolean,
         size: SizeF,
     ): RemoteViews {
         val views = RemoteViews(context.packageName, R.layout.sd_widget_nothing_player)
@@ -180,7 +187,7 @@ internal object SdNothingWidgetViews {
 
         // Cover: grayscale circle matching the pill height.
         val coverPx = (coverDp * density).roundToInt().coerceIn(48, 320)
-        views.setImageViewBitmap(R.id.sd_n_cover, SdNothingGraphics.cover(art, coverPx))
+        views.setImageViewBitmap(R.id.sd_n_cover, SdNothingGraphics.cover(art, coverPx, grayscale))
 
         // Dot-matrix play/pause cut-out button.
         views.setImageViewResource(

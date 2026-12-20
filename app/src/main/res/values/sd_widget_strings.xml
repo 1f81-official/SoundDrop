@@ -15,6 +15,8 @@
     <string name="sd_widget_nothing_light_description">Dot-matrix type, a grayscale cover and a cut-out play button. Always light.</string>
     <string name="sd_widget_nothing_system_name">Dot Matrix · Auto</string>
     <string name="sd_widget_nothing_system_description">Dot-matrix type, a grayscale cover and a cut-out play button. Follows your system theme.</string>
+    <string name="sd_widget_nothing_color_name">Dot Matrix · Colour</string>
+    <string name="sd_widget_nothing_color_description">Dot-matrix type and a cut-out play button, with your album cover in full colour. Follows your system theme.</string>
 
     <!-- Shown when SoundDrop has nothing playing; tapping the widget opens SoundDrop. -->
     <string name="sd_widget_idle_title">Play music</string>

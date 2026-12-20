@@ -38,6 +38,8 @@ internal object SdTextBitmap {
         override fun sizeOf(key: String, value: Bitmap): Int = value.allocationByteCount
     }
 
+    fun clearCache() = cache.evictAll()
+
     private fun fontFor(context: Context, @FontRes fontRes: Int): Typeface =
         synchronized(typefaces) {
             typefaces.getOrPut(fontRes) {
