@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">اختر شعار الشاشة الرئيسية &amp; الشعار داخل التطبيق</string>
     <string name="app_icon_default">الافتراضي</string>
     <string name="app_icon_default_sub">الأصلي: بنفسجي كهربائي ولمسة لافندر</string>
-    <string name="app_icon_desktop">بريزم</string>
-    <string name="app_icon_desktop_sub">تدرج بريزم مع شعار أبيض</string>
+    <string name="app_icon_desktop">بالس</string>
+    <string name="app_icon_desktop_sub">شعار نقطي من بالس على خلفية سوداء</string>
     <string name="app_icon_white">بيرل</string>
     <string name="app_icon_white_sub">بيرل أبيض مع شعار أسود</string>
     <string name="app_icon_black">فويد</string>
