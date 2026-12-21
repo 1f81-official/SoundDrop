@@ -105,8 +105,8 @@
     <string name="settings_app_icon_sub">আপনার হোম স্ক্রীন এবং ইন-অ্যাপ লোগো বেছে নিন</string>
     <string name="app_icon_default">ডিফল্ট</string>
     <string name="app_icon_default_sub">আসল ইলেকট্রিক ভায়োলেট ও ল্যাভেন্ডার অ্যাকসেন্ট</string>
-    <string name="app_icon_desktop">প্রিজম</string>
-    <string name="app_icon_desktop_sub">সাদা লোগো সহ প্রিজম গ্রেডিয়েন্ট</string>
+    <string name="app_icon_desktop">পালস</string>
+    <string name="app_icon_desktop_sub">কালো ব্যাকগ্রাউন্ডে পালস ডট-ম্যাট্রিক্স লোগো</string>
     <string name="app_icon_white">পার্ল</string>
     <string name="app_icon_white_sub">কালো লোগো সহ পার্ল সাদা</string>
     <string name="app_icon_black">ভয়েড</string>
