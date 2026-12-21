@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">لوگوی صفحه اصلی &amp; درون‌برنامه‌ای خود را انتخاب کنید</string>
     <string name="app_icon_default">پیش‌فرض</string>
     <string name="app_icon_default_sub">اصلی: بنفش الکتریکی با تأکید اسطوخودوس</string>
-    <string name="app_icon_desktop">پریزم</string>
-    <string name="app_icon_desktop_sub">گرادیان پریزم با لوگوی سفید</string>
+    <string name="app_icon_desktop">پالس</string>
+    <string name="app_icon_desktop_sub">لوگوی نقطه‌ای پالس روی زمینه مشکی</string>
     <string name="app_icon_white">پرل</string>
     <string name="app_icon_white_sub">پرل سفید با لوگوی مشکی</string>
     <string name="app_icon_black">وید</string>

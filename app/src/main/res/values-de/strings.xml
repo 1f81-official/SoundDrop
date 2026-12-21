@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Wählen Sie Ihr Startbildschirm &amp; In-App Logo</string>
     <string name="app_icon_default">Standard</string>
     <string name="app_icon_default_sub">Original Elektrisches Violett &amp; Lavendel-Akzent</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Prism-Verlauf mit weißem Logo</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Pulse Punktmatrix-Logo auf Schwarz</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Pearl Weiß mit schwarzem Logo</string>
     <string name="app_icon_black">Void</string>

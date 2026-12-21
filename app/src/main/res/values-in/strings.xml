@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">\"Pilih untuk logo di beranda &amp;\"</string>
     <string name="app_icon_default">\"Default\"</string>
     <string name="app_icon_default_sub">Asli Violet Elektrik &amp; Aksen Lavender</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Gradasi Prism dengan logo putih</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logo matriks titik Pulse di atas hitam</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Pearl putih dengan logo hitam</string>
     <string name="app_icon_black">Void</string>

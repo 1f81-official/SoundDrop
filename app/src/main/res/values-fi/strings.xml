@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Valitse aloitusnäyttösi &amp; sovelluksen sisäinen logo</string>
     <string name="app_icon_default">Oletus</string>
     <string name="app_icon_default_sub">Alkuperäinen Sähköinen violetti &amp; laventeli-aksentti</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Prism-liukuväri valkoisella logolla</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Pulse pistematriisilogo mustalla</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Pearl-valkoinen mustalla logolla</string>
     <string name="app_icon_black">Void</string>
