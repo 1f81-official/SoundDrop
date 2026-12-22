@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Played part of the progress capsule: the same stripes, revealed from the left by the ImageView
+     level (0..10000). A progress tick is just setImageLevel(int); no bitmap is created or sent.
+     The ImageView tints it with the SoundDrop accent. -->
+<clip xmlns:android="http://schemas.android.com/apk/res/android"
+    android:clipOrientation="horizontal"
+    android:drawable="@drawable/sd_deck_stripes"
+    android:gravity="left" />

@@ -5,15 +5,17 @@ import android.content.Context
 import android.os.Build
 import android.util.SizeF
 import android.util.TypedValue
+import android.view.View
 import android.widget.RemoteViews
 import androidx.core.graphics.ColorUtils
 import com.lastwave.app.R
 import com.lastwave.app.widget.WidgetActions
+import java.util.Locale
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
 
-/** Which of the three Dot Matrix widgets a placed widget is. */
+/** Which theme a Dot Matrix / Dot Deck widget uses. */
 internal enum class SdNothingMode {
     /** Always dark (#1B1B1D pill, white text). */
     DARK,
@@ -26,36 +28,50 @@ internal enum class SdNothingMode {
 }
 
 /**
- * Builds the Dot Matrix widgets with the same RemoteViews technique as the other widgets: one
- * layout, bitmaps for what RemoteViews cannot draw (circular grayscale cover, logo + wordmark and
- * the Ndot / NType text) and a size map on Android 12+.
+ * Builds the Dot Matrix widgets and, with [deck] set, the Dot Deck widgets (the same widget plus a
+ * row with previous, next and a striped progress capsule). Same RemoteViews technique as the other
+ * widgets: one layout, bitmaps for what RemoteViews cannot draw (circular cover, logo + wordmark,
+ * Ndot / NType text) and a size map on Android 12+.
  *
  * Title and artist are drawn twice, in the light-theme and dark-theme ink; the layout's theme-aware
  * alpha shows the right one, so System mode needs no re-render when the theme flips.
  *
- * Proportions: the pill and the button share one row height ([ROW_BASE_DP] at 4x1). On a taller or
- * wider widget the row grows with it but never beyond [ROW_MAX_WIDTH_FRACTION] of the width, so the
- * button never squeezes the pill, and everything inside scales with the row.
+ * Proportions: the pill and the button share one row height. On a taller or wider widget the row
+ * grows with it but never beyond a fraction of the width, so the button never squeezes the pill.
+ *
+ * Deck payloads: [build] is the heavy one (sent when something visible changes); [buildDeckTick] is
+ * the light one (progress level + elapsed-time mask) sent while playing.
  */
 internal object SdNothingWidgetViews {
     private const val ROW_BASE_DP = 66f
     private const val BASE_WIDTH_DP = 300f
     private const val BASE_HEIGHT_DP = 70f
+    private const val DECK_BASE_HEIGHT_DP = 150f
     private const val ROW_MAX_WIDTH_FRACTION = 0.32f
+    private const val DECK_ROW_MAX_WIDTH_FRACTION = 0.28f
+    /** Control row height as a share of the widget height, and its cap as a share of the width. */
+    private const val DECK_BOTTOM_HEIGHT_FRACTION = 0.42f
+    private const val DECK_BOTTOM_WIDTH_FRACTION = 0.22f
+    private const val DECK_BOTTOM_FALLBACK_DP = 56f
+    private const val DECK_GAP_DP = 6f
     /** The KWGT cuts title and artist at 20 characters before adding the ellipsis. */
     private const val MAX_CHARS = 20
     private const val DARK_SURFACE = 0xFF1B1B1D.toInt()
     private const val LIGHT_SURFACE = 0xFFFFFFFF.toInt()
     private const val INK = 0xFF1B1B1D.toInt()
     private const val WHITE = 0xFFFFFFFF.toInt()
-    /** SoundDrop brand accent, used for the logo and the wordmark. */
+    /** SoundDrop brand accent, used for the logo, the wordmark and the played progress. */
     private const val ACCENT = 0xFF866DFF.toInt()
+    private const val STRIPE_OFF_ON_WHITE = 0xFFD2D2D6.toInt()
+    private const val STRIPE_OFF_ON_DARK = 0xFF555559.toInt()
     private const val SECONDARY_ALPHA = 0x80
     /** Wordmark height and logo box beside it, before scaling. */
     private const val WORDMARK_DP = 12f
     private const val LOGO_DP = 22f
     private const val TITLE_SP = 13f
     private const val ARTIST_SP = 11f
+    /** Deck times are drawn at one fixed size so a tick matches the full update exactly. */
+    private const val DECK_TIME_SP = 11f
 
     fun build(
         context: Context,
@@ -63,6 +79,7 @@ internal object SdNothingWidgetViews {
         model: SdMediaModel,
         mode: SdNothingMode,
         grayscale: Boolean = true,
+        deck: Boolean = false,
     ): RemoteViews {
         val art = if (model.usable) SdMediaArtResolver.resolve(model.artPath) else SdMediaArtResolver.none()
         val options = AppWidgetManager.getInstance(context).getAppWidgetOptions(appWidgetId)
@@ -74,25 +91,41 @@ internal object SdNothingWidgetViews {
                 ?.take(4)
                 .orEmpty()
             if (sizes.isNotEmpty()) {
-                return RemoteViews(sizes.associateWith { buildSize(context, model, art, mode, grayscale, it) })
+                return RemoteViews(sizes.associateWith { buildSize(context, model, art, mode, grayscale, deck, it) })
             }
         }
 
         fun dimension(key: String, fallback: Float): Float =
             options.getInt(key).takeIf { it > 0 }?.toFloat() ?: fallback
+        val baseHeight = if (deck) DECK_BASE_HEIGHT_DP else BASE_HEIGHT_DP
         val portrait = SizeF(
             dimension(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, BASE_WIDTH_DP),
-            dimension(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, BASE_HEIGHT_DP),
+            dimension(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, baseHeight),
         )
         val landscape = SizeF(
             dimension(AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH, portrait.width),
             dimension(AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, portrait.height),
         )
         return RemoteViews(
-            buildSize(context, model, art, mode, grayscale, landscape),
-            buildSize(context, model, art, mode, grayscale, portrait),
+            buildSize(context, model, art, mode, grayscale, deck, landscape),
+            buildSize(context, model, art, mode, grayscale, deck, portrait),
         )
     }
+
+    /** The light payload for a Deck progress tick: the stripes' level and the elapsed time, no big bitmap. */
+    fun buildDeckTick(context: Context, model: SdMediaModel): RemoteViews {
+        val views = RemoteViews(context.packageName, R.layout.sd_widget_deck_player)
+        views.setInt(R.id.sd_d_on, "setImageLevel", SdMediaWidgetViews.progressLevel(model.fraction))
+        views.setImageViewBitmap(R.id.sd_d_time_now, timeMask(context, model.positionMs))
+        return views
+    }
+
+    private fun timeMask(context: Context, ms: Long) = SdTextBitmap.mask(
+        context,
+        clock(ms),
+        R.font.ndot57_regular,
+        TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP, DECK_TIME_SP, context.resources.displayMetrics),
+    )
 
     private fun buildSize(
         context: Context,
@@ -100,19 +133,31 @@ internal object SdNothingWidgetViews {
         art: SdMediaArt,
         mode: SdNothingMode,
         grayscale: Boolean,
+        deck: Boolean,
         size: SizeF,
     ): RemoteViews {
-        val views = RemoteViews(context.packageName, R.layout.sd_widget_nothing_player)
+        val views = RemoteViews(
+            context.packageName,
+            if (deck) R.layout.sd_widget_deck_player else R.layout.sd_widget_nothing_player,
+        )
         val metrics = context.resources.displayMetrics
         val density = metrics.density
         val playing = model.usable && model.isPlaying
         val canSizeRows = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+        val showControls = deck && model.usable
         fun sp(value: Float) = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP, value, metrics)
 
         // Row geometry (dp). Before Android 12 the layout cannot be resized per widget, so the pill
-        // fills the height and the button stays at its default width.
-        val rowDp = max(40f, min(size.height - 4f, size.width * ROW_MAX_WIDTH_FRACTION))
-        val pillHeightDp = if (canSizeRows) rowDp else max(40f, size.height - 4f)
+        // fills what is left and the buttons keep their default size.
+        val bottomDp = when {
+            !showControls -> 0f
+            canSizeRows -> max(40f, min((size.height - 4f) * DECK_BOTTOM_HEIGHT_FRACTION, size.width * DECK_BOTTOM_WIDTH_FRACTION))
+            else -> DECK_BOTTOM_FALLBACK_DP
+        }
+        val availableDp = size.height - 4f - if (showControls) bottomDp + DECK_GAP_DP else 0f
+        val maxFraction = if (deck) DECK_ROW_MAX_WIDTH_FRACTION else ROW_MAX_WIDTH_FRACTION
+        val rowDp = max(40f, min(availableDp, size.width * maxFraction))
+        val pillHeightDp = if (canSizeRows) rowDp else max(40f, availableDp)
         val buttonDp = if (canSizeRows) rowDp else ROW_BASE_DP
         if (canSizeRows) {
             views.setViewLayoutHeight(R.id.sd_n_pill, rowDp, TypedValue.COMPLEX_UNIT_DIP)
@@ -135,7 +180,7 @@ internal object SdNothingWidgetViews {
         val dayInk = if (mode == SdNothingMode.DARK) WHITE else INK
         val nightInk = if (mode == SdNothingMode.LIGHT) INK else WHITE
 
-        // Tapping anywhere opens SoundDrop; the button controls the player when it is running.
+        // Tapping anywhere opens SoundDrop; the buttons control the player when it is running.
         val open = WidgetActions.openAppPending(context)
         val title: String
         val artist: String
@@ -146,13 +191,10 @@ internal object SdNothingWidgetViews {
             title = context.getString(R.string.sd_widget_idle_title)
             artist = context.getString(R.string.sd_widget_idle_subtitle, context.getString(R.string.app_name))
         }
-        val buttonTap = if (model.usable && model.controllable) {
-            WidgetActions.togglePending(context, SdMediaWidgetProvider::class.java)
-        } else {
-            open
-        }
+        val control = model.usable && model.controllable
+        val buttonTap = if (control) WidgetActions.togglePending(context, SdMediaWidgetProvider::class.java) else open
 
-        // SoundDrop logo + wordmark in the brand accent.
+        // SoundDrop logo + wordmark in the brand accent, starting flush with the text below.
         views.setImageViewBitmap(
             R.id.sd_n_brand,
             SdTextBitmap.brandLine(
@@ -186,21 +228,89 @@ internal object SdNothingWidgetViews {
         views.setContentDescription(R.id.sd_n_title_day, title)
         views.setContentDescription(R.id.sd_n_artist_day, artist)
 
-        // Cover: grayscale circle matching the pill height.
+        // Cover: circle matching the pill height (grayscale unless this is a Colour widget).
         val coverPx = (coverDp * density).roundToInt().coerceIn(48, 320)
         views.setImageViewBitmap(R.id.sd_n_cover, SdNothingGraphics.cover(art, coverPx, grayscale))
 
-        // Dot-matrix play/pause cut-out button.
-        views.setImageViewResource(
-            R.id.sd_n_button_icon,
-            if (playing) R.drawable.sd_nothing_button_pause else R.drawable.sd_nothing_button_play,
-        )
-        if (surface != null) views.setInt(R.id.sd_n_button_icon, "setColorFilter", surface)
+        // Dot-matrix play/pause: a solid disc with filled dots (white on dark, ink on light).
+        views.setImageViewResource(R.id.sd_n_button_icon, if (playing) R.drawable.sd_dot_pause else R.drawable.sd_dot_play)
+        if (surface != null) {
+            views.setInt(R.id.sd_n_button_bg, "setColorFilter", surface)
+            views.setInt(R.id.sd_n_button_icon, "setColorFilter", dayInk)
+        }
 
         views.setOnClickPendingIntent(R.id.sd_n_root, open)
         views.setOnClickPendingIntent(R.id.sd_n_pill, open)
         views.setOnClickPendingIntent(R.id.sd_n_button, buttonTap)
+
+        if (deck) bindDeck(context, views, model, mode, bottomDp, canSizeRows, open, control)
         return views
+    }
+
+    /** The control row of the Deck widgets: previous, next and the striped progress capsule. */
+    private fun bindDeck(
+        context: Context,
+        views: RemoteViews,
+        model: SdMediaModel,
+        mode: SdNothingMode,
+        bottomDp: Float,
+        canSizeRows: Boolean,
+        open: android.app.PendingIntent,
+        control: Boolean,
+    ) {
+        // Nothing playing: the widget is just the top row, and tapping it opens SoundDrop.
+        views.setViewVisibility(R.id.sd_d_bottom, if (model.usable) View.VISIBLE else View.GONE)
+        if (!model.usable) return
+
+        if (canSizeRows) {
+            for (id in intArrayOf(R.id.sd_d_prev, R.id.sd_d_next)) {
+                views.setViewLayoutWidth(id, bottomDp, TypedValue.COMPLEX_UNIT_DIP)
+                views.setViewLayoutHeight(id, bottomDp, TypedValue.COMPLEX_UNIT_DIP)
+            }
+            views.setViewLayoutHeight(R.id.sd_d_capsule, bottomDp, TypedValue.COMPLEX_UNIT_DIP)
+        }
+
+        // The capsule is the opposite of the pill: white on a dark pill, dark on a white pill.
+        // Auto / Colour take these colours from theme resources, so only the fixed ones override.
+        if (mode != SdNothingMode.SYSTEM) {
+            val dark = mode == SdNothingMode.DARK
+            val surface = if (dark) DARK_SURFACE else LIGHT_SURFACE
+            views.setInt(R.id.sd_d_prev_bg, "setColorFilter", surface)
+            views.setInt(R.id.sd_d_next_bg, "setColorFilter", surface)
+            views.setInt(R.id.sd_d_capsule_bg, "setColorFilter", if (dark) LIGHT_SURFACE else DARK_SURFACE)
+            views.setInt(R.id.sd_d_off, "setColorFilter", if (dark) STRIPE_OFF_ON_WHITE else STRIPE_OFF_ON_DARK)
+            views.setInt(R.id.sd_d_time_total, "setColorFilter", if (dark) INK else WHITE)
+        }
+
+        // Elapsed time is a tick-updated mask tinted with the accent; the total never changes.
+        views.setImageViewBitmap(R.id.sd_d_time_total, timeMask(context, model.durationMs))
+        views.setImageViewBitmap(R.id.sd_d_time_now, timeMask(context, model.positionMs))
+        views.setInt(R.id.sd_d_on, "setImageLevel", SdMediaWidgetViews.progressLevel(model.fraction))
+
+        // Without a running player there is nothing to control, so the buttons open the app.
+        views.setOnClickPendingIntent(
+            R.id.sd_d_prev,
+            if (control) WidgetActions.prevPending(context, SdMediaWidgetProvider::class.java) else open,
+        )
+        views.setOnClickPendingIntent(
+            R.id.sd_d_next,
+            if (control) WidgetActions.nextPending(context, SdMediaWidgetProvider::class.java) else open,
+        )
+        views.setOnClickPendingIntent(R.id.sd_d_capsule, open)
+    }
+
+    /** m:ss for a track position, "--:--" when unknown. */
+    private fun clock(ms: Long): String {
+        if (ms < 0L) return "--:--"
+        val total = ms / 1000L
+        val hours = total / 3600L
+        val minutes = (total % 3600L) / 60L
+        val seconds = total % 60L
+        return if (hours > 0L) {
+            String.format(Locale.US, "%d:%02d:%02d", hours, minutes, seconds)
+        } else {
+            String.format(Locale.US, "%02d:%02d", minutes, seconds)
+        }
     }
 
     /** Uppercase, cut to [MAX_CHARS] characters plus an ellipsis, exactly like the KWGT. */

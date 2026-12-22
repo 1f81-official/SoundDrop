@@ -121,11 +121,19 @@
         android:layout_marginStart="6dp">
 
         <ImageView
+            android:id="@+id/sd_n_button_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:scaleType="fitCenter"
+            android:src="@drawable/sd_dot_button_bg" />
+
+        <ImageView
             android:id="@+id/sd_n_button_icon"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:contentDescription="@string/desc_play_pause"
             android:scaleType="fitCenter"
-            android:src="@drawable/sd_nothing_button_play" />
+            android:src="@drawable/sd_dot_play" />
     </FrameLayout>
 </LinearLayout>

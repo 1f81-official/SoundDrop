@@ -3,6 +3,7 @@ package com.lastwave.app.widget.sd
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Canvas
+import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Typeface
 import android.os.Build
@@ -91,6 +92,28 @@ internal object SdTextBitmap {
         val height = max(1, ceil(metrics.descent - metrics.ascent).toInt())
         val bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
         Canvas(bitmap).drawText(shown, 0f, -metrics.ascent, paint)
+        synchronized(cache) { cache.put(key, bitmap) }
+        return bitmap
+    }
+
+    /**
+     * [text] as an alpha-only mask (1 byte per pixel, a quarter of a normal bitmap). The view colours
+     * it with a tint or colour filter, so one mask serves every colour and theme.
+     */
+    fun mask(context: Context, text: String, @FontRes fontRes: Int, sizePx: Float): Bitmap {
+        val key = "mask|$text|$fontRes|${sizePx.toInt()}"
+        synchronized(cache) { cache.get(key)?.let { return it } }
+
+        val paint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.BLACK
+            typeface = fontFor(context, fontRes)
+            textSize = sizePx
+        }
+        val metrics = paint.fontMetrics
+        val width = max(1, ceil(paint.measureText(text)).toInt())
+        val height = max(1, ceil(metrics.descent - metrics.ascent).toInt())
+        val bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ALPHA_8)
+        Canvas(bitmap).drawText(text, 0f, -metrics.ascent, paint)
         synchronized(cache) { cache.put(key, bitmap) }
         return bitmap
     }
