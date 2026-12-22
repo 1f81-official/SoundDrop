@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Выберите свой главный экран &amp; логотип в приложении</string>
     <string name="app_icon_default">По умолчанию</string>
     <string name="app_icon_default_sub">Оригинал: электрик-фиолетовый и лавандовый акцент</string>
-    <string name="app_icon_desktop">Призм</string>
-    <string name="app_icon_desktop_sub">Градиент Призм с белым логотипом</string>
+    <string name="app_icon_desktop">Пульс</string>
+    <string name="app_icon_desktop_sub">Точечный логотип Пульс на чёрном</string>
     <string name="app_icon_white">Перл</string>
     <string name="app_icon_white_sub">Перл белый с чёрным логотипом</string>
     <string name="app_icon_black">Войд</string>

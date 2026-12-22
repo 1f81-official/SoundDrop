@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">בחירת סמל מסך הבית והלוגו באפליקציה</string>
     <string name="app_icon_default">ברירת מחדל</string>
     <string name="app_icon_default_sub">המקורי: סגול חשמלי ומבטא לבנדר</string>
-    <string name="app_icon_desktop">פריזם</string>
-    <string name="app_icon_desktop_sub">גרדיאנט פריזם עם לוגו לבן</string>
+    <string name="app_icon_desktop">פולס</string>
+    <string name="app_icon_desktop_sub">לוגו מטריצת נקודות פולס על שחור</string>
     <string name="app_icon_white">פרל</string>
     <string name="app_icon_white_sub">פרל לבן עם לוגו שחור</string>
     <string name="app_icon_black">וויד</string>

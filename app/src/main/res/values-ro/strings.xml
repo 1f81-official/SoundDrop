@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Alegeți ecranul de pornire &amp; logo-ul în aplicație</string>
     <string name="app_icon_default">Implicit</string>
     <string name="app_icon_default_sub">Original Violet electric și accent Lavandă</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Gradient Prism cu logo alb</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logo Pulse din puncte pe negru</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Alb Pearl cu logo negru</string>
     <string name="app_icon_black">Void</string>
