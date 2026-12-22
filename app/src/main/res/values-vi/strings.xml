@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Chọn logo trên màn hình chính &amp; trong ứng dụng</string>
     <string name="app_icon_default">Mặc định</string>
     <string name="app_icon_default_sub">Bản gốc Tím điện &amp; điểm nhấn Oải hương</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Chuyển sắc Prism với logo trắng</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logo ma trận điểm Pulse trên nền đen</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Pearl trắng với logo đen</string>
     <string name="app_icon_black">Void</string>
