@@ -482,6 +482,50 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/sd_nothing_widget_color_info" />
         </receiver>
+        <receiver
+            android:name=".widget.sd.SdDeckDarkWidgetProvider"
+            android:exported="false"
+            android:label="@string/sd_widget_deck_dark_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sd_deck_widget_dark_info" />
+        </receiver>
+        <receiver
+            android:name=".widget.sd.SdDeckLightWidgetProvider"
+            android:exported="false"
+            android:label="@string/sd_widget_deck_light_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sd_deck_widget_light_info" />
+        </receiver>
+        <receiver
+            android:name=".widget.sd.SdDeckSystemWidgetProvider"
+            android:exported="false"
+            android:label="@string/sd_widget_deck_system_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sd_deck_widget_system_info" />
+        </receiver>
+        <receiver
+            android:name=".widget.sd.SdDeckColorWidgetProvider"
+            android:exported="false"
+            android:label="@string/sd_widget_deck_color_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sd_deck_widget_color_info" />
+        </receiver>
 
         <!-- Attaches the SoundDrop widget refresh listener at process start (no data, not exported) -->
         <provider

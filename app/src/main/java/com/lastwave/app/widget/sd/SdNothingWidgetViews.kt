@@ -283,7 +283,10 @@ internal object SdNothingWidgetViews {
         }
 
         // Elapsed time is a tick-updated mask tinted with the accent; the total never changes.
-        views.setImageViewBitmap(R.id.sd_d_time_total, timeMask(context, model.durationMs))
+        views.setImageViewBitmap(
+            R.id.sd_d_time_total,
+            timeMask(context, if (model.durationMs > 0L) model.durationMs else -1L),
+        )
         views.setImageViewBitmap(R.id.sd_d_time_now, timeMask(context, model.positionMs))
         views.setInt(R.id.sd_d_on, "setImageLevel", SdMediaWidgetViews.progressLevel(model.fraction))
 

@@ -74,6 +74,10 @@ internal object SdMediaWidgetController {
         SdNothingLightWidgetProvider::class.java,
         SdNothingSystemWidgetProvider::class.java,
         SdNothingColorWidgetProvider::class.java,
+        SdDeckDarkWidgetProvider::class.java,
+        SdDeckLightWidgetProvider::class.java,
+        SdDeckSystemWidgetProvider::class.java,
+        SdDeckColorWidgetProvider::class.java,
     )
 
     /** Runs [block] on the shared background scope (one scope for all providers). */
@@ -171,8 +175,14 @@ internal object SdMediaWidgetController {
         val lightIds = idsOf(SdNothingLightWidgetProvider::class.java)
         val systemIds = idsOf(SdNothingSystemWidgetProvider::class.java)
         val colorIds = idsOf(SdNothingColorWidgetProvider::class.java)
+        val deckDarkIds = idsOf(SdDeckDarkWidgetProvider::class.java)
+        val deckLightIds = idsOf(SdDeckLightWidgetProvider::class.java)
+        val deckSystemIds = idsOf(SdDeckSystemWidgetProvider::class.java)
+        val deckColorIds = idsOf(SdDeckColorWidgetProvider::class.java)
+        val deckIds = deckDarkIds + deckLightIds + deckSystemIds + deckColorIds
 
-        val mediaPlaced = dynamicIds + normalIds
+        // Everything with a progress display gets light ticks: Chroma / Mono and the Decks.
+        val mediaPlaced = dynamicIds + normalIds + deckIds
         val placed = mediaPlaced + darkIds + lightIds + systemIds + colorIds
         if (placed.isEmpty()) {
             lastKeys.clear()
@@ -210,6 +220,12 @@ internal object SdMediaWidgetController {
                         in lightIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.LIGHT)
                         in systemIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.SYSTEM)
                         in colorIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.SYSTEM, grayscale = false)
+                        in deckDarkIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.DARK, deck = true)
+                        in deckLightIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.LIGHT, deck = true)
+                        in deckSystemIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.SYSTEM, deck = true)
+                        in deckColorIds -> SdNothingWidgetViews.build(
+                            app, id, model, SdNothingMode.SYSTEM, grayscale = false, deck = true,
+                        )
                         else -> SdMediaWidgetViews.build(app, id, model, SdMediaMode.DYNAMIC)
                     }
                     manager.updateAppWidget(id, views)
@@ -222,7 +238,12 @@ internal object SdMediaWidgetController {
             } else if (isMedia && model.usable && lastLevels[id] != level) {
                 // Only the progress moved: send the light payload (no bitmap).
                 val ticked = runCatching {
-                    manager.partiallyUpdateAppWidget(id, SdMediaWidgetViews.buildTick(app, model))
+                    val tick = if (id in deckIds) {
+                        SdNothingWidgetViews.buildDeckTick(app, model)
+                    } else {
+                        SdMediaWidgetViews.buildTick(app, model)
+                    }
+                    manager.partiallyUpdateAppWidget(id, tick)
                 }.isSuccess
                 if (ticked) lastLevels[id] = level else lastKeys.remove(id)
             }

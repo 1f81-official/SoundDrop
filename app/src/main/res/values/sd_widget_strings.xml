@@ -10,13 +10,23 @@
 
     <!-- Dot-matrix pill players (SdNothing*WidgetProvider) -->
     <string name="sd_widget_nothing_dark_name">Dot Matrix · Midnight</string>
-    <string name="sd_widget_nothing_dark_description">Dot-matrix type, a grayscale cover and a cut-out play button. Always dark.</string>
+    <string name="sd_widget_nothing_dark_description">Dot-matrix type, a grayscale cover and a dotted play button. Always dark.</string>
     <string name="sd_widget_nothing_light_name">Dot Matrix · Daylight</string>
-    <string name="sd_widget_nothing_light_description">Dot-matrix type, a grayscale cover and a cut-out play button. Always light.</string>
+    <string name="sd_widget_nothing_light_description">Dot-matrix type, a grayscale cover and a dotted play button. Always light.</string>
     <string name="sd_widget_nothing_system_name">Dot Matrix · Auto</string>
-    <string name="sd_widget_nothing_system_description">Dot-matrix type, a grayscale cover and a cut-out play button. Follows your system theme.</string>
+    <string name="sd_widget_nothing_system_description">Dot-matrix type, a grayscale cover and a dotted play button. Follows your system theme.</string>
     <string name="sd_widget_nothing_color_name">Dot Matrix · Colour</string>
-    <string name="sd_widget_nothing_color_description">Dot-matrix type and a cut-out play button, with your album cover in full colour. Follows your system theme.</string>
+    <string name="sd_widget_nothing_color_description">Dot-matrix type and a dotted play button, with your album cover in full colour. Follows your system theme.</string>
+
+    <!-- Dot Matrix with a control row (SdDeck*WidgetProvider) -->
+    <string name="sd_widget_deck_dark_name">Dot Deck · Midnight</string>
+    <string name="sd_widget_deck_dark_description">Dot Matrix with previous, next and a striped progress capsule. Always dark.</string>
+    <string name="sd_widget_deck_light_name">Dot Deck · Daylight</string>
+    <string name="sd_widget_deck_light_description">Dot Matrix with previous, next and a striped progress capsule. Always light.</string>
+    <string name="sd_widget_deck_system_name">Dot Deck · Auto</string>
+    <string name="sd_widget_deck_system_description">Dot Matrix with previous, next and a striped progress capsule. Follows your system theme.</string>
+    <string name="sd_widget_deck_color_name">Dot Deck · Colour</string>
+    <string name="sd_widget_deck_color_description">Dot Deck with your album cover in full colour. Follows your system theme.</string>
 
     <!-- Shown when SoundDrop has nothing playing; tapping the widget opens SoundDrop. -->
     <string name="sd_widget_idle_title">Play music</string>
