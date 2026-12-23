@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dot Deck · Auto picker preview: the Dot Matrix · Auto preview over the dark control row. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:width="300dp"
+        android:height="76dp"
+        android:drawable="@drawable/widget_preview_dot_matrix_auto" />
+    <item
+        android:top="84dp"
+        android:width="300dp"
+        android:height="64dp"
+        android:gravity="top|start"
+        android:drawable="@drawable/widget_preview_dot_deck_controls_dark" />
+</layer-list>
