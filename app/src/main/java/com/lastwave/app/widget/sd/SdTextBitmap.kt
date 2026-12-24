@@ -126,7 +126,7 @@ internal object SdTextBitmap {
 
         val width = max(1, (height * WORDMARK_ASPECT).roundToInt())
         val bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
-        ContextCompat.getDrawable(context, R.drawable.sd_wordmark)?.mutate()?.let { drawable ->
+        ContextCompat.getDrawable(context, R.drawable.ic_sounddrop_wordmark)?.mutate()?.let { drawable ->
             drawable.setTint(color)
             drawable.setBounds(0, 0, width, height)
             drawable.draw(Canvas(bitmap))
