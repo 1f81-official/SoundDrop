@@ -41,5 +41,9 @@
         android:width="64dp"
         android:height="12dp"
         android:gravity="top|start"
-        android:drawable="@drawable/sd_wordmark" />
+        android:drawable="@drawable/ic_sounddrop_wordmark" />
+    <item
+        android:width="300dp"
+        android:height="76dp"
+        android:drawable="@drawable/widget_preview_dot_matrix_button_light" />
 </layer-list>

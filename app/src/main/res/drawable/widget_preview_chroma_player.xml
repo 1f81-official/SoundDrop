@@ -74,5 +74,5 @@
         android:width="85dp"
         android:height="16dp"
         android:gravity="top|start"
-        android:drawable="@drawable/sd_wordmark" />
+        android:drawable="@drawable/ic_sounddrop_wordmark" />
 </layer-list>

@@ -4,7 +4,7 @@
     <item
         android:width="300dp"
         android:height="76dp"
-        android:drawable="@drawable/sd_widget_nothing_system_preview" />
+        android:drawable="@drawable/widget_preview_dot_matrix_auto" />
     <item
         android:width="300dp"
         android:height="76dp">
