@@ -124,25 +124,25 @@ jobs:
             task: :app:assembleRelease
             arguments: ''
             output: app/build/outputs/apk/release/app-release.apk
-            package: com.lastwave.app
+            package: com.sounddrop.music
             min_sdk: '29'
           - variant: universal-uncompressed
             task: :app:assembleRawRelease
             arguments: ''
             output: app/build/outputs/apk/rawRelease/app-rawRelease.apk
-            package: com.lastwave.app
+            package: com.sounddrop.music
             min_sdk: '29'
           - variant: android7
             task: :app:assembleRelease
             arguments: '-PminSdk=24'
             output: app/build/outputs/apk/release/app-release.apk
-            package: com.lastwave.app
+            package: com.sounddrop.music
             min_sdk: '24'
           - variant: tv
             task: :app:assembleRelease
             arguments: '-PandroidTv=true'
             output: app/build/outputs/apk/release/app-release.apk
-            package: com.lastwave.app
+            package: com.sounddrop.music
             min_sdk: '29'
           - variant: vivo-origin
             task: :app:assembleRelease
@@ -154,7 +154,7 @@ jobs:
             task: :wear:assembleRelease
             arguments: ''
             output: wear/build/outputs/apk/release/wear-release.apk
-            package: com.lastwave.app
+            package: com.sounddrop.music
             min_sdk: '30'
           - variant: wear-vivo-origin
             task: :wear:assembleRelease
