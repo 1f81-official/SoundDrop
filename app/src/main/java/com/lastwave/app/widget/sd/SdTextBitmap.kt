@@ -5,6 +5,7 @@ import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
+import android.graphics.Rect
 import android.graphics.Typeface
 import android.os.Build
 import android.text.TextPaint
@@ -16,6 +17,7 @@ import androidx.core.content.res.ResourcesCompat
 import com.lastwave.app.R
 import kotlin.math.ceil
 import kotlin.math.max
+import kotlin.math.min
 import kotlin.math.roundToInt
 
 /**
@@ -33,6 +35,9 @@ internal object SdTextBitmap {
     private const val WORDMARK_ASPECT = 1616f / 304f
     /** Empty margin left of the logo graphic inside its box (20.5 of 108 viewport units). */
     private const val LOGO_LEFT_INSET = 0.19f
+    /** Box kept around uppercase text when trimming, in ems. */
+    private const val CAP_HEIGHT_EM = 0.70f
+    private const val CAPS_DESCENT_EM = 0.19f
     private const val CACHE_BYTES = 384 * 1024
 
     private val typefaces = HashMap<Int, Typeface>()
@@ -64,8 +69,9 @@ internal object SdTextBitmap {
         color: Int,
         variation: String? = null,
         letterSpacingEm: Float = 0f,
+        trimToCaps: Boolean = false,
     ): Bitmap {
-        val key = "$text|$fontRes|${sizePx.toInt()}|${minSizePx.toInt()}|$maxWidthPx|$color|$variation|$letterSpacingEm"
+        val key = "$text|$fontRes|${sizePx.toInt()}|${minSizePx.toInt()}|$maxWidthPx|$color|$variation|$letterSpacingEm|$trimToCaps"
         synchronized(cache) { cache.get(key)?.let { return it } }
 
         val limit = max(1, maxWidthPx)
@@ -88,10 +94,19 @@ internal object SdTextBitmap {
         } else text
 
         val metrics = paint.fontMetrics
+        var ascent = metrics.ascent
+        var descent = metrics.descent
+        if (trimToCaps) {
+            // Keep only cap height plus a small descent, growing just enough for accents or tails.
+            val bounds = Rect()
+            paint.getTextBounds(shown, 0, shown.length, bounds)
+            ascent = min(-CAP_HEIGHT_EM * size, bounds.top.toFloat())
+            descent = max(CAPS_DESCENT_EM * size, bounds.bottom.toFloat())
+        }
         val width = max(1, ceil(paint.measureText(shown)).toInt())
-        val height = max(1, ceil(metrics.descent - metrics.ascent).toInt())
+        val height = max(1, ceil(descent - ascent).toInt())
         val bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
-        Canvas(bitmap).drawText(shown, 0f, -metrics.ascent, paint)
+        Canvas(bitmap).drawText(shown, 0f, -ascent, paint)
         synchronized(cache) { cache.put(key, bitmap) }
         return bitmap
     }

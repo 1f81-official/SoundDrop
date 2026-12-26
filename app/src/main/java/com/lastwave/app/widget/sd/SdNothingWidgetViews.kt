@@ -252,7 +252,7 @@ internal object SdNothingWidgetViews {
             ),
         )
 
-        // Title in Ndot 57 and artist in NType 82, uppercase like the KWGT. Both are drawn here
+        // Title in Ndot 57 and artist in Space Grotesk, uppercase like the KWGT. Both are drawn here
         // because widget layouts cannot load these fonts.
         val titleText = label(title)
         val artistText = label(artist)
@@ -260,7 +260,7 @@ internal object SdNothingWidgetViews {
             context, titleText, R.font.ndot57_regular, sp(TITLE_SP * scale), sp(8f * scale), textWidthPx, color,
         )
         fun artistImage(color: Int) = SdTextBitmap.line(
-            context, artistText, R.font.ntype82_regular, sp(ARTIST_SP * scale), sp(8f * scale), textWidthPx, color,
+            context, artistText, R.font.space_grotesk_regular, sp(ARTIST_SP * scale), sp(8f * scale), textWidthPx, color, trimToCaps = true,
         )
         views.setImageViewBitmap(R.id.sd_n_title_day, titleImage(dayInk))
         views.setImageViewBitmap(R.id.sd_n_title_night, titleImage(nightInk))
