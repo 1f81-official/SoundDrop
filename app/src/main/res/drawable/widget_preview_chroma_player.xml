@@ -19,8 +19,11 @@
                     </gradient>
                 </aapt:attr>
             </path>
-            <path android:fillColor="#26FFD9A0" android:pathData="M190,34a46,46 0 1,0 92,0a46,46 0 1,0 -92,0Z" />
-            <path android:fillColor="#1FFFFFFF" android:pathData="M0,118a60,60 0 1,0 120,0a60,60 0 1,0 -120,0Z" />
+            <!-- A simple vinyl record: disc, grooves, label and spindle hole. -->
+            <path android:fillColor="#40FFFFFF" android:pathData="M178,46a34,34 0 1,0 68,0a34,34 0 1,0 -68,0Z" />
+            <path android:strokeColor="#59FFFFFF" android:strokeWidth="1.2" android:pathData="M186,46a26,26 0 1,0 52,0a26,26 0 1,0 -52,0M193,46a19,19 0 1,0 38,0a19,19 0 1,0 -38,0" />
+            <path android:fillColor="#B3FFD9A0" android:pathData="M201,46a11,11 0 1,0 22,0a11,11 0 1,0 -22,0Z" />
+            <path android:fillColor="#FF2B2830" android:pathData="M209.5,46a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0Z" />
             <path android:fillColor="#80000000" android:pathData="M24,0H276Q300,0 300,24V104Q300,128 276,128H24Q0,128 0,104V24Q0,0 24,0Z" />
             <path android:strokeColor="#FFFCE9F3" android:strokeWidth="2.3" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="@string/sd_preview_player_title" />
             <path android:strokeColor="#9AFCE9F3" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="@string/sd_preview_player_artist" />
@@ -62,17 +65,17 @@
         </vector>
     </item>
     <item
-        android:left="10dp"
+        android:left="5.5dp"
         android:top="10dp"
-        android:width="28dp"
-        android:height="28dp"
+        android:width="23.6dp"
+        android:height="23.6dp"
         android:gravity="top|start"
         android:drawable="@drawable/ic_launcher_logo" />
     <item
-        android:left="38.6dp"
-        android:top="16dp"
-        android:width="85dp"
-        android:height="16dp"
+        android:left="29.6dp"
+        android:top="15dp"
+        android:width="71.8dp"
+        android:height="13.5dp"
         android:gravity="top|start"
         android:drawable="@drawable/ic_sounddrop_wordmark" />
 </layer-list>

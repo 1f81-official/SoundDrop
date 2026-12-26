@@ -47,21 +47,18 @@ internal object SdMediaWidgetViews {
     // Design sizes in dp at scale 1.
     private const val CORNER_DP = 24f
     private const val PADDING_DP = 10f
-    private const val LOGO_DP = 19f
-    private const val WORDMARK_DP = 11f
+    private const val LOGO_DP = 16f
+    private const val WORDMARK_DP = 9.5f
     private const val TILE_DP = 38f
     private const val TILE_GAP_DP = 8f
     private const val ICON_DP = 32f
     private const val TIME_SP = 12f
     private const val TITLE_SP = 17f
-    private const val ARTIST_SP = 14f
+    private const val ARTIST_SP = 12f
 
     private const val MAX_SURFACE_SIDE_PX = 720f
     private const val WHITE = 0xFFFFFFFF.toInt()
     private const val BLACK = 0xFF000000.toInt()
-
-    private const val TITLE_VARIATION = "'wght' 600, 'opsz' 18"
-    private const val ARTIST_VARIATION = "'wght' 400, 'opsz' 14"
 
     fun isNight(context: Context): Boolean =
         (context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
@@ -176,6 +173,7 @@ internal object SdMediaWidgetViews {
                 wordmarkHeightPx = px(WORDMARK_DP),
                 wordmarkColor = style.foreground,
                 logoTint = style.logo,
+                trimLogoInset = true,
             ),
         )
 
@@ -214,15 +212,15 @@ internal object SdMediaWidgetViews {
         views.setImageViewBitmap(
             R.id.sd_title,
             SdTextBitmap.line(
-                context, title, R.font.google_sans_flex, sp(TITLE_SP), sp(11f), textWidthPx,
-                style.foreground, TITLE_VARIATION,
+                context, title, R.font.space_grotesk_semibold, sp(TITLE_SP), sp(11f), textWidthPx,
+                style.foreground, trimToCaps = true,
             ),
         )
         views.setImageViewBitmap(
             R.id.sd_artist,
             SdTextBitmap.line(
-                context, artist, R.font.google_sans_flex, sp(ARTIST_SP), sp(10f), textWidthPx,
-                style.secondary, ARTIST_VARIATION,
+                context, artist, R.font.space_mono_400_normal, sp(ARTIST_SP), sp(10f), textWidthPx,
+                style.secondary, trimToCaps = true,
             ),
         )
         views.setContentDescription(R.id.sd_title, title)
