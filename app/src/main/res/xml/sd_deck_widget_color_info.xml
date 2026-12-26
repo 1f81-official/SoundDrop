@@ -8,7 +8,7 @@
     android:minResizeHeight="100dp"
     android:minResizeWidth="200dp"
     android:minWidth="250dp"
-    android:previewImage="@drawable/sd_widget_deck_color_preview"
+    android:previewImage="@drawable/widget_preview_dot_deck_colour"
     android:resizeMode="horizontal|vertical"
     android:targetCellHeight="2"
     android:targetCellWidth="4"
