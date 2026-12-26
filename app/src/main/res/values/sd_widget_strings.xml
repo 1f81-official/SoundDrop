@@ -28,6 +28,10 @@
     <string name="sd_widget_deck_color_name">Dot Deck · Colour</string>
     <string name="sd_widget_deck_color_description">Dot Deck with your album cover in full colour. Follows your system theme.</string>
 
+    <string name="sd_widget_logo_name">SoundDrop Logo</string>
+    <string name="sd_widget_logo_live_name">SoundDrop Logo · Live</string>
+    <string name="sd_widget_logo_description">The SoundDrop dot logo. Tap to open the app.</string>
+    <string name="sd_widget_logo_live_description">The SoundDrop dot logo with blinking LED dots.</string>
     <!-- Shown when SoundDrop has nothing playing; tapping the widget opens SoundDrop. -->
     <string name="sd_widget_idle_title">Play music</string>
     <string name="sd_widget_idle_subtitle">on %1$s</string>

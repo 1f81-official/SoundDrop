@@ -526,6 +526,28 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/sd_deck_widget_color_info" />
         </receiver>
+        <receiver
+            android:name=".widget.sd.SdLogoWidgetProvider"
+            android:exported="false"
+            android:label="@string/sd_widget_logo_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sd_logo_widget_info" />
+        </receiver>
+        <receiver
+            android:name=".widget.sd.SdLogoLiveWidgetProvider"
+            android:exported="false"
+            android:label="@string/sd_widget_logo_live_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/sd_logo_widget_live_info" />
+        </receiver>
 
         <!-- Attaches the SoundDrop widget refresh listener at process start (no data, not exported) -->
         <provider
