@@ -31,16 +31,16 @@
     </item>
     <item
         android:left="78dp"
-        android:top="11.5dp"
-        android:width="22dp"
-        android:height="22dp"
+        android:top="13dp"
+        android:width="19dp"
+        android:height="19dp"
         android:gravity="top|start"
         android:drawable="@drawable/ic_launcher_logo" />
     <item
-        android:left="100.5dp"
-        android:top="16.5dp"
-        android:width="64dp"
-        android:height="12dp"
+        android:left="97.5dp"
+        android:top="17dp"
+        android:width="58.7dp"
+        android:height="11dp"
         android:gravity="top|start"
         android:drawable="@drawable/ic_sounddrop_wordmark" />
     <item

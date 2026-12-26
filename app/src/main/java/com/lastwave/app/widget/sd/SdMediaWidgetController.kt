@@ -17,7 +17,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -46,6 +45,11 @@ import java.util.concurrent.atomic.AtomicBoolean
 internal object SdMediaWidgetController {
     private const val DEBOUNCE_MS = 150L
     private const val TICK_MS = 3_000L
+    /** With only Decks showing progress, the longest sleep (so a seek is picked up) and the shortest. */
+    private const val MAX_DECK_WAIT_MS = 30_000L
+    private const val MIN_DECK_WAIT_MS = 250L
+    /** Wake just after a Deck step is due rather than just before it. */
+    private const val STEP_MARGIN_MS = 50L
     /** A tick-driven widget is fully redrawn at least this often, so it can never stay out of sync. */
     private const val FULL_RESYNC_MS = 120_000L
 
@@ -204,12 +208,14 @@ internal object SdMediaWidgetController {
         val baseKey = "${model.usable}|${model.title}|${model.artist}|${model.isPlaying}|" +
             "${model.controllable}|$artKey|$night"
         val mediaKey = "$baseKey|${model.durationMs / 1000L}"
-        val level = SdMediaWidgetViews.progressLevel(model.fraction)
+        val mediaLevel = SdMediaWidgetViews.progressLevel(model.fraction)
+        val deckLevel = SdNothingWidgetViews.deckLevel(model)
         val now = SystemClock.elapsedRealtime()
 
         for (id in targets) {
             val isMedia = id in mediaPlaced
             val key = if (isMedia) mediaKey else baseKey
+            val level = if (id in deckIds) deckLevel else mediaLevel
             val dueForResync = isMedia && now - (lastFull[id] ?: 0L) > FULL_RESYNC_MS
 
             if (force || dueForResync || lastKeys[id] != key) {
@@ -251,7 +257,15 @@ internal object SdMediaWidgetController {
 
         // Nothing playing: the cover and its derived bitmaps are not needed any more.
         if (!model.usable) trimCaches()
-        syncTicker(app, model.usable && model.isPlaying && mediaPlaced.isNotEmpty())
+        // Next wake-up: Chroma / Mono keep their fixed interval; Decks alone sleep until the next step.
+        val waitMs = when {
+            !model.usable || !model.isPlaying || mediaPlaced.isEmpty() -> null
+            dynamicIds.isNotEmpty() || normalIds.isNotEmpty() -> TICK_MS
+            else -> SdNothingWidgetViews.msUntilNextStep(model)
+                ?.let { (it + STEP_MARGIN_MS).coerceIn(MIN_DECK_WAIT_MS, MAX_DECK_WAIT_MS) }
+                ?: TICK_MS
+        }
+        syncTicker(app, waitMs)
     }
 
     fun stopTicker() {
@@ -264,20 +278,19 @@ internal object SdMediaWidgetController {
     private fun isInteractive(app: Context): Boolean =
         app.getSystemService(PowerManager::class.java)?.isInteractive ?: true
 
-    private fun syncTicker(app: Context, playing: Boolean) {
+    /** Re-arms the single pending tick; [waitMs] null means nothing needs ticking. */
+    private fun syncTicker(app: Context, waitMs: Long?) {
         synchronized(lock) {
-            if (!playing || !isInteractive(app)) {
-                tickerJob?.cancel()
-                tickerJob = null
-                return
-            }
-            if (tickerJob?.isActive == true) return
+            tickerJob?.cancel()
+            tickerJob = null
+            if (waitMs == null || !isInteractive(app)) return
             tickerJob = scope.launch {
-                while (isActive) {
-                    delay(TICK_MS)
-                    // Screen-off normally stops us through the broadcast; this covers a missed one.
-                    if (!isInteractive(app)) break
+                delay(waitMs)
+                // Screen-off normally stops us through the broadcast; this covers a missed one.
+                if (isInteractive(app)) {
+                    // A successful render arms the next tick itself; a failed one must not end them.
                     runCatching { render(app, null, mediaOnly = true) }
+                        .onFailure { syncTicker(app, TICK_MS) }
                 }
             }
         }

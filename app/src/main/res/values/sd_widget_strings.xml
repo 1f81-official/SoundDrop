@@ -3,9 +3,9 @@
      updates to strings.xml never conflict with them. -->
 <resources>
     <!-- Cover-art players (SdMediaWidgetProvider / SdMediaWidgetNormalProvider) -->
-    <string name="sd_widget_media_name">Chroma Player</string>
+    <string name="sd_widget_media_name">Halo · Dynamic</string>
     <string name="sd_widget_media_description">Album art, alive. Text, icons and logo borrow the cover\'s colours, with a minimal glowing progress line.</string>
-    <string name="sd_widget_media_normal_name">Mono Player</string>
+    <string name="sd_widget_media_normal_name">Halo · Mono</string>
     <string name="sd_widget_media_normal_description">Pure and calm. A soft glass layer over the cover with crisp white or black text that follows your theme.</string>
 
     <!-- Dot-matrix pill players (SdNothing*WidgetProvider) -->

@@ -66,12 +66,57 @@ internal object SdNothingWidgetViews {
     private const val STRIPE_OFF_ON_DARK = 0xFF555559.toInt()
     private const val SECONDARY_ALPHA = 0x80
     /** Wordmark height and logo box beside it, before scaling. */
-    private const val WORDMARK_DP = 12f
-    private const val LOGO_DP = 22f
+    private const val WORDMARK_DP = 11f
+    private const val LOGO_DP = 19f
     private const val TITLE_SP = 13f
     private const val ARTIST_SP = 11f
     /** Deck times are drawn at one fixed size so a tick matches the full update exactly. */
     private const val DECK_TIME_SP = 11f
+    /** The stripes in sd_deck_stripes and where they sit in its 100-wide viewport. */
+    private const val DECK_BARS = 26
+    private const val FIRST_BAR_X = 0.8f
+    private const val BAR_PITCH = 3.848f
+    private const val BAR_WIDTH = 2.2f
+    /** A bar that takes longer than this fills in halves, or in quarters past the second limit. */
+    private const val HALF_STEP_ABOVE_MS = 5_000L
+    private const val QUARTER_STEP_ABOVE_MS = 30_000L
+
+    /** How many progress steps a track of this length is shown in. */
+    private fun deckSteps(durationMs: Long): Int {
+        val barMs = durationMs / DECK_BARS
+        val parts = when {
+            barMs > QUARTER_STEP_ABOVE_MS -> 4
+            barMs > HALF_STEP_ABOVE_MS -> 2
+            else -> 1
+        }
+        return DECK_BARS * parts
+    }
+
+    /** The stripes' level, moved on only when a whole step (bar, half or quarter) has played. */
+    fun deckLevel(model: SdMediaModel): Int {
+        if (model.durationMs <= 0L) return SdMediaWidgetViews.progressLevel(model.fraction)
+        val steps = deckSteps(model.durationMs)
+        val parts = steps / DECK_BARS
+        val done = if (model.positionMs >= 0L) {
+            (model.positionMs * steps / model.durationMs).toInt()
+        } else {
+            (model.fraction * steps).toInt()
+        }
+        if (done <= 0) return 0
+        val bar = (done - 1) / parts
+        val filled = done - bar * parts
+        val x = FIRST_BAR_X + bar * BAR_PITCH + BAR_WIDTH * filled / parts
+        return SdMediaWidgetViews.progressLevel(x / 100f)
+    }
+
+    /** Playing time left until the next step, or null when the position is unknown. */
+    fun msUntilNextStep(model: SdMediaModel): Long? {
+        if (model.durationMs <= 0L || model.positionMs < 0L) return null
+        val steps = deckSteps(model.durationMs).toLong()
+        val next = model.positionMs * steps / model.durationMs + 1L
+        val atMs = (next * model.durationMs + steps - 1L) / steps
+        return atMs - model.positionMs
+    }
 
     fun build(
         context: Context,
@@ -115,7 +160,7 @@ internal object SdNothingWidgetViews {
     /** The light payload for a Deck progress tick: the stripes' level and the elapsed time, no big bitmap. */
     fun buildDeckTick(context: Context, model: SdMediaModel): RemoteViews {
         val views = RemoteViews(context.packageName, R.layout.sd_widget_deck_player)
-        views.setInt(R.id.sd_d_on, "setImageLevel", SdMediaWidgetViews.progressLevel(model.fraction))
+        views.setInt(R.id.sd_d_on, "setImageLevel", deckLevel(model))
         views.setImageViewBitmap(R.id.sd_d_time_now, timeMask(context, model.positionMs))
         return views
     }
@@ -288,7 +333,7 @@ internal object SdNothingWidgetViews {
             timeMask(context, if (model.durationMs > 0L) model.durationMs else -1L),
         )
         views.setImageViewBitmap(R.id.sd_d_time_now, timeMask(context, model.positionMs))
-        views.setInt(R.id.sd_d_on, "setImageLevel", SdMediaWidgetViews.progressLevel(model.fraction))
+        views.setInt(R.id.sd_d_on, "setImageLevel", deckLevel(model))
 
         // Without a running player there is nothing to control, so the buttons open the app.
         views.setOnClickPendingIntent(

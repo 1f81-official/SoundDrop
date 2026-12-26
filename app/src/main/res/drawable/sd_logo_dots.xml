@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The dot logo of ic_launcher_logo_desktop as round-cap dots, split into 5 scattered groups
+     (g0..g4) so sd_logo_dots_live can blink them separately. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:name="g0" android:strokeColor="@color/sd_logo_fg" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M44.4,23.2h0M44.4,29.6h0M22,36h0M47.6,36h0M25.2,39.2h0M60.4,39.2h0M28.4,42.4h0M57.2,42.4h0M25.2,45.6h0M54,45.6h0M79.6,45.6h0M28.4,48.8h0M57.2,48.8h0M82.8,48.8h0M31.6,52h0M60.4,52h0M86,52h0M34.8,55.2h0M63.6,55.2h0M22,58.4h0M38,58.4h0M66.8,58.4h0M25.2,61.6h0M41.2,61.6h0M79.6,61.6h0M28.4,64.8h0M47.6,64.8h0M22,68h0M47.6,68h0M25.2,71.2h0M60.4,71.2h0M44.4,74.4h0M47.6,77.6h0" />
+    <path android:name="g1" android:strokeColor="@color/sd_logo_fg" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M41.2,26.4h0M47.6,29.6h0M25.2,36h0M60.4,36h0M28.4,39.2h0M63.6,39.2h0M41.2,42.4h0M60.4,42.4h0M28.4,45.6h0M57.2,45.6h0M82.8,45.6h0M31.6,48.8h0M60.4,48.8h0M86,48.8h0M34.8,52h0M63.6,52h0M22,55.2h0M38,55.2h0M66.8,55.2h0M25.2,58.4h0M41.2,58.4h0M79.6,58.4h0M28.4,61.6h0M44.4,61.6h0M82.8,61.6h0M31.6,64.8h0M60.4,64.8h0M25.2,68h0M60.4,68h0M28.4,71.2h0M63.6,71.2h0M47.6,74.4h0M41.2,80.8h0" />
+    <path android:name="g2" android:strokeColor="@color/sd_logo_fg" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M44.4,26.4h0M41.2,32.8h0M28.4,36h0M63.6,36h0M41.2,39.2h0M66.8,39.2h0M44.4,42.4h0M63.6,42.4h0M44.4,45.6h0M60.4,45.6h0M86,45.6h0M47.6,48.8h0M63.6,48.8h0M22,52h0M50.8,52h0M66.8,52h0M25.2,55.2h0M54,55.2h0M79.6,55.2h0M28.4,58.4h0M57.2,58.4h0M82.8,58.4h0M31.6,61.6h0M60.4,61.6h0M86,61.6h0M38,64.8h0M63.6,64.8h0M28.4,68h0M63.6,68h0M41.2,71.2h0M66.8,71.2h0M63.6,74.4h0M44.4,80.8h0" />
+    <path android:name="g3" android:strokeColor="@color/sd_logo_fg" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M47.6,26.4h0M44.4,32.8h0M41.2,36h0M66.8,36h0M44.4,39.2h0M22,42.4h0M47.6,42.4h0M66.8,42.4h0M47.6,45.6h0M63.6,45.6h0M22,48.8h0M50.8,48.8h0M66.8,48.8h0M25.2,52h0M54,52h0M79.6,52h0M28.4,55.2h0M57.2,55.2h0M82.8,55.2h0M31.6,58.4h0M60.4,58.4h0M86,58.4h0M34.8,61.6h0M63.6,61.6h0M22,64.8h0M41.2,64.8h0M66.8,64.8h0M41.2,68h0M66.8,68h0M44.4,71.2h0M25.2,74.4h0M41.2,77.6h0M47.6,80.8h0" />
+    <path android:name="g4" android:strokeColor="@color/sd_logo_fg" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M41.2,29.6h0M47.6,32.8h0M44.4,36h0M22,39.2h0M47.6,39.2h0M25.2,42.4h0M50.8,42.4h0M22,45.6h0M50.8,45.6h0M66.8,45.6h0M25.2,48.8h0M54,48.8h0M79.6,48.8h0M28.4,52h0M57.2,52h0M82.8,52h0M31.6,55.2h0M60.4,55.2h0M86,55.2h0M34.8,58.4h0M63.6,58.4h0M22,61.6h0M38,61.6h0M66.8,61.6h0M25.2,64.8h0M44.4,64.8h0M82.8,64.8h0M44.4,68h0M22,71.2h0M47.6,71.2h0M41.2,74.4h0M44.4,77.6h0M44.4,84h0" />
+</vector>
