@@ -62,8 +62,8 @@ jobs:
             adb shell wm dismiss-keyguard
             adb install -r -g apks/debug/app-debug.apk
             adb install -r -g apks/androidTest/debug/app-debug-androidTest.apk
-            adb shell am instrument -w -r -e class com.lastwave.app.ui.player.NowPlayingGlassArtworkTest com.lastwave.app.test/androidx.test.runner.AndroidJUnitRunner | tee instrumentation.txt
-            adb pull /sdcard/Android/data/com.lastwave.app/files/player-glass-tests screenshots
+            adb shell am instrument -w -r -e class com.lastwave.app.ui.player.NowPlayingGlassArtworkTest com.sounddrop.music.test/androidx.test.runner.AndroidJUnitRunner | tee instrumentation.txt
+            adb pull /sdcard/Android/data/com.sounddrop.music/files/player-glass-tests screenshots
             grep -Eq '^OK \([1-9][0-9]* tests?\)' instrumentation.txt
       - name: Capture emulator logs
         if: always()
