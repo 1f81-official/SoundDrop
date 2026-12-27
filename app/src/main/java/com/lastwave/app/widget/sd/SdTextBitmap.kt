@@ -70,8 +70,9 @@ internal object SdTextBitmap {
         variation: String? = null,
         letterSpacingEm: Float = 0f,
         trimToCaps: Boolean = false,
+        textScaleX: Float = 1f,
     ): Bitmap {
-        val key = "$text|$fontRes|${sizePx.toInt()}|${minSizePx.toInt()}|$maxWidthPx|$color|$variation|$letterSpacingEm|$trimToCaps"
+        val key = "$text|$fontRes|${sizePx.toInt()}|${minSizePx.toInt()}|$maxWidthPx|$color|$variation|$letterSpacingEm|$trimToCaps|$textScaleX"
         synchronized(cache) { cache.get(key)?.let { return it } }
 
         val limit = max(1, maxWidthPx)
@@ -80,6 +81,7 @@ internal object SdTextBitmap {
             typeface = fontFor(context, fontRes)
             textSize = sizePx
             letterSpacing = letterSpacingEm
+            this.textScaleX = textScaleX
             if (variation != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 fontVariationSettings = variation
             }

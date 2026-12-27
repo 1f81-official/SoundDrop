@@ -47,6 +47,8 @@ internal object SdMediaWidgetViews {
     // Design sizes in dp at scale 1.
     private const val CORNER_DP = 24f
     private const val PADDING_DP = 10f
+    /** Less than the top padding, so the progress row sits lower. */
+    private const val BOTTOM_PADDING_DP = 5f
     private const val LOGO_DP = 16f
     private const val WORDMARK_DP = 9.5f
     private const val TILE_DP = 38f
@@ -162,7 +164,12 @@ internal object SdMediaWidgetViews {
         }
 
         val pad = px(PADDING_DP)
-        views.setViewPadding(R.id.sd_content, pad, pad, pad, pad)
+        val bottomPad = px(BOTTOM_PADDING_DP)
+        views.setViewPadding(R.id.sd_content, pad, pad, pad, bottomPad)
+        // The progress row is taller than the brand row: push the middle row down by the difference
+        // so the titles and the play tile sit on the card's centre line.
+        val middleTop = if (model.usable) max(0, px(ICON_DP) + bottomPad - px(LOGO_DP) - pad) else 0
+        views.setViewPadding(R.id.sd_middle, 0, middleTop, 0, 0)
 
         // Brand: the SoundDrop logo plus the wordmark, drawn as one image.
         views.setImageViewBitmap(

@@ -47,13 +47,15 @@ internal object SdNothingWidgetViews {
     private const val BASE_WIDTH_DP = 300f
     private const val BASE_HEIGHT_DP = 70f
     private const val DECK_BASE_HEIGHT_DP = 150f
-    private const val ROW_MAX_WIDTH_FRACTION = 0.32f
+    private const val ROW_MAX_WIDTH_FRACTION = 0.28f
     private const val DECK_ROW_MAX_WIDTH_FRACTION = 0.28f
     /** Control row height as a share of the widget height, and its cap as a share of the width. */
     private const val DECK_BOTTOM_HEIGHT_FRACTION = 0.42f
     private const val DECK_BOTTOM_WIDTH_FRACTION = 0.22f
     private const val DECK_BOTTOM_FALLBACK_DP = 56f
     private const val DECK_GAP_DP = 6f
+    /** Below this height (two grid rows) the Deck's pill stays the size of its control row. */
+    private const val DECK_TALL_MIN_HEIGHT_DP = 220f
     /** The KWGT cuts title and artist at 20 characters before adding the ellipsis. */
     private const val MAX_CHARS = 20
     private const val DARK_SURFACE = 0xFF1B1B1D.toInt()
@@ -66,10 +68,12 @@ internal object SdNothingWidgetViews {
     private const val STRIPE_OFF_ON_DARK = 0xFF555559.toInt()
     private const val SECONDARY_ALPHA = 0x80
     /** Wordmark height and logo box beside it, before scaling. */
-    private const val WORDMARK_DP = 11f
-    private const val LOGO_DP = 19f
+    private const val WORDMARK_DP = 10f
+    private const val LOGO_DP = 17f
     private const val TITLE_SP = 13f
-    private const val ARTIST_SP = 11f
+    private const val ARTIST_SP = 10f
+    /** Stretches the artist's letters for a wider, lower, more technical look. */
+    private const val ARTIST_WIDTH_SCALE = 1.2f
     /** Deck times are drawn at one fixed size so a tick matches the full update exactly. */
     private const val DECK_TIME_SP = 11f
     /** The stripes in sd_deck_stripes and where they sit in its 100-wide viewport. */
@@ -201,7 +205,17 @@ internal object SdNothingWidgetViews {
         }
         val availableDp = size.height - 4f - if (showControls) bottomDp + DECK_GAP_DP else 0f
         val maxFraction = if (deck) DECK_ROW_MAX_WIDTH_FRACTION else ROW_MAX_WIDTH_FRACTION
-        val rowDp = max(40f, min(availableDp, size.width * maxFraction))
+        val rowCapDp = if (deck && canSizeRows && size.height < DECK_TALL_MIN_HEIGHT_DP) {
+            min((size.height - 4f) * DECK_BOTTOM_HEIGHT_FRACTION, size.width * DECK_BOTTOM_WIDTH_FRACTION)
+        } else {
+            size.width * maxFraction
+        }
+        val rowDp = max(40f, min(availableDp, rowCapDp))
+        if (showControls && canSizeRows) {
+            // Keep the two rows together and centred when the pill does not need all its space.
+            val spare = (max(0f, availableDp - rowDp) / 2f * density).roundToInt()
+            views.setViewPadding(R.id.sd_d_root, 0, spare, 0, spare)
+        }
         val pillHeightDp = if (canSizeRows) rowDp else max(40f, availableDp)
         val buttonDp = if (canSizeRows) rowDp else ROW_BASE_DP
         if (canSizeRows) {
@@ -252,7 +266,7 @@ internal object SdNothingWidgetViews {
             ),
         )
 
-        // Title in Ndot 57 and artist in Space Grotesk, uppercase like the KWGT. Both are drawn here
+        // Title in Ndot 57 and artist in Space Grotesk, in the track's own capitalisation. Both are drawn here
         // because widget layouts cannot load these fonts.
         val titleText = label(title)
         val artistText = label(artist)
@@ -260,7 +274,8 @@ internal object SdNothingWidgetViews {
             context, titleText, R.font.ndot57_regular, sp(TITLE_SP * scale), sp(8f * scale), textWidthPx, color,
         )
         fun artistImage(color: Int) = SdTextBitmap.line(
-            context, artistText, R.font.space_grotesk_regular, sp(ARTIST_SP * scale), sp(8f * scale), textWidthPx, color, trimToCaps = true,
+            context, artistText, R.font.space_grotesk_regular, sp(ARTIST_SP * scale), sp(8f * scale), textWidthPx, color,
+            textScaleX = ARTIST_WIDTH_SCALE, trimToCaps = true,
         )
         views.setImageViewBitmap(R.id.sd_n_title_day, titleImage(dayInk))
         views.setImageViewBitmap(R.id.sd_n_title_night, titleImage(nightInk))
@@ -361,10 +376,10 @@ internal object SdNothingWidgetViews {
         }
     }
 
-    /** Uppercase, cut to [MAX_CHARS] characters plus an ellipsis, exactly like the KWGT. */
+    /** Cut to [MAX_CHARS] characters plus an ellipsis, like the KWGT; capitals stay as written. */
     private fun label(text: String): String {
         val trimmed = text.trim()
         val cut = if (trimmed.length > MAX_CHARS) trimmed.take(MAX_CHARS) + "..." else trimmed
-        return cut.uppercase()
+        return cut
     }
 }

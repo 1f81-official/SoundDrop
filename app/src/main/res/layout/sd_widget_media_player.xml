@@ -47,6 +47,7 @@
 
         <!-- Middle: title / artist (left) and play-pause tile (right) -->
         <LinearLayout
+            android:id="@+id/sd_middle"
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
