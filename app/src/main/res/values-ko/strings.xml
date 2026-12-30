@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">홈 화면 &amp; 앱 내 로고 선택</string>
     <string name="app_icon_default">기본</string>
     <string name="app_icon_default_sub">오리지널 일렉트릭 바이올렛 &amp; 라벤더 액센트</string>
-    <string name="app_icon_desktop">프리즘</string>
-    <string name="app_icon_desktop_sub">흰색 로고의 프리즘 그라데이션</string>
+    <string name="app_icon_desktop">펄스</string>
+    <string name="app_icon_desktop_sub">검정 배경의 펄스 도트 매트릭스 로고</string>
     <string name="app_icon_white">펄</string>
     <string name="app_icon_white_sub">검정 로고의 펄 화이트</string>
     <string name="app_icon_black">보이드</string>

@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Wybierz ekran główny &amp; logo w aplikacji</string>
     <string name="app_icon_default">Domyślny</string>
     <string name="app_icon_default_sub">Oryginalny Elektryczny fiolet i lawendowy akcent</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Gradient Prism z białym logo</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logo Pulse z matrycy punktów na czerni</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Pearl biały z czarnym logo</string>
     <string name="app_icon_black">Void</string>

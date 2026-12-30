@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">选择主屏幕与应用内图标</string>
     <string name="app_icon_default">默认</string>
     <string name="app_icon_default_sub">原始 电光紫与薰衣草点缀</string>
-    <string name="app_icon_desktop">普瑞兹姆</string>
-    <string name="app_icon_desktop_sub">白色标志的普瑞兹姆渐变</string>
+    <string name="app_icon_desktop">帕尔斯</string>
+    <string name="app_icon_desktop_sub">黑底帕尔斯点阵标志</string>
     <string name="app_icon_white">珀尔</string>
     <string name="app_icon_white_sub">黑色标志的珀尔白</string>
     <string name="app_icon_black">沃伊德</string>

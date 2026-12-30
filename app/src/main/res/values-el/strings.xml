@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Επιλέξτε το λογότυπο της αρχικής σας οθόνης &amp; in-app</string>
     <string name="app_icon_default">Προεπιλογή</string>
     <string name="app_icon_default_sub">Αρχικό Ηλεκτρικό Βιολετί &amp; Λεβάντα</string>
-    <string name="app_icon_desktop">Πρίζμ</string>
-    <string name="app_icon_desktop_sub">Διαβάθμιση Πρίζμ με λευκό λογότυπο</string>
+    <string name="app_icon_desktop">Πάλς</string>
+    <string name="app_icon_desktop_sub">Λογότυπο Πάλς από τελείες σε μαύρο φόντο</string>
     <string name="app_icon_white">Περλ</string>
     <string name="app_icon_white_sub">Λευκό Περλ με μαύρο λογότυπο</string>
     <string name="app_icon_black">Βόιντ</string>

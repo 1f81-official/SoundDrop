@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Choisissez le logo de votre écran d\'accueil &amp; dans l\'application</string>
     <string name="app_icon_default">Par défaut</string>
     <string name="app_icon_default_sub">Original Violet électrique et accent Lavande</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Dégradé Prism avec logo blanc</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logo matrice de points Pulse sur noir</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Blanc Pearl avec logo noir</string>
     <string name="app_icon_black">Void</string>

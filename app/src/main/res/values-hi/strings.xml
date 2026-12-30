@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">अपनी होम स्क्रीन &amp; इन-ऐप लोगो चुनें</string>
     <string name="app_icon_default">डिफ़ॉल्ट</string>
     <string name="app_icon_default_sub">मूल इलेक्ट्रिक वायलेट और लैवेंडर एक्सेंट</string>
-    <string name="app_icon_desktop">प्रिज़्म</string>
-    <string name="app_icon_desktop_sub">सफ़ेद लोगो के साथ प्रिज़्म ग्रेडिएंट</string>
+    <string name="app_icon_desktop">पल्स</string>
+    <string name="app_icon_desktop_sub">काले पर पल्स डॉट-मैट्रिक्स लोगो</string>
     <string name="app_icon_white">पर्ल</string>
     <string name="app_icon_white_sub">काले लोगो के साथ पर्ल सफ़ेद</string>
     <string name="app_icon_black">वॉयड</string>

@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Виберіть логотип &amp; у додатку</string>
     <string name="app_icon_default">Типово</string>
     <string name="app_icon_default_sub">Оригінал: електрик-фіолетовий і лавандовий акцент</string>
-    <string name="app_icon_desktop">Призм</string>
-    <string name="app_icon_desktop_sub">Градієнт Призм з білим логотипом</string>
+    <string name="app_icon_desktop">Пульс</string>
+    <string name="app_icon_desktop_sub">Крапковий логотип Пульс на чорному</string>
     <string name="app_icon_white">Перл</string>
     <string name="app_icon_white_sub">Перл білий з чорним логотипом</string>
     <string name="app_icon_black">Войд</string>

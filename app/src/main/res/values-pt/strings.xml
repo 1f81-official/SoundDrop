@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Escolha seu logo da tela inicial &amp; dentro do aplicativo</string>
     <string name="app_icon_default">Padrão</string>
     <string name="app_icon_default_sub">Original Violeta Elétrico e destaque Lavanda</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Gradiente Prism com logo branco</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logo em matriz de pontos Pulse sobre preto</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Branco Pearl com logo preto</string>
     <string name="app_icon_black">Void</string>

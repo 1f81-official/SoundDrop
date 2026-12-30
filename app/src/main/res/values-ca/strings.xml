@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Tria el logotip de la pantalla d\'inici i de l\'aplicació</string>
     <string name="app_icon_default">Predeterminada</string>
     <string name="app_icon_default_sub">Original Violeta Elèctric i accent Lavanda</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Degradat Prism amb logotip blanc</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logotip de matriu de punts Pulse sobre negre</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Blanc Pearl amb logotip negre</string>
     <string name="app_icon_black">Void</string>

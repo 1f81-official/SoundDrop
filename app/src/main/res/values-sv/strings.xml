@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Välj din hemskärm &amp; i-app-logotyp</string>
     <string name="app_icon_default">Standard</string>
     <string name="app_icon_default_sub">Original Elektrisk violett &amp; lavendel-accent</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Prism-toning med vit logotyp</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Pulse punktmatris-logotyp på svart</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Pearl vit med svart logotyp</string>
     <string name="app_icon_black">Void</string>

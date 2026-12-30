@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Vælg dit startskærm &amp; in-app logo</string>
     <string name="app_icon_default">Standard</string>
     <string name="app_icon_default_sub">Original Elektrisk Violet &amp; Lavendel Accent</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Prism-gradient med hvidt logo</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Pulse punktmatrix-logo på sort</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Pearl hvid med sort logo</string>
     <string name="app_icon_black">Void</string>

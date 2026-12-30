@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Bosh ekran &amp; ilova ichidagi logotipni tanlang</string>
     <string name="app_icon_default">Standart</string>
     <string name="app_icon_default_sub">Asl Elektr binafsha va lavanda</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Oq logotipli Prism gradient</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Qora fonda Pulse nuqtali logotip</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Qora logotipli Pearl oq</string>
     <string name="app_icon_black">Void</string>

@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">ホーム画面 &amp; アプリ内ロゴを選択</string>
     <string name="app_icon_default">デフォルト</string>
     <string name="app_icon_default_sub">オリジナル エレクトリックバイオレット＆ラベンダーアクセント</string>
-    <string name="app_icon_desktop">プリズム</string>
-    <string name="app_icon_desktop_sub">白いロゴのプリズムグラデーション</string>
+    <string name="app_icon_desktop">パルス</string>
+    <string name="app_icon_desktop_sub">黒地のパルス・ドットマトリクスロゴ</string>
     <string name="app_icon_white">パール</string>
     <string name="app_icon_white_sub">黒いロゴのパールホワイト</string>
     <string name="app_icon_black">ヴォイド</string>

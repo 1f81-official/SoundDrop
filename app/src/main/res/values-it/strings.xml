@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Scegli il logo della schermata Home e dell\'app</string>
     <string name="app_icon_default">Predefinita</string>
     <string name="app_icon_default_sub">Originale Viola elettrico e accento Lavanda</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Sfumatura Prism con logo bianco</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logo a matrice di punti Pulse su nero</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Bianco Pearl con logo nero</string>
     <string name="app_icon_black">Void</string>

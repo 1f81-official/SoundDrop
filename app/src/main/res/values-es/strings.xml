@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Elige el logotipo de la pantalla de inicio y de la app</string>
     <string name="app_icon_default">Predeterminado</string>
     <string name="app_icon_default_sub">Original Violeta Eléctrico y acento Lavanda</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Degradado Prism con logotipo blanco</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logotipo de matriz de puntos Pulse sobre negro</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Blanco Pearl con logotipo negro</string>
     <string name="app_icon_black">Void</string>

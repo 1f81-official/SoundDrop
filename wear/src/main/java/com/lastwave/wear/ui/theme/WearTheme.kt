@@ -25,7 +25,7 @@ import coil.request.SuccessResult
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
-private val DefaultAccent = Color(0xFFFF6B6B)
+private val DefaultAccent = Color(0xFF866DFF)
 
 val LocalArtworkAccentColor = compositionLocalOf { DefaultAccent }
 

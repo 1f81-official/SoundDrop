@@ -605,13 +605,13 @@ object SettingsSearchIndex {
                     subtitle = "Choose your home screen & in-app logo",
                     keywords = listOf(
                         "app icon", "logo", "desktop logo", "white logo", "black logo", "launcher", "icon", "theme",
-                        "prism", "void", "pearl", "gradient", "violet", "purple", "default logo",
-                        "بريزم", "فويد", "بيرل", "প্রিজম", "ভয়েড", "পার্ল",
-                        "Πρίζμ", "Βόιντ", "Περλ", "پریزم", "وید", "پرل",
-                        "प्रिज़्म", "वॉयड", "पर्ल", "פריזם", "וויד", "פרל",
-                        "プリズム", "ヴォイド", "パール", "프리즘", "보이드", "펄",
-                        "Призм", "Войд", "Војд", "Перл",
-                        "普瑞兹姆", "普瑞茲姆", "沃伊德", "珀尔", "珀爾"
+                        "pulse", "dot", "dots", "dotted", "dot matrix", "matrix", "void", "pearl", "violet", "purple", "default logo",
+                        "بالس", "فويد", "بيرل", "পালস", "ভয়েড", "পার্ল",
+                        "Πάλς", "Βόιντ", "Περλ", "پالس", "وید", "پرل",
+                        "पल्स", "वॉयड", "पर्ल", "פולס", "וויד", "פרל",
+                        "パルス", "ヴォイド", "パール", "펄스", "보이드", "펄",
+                        "Пульс", "Пулс", "Войд", "Војд", "Перл",
+                        "帕尔斯", "帕爾斯", "沃伊德", "珀尔", "珀爾"
                     ),
                     icon = Icons.Rounded.Apps,
                     iconContainer = { MaterialTheme.colorScheme.primaryContainer },

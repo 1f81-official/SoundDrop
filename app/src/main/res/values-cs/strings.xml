@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Vyberte si domovskou obrazovku &amp; v aplikaci logo</string>
     <string name="app_icon_default">Výchozí</string>
     <string name="app_icon_default_sub">Původní Elektrická fialová a levandulový akcent</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Přechod Prism s bílým logem</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logo Pulse z teček na černém pozadí</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Pearl bílá s černým logem</string>
     <string name="app_icon_black">Void</string>

@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Ana ekran ve uygulama içi logonuzu seçin</string>
     <string name="app_icon_default">Varsayılan</string>
     <string name="app_icon_default_sub">Orijinal Elektrik Moru ve Lavanta Vurgusu</string>
-    <string name="app_icon_desktop">Prism</string>
-    <string name="app_icon_desktop_sub">Beyaz logolu Prism degrade</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Siyah üzerinde Pulse nokta matris logosu</string>
     <string name="app_icon_white">Pearl</string>
     <string name="app_icon_white_sub">Siyah logolu Pearl beyaz</string>
     <string name="app_icon_black">Void</string>

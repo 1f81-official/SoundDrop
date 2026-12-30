@@ -103,8 +103,8 @@
     <string name="settings_app_icon_sub">Изаберите логотип за почетни екран &amp; приказ у апликацији</string>
     <string name="app_icon_default">Подразумевана</string>
     <string name="app_icon_default_sub">Оригинал: електрична љубичаста и лаванда акцент</string>
-    <string name="app_icon_desktop">Призм</string>
-    <string name="app_icon_desktop_sub">Призм градијент са белим логотипом</string>
+    <string name="app_icon_desktop">Пулс</string>
+    <string name="app_icon_desktop_sub">Тачкасти лого Пулс на црној</string>
     <string name="app_icon_white">Перл</string>
     <string name="app_icon_white_sub">Перл бела са црним логотипом</string>
     <string name="app_icon_black">Војд</string>

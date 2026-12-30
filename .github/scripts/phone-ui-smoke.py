@@ -24,7 +24,7 @@ PROFILES = [
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--apk", type=Path, help="APK to install; omit to test an installed build")
-    parser.add_argument("--package", default=os.environ.get("APP_PACKAGE", "com.lastwave.app"))
+    parser.add_argument("--package", default=os.environ.get("APP_PACKAGE", "com.sounddrop.music"))
     parser.add_argument("--out", type=Path, default=Path("phone-ui-smoke"))
     parser.add_argument("--serial", default=os.environ.get("ANDROID_SERIAL"))
     parser.add_argument("--profile", choices=[item[0] for item in PROFILES],
