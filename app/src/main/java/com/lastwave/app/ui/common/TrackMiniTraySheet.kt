@@ -75,7 +75,7 @@ data class TrackMiniTrayData(
     val album: String? = null,
     val artworkUrl: String? = null,
     val videoId: String? = null,
-    val sourceLabel: String = "LastWave",
+    val sourceLabel: String = "SoundDrop",
     val onPlay: (() -> Unit)? = null,
     val durationMs: Long? = null,
 ) {
@@ -292,7 +292,7 @@ private fun MiniTrayRow(
     onClick: () -> Unit,
 ) {
     val interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
-    val scale by rememberGroupPressScale(interactionSource)
+    val scale = rememberGroupPressScale(interactionSource)
     Card(
         onClick = onClick,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh),

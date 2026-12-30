@@ -58,6 +58,7 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
@@ -317,11 +318,8 @@ private fun PulsingMic() {
         Box(
             Modifier
                 .size(72.dp)
-                .graphicsLayer {
-                    scaleX = scale
-                    scaleY = scale
-                    this.alpha = alpha
-                }
+                .scale(scale)
+                .graphicsLayer { this.alpha = alpha }
                 .background(MaterialTheme.colorScheme.primary, CircleShape),
         )
         Box(

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SoundDrop Media · Normal: the layer laid over the album art. Light theme = a light black layer.
+     The dark-theme value lives in values-night/sd_media_colors.xml, so the layer follows the
+     system theme on its own without the widget having to re-render. -->
+<resources>
+    <color name="sd_media_overlay_normal">#47000000</color>
+</resources>

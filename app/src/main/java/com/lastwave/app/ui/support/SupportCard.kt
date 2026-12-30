@@ -334,6 +334,7 @@ private fun StaggeredSupportItem(index: Int, motion: Boolean, content: @Composab
 private fun DonationOptions(openLink: (String) -> Unit) {
     var cryptoExpanded by rememberSaveable { mutableStateOf(false) }
     DonationRow(Icons.Rounded.Coffee, stringResource(R.string.support_coffee)) { openLink(SupportLinks.BUY_ME_A_COFFEE_URL) }
+    if (false) { // crypto option hidden on purpose (wallet addresses belong to LastWave)
     FilledTonalButton(onClick = { cryptoExpanded = !cryptoExpanded }, modifier = Modifier.fillMaxWidth(), contentPadding = PaddingValues(16.dp)) {
         Icon(Icons.Rounded.Payments, null, Modifier.size(20.dp))
         Text(stringResource(R.string.support_crypto), Modifier.weight(1f).padding(horizontal = 12.dp))
@@ -344,6 +345,7 @@ private fun DonationOptions(openLink: (String) -> Unit) {
             Text(stringResource(R.string.support_crypto_network_hint), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             SupportLinks.usdtNetworks.forEach { CryptoAddress(it) }
         }
+    }
     }
 }
 

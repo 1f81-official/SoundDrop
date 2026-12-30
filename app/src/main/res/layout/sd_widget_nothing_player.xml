@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dot Matrix widget (modelled on the "Nothing Media Player 2" KWGT).
+     Left: pill with grayscale circular cover, SoundDrop logo + wordmark, title (Ndot 57) and
+     artist (NType 82). Right: separate circle button with a dot-matrix play/pause cut-out.
+
+     Title and artist are drawn into bitmaps (SdTextBitmap): custom font resources do not load in
+     an app-widget layout, so a TextView would silently fall back to the system font. Each line has
+     a "day" and a "night" image; the alpha dimens in values / values-night show only the one that
+     matches the system theme, so the System widget follows the theme without re-rendering.
+     Pill and button colours are theme resources too.
+
+     On Android 12+ the pill and button heights are set per widget size so a tall or wide widget
+     keeps the same proportions; the root centres them vertically. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sd_n_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="2dp">
+
+    <FrameLayout
+        android:id="@+id/sd_n_pill"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/sd_n_pill_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:scaleType="fitXY"
+            android:src="@drawable/sd_nothing_pill_bg" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="6dp">
+
+            <ImageView
+                android:id="@+id/sd_n_cover"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:adjustViewBounds="true"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/sd_n_brand"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/app_name"
+                    android:scaleType="fitStart" />
+
+                <FrameLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp">
+
+                    <ImageView
+                        android:id="@+id/sd_n_title_day"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:alpha="@dimen/sd_n_alpha_day"
+                        android:contentDescription="@null"
+                        android:scaleType="fitStart" />
+
+                    <ImageView
+                        android:id="@+id/sd_n_title_night"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:alpha="@dimen/sd_n_alpha_night"
+                        android:contentDescription="@null"
+                        android:scaleType="fitStart" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp">
+
+                    <ImageView
+                        android:id="@+id/sd_n_artist_day"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:alpha="@dimen/sd_n_alpha_day"
+                        android:contentDescription="@null"
+                        android:scaleType="fitStart" />
+
+                    <ImageView
+                        android:id="@+id/sd_n_artist_night"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:alpha="@dimen/sd_n_alpha_night"
+                        android:contentDescription="@null"
+                        android:scaleType="fitStart" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Width and height are set to the row height on Android 12+ so the button is a true circle;
+         fitCenter keeps it round everywhere else. -->
+    <FrameLayout
+        android:id="@+id/sd_n_button"
+        android:layout_width="66dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="6dp">
+
+        <ImageView
+            android:id="@+id/sd_n_button_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:scaleType="fitCenter"
+            android:src="@drawable/sd_dot_button_bg" />
+
+        <ImageView
+            android:id="@+id/sd_n_button_icon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/desc_play_pause"
+            android:scaleType="fitCenter"
+            android:src="@drawable/sd_dot_play" />
+    </FrameLayout>
+</LinearLayout>

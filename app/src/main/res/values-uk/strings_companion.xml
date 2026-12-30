@@ -8,14 +8,14 @@
     <string name="companion_library_too_large">Бібліотека завелика для цієї синхронізації.</string>
     <string name="companion_library_failed">Не вдалося синхронізувати бібліотеку. Повторіть спробу після під\'єднання обох програм.</string>
     <string name="companion_title">Настільний пульт</string>
-    <string name="companion_settings_subtitle">Керування стільницею LastWave у вашій локальній мережі</string>
+    <string name="companion_settings_subtitle">Керування стільницею SoundDrop у вашій локальній мережі</string>
     <string name="companion_back">Відмінити</string>
     <string name="companion_connected">Підключено до %1$s</string>
     <string name="companion_connecting">Підключення до %1$s</string>
     <string name="companion_forget">Забути робочий стіл</string>
-    <string name="companion_pair_instructions">На вашому комп\'ютері відкрийте параметри LastWave → Інтеграції → Інтеграція → Комп\'ютерний віддалений QR-код. Під\'єднайте обидва пристрої до однієї мережі.</string>
+    <string name="companion_pair_instructions">На вашому комп\'ютері відкрийте параметри SoundDrop → Інтеграції → Інтеграція → Комп\'ютерний віддалений QR-код. Під\'єднайте обидва пристрої до однієї мережі.</string>
     <string name="companion_scan">Scan QR code</string>
-    <string name="companion_scan_prompt">Проскануйте QR-код, показаний на Робочому столі LastWave</string>
+    <string name="companion_scan_prompt">Проскануйте QR-код, показаний на Робочому столі SoundDrop</string>
     <string name="companion_manual_pair">Ввести код вручну</string>
     <string name="companion_code">Pairing code</string>
     <string name="companion_pair">Пара</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Введіть весь код парування, показаний на вашому робочому столі.</string>
     <string name="companion_expired_code">Цей код недійсний або застарілий. Створіть новий на вашому робочому столі.</string>
     <string name="companion_pairing_revoked">Робочий стіл відкликав цей настільний комп\'ютер. Створіть новий код для підключення ще раз.</string>
-    <string name="companion_desktop_unreachable">Не вдалося підключитися до LastWave Desktop. Переконайтеся, що пристрій відкритий і обидва є в одній мережі.</string>
+    <string name="companion_desktop_unreachable">Не вдалося підключитися до SoundDrop Desktop. Переконайтеся, що пристрій відкритий і обидва є в одній мережі.</string>
     <string name="companion_certificate_changed">Ідентичність робочого столу не збігається з паруванням. Перевірте адресу та пару знову зі свого власного робочого столу.</string>
     <string name="companion_selection_changed">Цей вибір змінено на комп\'ютері. Повторіть спробу з оновленої черги або пошуку.</string>
     <string name="companion_up_next">До наступного</string>

@@ -32,7 +32,6 @@ import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.stringResource
-import com.lastwave.app.ui.common.swipeToQueue
 import com.lastwave.app.R
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -181,9 +180,7 @@ internal fun TrackRow(
         shape = if (isNowPlaying) NowPlayingCardShape else TrackRowShape,
         color = Color.Transparent,
         tonalElevation = if (isNowPlaying) 2.dp else 0.dp,
-        modifier = Modifier.swipeToQueue {
-            com.lastwave.app.playback.PlayableTrack(track.name, track.artist, artworkUrl = track.artworkUrl, videoId = track.videoId)
-        }.then(cardModifier),
+        modifier = cardModifier,
     ) {
         Row(
             modifier = Modifier

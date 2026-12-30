@@ -328,7 +328,7 @@ object SettingsSearchIndex {
                 SettingsEntry(
                     id = "audio.stop_on_recents",
                     title = "Stop Playback When Swiped Away",
-                    subtitle = "Stop music when LastWave is removed from Recents",
+                    subtitle = "Stop music when SoundDrop is removed from Recents",
                     keywords = listOf(
                         "recents", "swipe", "swipe away", "stop playback", "background playback",
                         "continue playing", "task removed", "kill app", "close app"
@@ -604,7 +604,14 @@ object SettingsSearchIndex {
                     title = "App Icon",
                     subtitle = "Choose your home screen & in-app logo",
                     keywords = listOf(
-                        "app icon", "logo", "desktop logo", "white logo", "black logo", "launcher", "icon", "theme"
+                        "app icon", "logo", "desktop logo", "white logo", "black logo", "launcher", "icon", "theme",
+                        "pulse", "dot", "dots", "dotted", "dot matrix", "matrix", "void", "pearl", "violet", "purple", "default logo",
+                        "بالس", "فويد", "بيرل", "পালস", "ভয়েড", "পার্ল",
+                        "Πάλς", "Βόιντ", "Περλ", "پالس", "وید", "پرل",
+                        "पल्स", "वॉयड", "पर्ल", "פולס", "וויד", "פרל",
+                        "パルス", "ヴォイド", "パール", "펄스", "보이드", "펄",
+                        "Пульс", "Пулс", "Войд", "Војд", "Перл",
+                        "帕尔斯", "帕爾斯", "沃伊德", "珀尔", "珀爾"
                     ),
                     icon = Icons.Rounded.Apps,
                     iconContainer = { MaterialTheme.colorScheme.primaryContainer },
@@ -617,11 +624,12 @@ object SettingsSearchIndex {
             add(
                 SettingsEntry(
                     id = "appearance.lastwave_theme",
-                    title = "LastWave Signature Theme",
-                    subtitle = "Bespoke logo palette with Electric Lime and Obsidian Teal",
+                    title = "SoundDrop Signature Theme",
+                    subtitle = "Bespoke logo palette with Electric Violet and Lavender",
                     keywords = listOf(
-                        "lastwave theme", "brand theme", "special theme", "logo theme", "lime",
-                        "teal", "obsidian", "electric lime", "iconic theme", "brand colors"
+                        "sounddrop theme", "brand theme", "special theme", "logo theme", "lime",
+                        "teal", "obsidian", "electric lime", "iconic theme", "brand colors",
+                        "violet", "lavender", "purple", "electric violet", "signature theme", "signature"
                     ),
                     icon = Icons.Rounded.AutoAwesome,
                     iconContainer = { MaterialTheme.colorScheme.primaryContainer },
@@ -634,11 +642,11 @@ object SettingsSearchIndex {
             add(
                 SettingsEntry(
                     id = "appearance.amoled",
-                    title = "Pure Black AMOLED",
+                    title = "MIDNIGHT Mode",
                     subtitle = "Pitch black surfaces for OLED and AMOLED screens to save battery",
                     keywords = listOf(
                         "amoled", "oled", "pure black", "pitch black", "true black", "battery saver",
-                        "dark mode", "contrast"
+                        "dark mode", "contrast", "midnight"
                     ),
                     icon = Icons.Rounded.Contrast,
                     iconContainer = { MaterialTheme.colorScheme.tertiaryContainer },
@@ -701,11 +709,11 @@ object SettingsSearchIndex {
             add(
                 SettingsEntry(
                     id = "appearance.md3_nav_bar",
-                    title = "Material 3 Navigation Bar",
+                    title = "Floating Navigation Bar",
                     subtitle = "Compact floating dock with a label beside the selected icon",
                     keywords = listOf(
                         "md3", "material 3", "navigation bar", "bottom bar", "nav bar",
-                        "dock", "floating dock", "full width nav"
+                        "dock", "floating dock", "full width nav", "floating navigation bar", "floating navigation"
                     ),
                     icon = Icons.Rounded.Apps,
                     iconContainer = { MaterialTheme.colorScheme.tertiaryContainer },
@@ -1258,7 +1266,7 @@ object SettingsSearchIndex {
                 SettingsEntry(
                     id = "youtube.shown_playlists",
                     title = "Show / Hide Account Playlists",
-                    subtitle = "Control which playlists from your YouTube account appear in LastWave",
+                    subtitle = "Control which playlists from your YouTube account appear in SoundDrop",
                     keywords = listOf(
                         "show playlists", "hide playlists", "visibility", "account playlists",
                         "library visibility", "filter playlists"
@@ -1626,8 +1634,8 @@ object SettingsSearchIndex {
                     title = "Import from Spotify / Apple Music",
                     subtitle = "Paste a public playlist URL from Spotify or Apple Music to transfer tracks",
                     keywords = listOf(
-                        "import spotify", "import apple music", "transfer playlist", "spotify to lastwave",
-                        "apple to lastwave", "playlist converter", "public link"
+                        "import spotify", "import apple music", "transfer playlist", "spotify to sounddrop",
+                        "apple to sounddrop", "playlist converter", "public link"
                     ),
                     icon = Icons.Rounded.QueueMusic,
                     iconContainer = { MaterialTheme.colorScheme.secondaryContainer },
@@ -1695,7 +1703,7 @@ object SettingsSearchIndex {
                 SettingsEntry(
                     id = "backup.restore",
                     title = "Restore from Backup",
-                    subtitle = "Import a previously saved LastWave backup file to restore settings & playlists",
+                    subtitle = "Import a previously saved SoundDrop backup file to restore settings & playlists",
                     keywords = listOf(
                         "restore", "import backup", "recover data", "load backup", "restore playlists",
                         "restore settings", "json restore"
@@ -1750,9 +1758,9 @@ object SettingsSearchIndex {
                 SettingsEntry(
                     id = "about.telegram_support",
                     title = "Telegram Updates & Support",
-                    subtitle = "Join @clashprojects on Telegram for app news, beta builds, and support",
+                    subtitle = "Join @xaero_community on Telegram for app news, beta builds, and support",
                     keywords = listOf(
-                        "telegram", "support", "community", "chat", "clashprojects", "help",
+                        "telegram", "support", "community", "chat", "xaero community", "help",
                         "updates channel", "news"
                     ),
                     icon = Icons.AutoMirrored.Rounded.Send,
@@ -1779,13 +1787,13 @@ object SettingsSearchIndex {
                     type = EntryType.ACTION,
                 )
             )
-            add(
+            if (false) add( // hidden
                 SettingsEntry(
                     id = "about.more_apps",
-                    title = "More Apps from Clash Projects",
-                    subtitle = "Join @MaterialYouApp on Telegram to discover other applications",
+                    title = "More Apps from Xaero Community",
+                    subtitle = "Join @xaero_community on Telegram to discover other applications",
                     keywords = listOf(
-                        "more apps", "material you app", "other apps", "clash projects", "developer"
+                        "more apps", "1f81", "other apps", "xaero community", "developer"
                     ),
                     icon = Icons.Rounded.AutoAwesome,
                     iconContainer = { MaterialTheme.colorScheme.primaryContainer },
@@ -1846,11 +1854,11 @@ object SettingsSearchIndex {
                     type = EntryType.ACTION,
                 )
             )
-            add(
+            if (false) add( // hidden
                 SettingsEntry(
                     id = "about.source_code",
                     title = "Open Source Code",
-                    subtitle = "View repository at github.com/Clash-Projects/LastWave-native",
+                    subtitle = "View repository at github.com/1f81-official/SoundDrop",
                     keywords = listOf(
                         "source code", "github", "open source", "repository", "gpl", "license",
                         "contribute", "git"
@@ -1866,11 +1874,11 @@ object SettingsSearchIndex {
             add(
                 SettingsEntry(
                     id = "about.desktop_app",
-                    title = "Download Desktop App",
-                    subtitle = "View repository at github.com/Clash-Projects/LastWave-Desktop",
+                    title = "Launching Desktop App Soon!",
+                    subtitle = "Visit sounddrop.framer.website/desktop",
                     keywords = listOf(
-                        "desktop", "pc", "windows", "mac", "linux", "electron", "github", "clash-projects",
-                        "download"
+                        "desktop", "pc", "windows", "mac", "linux", "electron", "github", "xaero community",
+                        "download", "launching soon", "coming soon", "soon", "sounddrop desktop", "kurogane labs"
                     ),
                     icon = Icons.Rounded.Download,
                     iconContainer = { MaterialTheme.colorScheme.secondaryContainer },

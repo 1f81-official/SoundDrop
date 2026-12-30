@@ -196,6 +196,7 @@ fun FeedScreen(
     onOpenGenres: () -> Unit = {},
     onOpenFeedPlaylist: (String) -> Unit,
     onOpenPlaylist: (Long) -> Unit = {},
+    onOpenGenerator: () -> Unit = {},
     onOpenDownloads: () -> Unit = {},
     onOpenNewReleases: () -> Unit = {},
     onOpenPodcasts: () -> Unit = {},
@@ -594,9 +595,11 @@ fun FeedScreen(
                     }
                 }
 
-                val displayTags = remember(topGenres) {
+                val displayTags = remember(topGenres, state.feedData.tasteTags) {
                     topGenres.ifEmpty {
-                        listOf("Rock", "Indie", "Pop", "Electronic", "Hip-Hop", "R&B", "Synthwave", "Alternative")
+                        state.feedData.tasteTags.ifEmpty {
+                            listOf("Rock", "Indie", "Pop", "Electronic", "Hip-Hop", "R&B", "Synthwave", "Alternative")
+                        }
                     }
                 }
                 var hasShownDiscovery by remember(state.feedData.userName, state.feedData.ytAccountName, state.feedData.isYtConnected) {
@@ -708,7 +711,7 @@ fun FeedScreen(
                     state.pagedShelves.mapIndexed { index, shelf -> "paged_shelf_${index}_${shelf.title}" to shelf }.toMap()
                 }
                 val allContainerKeys = remember(orderedFeedSections, visiblePagedShelfKeys) {
-                    (orderedFeedSections + visiblePagedShelfKeys).distinct()
+                    orderedFeedSections + visiblePagedShelfKeys
                 }
 
                 val showInitialPlaceholders = showSynthetic && state.isFeedUpdating && state.feedData.lastUpdatedMillis == 0L
@@ -865,7 +868,6 @@ fun FeedScreen(
                                     onLongClick = { miniTrayTrack = trackTray(track, "Music", viewModel::playTrack) },
                                     contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
                                     modifier = Modifier.padding(horizontal = 14.dp, vertical = 1.5.dp),
-                                    queueTrack = { track.toPlayableTrack() },
                                     leading = {
                                         ArtworkImage(
                                             name = track.title,
@@ -964,6 +966,7 @@ fun FeedScreen(
                                                         }
                                                     }
                                                 }
+                                                tile.collection == "mix" -> onOpenGenerator()
                                                 tile.collection == "my_mix" -> {
                                                     if (tile.playlistId != null) {
                                                         viewModel.playPlaylistById(tile.playlistId, tile.title)

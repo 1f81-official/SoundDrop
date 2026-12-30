@@ -59,15 +59,15 @@ data class ThemeUiState(
     val md3NavBar: Boolean = false,
     val hideNavTabs: Boolean = false,
     /** Haptic feedback on taps, buttons, toggles and gestures (Settings toggle). */
-    val uiHaptics: Boolean = true,
+    val uiHaptics: Boolean = false,
     /** True when the "Dynamic Now Playing" artwork override is currently
      *  driving the schemes. LastWaveTheme uses this so S+ system dynamic
      *  (wallpaper) only takes over when no now-playing color is active:
      *  now-playing wins, wallpaper-dynamic is next, manual/mono last. */
     val isNowPlayingThemed: Boolean = false,
-    /** Dedicated LastWave Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
+    /** Dedicated SoundDrop Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
     val isLastWaveTheme: Boolean = false,
-    val useLegacyColors: Boolean = true,
+    val useLegacyColors: Boolean = false,
     val appIcon: AppIcon = AppIcon.DEFAULT,
 )
 
@@ -78,6 +78,7 @@ class ThemeRepository @Inject constructor(
     private val settingsPreferences: SettingsPreferences,
     private val paletteExtractor: NowPlayingPaletteExtractor,
     private val artworkRepository: ArtworkRepository,
+    private val homeRepository: HomeRepository,
     private val applicationScope: CoroutineScope,
 ) {
     /** Hex captured from the device wallpaper, when accentMode == DYNAMIC and
@@ -300,7 +301,7 @@ class ThemeRepository @Inject constructor(
             colorScheme = darkScheme,
             amoled = isAmoled,
             mode = prefs.accentMode,
-            accentColorHex = if (isLastWave) "#C9FB00" else prefs.accentColor,
+            accentColorHex = if (isLastWave) "#9581F6" else prefs.accentColor,
             useCustomFont = misc.useCustomFont,
             useBoldFont = misc.useBoldFont,
             liquidGlass = isGlass,
@@ -316,19 +317,19 @@ class ThemeRepository @Inject constructor(
         applicationScope,
         SharingStarted.Eagerly,
         ThemeUiState(
-            darkColorScheme = Md3SchemeBuilder.buildDarkScheme("#006B58", false, false, useLegacyColors = true),
-            lightColorScheme = Md3SchemeBuilder.buildLightScheme("#006B58", false),
+            darkColorScheme = Md3SchemeBuilder.buildDarkScheme("#9581F6", false, true),
+            lightColorScheme = Md3SchemeBuilder.buildLightScheme("#9581F6", true),
             themeMode = ThemeMode.SYSTEM,
-            colorScheme = Md3SchemeBuilder.buildDarkScheme("#006B58", false, false, useLegacyColors = true),
-            amoled = false,
-            mode = AccentMode.DYNAMIC,
-            accentColorHex = "#006B58",
+            colorScheme = Md3SchemeBuilder.buildDarkScheme("#9581F6", false, true),
+            amoled = true,
+            mode = AccentMode.MANUAL,
+            accentColorHex = "#9581F6",
             useCustomFont = true,
             liquidGlass = false,
             md3NavBar = false,
             hideNavTabs = false,
             isLastWaveTheme = false,
-            useLegacyColors = true,
+            useLegacyColors = false,
             appIcon = AppIcon.DEFAULT,
         ),
     )
@@ -385,7 +386,28 @@ class ThemeRepository @Inject constructor(
     suspend fun setHideNavTabs(enabled: Boolean) = themePreferences.setHideNavTabs(enabled)
     suspend fun setUiHaptics(enabled: Boolean) = themePreferences.setUiHaptics(enabled)
 
-    suspend fun setDynamicNowPlaying(enabled: Boolean) = settingsPreferences.setDynamicNowPlaying(enabled)
+    /** Turning this on used to just flip the DataStore flag and wait for
+     *  Home's own poll loop to eventually call updateNowPlayingArtwork() —
+     *  if the user was sitting on Settings (as anyone testing the toggle
+     *  would be) that could mean no visible change until they next visited
+     *  Home. Now enabling it also fetches the current now-playing status
+     *  directly, so the accent updates right away wherever the toggle was
+     *  flipped from, same as Home's own poll cycle would produce. */
+    suspend fun setDynamicNowPlaying(enabled: Boolean) {
+        settingsPreferences.setDynamicNowPlaying(enabled)
+        if (enabled) refreshNowPlayingImmediately()
+    }
+
+    private suspend fun refreshNowPlayingImmediately() {
+        try {
+            val page = homeRepository.fetchRecentTracks(page = 1, limit = 1).getOrNull()
+            val track = page?.nowPlaying
+            updateNowPlayingArtwork(track?.name, track?.artist?.displayName)
+        } catch (e: Exception) {
+            // Best-effort only — the regular Home poll loop will catch up
+            // once the user visits Home, same as before this method existed.
+        }
+    }
 
     fun refreshWallpaperAccent() {
         dynamicHex.value = getSystemWallpaperColorHex()

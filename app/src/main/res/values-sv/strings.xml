@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">LastWave spelare</string>
+    <string name="widget_name">SoundDrop spelare</string>
     <string name="widget_description">Konst, spårdetaljer och uppspelningskontroller för varje mediaapp</string>
-    <string name="widget_obsidian_name">LastWave Obsidian glas</string>
+    <string name="widget_obsidian_name">SoundDrop Obsidian glas</string>
     <string name="widget_obsidian_description">Frostad obsidian glasspelare med genomskinligt djup och kristall kant</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave Strip · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Strip · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Fulltäckande spelare med lik, föregående, spela, nästa och blandning; ändra storlek mellan 3×1 och 4×1</string>
-    <string name="wave_widget_glass_name">LastWave glas · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop glas · 2×2</string>
     <string name="wave_widget_glass_description">En fast fyrkantig glasspelare med täckfärger, förlopps- och uppspelningskontroller</string>
-    <string name="wave_widget_circular_name">LastWave Wave cirkulär · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Wave cirkulär · 2×2</string>
     <string name="wave_widget_circular_description">Ett fast cirkelomslag med vågring och föregående, lek och nästa kontroll</string>
-    <string name="wave_widget_library_name">LastWave bibliotek rutnät</string>
+    <string name="wave_widget_library_name">SoundDrop bibliotek rutnät</string>
     <string name="wave_widget_library_description">Nu spelar, fyra senaste spår och snabb åtkomst; ändra storlek mellan 3×2 och 4×2</string>
     <string name="wave_widget_recently_played">Nyligen spelade</string>
     <string name="wave_widget_coming_next">Kommande nästa</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Senaste</string>
     <string name="wave_widget_playlist_most_played">Mest spelade</string>
     <string name="wave_widget_preview_title">Midnatt ström</string>
-    <string name="wave_widget_preview_artist">LastWave Radio</string>
+    <string name="wave_widget_preview_artist">SoundDrop Radio</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Lågvatten &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signalblomning &#183; Båge</string>
@@ -46,10 +46,12 @@
     <string name="nav_feed">Flöde</string>
     <string name="nav_stats">Statistik</string>
     <string name="nav_playlists">Bibliotek</string>
+    <string name="nav_create_playlist">Skapa / Generera spellista</string>
+    <string name="nav_generator">Generator</string>
     <string name="update_available">Uppdatering tillgänglig</string>
     <string name="update">Uppdatera</string>
     <string name="dismiss_update">Avfärda uppdatering</string>
-    <string name="update_ready_to_install">LastWave v%1$s är redo att installera</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s är redo att installera</string>
     <!-- Settings -->
     <string name="settings">Inställningar</string>
     <string name="settings_section_language">Språk</string>
@@ -100,15 +102,15 @@
     <string name="settings_section_app_icon">App ikon</string>
     <string name="settings_app_icon_sub">Välj din hemskärm &amp; i-app-logotyp</string>
     <string name="app_icon_default">Standard</string>
-    <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Kricka</string>
-    <string name="app_icon_desktop">Skrivbord</string>
-    <string name="app_icon_desktop_sub">LastWave Desktop Player edition</string>
-    <string name="app_icon_white">Ren vit</string>
-    <string name="app_icon_white_sub">Vit logotyp med svarta strecklinjer</string>
-    <string name="app_icon_black">Obsidian svart</string>
-    <string name="app_icon_black_sub">Svart logotyp med vita remsrader</string>
-    <string name="settings_lastwave_theme">Tema LastWave Signatur</string>
-    <string name="settings_lastwave_theme_sub">Anpassad logotyppalett • Elektrisk Lime &amp; Obsidian Kricka</string>
+    <string name="app_icon_default_sub">Original Elektrisk violett &amp; lavendel-accent</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Pulse punktmatris-logotyp på svart</string>
+    <string name="app_icon_white">Pearl</string>
+    <string name="app_icon_white_sub">Pearl vit med svart logotyp</string>
+    <string name="app_icon_black">Void</string>
+    <string name="app_icon_black_sub">Void svart med vit logotyp</string>
+    <string name="settings_lastwave_theme">Tema SoundDrop Signatur</string>
+    <string name="settings_lastwave_theme_sub">Skräddarsydd logotyppalett • Elektrisk violett &amp; lavendel-accent</string>
     <string name="settings_amoled">AMOLED-läge</string>
     <string name="settings_amoled_sub">Ren svart bakgrund (endast mörkt läge)</string>
     <string name="settings_legacy_colors">Använd äldre färger</string>
@@ -219,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Håll skärmen vaken på låttexter</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Förhindra skärmen från att stänga av medan du tittar på låttexter</string>
     <string name="settings_stop_on_recents">Stoppa uppspelning när du sveper bort</string>
-    <string name="settings_stop_on_recents_on">Ta bort LastWave från senaste appar stoppar uppspelning</string>
+    <string name="settings_stop_on_recents_on">Ta bort SoundDrop från senaste appar stoppar uppspelning</string>
     <string name="settings_stop_on_recents_off">Uppspelning fortsätter i bakgrunden efter att ha lämnat Senaste</string>
     <string name="settings_pause_on_zero_volume">Pausa uppspelning vid volym 0</string>
     <string name="settings_pause_on_zero_volume_desc">Pausa uppspelning automatiskt när mediavolymen når 0</string>
@@ -254,7 +256,7 @@
     <string name="storage_cache_last_cleared">Senast rensad %1$s • %2$s frigjord</string>
     <string name="storage_cache_limit">Gräns för cachens storlek</string>
     <string name="storage_cache_limit_summary">Vald cachegräns: %1$s • Maximalt tillgänglig: %2$s. Äldsta cachade objekt tas bort efter behov; nedladdningar är uteslutna.</string>
-    <string name="storage_quality_note">Artwork använder mindre miniatyrbilder på mobildata. Om ett högupplöst omslag redan är cachat, återanvänder LastWave det utan att ladda ner det igen.</string>
+    <string name="storage_quality_note">Artwork använder mindre miniatyrbilder på mobildata. Om ett högupplöst omslag redan är cachat, återanvänder SoundDrop det utan att ladda ner det igen.</string>
     <string name="storage_clear_cache">Rensa cache</string>
     <string name="storage_clear_cache_title">Rensa cachad tryckfil och ljud?</string>
     <string name="storage_clear_cache_message">Detta tar bort cachad grafik och strömmat ljud. Nedladdad musik kommer att stanna på din enhet.</string>
@@ -280,8 +282,8 @@
     <string name="settings_diagnostics_sub">Dela loggar för felsökning</string>
     <string name="settings_check_updates">Sök efter uppdateringar</string>
     <string name="settings_source_code">Källkod</string>
-    <string name="settings_desktop_app">Ladda ner skrivbordsappen</string>
-    <string name="about_made_by">Tillverkad av LastWave Team</string>
+    <string name="settings_desktop_app">Skrivbordsapp kommer snart!</string>
+    <string name="about_made_by">Tillverkad av SoundDrop Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Avbryt</string>
     <string name="common_done">Klar</string>
@@ -484,7 +486,7 @@
     <string name="dialog_clear_all_text">Detta tar bort dina användaruppgifter, spellistor, hämtade låtar och cachade data. Detta kan inte ångras.</string>
     <string name="dialog_clear_all_confirm">Rensa allt</string>
     <string name="dialog_disconnect_yt_title">Koppla från YouTube-musik?</string>
-    <string name="dialog_disconnect_yt_text">Spellistor som redan speglas till ditt konto stannar där, men LastWave slutar synkronisera och glömmer anslutningen.</string>
+    <string name="dialog_disconnect_yt_text">Spellistor som redan speglas till ditt konto stannar där, men SoundDrop slutar synkronisera och glömmer anslutningen.</string>
     <string name="dialog_logout_title">Logga ut från Last.fm?</string>
     <string name="dialog_logout_text">Dina spellistor och cachade data kommer att behållas.</string>
     <!-- Settings Search -->
@@ -720,7 +722,7 @@
     <string name="menu_start_mix_short">Starta en mix</string>
     <string name="menu_audio_details">Ljud detaljer</string>
     <string name="menu_cast_short">Casta</string>
-    <string name="settings_jam_title">LastWave sylt</string>
+    <string name="settings_jam_title">SoundDrop sylt</string>
     <string name="settings_jam_sub">Lyssna tillsammans i realtid \u2022 Värd eller gå med kod</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Nyaste först</string>
@@ -757,6 +759,7 @@
     <string name="pl_create_cd">Skapa anpassad spellista</string>
     <string name="pl_sort_cd">Sortera spellistor</string>
     <string name="pl_sort_label">Sortera</string>
+    <string name="pl_empty_hint">Huvud att Generera för att skapa din första blandning.</string>
     <string name="pl_pinned_cd">Klistrad</string>
     <string name="pl_yt_tracks">%1$d spår</string>
     <string name="pl_yt_connected">Anslutet konto</string>
@@ -765,6 +768,8 @@
     <string name="pl_options_cd">Alternativ för spellista</string>
     <string name="pl_pin">Fäst</string>
     <string name="pl_unpin">Unpin</string>
+    <string name="pl_regenerate">Regenerera</string>
+    <string name="pl_regenerating">Regenererar…</string>
     <string name="pl_format_csv_desc">Kalkylbladet kompatibelt</string>
     <string name="pl_format_m3u_desc">Mediaspelarens spellistfil</string>
     <!-- Playlist detail -->
@@ -790,6 +795,7 @@
     <string name="pd_reorder_hint">Växla till Anpassad ordning för att ordna om</string>
     <string name="playlist_rearrange_songs">Ordna om låtar</string>
     <string name="playlist_rearrange_clear_search">Rensa sökning för att ordna om låtar</string>
+    <string name="pd_building">Bygger en ny spellista…</string>
     <string name="pd_sort_custom">Anpassad beställning</string>
     <string name="pd_sort_date">Datum tillagd</string>
     <string name="pd_sort_name">Namn</string>
@@ -805,6 +811,7 @@
     <string name="pd_reorder_unlocked_cd">Ordna om upplåst</string>
     <string name="pd_pin_top">Fäst på toppen</string>
     <string name="pd_unpin">Lossa spellistan</string>
+    <string name="pd_regenerate_playlist">Återskapa spellista</string>
     <string name="pd_sync_yt">Synkronisera med YouTube Musik</string>
     <string name="pd_syncing_yt">Synkroniserar till YouTube Musik</string>
     <string name="pd_delete_item">Ta bort spellista</string>
@@ -873,14 +880,59 @@
     <string name="home_menu_cd">Meny</string>
     <string name="home_play">Spela</string>
     <string name="home_mix">Blanda</string>
-    <string name="login_dismiss">Avfärda</string>
+    <!-- Generate -->
+    <string name="gen_mode_top">Topp spår</string>
+    <string name="gen_mode_top_desc">Dina mest spelade låtar genom tiderna</string>
+    <string name="gen_mode_recent">Senaste spår</string>
+    <string name="gen_mode_recent_desc">Vad du har lyssnat på nyligen</string>
+    <string name="gen_mode_song_radio">Sång Radio</string>
+    <string name="gen_mode_song_radio_desc">YouTube Musikradio från vilken låt som helst</string>
+    <string name="gen_mode_sim_artists">Liknande artister</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-första artist upptäckt</string>
+    <string name="gen_mode_tag">Efter tagg / genre</string>
+    <string name="gen_mode_tag_desc">SoundDrop-första genren plockar</string>
+    <string name="gen_mode_mix">Min mix</string>
+    <string name="gen_mode_mix_desc">Din smak, blandar &amp; lokala favoriter</string>
+    <string name="gen_mode_reco">Min rekommendation</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-första upptäckter</string>
+    <string name="gen_mode_never">Aldrig hört</string>
+    <string name="gen_mode_never_desc">Nya upptäckter som du aldrig har lyssnat på tidigare</string>
+    <string name="gen_mode_library">Mitt bibliotek</string>
+    <string name="gen_mode_library_desc">Återupptäck ljudet av ditt förflutna</string>
+    <string name="gen_period_all">Hela tiden</string>
+    <string name="gen_period_12mo">12 månader</string>
+    <string name="gen_period_6mo">6 månader</string>
+    <string name="gen_period_3mo">3 månader</string>
+    <string name="gen_period_1mo">1 månad</string>
+    <string name="gen_period_7d">7 dagar</string>
+    <string name="gen_options">Alternativ</string>
+    <string name="gen_hint_recent">Använder dina senaste scrobbles</string>
+    <string name="gen_hint_mix">Toppspår, senaste spelningar, djupa nedskärningar och kontolös YouTube-radio.</string>
+    <string name="gen_hint_reco">%1$d dual-motor spår, respektera dina undantag</string>
+    <string name="gen_hint_never">Nya upptäckter skräddarsydda efter din smak, strikt exklusive låtar du har hört tidigare genom att lyssna historia, bibliotek och liknande.</string>
+    <string name="gen_track_count">Antal spår: %1$d</string>
+    <string name="gen_track_count_fixed">Antal spår: %1$d (fast)</string>
+    <string name="gen_build_radio">Bygg låtradion</string>
+    <string name="gen_generate">Generera spellista</string>
+    <string name="gen_dismiss">Avfärda</string>
+    <string name="gen_period_label">Tidsperiod</string>
+    <string name="gen_tag_label">Genre eller tagg</string>
+    <string name="gen_tag_hint">t.ex. rock, lofi, jazz…</string>
+    <string name="gen_seed_track">Frö spår</string>
+    <string name="gen_seed_track_desc">Välj någon låt; dess kontolösa YouTube-radio blandas med Last.fm likhet.</string>
+    <string name="gen_track_name_hint">Spåra namn…</string>
+    <string name="gen_search">Sök</string>
+    <string name="gen_seed_artist">Seed Artist</string>
+    <string name="gen_artist_name_hint">Konstnärens namn…</string>
+    <string name="gen_load_top_tracks">Ladda mina översta spår</string>
+    <string name="gen_load_top_artists">Ladda mina toppartister</string>
     <!-- Search -->
     <string name="search_cd">Sök</string>
     <string name="search_clear_cd">Rensa</string>
     <string name="search_voice_cd">Sök med röst</string>
     <string name="search_voice_prompt">Tala en låt, artist eller album för att söka</string>
     <string name="search_voice_unavailable">Röstsökning är inte tillgänglig på den här enheten.</string>
-    <string name="search_hint_yt">Sök på YouTube Musik…</string>
+    <string name="search_hint_yt">Sök i SoundDrop…</string>
     <string name="search_hint_local">Sök lokala låtar, album, artister…</string>
     <string name="search_tab_tracks">Spår</string>
     <string name="search_tab_local">Lokal</string>
@@ -991,7 +1043,7 @@
     <string name="set_lfm_disc_title">Koppla från Last.fm?</string>
     <string name="set_lfm_disc_text">Global scrobbles pausar. Din statistik växlar till lokal lyssningshistorik — ingenting tas bort.</string>
     <string name="set_lfm_disc_btn">Koppla från</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Anpassad färg</string>
     <string name="set_hue">Nyans</string>
     <string name="set_sat">Mättnad</string>
@@ -1000,7 +1052,7 @@
     <string name="set_eq_enable">Aktivera Equalizer</string>
     <string name="set_eq_custom">Anpassad</string>
     <string name="set_yt_channel">YouTube kanal</string>
-    <string name="set_yt_channel_sub">Välj vilken kanal bibliotek, gillar &amp; historia LastWave använder</string>
+    <string name="set_yt_channel_sub">Välj vilken kanal bibliotek, gillar &amp; historia SoundDrop använder</string>
     <string name="set_yt_loading">Laddar kanaler…</string>
     <string name="set_yt_empty_title">Inga kanaler hittades</string>
     <string name="set_yt_empty_sub">Kontrollera din anslutning och försök igen.</string>
@@ -1038,18 +1090,18 @@
     <string name="set_usb_old">Kräver Android 10 eller nyare</string>
     <string name="set_usb_on">Direkt usbdevfs till DAC • Bit-Perfect aktiverar detta automatiskt</string>
     <string name="set_usb_off">Av • Behöver en USB DAC och Bit-Perfect (eller denna växla)</string>
-    <string name="set_yt_hist_on">På • låtar du lyssnar på i LastWave, inklusive förlustfri &amp; nedladdningar, visas i din YouTube Musikhistorik</string>
-    <string name="set_yt_hist_off">• lyssna i LastWave stannar utanför din YouTube Musikhistorik</string>
+    <string name="set_yt_hist_on">På • låtar du lyssnar på i SoundDrop, inklusive förlustfri &amp; nedladdningar, visas i din YouTube Musikhistorik</string>
+    <string name="set_yt_hist_off">• lyssna i SoundDrop stannar utanför din YouTube Musikhistorik</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">På din bana, kvalitet och omslagsbild på din Discord-profil</string>
-    <string name="set_discord_off">Av • LastWave stannar av din Discord-profil</string>
+    <string name="set_discord_off">Av • SoundDrop stannar av din Discord-profil</string>
     <string name="set_discord_paused_title">Visa när pausad</string>
     <string name="set_discord_paused_on">På • ett Pausat kort stannar upp till 10 minuter</string>
     <string name="set_discord_paused_off">Av • kortet rensas så fort du pausar</string>
-    <string name="set_tg_sub">Gå med @clashprojects på Telegram</string>
+    <string name="set_tg_sub">Gå med @xaero_community på Telegram</string>
     <string name="set_discord_support">Discords support</string>
     <string name="set_discord_support_sub">Gå med i vår Discord-community</string>
-    <string name="set_more_apps_sub">Gå med @MaterialYouApp på Telegram</string>
+    <string name="set_more_apps_sub">Gå med Kurogane Labs på Telegram</string>
     <string name="toast_no_browser_tg">Ingen kompatibel webbläsare eller Telegram app är tillgänglig</string>
     <string name="toast_no_browser">Ingen kompatibel webbläsare är tillgänglig</string>
     <string name="toast_no_browser_plain">Ingen webbläsare är tillgänglig</string>
@@ -1071,9 +1123,9 @@
     <string name="toast_sync_fail">Synkronisering av spellista misslyckades: %1$s</string>
     <string name="toast_synced">Synkroniserad %1$d spellistor från lokal JSON</string>
     <string name="toast_restored">Återställde %1$d spellistor%2$s</string>
-    <string name="toast_newer_backup">Denna säkerhetskopia gjordes med en nyare version av LastWave</string>
-    <string name="toast_not_backup">Den filen ser inte ut som en säkerhetskopia av LastWave</string>
-    <string name="toast_not_json">Det är inte en LastWave-säkerhetskopiering eller spellista JSON</string>
+    <string name="toast_newer_backup">Denna säkerhetskopia gjordes med en nyare version av SoundDrop</string>
+    <string name="toast_not_backup">Den filen ser inte ut som en säkerhetskopia av SoundDrop</string>
+    <string name="toast_not_json">Det är inte en SoundDrop-säkerhetskopiering eller spellista JSON</string>
     <string name="toast_empty_file">Vald fil är tom eller oläsbar</string>
     <string name="toast_restore_fail">Återställning misslyckades: %1$s</string>
     <string name="toast_restore_read">Återställ lästfel: %1$s</string>
@@ -1275,6 +1327,7 @@
     <string name="ge_beyond_top">Bortom din toppgenre</string>
     <string name="ge_strength_percent">%1$d%%</string>
     <string name="ge_updating">Uppdaterar genrer</string>
+    <string name="ge_tracks">Dina spår</string>
     <string name="ge_discover">Upptäck mer</string>
     <string name="ge_no_tracks">Inga spår hittades</string>
     <!-- Login -->
@@ -1302,7 +1355,7 @@
     <string name="lyshare_mode_lyrics">Låttext</string>
     <string name="lyshare_action_share">Dela</string>
     <string name="lyshare_action_save">Spara</string>
-    <string name="lyshare_saved_to_gallery">Sparad på bilder/LastWave</string>
+    <string name="lyshare_saved_to_gallery">Sparad på bilder/SoundDrop</string>
     <string name="lyshare_save_failed">Kunde inte spara bild</string>
     <string name="lyshare_share_failed">Kunde inte dela bild</string>
     <string name="lyshare_button_cd">Dela låttext</string>
@@ -1317,10 +1370,11 @@
     <string name="lyshare_color_white">Vit</string>
     <string name="lyshare_color_black">Svart</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">LastWave Lime</string>
+    <string name="lyshare_color_brand">SoundDrop Violett</string>
     <string name="lyshare_accessibility_line_selected">Vald, rad %1$d %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Rad %1$d av %2$d</string>
     <!-- Remaining screen strings -->
+    <string name="gen_progress_title">Genererar spellista</string>
     <string name="disc_error_title">Något gick fel</string>
     <string name="disc_empty_title">Inga rekommendationer ännu</string>
     <string name="disc_empty_hint">Lyssna på mer musik på Last.fm, dra sedan för att uppdatera.</string>
@@ -1438,8 +1492,8 @@
     <string name="autoeq_gain_label">Förstärkning (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Korrigering tillämpas av LastWave (ändrar prover, Android mixer fortfarande förbigående)</string>
-    <string name="signal_verdict_direct_eq">Android mixer kringgått. LastWave tillämpar din AutoEQ korrigering, sedan prover gå direkt till HAL.</string>
+    <string name="signal_detail_autoeq">Korrigering tillämpas av SoundDrop (ändrar prover, Android mixer fortfarande förbigående)</string>
+    <string name="signal_verdict_direct_eq">Android mixer kringgått. SoundDrop tillämpar din AutoEQ korrigering, sedan prover gå direkt till HAL.</string>
     <string name="signal_direct_eq">DIREKT + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Rekommendationer</string>
@@ -1464,7 +1518,7 @@
     <string name="recognize_identifying">Identifierar…</string>
     <string name="recognize_cancel">Avbryt</string>
     <string name="recognize_close">Stäng</string>
-    <string name="recognize_search">Sök i LastWave</string>
+    <string name="recognize_search">Sök i SoundDrop</string>
     <string name="recognize_error_playback">Den här låten kunde inte öppnas. Kontrollera din anslutning och försök igen.</string>
     <string name="recognize_retry">Försök igen</string>
     <string name="recognize_open_settings">Öppna inställningar</string>

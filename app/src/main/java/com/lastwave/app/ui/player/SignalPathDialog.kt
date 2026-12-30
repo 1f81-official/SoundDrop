@@ -101,8 +101,7 @@ fun SignalPathDialog(
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    // The platform stretch moves the content past the end, then snaps it back.
-                    .verticalScroll(rememberScrollState(), overscrollEffect = null)
+                    .verticalScroll(rememberScrollState())
                     .padding(20.dp),
             ) {
                 Row(

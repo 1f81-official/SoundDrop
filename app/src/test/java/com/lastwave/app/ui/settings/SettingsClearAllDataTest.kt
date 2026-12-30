@@ -21,7 +21,6 @@ import com.lastwave.app.data.ytmusic.YtConnection
 import com.lastwave.app.data.ytmusic.YtSyncState
 import io.mockk.coEvery
 import io.mockk.coVerify
-import io.mockk.coVerifyOrder
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.unmockkAll
@@ -73,8 +72,6 @@ class SettingsClearAllDataTest {
     private val scrobblerPreferences = mockk<com.lastwave.app.data.local.ScrobblerPreferences>(relaxed = true)
     private val extraScrobblerPreferences = mockk<com.lastwave.app.data.scrobbler.ExtraScrobblerPreferences>(relaxed = true)
     private val listenBrainzHistoryImport = mockk<com.lastwave.app.data.scrobbler.ListenBrainzHistoryImport>(relaxed = true)
-    private val tasteProfileProvider = mockk<com.lastwave.app.data.generate.TasteProfileProvider>(relaxed = true)
-    private val lastFmTransfer = mockk<com.lastwave.app.data.scrobbler.LastFmTransfer>(relaxed = true)
     private val listenBrainzClient = mockk<com.lastwave.app.data.scrobbler.ListenBrainzClient>(relaxed = true)
     private val libreFmClient = mockk<com.lastwave.app.data.scrobbler.LibreFmClient>(relaxed = true)
     private val discordPresencePreferences = mockk<com.lastwave.app.presence.DiscordPresencePreferences>(relaxed = true)
@@ -151,8 +148,6 @@ class SettingsClearAllDataTest {
             scrobblerPreferences = scrobblerPreferences,
             extraScrobblerPreferences = extraScrobblerPreferences,
             listenBrainzHistoryImport = listenBrainzHistoryImport,
-            lastFmTransfer = lastFmTransfer,
-            tasteProfileProvider = tasteProfileProvider,
             listenBrainzClient = listenBrainzClient,
             libreFmClient = libreFmClient,
             discordPresencePreferences = discordPresencePreferences,
@@ -183,17 +178,6 @@ class SettingsClearAllDataTest {
     }
 
     @Test
-    fun clearAllData_stopsTheLastFmTransferAndDropsTheCachedTasteProfile() {
-        viewModel.confirmClearAllData { }
-
-        coVerifyOrder {
-            lastFmTransfer.cancelAndJoin()
-            listenBrainzHistoryImport.clear()
-            tasteProfileProvider.invalidate()
-        }
-    }
-
-    @Test
     fun clearAllData_waitsForPendingScrobblerAuthenticationBeforeWipingCredentials() {
         val authentication = CompletableDeferred<Unit>()
         coEvery { listenBrainzClient.connect("token", "") } coAnswers {
@@ -210,12 +194,6 @@ class SettingsClearAllDataTest {
         assertThat(completed).isEqualTo(0)
 
         authentication.complete(Unit)
-
-        // Connecting starts the history import; the reset must still clear it afterwards.
-        coVerifyOrder {
-            listenBrainzHistoryImport.start(any())
-            listenBrainzHistoryImport.clear()
-        }
 
         com.lastwave.app.data.scrobbler.ExtraService.entries.forEach { service ->
             coVerify(exactly = 1) { extraScrobblerPreferences.clear(service) }

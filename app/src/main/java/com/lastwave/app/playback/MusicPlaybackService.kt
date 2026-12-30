@@ -232,6 +232,9 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
             ?: (320 * resources.displayMetrics.density).toInt()
     }
     internal var notificationSignature = ""
+    internal var cachedOpenAppPendingIntent: PendingIntent? = null
+    internal val cachedServiceActions = java.util.concurrent.ConcurrentHashMap<String, PendingIntent>()
+    internal val cachedGlassBackgrounds = HashMap<String, Bitmap>()
     internal var widgetSignature = ""
     internal var waveWidgetSignature = ""
     internal val carPrefs by lazy { getSharedPreferences("android_auto", MODE_PRIVATE) }
@@ -609,7 +612,7 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
                                 .build(),
                             MediaBrowserCompat.MediaItem.FLAG_PLAYABLE,
                         )
-                    }.let { OriginOsMusicCard.singlePage(it, "Nothing playing", "Play something in LastWave") }
+                    }.let { OriginOsMusicCard.singlePage(it, "Nothing playing", "Play something in SoundDrop") }
                     OriginOsMusicCard.LIST_FAVORITE -> OriginOsMusicCard.singlePage(
                         withContext(Dispatchers.IO) {
                             androidAutoLibrary.loadChildren(AndroidAutoMediaLibrary.PLAYLISTS_ID, state)
@@ -622,7 +625,7 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
                             androidAutoLibrary.loadChildren(AndroidAutoMediaLibrary.DOWNLOADS_ID, state)
                         },
                         "No downloads",
-                        "Music downloaded in LastWave shows here",
+                        "Music downloaded in SoundDrop shows here",
                     )
                 }
             }.onFailure { error ->
@@ -750,8 +753,8 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
         createNotificationChannel()
         // Browse-only Android Auto connections stay notification-free. A
         // started playback request promotes the already-bound service here.
+        val notification = buildNotification(musicPlayer.state.value, artworkBitmap)
         val promoted = runCatching {
-            val notification = buildNotification(musicPlayer.state.value, artworkBitmap)
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 startForeground(
                     NOTIFICATION_ID,
@@ -769,7 +772,7 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
             } else {
                 @Suppress("DEPRECATION") Notification.Builder(this)
             }.setSmallIcon(R.drawable.ic_launcher_logo)
-             .setContentTitle(musicPlayer.state.value.current?.title ?: "LastWave")
+             .setContentTitle(musicPlayer.state.value.current?.title ?: "SoundDrop")
              .setContentText(musicPlayer.state.value.current?.artist ?: "Music player")
              .setOnlyAlertOnce(true)
              .build()
@@ -801,21 +804,7 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
             false,
         ) == true
         val promoted = promoteForPlayback(forceForeground = true)
-        if (musicPlayer.onForegroundServiceStarted() && intent?.action == null) {
-            stopSelf(startId)
-            return START_NOT_STICKY
-        }
-        if (intent?.action == null && !backgroundWarningShown &&
-            com.lastwave.app.util.BatteryOptimizationHelper.isBackgroundRestricted(this)
-        ) {
-            backgroundWarningShown = true
-            android.widget.Toast.makeText(this, R.string.battery_restricted_warning, android.widget.Toast.LENGTH_LONG).show()
-        }
-        if (!promoted && intent?.action == null) {
-            // Ending the start request cancels the system's startForeground deadline.
-            stopSelf(startId)
-            return START_NOT_STICKY
-        }
+        if (!promoted && intent?.action == null) return START_NOT_STICKY
         when (intent?.action) {
             Intent.ACTION_MEDIA_BUTTON -> {
                 if (fromWaveWidget) handleWaveWidgetMediaButton(intent)
@@ -904,9 +893,7 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
             discordPresenceManager.clearOnRemoval()
         }
         val playerState = musicPlayer.state.value
-        if (musicPlayer.foregroundStartPending) {
-            // A new play request is already starting the next service; keep its playback.
-        } else if (playerState.isPlaying || playerState.isBuffering) {
+        if (playerState.isPlaying || playerState.isBuffering) {
             musicPlayer.stopAndClear(clearSession = false)
         } else {
             musicPlayer.releaseExclusiveUsbOnServiceDestroy()
@@ -929,17 +916,9 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
         }
         cancelNotificationOrdered()
         val releasedToken = platformSessionToken
-        val releasedSession = mediaSession
+        runCatching { mediaSession?.isActive = false }
+        runCatching { mediaSession?.release() }
         mediaSession = null
-        // MediaSession teardown is a blocking binder call; keep it off the main thread.
-        runCatching {
-            legacyBroadcastExecutor.execute {
-                runCatching { releasedSession?.isActive = false }
-                runCatching { releasedSession?.release() }
-            }
-        }.onFailure {
-            runCatching { releasedSession?.release() }
-        }
         castVolumeProvider = null
         // Let KWGT-style listeners clear their cached track if no newer service replaced us.
         val appCtx = applicationContext
@@ -960,8 +939,6 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
 
 
     internal companion object {
-        /** Once per app launch, so it does not repeat on every song. */
-        private var backgroundWarningShown = false
         private val activeServiceGen = java.util.concurrent.atomic.AtomicLong(0L)
         private val legacyBroadcastExecutor = java.util.concurrent.Executors.newSingleThreadExecutor { runnable ->
             Thread(runnable, "LastWave-LegacyBroadcast").apply { isDaemon = true }

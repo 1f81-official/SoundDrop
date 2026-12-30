@@ -15,6 +15,8 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInVertically
@@ -132,7 +134,6 @@ import com.lastwave.app.data.localmusic.LocalOfflineRepository
 import com.lastwave.app.data.playlist.SavedPlaylist
 import com.lastwave.app.playback.MusicPlayer
 import com.lastwave.app.playback.toPlayableTrack
-import com.lastwave.app.ui.common.AnimatedTopBarSurface
 import com.lastwave.app.ui.common.ArtworkImage
 import com.lastwave.app.ui.common.EdgeToEdgeDialogWindow
 import com.lastwave.app.ui.common.ExpressiveGroupTrackRow
@@ -1210,13 +1211,18 @@ fun LocalMusicHub(
         }
 
         // Fixed Top Bar
-        AnimatedTopBarSurface(
-            color = if (showScrolledHeader || detailRoute != null) {
+        val topBarColor by animateColorAsState(
+            targetValue = if (showScrolledHeader || detailRoute != null) {
                 MaterialTheme.colorScheme.surface.copy(alpha = 0.94f)
             } else {
                 Color.Transparent
             },
-            durationMillis = ExpressiveMotion.Quick,
+            animationSpec = tween(ExpressiveMotion.Quick),
+            label = "localTopBarColor",
+        )
+
+        Surface(
+            color = topBarColor,
             modifier = Modifier
                 .fillMaxWidth()
                 .align(Alignment.TopCenter),
@@ -1420,7 +1426,7 @@ fun LocalMusicHub(
                 }
             },
             onToggleFilterNonMusic = viewModel::setFilterNonMusicAudio,
-            onPickFolder = { com.lastwave.app.ui.common.launchSafely(folderPicker, null, context) },
+            onPickFolder = { folderPicker.launch(null) },
             onRescan = viewModel::rescan,
             onForgetFolder = viewModel::forgetFolder,
         )

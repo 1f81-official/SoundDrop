@@ -8,12 +8,12 @@
     <string name="companion_library_too_large">A biblioteca é grande demais para esta sincronização.</string>
     <string name="companion_library_failed">Não é possível sincronizar a biblioteca. Tente novamente quando ambos os aplicativos estiverem conectados.</string>
     <string name="companion_title">Controle remoto</string>
-    <string name="companion_settings_subtitle">Controle a LastWave Desktop na sua rede local</string>
+    <string name="companion_settings_subtitle">Controle a SoundDrop Desktop na sua rede local</string>
     <string name="companion_back">Anterior</string>
     <string name="companion_connected">Conectado a %1$s</string>
     <string name="companion_connecting">Conectando a %1$s</string>
     <string name="companion_forget">Esquecer área de trabalho</string>
-    <string name="companion_pair_instructions">No seu computador, abra as configurações do LastWave → Integrações → Controle remoto do computador e mostre o código QR emparelhando. Conecte ambos os dispositivos à mesma rede.</string>
+    <string name="companion_pair_instructions">No seu computador, abra as configurações do SoundDrop → Integrações → Controle remoto do computador e mostre o código QR emparelhando. Conecte ambos os dispositivos à mesma rede.</string>
     <string name="companion_scan">Scan QR code</string>
     <string name="companion_scan_prompt">Escanear o código QR mostrado na última onda na área de trabalho</string>
     <string name="companion_manual_pair">Digite o código manualmente</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Digite todo o código de pareamento mostrado na sua área de trabalho.</string>
     <string name="companion_expired_code">Este código é inválido ou expirou. Crie um novo em sua área de trabalho.</string>
     <string name="companion_pairing_revoked">A área de trabalho revogou este pareamento. Crie um novo código de emparelhamento para reconectar.</string>
-    <string name="companion_desktop_unreachable">Não foi possível acessar a LastWave Desktop. Certifique-se que está aberta e que ambos os dispositivos estão na mesma rede.</string>
+    <string name="companion_desktop_unreachable">Não foi possível acessar a SoundDrop Desktop. Certifique-se que está aberta e que ambos os dispositivos estão na mesma rede.</string>
     <string name="companion_certificate_changed">A identidade do computador não corresponde ao pareamento. Verifique o endereço e o pareamento novamente a partir de sua própria área de trabalho.</string>
     <string name="companion_selection_changed">Esta seleção foi alterada na área de trabalho. Tente novamente da fila ou pesquisa atualizada.</string>
     <string name="companion_up_next">A seguir</string>

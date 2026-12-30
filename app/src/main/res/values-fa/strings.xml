@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">پخش‌کننده LastWave</string>
+    <string name="widget_name">پخش‌کننده SoundDrop</string>
     <string name="widget_description">تصویر جلد، جزئیات قطعه و کنترل‌های پخش برای هر برنامه رسانه</string>
-    <string name="widget_obsidian_name">شیشه ابسیدین LastWave</string>
+    <string name="widget_obsidian_name">شیشه ابسیدین SoundDrop</string>
     <string name="widget_obsidian_description">پخش‌کننده شیشه‌ای ابسیدین مات با عمق نیمه‌شفاف و حاشیه کریستالی</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">نوار LastWave · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">نوار SoundDrop · 3×1–4×1</string>
     <string name="wave_widget_strip_description">پخش‌کننده تمام‌جلد با دکمه‌های پسندیدن، قبلی، پخش، بعدی و پخش تصادفی؛ تغییر اندازه بین 3×1 و 4×1</string>
-    <string name="wave_widget_glass_name">شیشه‌ای LastWave · 2×2</string>
+    <string name="wave_widget_glass_name">شیشه‌ای SoundDrop · 2×2</string>
     <string name="wave_widget_glass_description">پخش‌کننده شیشه‌ای مربعی ثابت با رنگ‌های جلد، نوار پیشرفت و کنترل‌های پخش</string>
-    <string name="wave_widget_circular_name">دایره‌ای موج LastWave · 2×2</string>
+    <string name="wave_widget_circular_name">دایره‌ای موج SoundDrop · 2×2</string>
     <string name="wave_widget_circular_description">جلد دایره‌ای ثابت با حلقه موجی و کنترل‌های قبلی، پخش و بعدی</string>
-    <string name="wave_widget_library_name">شبکه کتابخانه LastWave</string>
+    <string name="wave_widget_library_name">شبکه کتابخانه SoundDrop</string>
     <string name="wave_widget_library_description">در حال پخش، چهار قطعه اخیر و دسترسی سریع؛ تغییر اندازه بین 3×2 و 4×2</string>
     <string name="wave_widget_recently_played">اخیراً پخش‌شده</string>
     <string name="wave_widget_coming_next">در ادامه</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">اخیر</string>
     <string name="wave_widget_playlist_most_played">بیشترین پخش</string>
     <string name="wave_widget_preview_title">جریان نیمه‌شب</string>
-    <string name="wave_widget_preview_artist">رادیو LastWave</string>
+    <string name="wave_widget_preview_artist">رادیو SoundDrop</string>
     <string name="wave_widget_preview_next_one">پس‌تاب &#183; لومن</string>
     <string name="wave_widget_preview_next_two">جزر &#183; ناکترن</string>
     <string name="wave_widget_preview_next_three">شکوفه سیگنال &#183; آرک</string>
@@ -46,10 +46,12 @@
     <string name="nav_feed">فید</string>
     <string name="nav_stats">آمار</string>
     <string name="nav_playlists">کتابخانه</string>
+    <string name="nav_create_playlist">ایجاد / تولید فهرست پخش</string>
+    <string name="nav_generator">تولیدکننده</string>
     <string name="update_available">به‌روزرسانی موجود است</string>
     <string name="update">به‌روزرسانی</string>
     <string name="dismiss_update">رد کردن به‌روزرسانی</string>
-    <string name="update_ready_to_install">LastWave v%1$s آماده نصب است</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s آماده نصب است</string>
     <!-- Settings -->
     <string name="settings">تنظیمات</string>
     <string name="settings_section_language">زبان</string>
@@ -100,15 +102,15 @@
     <string name="settings_section_app_icon">آیکون برنامه</string>
     <string name="settings_app_icon_sub">لوگوی صفحه اصلی &amp; درون‌برنامه‌ای خود را انتخاب کنید</string>
     <string name="app_icon_default">پیش‌فرض</string>
-    <string name="app_icon_default_sub">لیمویی الکتریک &amp; سبزآبی ابسیدین اصلی</string>
-    <string name="app_icon_desktop">دسکتاپ</string>
-    <string name="app_icon_desktop_sub">نسخه پخش‌کننده دسکتاپ LastWave</string>
-    <string name="app_icon_white">سفید خالص</string>
-    <string name="app_icon_white_sub">لوگوی سفید با خطوط نوار مشکی</string>
-    <string name="app_icon_black">مشکی ابسیدین</string>
-    <string name="app_icon_black_sub">لوگوی مشکی با خطوط نوار سفید</string>
-    <string name="settings_lastwave_theme">پوسته اختصاصی LastWave</string>
-    <string name="settings_lastwave_theme_sub">پالت اختصاصی لوگو • لیمویی الکتریک &amp; سبزآبی ابسیدین</string>
+    <string name="app_icon_default_sub">اصلی: بنفش الکتریکی با تأکید اسطوخودوس</string>
+    <string name="app_icon_desktop">پالس</string>
+    <string name="app_icon_desktop_sub">لوگوی نقطه‌ای پالس روی زمینه مشکی</string>
+    <string name="app_icon_white">پرل</string>
+    <string name="app_icon_white_sub">پرل سفید با لوگوی مشکی</string>
+    <string name="app_icon_black">وید</string>
+    <string name="app_icon_black_sub">وید مشکی با لوگوی سفید</string>
+    <string name="settings_lastwave_theme">پوسته اختصاصی SoundDrop</string>
+    <string name="settings_lastwave_theme_sub">پالت اختصاصی لوگو • بنفش الکتریکی با تأکید اسطوخودوس</string>
     <string name="settings_amoled">حالت AMOLED</string>
     <string name="settings_amoled_sub">پس‌زمینه مشکی خالص (فقط در حالت تیره)</string>
     <string name="settings_legacy_colors">استفاده از رنگ‌های قدیمی</string>
@@ -219,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">روشن ماندن صفحه در متن آهنگ</string>
     <string name="settings_keep_lyrics_screen_awake_desc">جلوگیری از خاموش شدن صفحه هنگام مشاهده متن آهنگ</string>
     <string name="settings_stop_on_recents">توقف پخش هنگام بستن برنامه</string>
-    <string name="settings_stop_on_recents_on">حذف LastWave از برنامه‌های اخیر پخش را متوقف می‌کند</string>
+    <string name="settings_stop_on_recents_on">حذف SoundDrop از برنامه‌های اخیر پخش را متوقف می‌کند</string>
     <string name="settings_stop_on_recents_off">پخش پس از خروج از برنامه‌های اخیر در پس‌زمینه ادامه می‌یابد</string>
     <string name="settings_pause_on_zero_volume">مکث پخش در صدای صفر</string>
     <string name="settings_pause_on_zero_volume_desc">مکث خودکار پخش هنگام رسیدن صدای رسانه به ۰</string>
@@ -254,7 +256,7 @@
     <string name="storage_cache_last_cleared">آخرین پاک‌سازی %1$s • %2$s آزاد شد</string>
     <string name="storage_cache_limit">محدودیت حجم حافظه پنهان</string>
     <string name="storage_cache_limit_summary">محدودیت انتخاب‌شده حافظه پنهان: %1$s • حداکثر در دسترس: %2$s. قدیمی‌ترین موارد حافظه پنهان در صورت نیاز حذف می‌شوند؛ دانلودها شامل نمی‌شوند.</string>
-    <string name="storage_quality_note">طرح‌های جلد در اینترنت همراه از تصاویر کوچک‌تر استفاده می‌کنند. اگر کاور باکیفیت از قبل در حافظه پنهان ذخیره شده باشد، LastWave بدون دانلود مجدد از آن استفاده می‌کند.</string>
+    <string name="storage_quality_note">طرح‌های جلد در اینترنت همراه از تصاویر کوچک‌تر استفاده می‌کنند. اگر کاور باکیفیت از قبل در حافظه پنهان ذخیره شده باشد، SoundDrop بدون دانلود مجدد از آن استفاده می‌کند.</string>
     <string name="storage_clear_cache">پاک کردن حافظه پنهان</string>
     <string name="storage_clear_cache_title">طرح‌های جلد و صداهای ذخیره‌شده در حافظه پنهان پاک شوند؟</string>
     <string name="storage_clear_cache_message">این کار طرح‌های جلد و صداهای استریم‌شده در حافظه پنهان را حذف می‌کند. موسیقی‌های دانلودشده روی دستگاه شما باقی می‌مانند.</string>
@@ -280,8 +282,8 @@
     <string name="settings_diagnostics_sub">اشتراک‌گذاری گزارش‌ها برای رفع مشکل</string>
     <string name="settings_check_updates">بررسی به‌روزرسانی‌ها</string>
     <string name="settings_source_code">کد منبع</string>
-    <string name="settings_desktop_app">دانلود برنامه دسکتاپ</string>
-    <string name="about_made_by">ساخته‌شده توسط تیم LastWave</string>
+    <string name="settings_desktop_app">برنامه دسکتاپ به‌زودی!</string>
+    <string name="about_made_by">ساخته‌شده توسط تیم SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">لغو</string>
     <string name="common_done">انجام شد</string>
@@ -484,7 +486,7 @@
     <string name="dialog_clear_all_text">این کار اطلاعات ورود، فهرست‌های پخش، آهنگ‌های دانلودشده و داده‌های حافظه پنهان شما را حذف می‌کند. این عمل قابل بازگشت نیست.</string>
     <string name="dialog_clear_all_confirm">پاک کردن همه چیز</string>
     <string name="dialog_disconnect_yt_title">قطع اتصال YouTube Music؟</string>
-    <string name="dialog_disconnect_yt_text">فهرست‌های پخشی که قبلاً در حساب شما همگام‌سازی شده‌اند همان‌جا می‌مانند، اما LastWave همگام‌سازی را متوقف کرده و اتصال را فراموش می‌کند.</string>
+    <string name="dialog_disconnect_yt_text">فهرست‌های پخشی که قبلاً در حساب شما همگام‌سازی شده‌اند همان‌جا می‌مانند، اما SoundDrop همگام‌سازی را متوقف کرده و اتصال را فراموش می‌کند.</string>
     <string name="dialog_logout_title">خروج از Last.fm؟</string>
     <string name="dialog_logout_text">فهرست‌های پخش و داده‌های حافظه پنهان شما حفظ خواهند شد.</string>
     <!-- Settings Search -->
@@ -720,7 +722,7 @@
     <string name="menu_start_mix_short">یک میکس را شروع کنید</string>
     <string name="menu_audio_details">جزئیات صوتی</string>
     <string name="menu_cast_short">بازیگران</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">با هم در زمان واقعی گوش دهید \u2022 میزبان یا با کد بپیوندید</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">اول جدیدترین</string>
@@ -757,6 +759,7 @@
     <string name="pl_create_cd">لیست پخش سفارشی ایجاد کنید</string>
     <string name="pl_sort_cd">لیست های پخش را مرتب کنید</string>
     <string name="pl_sort_label">مرتب کردن</string>
+    <string name="pl_empty_hint">برای ایجاد اولین ترکیب خود به Generate بروید.</string>
     <string name="pl_pinned_cd">پین شده</string>
     <string name="pl_yt_tracks">آهنگ های %1$d</string>
     <string name="pl_yt_connected">حساب متصل</string>
@@ -765,6 +768,8 @@
     <string name="pl_options_cd">گزینه های لیست پخش</string>
     <string name="pl_pin">سنجاق</string>
     <string name="pl_unpin">پین را بردارید</string>
+    <string name="pl_regenerate">بازسازی کنید</string>
+    <string name="pl_regenerating">در حال بازسازی…</string>
     <string name="pl_format_csv_desc">سازگار با صفحه گسترده</string>
     <string name="pl_format_m3u_desc">فایل لیست پخش مدیا پلیر</string>
     <!-- Playlist detail -->
@@ -790,6 +795,7 @@
     <string name="pd_reorder_hint">برای تنظیم مجدد به سفارش سفارشی بروید</string>
     <string name="playlist_rearrange_songs">تنظیم مجدد آهنگ ها</string>
     <string name="playlist_rearrange_clear_search">جستجو را برای تنظیم مجدد آهنگ ها پاک کنید</string>
+    <string name="pd_building">ساخت یک لیست پخش جدید…</string>
     <string name="pd_sort_custom">سفارش سفارشی</string>
     <string name="pd_sort_date">تاریخ اضافه شدن</string>
     <string name="pd_sort_name">نام</string>
@@ -805,6 +811,7 @@
     <string name="pd_reorder_unlocked_cd">دوباره سفارش باز شد</string>
     <string name="pd_pin_top">سنجاق به بالا</string>
     <string name="pd_unpin">پین لیست پخش را بردارید</string>
+    <string name="pd_regenerate_playlist">بازسازی لیست پخش</string>
     <string name="pd_sync_yt">همگام سازی با YouTube Music</string>
     <string name="pd_syncing_yt">در حال همگام سازی با YouTube Music</string>
     <string name="pd_delete_item">حذف لیست پخش</string>
@@ -873,14 +880,59 @@
     <string name="home_menu_cd">منو</string>
     <string name="home_play">بازی کنید</string>
     <string name="home_mix">مخلوط کنید</string>
-    <string name="login_dismiss">رد کردن</string>
+    <!-- Generate -->
+    <string name="gen_mode_top">آهنگ های برتر</string>
+    <string name="gen_mode_top_desc">آهنگ های پخش شده شما در تمام دوران</string>
+    <string name="gen_mode_recent">آهنگ های اخیر</string>
+    <string name="gen_mode_recent_desc">چیزی که اخیراً به آن گوش می دهید</string>
+    <string name="gen_mode_song_radio">رادیو آهنگ</string>
+    <string name="gen_mode_song_radio_desc">رادیو YouTube Music از هر آهنگی</string>
+    <string name="gen_mode_sim_artists">هنرمندان مشابه</string>
+    <string name="gen_mode_sim_artists_desc">اولین کشف هنرمند در SoundDrop</string>
+    <string name="gen_mode_tag">بر اساس برچسب / ژانر</string>
+    <string name="gen_mode_tag_desc">انتخاب های ژانر اول SoundDrop</string>
+    <string name="gen_mode_mix">میکس من</string>
+    <string name="gen_mode_mix_desc">سلیقه شما، موارد مورد علاقه محلی &amp; را با هم ترکیب می کند</string>
+    <string name="gen_mode_reco">توصیه من</string>
+    <string name="gen_mode_reco_desc">35 اولین اکتشاف SoundDrop</string>
+    <string name="gen_mode_never">هرگز شنیده نشد</string>
+    <string name="gen_mode_never_desc">اکتشافات جدیدی که قبلاً هرگز به آنها گوش نداده اید</string>
+    <string name="gen_mode_library">کتابخانه من</string>
+    <string name="gen_mode_library_desc">صداهای گذشته خود را دوباره کشف کنید</string>
+    <string name="gen_period_all">همه زمان ها</string>
+    <string name="gen_period_12mo">12 ماه</string>
+    <string name="gen_period_6mo">6 ماه</string>
+    <string name="gen_period_3mo">3 ماه</string>
+    <string name="gen_period_1mo">1 ماه</string>
+    <string name="gen_period_7d">7 روز</string>
+    <string name="gen_options">گزینه ها</string>
+    <string name="gen_hint_recent">از جدیدترین اسکرابل های شما استفاده می کند</string>
+    <string name="gen_hint_mix">آهنگ‌های برتر، پخش‌های اخیر، برش‌های عمیق و رادیو یوتیوب بی‌حساب.</string>
+    <string name="gen_hint_reco">آهنگ های دو موتوره %1$d، با رعایت موارد حذفی شما</string>
+    <string name="gen_hint_never">اکتشافات جدید متناسب با سلیقه شما، آهنگ‌هایی را که قبلاً در تاریخچه گوش دادن، کتابخانه و موارد مورد پسند شنیده‌اید، به‌شدت مستثنی می‌کند.</string>
+    <string name="gen_track_count">تعداد آهنگ: %1$d</string>
+    <string name="gen_track_count_fixed">تعداد آهنگ: %1$d (ثابت)</string>
+    <string name="gen_build_radio">ساخت رادیو آهنگ</string>
+    <string name="gen_generate">ایجاد لیست پخش</string>
+    <string name="gen_dismiss">رد کردن</string>
+    <string name="gen_period_label">دوره زمانی</string>
+    <string name="gen_tag_label">ژانر یا برچسب</string>
+    <string name="gen_tag_hint">به عنوان مثال راک، لوفی، جاز…</string>
+    <string name="gen_seed_track">مسیر بذر</string>
+    <string name="gen_seed_track_desc">هر آهنگی را انتخاب کنید. رادیو یوتیوب بی حساب آن با شباهت Last.fm ترکیب شده است.</string>
+    <string name="gen_track_name_hint">نام آهنگ…</string>
+    <string name="gen_search">جستجو کنید</string>
+    <string name="gen_seed_artist">هنرمند بذر</string>
+    <string name="gen_artist_name_hint">نام هنرمند…</string>
+    <string name="gen_load_top_tracks">آهنگ های برتر من را بارگیری کنید</string>
+    <string name="gen_load_top_artists">هنرمندان برتر من را بارگیری کنید</string>
     <!-- Search -->
     <string name="search_cd">جستجو کنید</string>
     <string name="search_clear_cd">پاک کردن</string>
     <string name="search_voice_cd">جستجوی صوتی</string>
     <string name="search_voice_prompt">برای جستجو، آهنگ، هنرمند یا آلبومی را بیان کنید</string>
     <string name="search_voice_unavailable">جستجوی صوتی در این دستگاه در دسترس نیست.</string>
-    <string name="search_hint_yt">جستجوی YouTube Music…</string>
+    <string name="search_hint_yt">در SoundDrop جستجو کنید…</string>
     <string name="search_hint_local">جستجوی آهنگ‌ها، آلبوم‌ها، هنرمندان…</string>
     <string name="search_tab_tracks">آهنگ ها</string>
     <string name="search_tab_local">محلی</string>
@@ -991,7 +1043,7 @@
     <string name="set_lfm_disc_title">Last.fm را قطع کنید؟</string>
     <string name="set_lfm_disc_text">اسکروبل های جهانی مکث می کنند. آمار شما به سابقه گوش دادن محلی تغییر می کند - هیچ چیز حذف نمی شود.</string>
     <string name="set_lfm_disc_btn">قطع کن</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">رنگ سفارشی</string>
     <string name="set_hue">رنگ</string>
     <string name="set_sat">اشباع</string>
@@ -1000,7 +1052,7 @@
     <string name="set_eq_enable">اکولایزر را فعال کنید</string>
     <string name="set_eq_custom">سفارشی</string>
     <string name="set_yt_channel">کانال یوتیوب</string>
-    <string name="set_yt_channel_sub">کتابخانه کانالی را انتخاب کنید که تاریخچه &amp; مورد علاقه LastWave است</string>
+    <string name="set_yt_channel_sub">کتابخانه کانالی را انتخاب کنید که تاریخچه &amp; مورد علاقه SoundDrop است</string>
     <string name="set_yt_loading">در حال بارگیری کانال ها…</string>
     <string name="set_yt_empty_title">کانالی پیدا نشد</string>
     <string name="set_yt_empty_sub">اتصال خود را بررسی کنید، سپس دوباره امتحان کنید.</string>
@@ -1038,18 +1090,18 @@
     <string name="set_usb_old">به اندروید 10 یا جدیدتر نیاز دارد</string>
     <string name="set_usb_on">usbdevfs را به DAC هدایت کنید • Bit-Perfect این را به طور خودکار درگیر می کند</string>
     <string name="set_usb_off">خاموش • به USB DAC و Bit-Perfect (یا این کلید) نیاز دارد</string>
-    <string name="set_yt_hist_on">در • آهنگ هایی که در LastWave به آنها گوش می دهید، از جمله دانلودهای &amp; بدون ضرر، در سابقه YouTube Music شما ظاهر می شوند</string>
-    <string name="set_yt_hist_off">خاموش • گوش دادن در LastWave از سابقه YouTube Music شما خارج می شود</string>
+    <string name="set_yt_hist_on">در • آهنگ هایی که در SoundDrop به آنها گوش می دهید، از جمله دانلودهای &amp; بدون ضرر، در سابقه YouTube Music شما ظاهر می شوند</string>
+    <string name="set_yt_hist_off">خاموش • گوش دادن در SoundDrop از سابقه YouTube Music شما خارج می شود</string>
     <string name="set_discord_title">حضور غنی Discord</string>
     <string name="set_discord_on">در • آهنگ، کیفیت و جلد شما در نمایه Discord شما نشان داده می‌شود</string>
-    <string name="set_discord_off">خاموش • LastWave از نمایه Discord شما خارج می شود</string>
+    <string name="set_discord_off">خاموش • SoundDrop از نمایه Discord شما خارج می شود</string>
     <string name="set_discord_paused_title">نمایش هنگامی که متوقف می شود</string>
     <string name="set_discord_paused_on">روشن • کارت Paused تا 10 دقیقه روشن می ماند</string>
     <string name="set_discord_paused_off">خاموش • کارت به محض مکث پاک می شود</string>
-    <string name="set_tg_sub">به @clashprojects در تلگرام بپیوندید</string>
+    <string name="set_tg_sub">به @xaero_community در تلگرام بپیوندید</string>
     <string name="set_discord_support">پشتیبانی از Discord</string>
     <string name="set_discord_support_sub">به انجمن Discord ما بپیوندید</string>
-    <string name="set_more_apps_sub">به @MaterialYouApp در تلگرام بپیوندید</string>
+    <string name="set_more_apps_sub">به Kurogane Labs در تلگرام بپیوندید</string>
     <string name="toast_no_browser_tg">هیچ مرورگر یا برنامه تلگرام سازگاری در دسترس نیست</string>
     <string name="toast_no_browser">هیچ مرورگر سازگاری در دسترس نیست</string>
     <string name="toast_no_browser_plain">هیچ مرورگری در دسترس نیست</string>
@@ -1071,9 +1123,9 @@
     <string name="toast_sync_fail">همگام‌سازی فهرست پخش انجام نشد: %1$s</string>
     <string name="toast_synced">لیست(های) پخش %1$d از JSON محلی همگام شده است</string>
     <string name="toast_restored">لیست(های) پخش %1$d %2$s بازیابی شد</string>
-    <string name="toast_newer_backup">این نسخه پشتیبان با نسخه جدیدتر LastWave ساخته شده است</string>
-    <string name="toast_not_backup">آن فایل شبیه نسخه پشتیبان LastWave نیست</string>
-    <string name="toast_not_json">این یک نسخه پشتیبان LastWave یا لیست پخش JSON نیست</string>
+    <string name="toast_newer_backup">این نسخه پشتیبان با نسخه جدیدتر SoundDrop ساخته شده است</string>
+    <string name="toast_not_backup">آن فایل شبیه نسخه پشتیبان SoundDrop نیست</string>
+    <string name="toast_not_json">این یک نسخه پشتیبان SoundDrop یا لیست پخش JSON نیست</string>
     <string name="toast_empty_file">فایل انتخابی خالی یا غیرقابل خواندن است</string>
     <string name="toast_restore_fail">بازیابی انجام نشد: %1$s</string>
     <string name="toast_restore_read">بازیابی خطای خواندن: %1$s</string>
@@ -1275,6 +1327,7 @@
     <string name="ge_beyond_top">فراتر از ژانر برتر شما</string>
     <string name="ge_strength_percent">%1$d%%</string>
     <string name="ge_updating">به روز رسانی ژانرها</string>
+    <string name="ge_tracks">آهنگ های شما</string>
     <string name="ge_discover">بیشتر کشف کنید</string>
     <string name="ge_no_tracks">هیچ آهنگی پیدا نشد</string>
     <!-- Login -->
@@ -1302,7 +1355,7 @@
     <string name="lyshare_mode_lyrics">متن ترانه</string>
     <string name="lyshare_action_share">به اشتراک بگذارید</string>
     <string name="lyshare_action_save">ذخیره کنید</string>
-    <string name="lyshare_saved_to_gallery">در Pictures/LastWave ذخیره شد</string>
+    <string name="lyshare_saved_to_gallery">در Pictures/SoundDrop ذخیره شد</string>
     <string name="lyshare_save_failed">تصویر ذخیره نشد</string>
     <string name="lyshare_share_failed">تصویر به اشتراک گذاشته نشد</string>
     <string name="lyshare_button_cd">اشعار را به اشتراک بگذارید</string>
@@ -1317,10 +1370,11 @@
     <string name="lyshare_color_white">سفید</string>
     <string name="lyshare_color_black">مشکی</string>
     <string name="lyshare_color_accent">لهجه</string>
-    <string name="lyshare_color_brand">آهک LastWave</string>
+    <string name="lyshare_color_brand">بنفش SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">انتخاب شد، خط %1$d از %2$d</string>
     <string name="lyshare_accessibility_line_unselected">خط %1$d از %2$d</string>
     <!-- Remaining screen strings -->
+    <string name="gen_progress_title">ایجاد لیست پخش</string>
     <string name="disc_error_title">مشکلی پیش آمد</string>
     <string name="disc_empty_title">هنوز هیچ توصیه ای وجود ندارد</string>
     <string name="disc_empty_hint">به موسیقی بیشتری در Last.fm گوش دهید، سپس برای بازخوانی بکشید.</string>
@@ -1438,8 +1492,8 @@
     <string name="autoeq_gain_label">افزایش (dB)</string>
     <string name="autoeq_q_label">س</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">تصحیح اعمال شده توسط LastWave (نمونه ها را تغییر می دهد، میکسر اندروید همچنان دور زده می شود)</string>
-    <string name="signal_verdict_direct_eq">میکسر اندروید دور زده شد. LastWave تصحیح AutoEQ شما را اعمال می کند، سپس نمونه ها مستقیماً به HAL می روند.</string>
+    <string name="signal_detail_autoeq">تصحیح اعمال شده توسط SoundDrop (نمونه ها را تغییر می دهد، میکسر اندروید همچنان دور زده می شود)</string>
+    <string name="signal_verdict_direct_eq">میکسر اندروید دور زده شد. SoundDrop تصحیح AutoEQ شما را اعمال می کند، سپس نمونه ها مستقیماً به HAL می روند.</string>
     <string name="signal_direct_eq">DIRECT + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">توصیه ها</string>
@@ -1464,7 +1518,7 @@
     <string name="recognize_identifying">شناسایی…</string>
     <string name="recognize_cancel">لغو کنید</string>
     <string name="recognize_close">بستن</string>
-    <string name="recognize_search">در LastWave جستجو کنید</string>
+    <string name="recognize_search">در SoundDrop جستجو کنید</string>
     <string name="recognize_error_playback">این آهنگ باز نشد اتصال خود را بررسی کنید و دوباره امتحان کنید.</string>
     <string name="recognize_retry">دوباره امتحان کنید</string>
     <string name="recognize_open_settings">تنظیمات را باز کنید</string>

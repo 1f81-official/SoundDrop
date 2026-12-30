@@ -13,7 +13,8 @@ import kotlinx.coroutines.flow.Flow
  * lowercased) so it lines up with the rest of the recommendation pipeline.
  *
  * Written by MusicPlayer (via SongPlayStatsRepository) as tracks actually
- * play and get skipped. Read by TasteProfileProvider.
+ * play and get skipped. Read by LocalTasteSuggestionEngine, the local
+ * counterpart to RecommendationEngine's Last.fm-driven pipeline.
  */
 @Entity(tableName = "song_play_stats")
 data class SongPlayStatsEntity(
@@ -67,6 +68,9 @@ interface SongPlayStatsDao {
 
     @Query("SELECT * FROM song_play_stats ORDER BY totalPlayTimeMs DESC LIMIT :limit")
     fun observeTopPlayed(limit: Int): Flow<List<SongPlayStatsEntity>>
+
+    @Query("SELECT trackKey FROM song_play_stats")
+    suspend fun getAllTrackKeys(): List<String>
 
     @Query("SELECT * FROM song_play_stats")
     suspend fun getAll(): List<SongPlayStatsEntity>

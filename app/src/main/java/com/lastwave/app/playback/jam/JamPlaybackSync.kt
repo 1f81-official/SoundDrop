@@ -25,7 +25,7 @@ import kotlinx.coroutines.launch
 import kotlin.math.abs
 
 /**
- * Service-level synchronization bridge for LastWave Jam sessions.
+ * Service-level synchronization bridge for SoundDrop Jam sessions.
  *
  * Runs as an application-scoped singleton to guarantee that playback synchronization
  * continues uninterrupted across the entire app lifecycle, surviving backgrounding,
@@ -43,8 +43,7 @@ class JamPlaybackSync @Inject constructor(
         private val YOUTUBE_ID_REGEX = Regex("^[a-zA-Z0-9_-]{11}$")
     }
 
-    // Not .immediate: first emissions must not run inline inside the injecting caller's main-thread frame.
-    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
 
     private var quietUntilMs = 0L
     private var lastBroadcastTrackId: String? = null
@@ -84,7 +83,7 @@ class JamPlaybackSync @Inject constructor(
             combine(
                 musicPlayer.state
                     .map { st ->
-                        st.queue.asSequence().drop(st.currentIndex + 1).take(5).map { t ->
+                        st.queue.drop(st.currentIndex + 1).take(5).map { t ->
                             TrackInfoPayload(
                                 id = t.videoId?.takeIf { it.isNotBlank() } ?: t.title,
                                 title = t.title,
@@ -93,7 +92,7 @@ class JamPlaybackSync @Inject constructor(
                                 artworkUrl = t.artworkUrl,
                                 durationMs = t.durationMs,
                             )
-                        }.toList()
+                        }
                     }
                     .distinctUntilChanged(),
                 jamRepository.sessionState
@@ -355,7 +354,7 @@ class JamPlaybackSync @Inject constructor(
 
             musicPlayer.play(
                 track = playable,
-                sourceLabel = "LastWave Jam",
+                sourceLabel = "SoundDrop Jam",
                 startRadio = false,
                 startPositionMs = positionMs,
                 playWhenReady = isPlaying,

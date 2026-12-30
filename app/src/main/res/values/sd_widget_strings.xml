@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SoundDrop-only widget strings. Kept in their own file so upstream LastWave
+     updates to strings.xml never conflict with them. -->
+<resources>
+    <!-- Cover-art players (SdMediaWidgetProvider / SdMediaWidgetNormalProvider) -->
+    <string name="sd_widget_media_name">Halo · Dynamic</string>
+    <string name="sd_widget_media_description">Album art, alive. Text, icons and logo borrow the cover\'s colours, with a minimal glowing progress line.</string>
+    <string name="sd_widget_media_normal_name">Halo · Mono</string>
+    <string name="sd_widget_media_normal_description">Pure and calm. A soft glass layer over the cover with crisp white or black text that follows your theme.</string>
+
+    <!-- Dot-matrix pill players (SdNothing*WidgetProvider) -->
+    <string name="sd_widget_nothing_system_name">Dot Matrix · Auto</string>
+    <string name="sd_widget_nothing_system_description">Dot-matrix type, a grayscale cover and a dotted play button. Follows your system theme.</string>
+    <string name="sd_widget_nothing_color_name">Dot Matrix · Colour</string>
+    <string name="sd_widget_nothing_color_description">Dot-matrix type and a dotted play button, with your album cover in full colour. Follows your system theme.</string>
+
+    <!-- Dot Matrix with a control row (SdDeck*WidgetProvider) -->
+    <string name="sd_widget_deck_system_name">Dot Deck · Auto</string>
+    <string name="sd_widget_deck_system_description">Dot Matrix with previous, next and a striped progress capsule. Follows your system theme.</string>
+    <string name="sd_widget_deck_color_name">Dot Deck · Colour</string>
+    <string name="sd_widget_deck_color_description">Dot Deck with your album cover in full colour. Follows your system theme.</string>
+
+    <string name="sd_widget_logo_name">SoundDrop Logo</string>
+    <string name="sd_widget_logo_live_name">SoundDrop Logo · Live</string>
+    <string name="sd_widget_logo_description">The SoundDrop dot logo. Tap to open the app.</string>
+    <string name="sd_widget_logo_live_description">The SoundDrop dot logo with blinking LED dots.</string>
+    <!-- Shown when SoundDrop has nothing playing; tapping the widget opens SoundDrop. -->
+    <string name="sd_widget_idle_title">Play music</string>
+    <string name="sd_widget_idle_subtitle">on %1$s</string>
+    <string name="sd_widget_unknown_track">Unknown track</string>
+    <string name="sd_widget_unknown_artist">Unknown artist</string>
+    <string name="sd_widget_no_time">--:--</string>
+</resources>

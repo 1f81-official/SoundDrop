@@ -119,8 +119,6 @@ class SettingsViewModel @Inject constructor(
     private val scrobblerPreferences: ScrobblerPreferences,
     private val extraScrobblerPreferences: ExtraScrobblerPreferences,
     private val listenBrainzHistoryImport: com.lastwave.app.data.scrobbler.ListenBrainzHistoryImport,
-    private val lastFmTransfer: com.lastwave.app.data.scrobbler.LastFmTransfer,
-    private val tasteProfileProvider: com.lastwave.app.data.generate.TasteProfileProvider,
     private val listenBrainzClient: ListenBrainzClient,
     private val libreFmClient: LibreFmClient,
     private val discordPresencePreferences: com.lastwave.app.presence.DiscordPresencePreferences,
@@ -486,10 +484,7 @@ class SettingsViewModel @Inject constructor(
     private val scrobblerActionJobs = mutableMapOf<ExtraService, Job>()
 
     fun connectListenBrainz(token: String, server: String) = runScrobblerAction(ExtraService.LISTENBRAINZ) {
-        val error = listenBrainzClient.connect(token, server)
-        // Keep the whole history on the phone, so it outlives the account.
-        if (error == null) listenBrainzHistoryImport.start(extraScrobblerPreferences.current(ExtraService.LISTENBRAINZ))
-        error
+        listenBrainzClient.connect(token, server)
     }
 
     fun connectLibreFm(user: String, password: String, server: String) = runScrobblerAction(ExtraService.LIBREFM) {
@@ -683,7 +678,7 @@ class SettingsViewModel @Inject constructor(
     // ── Appearance (§8.2 / §8.3 / §8.4) ──
 
     fun setThemeMode(mode: ThemeMode) = launchSettingsAction("update theme mode") { themeRepository.setThemeMode(mode) }
-    fun setLastWaveTheme(enabled: Boolean) = launchSettingsAction("update LastWave signature theme") { themeRepository.setLastWaveTheme(enabled) }
+    fun setLastWaveTheme(enabled: Boolean) = launchSettingsAction("update SoundDrop signature theme") { themeRepository.setLastWaveTheme(enabled) }
     fun setAppIcon(icon: AppIcon) = launchSettingsAction("update app icon") { themeRepository.setAppIcon(icon) }
     fun setAmoled(enabled: Boolean) = launchSettingsAction("update AMOLED mode") { themeRepository.setAmoled(enabled) }
     fun setLegacyColors(enabled: Boolean) = launchSettingsAction("update legacy colors") { themeRepository.setLegacyColors(enabled) }
@@ -1189,13 +1184,10 @@ class SettingsViewModel @Inject constructor(
             discoverRepository.clearRecommendationExclusions()
             podcastProgressStore.clear()
             playlistRepository.clearAll()
+            listenBrainzHistoryImport.clear()
             runCatching { ytAuthManager.signOut() }
             // Screen-exit authentication can still be saving; reset must win that race.
             scrobblerActionJobs.values.toList().forEach { it.join() }
-            lastFmTransfer.cancelAndJoin()
-            listenBrainzHistoryImport.clear()
-            // After the history wipe, so a profile built from the old history is never cached again.
-            tasteProfileProvider.invalidate()
             ExtraService.entries.forEach { extraScrobblerPreferences.clear(it) }
             // Session last: clearing it navigates to login and can cancel this
             // scope, which used to interrupt the reset halfway through.
@@ -1371,7 +1363,7 @@ class SettingsViewModel @Inject constructor(
     fun exportDiagnostics() {
         launchSettingsAction("export diagnostics") {
             val report = withContext(Dispatchers.IO) { buildDiagnosticsReport() }
-            val filename = "lastwave-diagnostics-${System.currentTimeMillis()}.txt"
+            val filename = "sounddrop-diagnostics-${System.currentTimeMillis()}.txt"
             fileExportHelper.shareFile(filename, report, "text/plain")
             _uiState.update { it.copy(toastMessage = appContext.getString(com.lastwave.app.R.string.toast_diag_ready)) }
         }
@@ -1379,7 +1371,7 @@ class SettingsViewModel @Inject constructor(
 
     private suspend fun buildDiagnosticsReport(): String = withContext(Dispatchers.IO) {
         val sb = StringBuilder()
-        sb.appendLine("LastWave diagnostics")
+        sb.appendLine("SoundDrop diagnostics")
         sb.appendLine("time=${java.text.SimpleDateFormat("yyyy-MM-dd HH:mm:ss", java.util.Locale.US).format(java.util.Date())}")
         val versionName = runCatching {
             context.packageManager.getPackageInfo(context.packageName, 0).versionName
@@ -1393,10 +1385,6 @@ class SettingsViewModel @Inject constructor(
         }.getOrNull() ?: "unknown"
         sb.appendLine("app=${context.packageName} version=$versionName ($versionCode)")
         sb.appendLine("device=${android.os.Build.MANUFACTURER} ${android.os.Build.MODEL} sdk=${android.os.Build.VERSION.SDK_INT}")
-        sb.appendLine(
-            "backgroundRestricted=${com.lastwave.app.util.BatteryOptimizationHelper.isBackgroundRestricted(context)} " +
-                "batteryExempt=${com.lastwave.app.util.BatteryOptimizationHelper.isIgnoringBatteryOptimizations(context)}",
-        )
         val snapshot = runCatching { com.lastwave.app.widget.NowPlayingWidgetSnapshot.read(context) }.getOrNull()
         if (snapshot == null) {
             sb.appendLine("widgetSnapshot=<unreadable>")

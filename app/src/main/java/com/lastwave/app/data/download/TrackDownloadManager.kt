@@ -23,7 +23,6 @@ import com.lastwave.app.data.local.db.DownloadedTrackDao
 import com.lastwave.app.data.local.db.DownloadedTrackEntity
 import com.lastwave.app.data.lyrics.LyricsRepository
 import com.lastwave.app.data.lyrics.LyricsResult
-import com.lastwave.app.data.lyrics.toLrc
 import com.lastwave.app.data.music.InnerTubeMusicApi
 import com.lastwave.app.data.music.TextMatch
 import com.lastwave.app.data.music.YouTubeMusicTrack
@@ -167,9 +166,9 @@ class TrackDownloadManager internal constructor(
         const val EXTRA_DOWNLOAD_TITLE = "download_title"
         const val EXTRA_DOWNLOAD_ARTIST = "download_artist"
         const val EXTRA_NAVIGATE_TO = "navigate_to"
-        internal const val PUBLIC_DIR_NAME = "LastWave"
+        internal const val PUBLIC_DIR_NAME = "SoundDrop"
         /** Legacy default kept for reading files downloaded before a custom folder was chosen. */
-        internal const val LEGACY_PUBLIC_DIR_NAME = "LastWave"
+        internal const val LEGACY_PUBLIC_DIR_NAME = "SoundDrop"
         // 128 KB keeps per-connection buffers out of the large-object heap:
         // 512 KB chunks fragmented ART heaps on low-RAM devices and a burst
         // of parallel ranges could OOM the process after a few downloads.
@@ -1878,7 +1877,18 @@ class TrackDownloadManager internal constructor(
             }
 
             if (lyricsRecord is LyricsResult.Success) {
-                syncedLyrics = lyricsRecord.lines.takeIf { lyricsRecord.isSynced && it.isNotEmpty() }?.toLrc()
+                syncedLyrics = lyricsRecord.lines.takeIf { lyricsRecord.isSynced && it.isNotEmpty() }
+                    ?.joinToString("\n") { line ->
+                        val timeMs = line.timeMs.coerceAtLeast(0L)
+                        String.format(
+                            java.util.Locale.ROOT,
+                            "[%02d:%02d.%02d]%s",
+                            timeMs / 60_000,
+                            timeMs / 1_000 % 60,
+                            timeMs / 10 % 100,
+                            line.text,
+                        )
+                    }
                 plainLyrics = lyricsRecord.plainLyrics?.takeIf(String::isNotBlank)
                     ?: lyricsRecord.lines.takeIf { it.isNotEmpty() }?.joinToString("\n") { it.text }
                 hasLyrics = !(syncedLyrics.isNullOrBlank() && plainLyrics.isNullOrBlank())

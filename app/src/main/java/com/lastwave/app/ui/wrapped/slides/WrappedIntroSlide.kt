@@ -108,7 +108,7 @@ private fun IntroTitles(year: Int, animated: Boolean, clock: () -> Long, onStart
         val density = LocalDensity.current
         val nameSize = with(density) { (maxWidth / 4.4f).toSp() }.value.coerceAtMost(80f).sp
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text("LastWave", style = Xp.hero(nameSize), color = p.fg, modifier = Modifier.pop(clock, animated, 240L))
+            Text("SoundDrop", style = Xp.hero(nameSize), color = p.fg, modifier = Modifier.pop(clock, animated, 240L))
             Box(Modifier.clipToBounds().padding(vertical = 4.dp)) {
                 Text(
                     "$year Wrapped", style = Xp.soft(nameSize * 0.55f), color = p.accent,

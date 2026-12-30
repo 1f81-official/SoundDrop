@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">Trình phát LastWave</string>
+    <string name="widget_name">Trình phát SoundDrop</string>
     <string name="widget_description">Ảnh bìa, thông tin bài hát và nút điều khiển phát cho mọi ứng dụng nhạc</string>
-    <string name="widget_obsidian_name">LastWave Kính Obsidian</string>
+    <string name="widget_obsidian_name">SoundDrop Kính Obsidian</string>
     <string name="widget_obsidian_description">Trình phát kính obsidian mờ với độ sâu trong suốt và viền pha lê</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">Thanh LastWave · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Strip · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Trình phát ảnh bìa toàn khung với nút thích, trước, phát, tiếp theo và ngẫu nhiên; đổi kích thước từ 3×1 đến 4×1</string>
-    <string name="wave_widget_glass_name">LastWave Kính · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop Glass · 2×2</string>
     <string name="wave_widget_glass_description">Trình phát kính hình vuông cố định với màu ảnh bìa, tiến trình và nút điều khiển phát</string>
-    <string name="wave_widget_circular_name">LastWave Sóng tròn · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Wave Circular · 2×2</string>
     <string name="wave_widget_circular_description">Ảnh bìa tròn cố định với vòng sóng và các nút trước, phát, tiếp theo</string>
-    <string name="wave_widget_library_name">Lưới thư viện LastWave</string>
+    <string name="wave_widget_library_name">SoundDrop Library Grid</string>
     <string name="wave_widget_library_description">Đang phát, bốn bài gần đây và truy cập nhanh; đổi kích thước từ 3×2 đến 4×2</string>
     <string name="wave_widget_recently_played">Đã phát gần đây</string>
     <string name="wave_widget_coming_next">Sắp phát</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Gần đây</string>
     <string name="wave_widget_playlist_most_played">Nghe nhiều nhất</string>
     <string name="wave_widget_preview_title">Midnight Current</string>
-    <string name="wave_widget_preview_artist">LastWave Radio</string>
+    <string name="wave_widget_preview_artist">SoundDrop Radio</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -46,10 +46,12 @@
     <string name="nav_feed">Bảng tin</string>
     <string name="nav_stats">Thống kê</string>
     <string name="nav_playlists">Thư viện</string>
+    <string name="nav_create_playlist">Tạo / Tạo tự động danh sách phát</string>
+    <string name="nav_generator">Trình tạo</string>
     <string name="update_available">Có bản cập nhật</string>
     <string name="update">Cập nhật</string>
     <string name="dismiss_update">Bỏ qua cập nhật</string>
-    <string name="update_ready_to_install">LastWave v%1$s đã sẵn sàng để cài đặt</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s đã sẵn sàng để cài đặt</string>
     <!-- Settings -->
     <string name="settings">Cài đặt</string>
     <string name="settings_section_language">Ngôn ngữ</string>
@@ -100,15 +102,15 @@
     <string name="settings_section_app_icon">Biểu tượng ứng dụng</string>
     <string name="settings_app_icon_sub">Chọn logo trên màn hình chính &amp; trong ứng dụng</string>
     <string name="app_icon_default">Mặc định</string>
-    <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal nguyên bản</string>
-    <string name="app_icon_desktop">Máy tính</string>
-    <string name="app_icon_desktop_sub">Phiên bản LastWave Desktop Player</string>
-    <string name="app_icon_white">Trắng tinh</string>
-    <string name="app_icon_white_sub">Logo trắng với các vạch đen</string>
-    <string name="app_icon_black">Đen Obsidian</string>
-    <string name="app_icon_black_sub">Logo đen với các vạch trắng</string>
-    <string name="settings_lastwave_theme">Chủ đề đặc trưng LastWave</string>
-    <string name="settings_lastwave_theme_sub">Bảng màu logo riêng • Electric Lime &amp; Obsidian Teal</string>
+    <string name="app_icon_default_sub">Bản gốc Tím điện &amp; điểm nhấn Oải hương</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logo ma trận điểm Pulse trên nền đen</string>
+    <string name="app_icon_white">Pearl</string>
+    <string name="app_icon_white_sub">Pearl trắng với logo đen</string>
+    <string name="app_icon_black">Void</string>
+    <string name="app_icon_black_sub">Void đen với logo trắng</string>
+    <string name="settings_lastwave_theme">Chủ đề đặc trưng SoundDrop</string>
+    <string name="settings_lastwave_theme_sub">Bảng màu logo riêng • Tím điện &amp; điểm nhấn Oải hương</string>
     <string name="settings_amoled">Chế độ AMOLED</string>
     <string name="settings_amoled_sub">Nền đen tuyền (chỉ ở chế độ tối)</string>
     <string name="settings_legacy_colors">Dùng bảng màu cũ</string>
@@ -219,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Giữ màn hình sáng khi xem lời bài hát</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Ngăn màn hình tắt khi đang xem lời bài hát</string>
     <string name="settings_stop_on_recents">Dừng phát khi vuốt đóng ứng dụng</string>
-    <string name="settings_stop_on_recents_on">Gỡ LastWave khỏi danh sách gần đây sẽ dừng phát</string>
+    <string name="settings_stop_on_recents_on">Gỡ SoundDrop khỏi danh sách gần đây sẽ dừng phát</string>
     <string name="settings_stop_on_recents_off">Tiếp tục phát nền sau khi rời danh sách gần đây</string>
     <string name="settings_pause_on_zero_volume">Tạm dừng phát khi âm lượng về 0</string>
     <string name="settings_pause_on_zero_volume_desc">Tự động tạm dừng phát nhạc khi âm lượng phương tiện về 0</string>
@@ -254,7 +256,7 @@
     <string name="storage_cache_last_cleared">Xóa lần cuối %1$s • giải phóng %2$s</string>
     <string name="storage_cache_limit">Giới hạn dung lượng bộ nhớ đệm</string>
     <string name="storage_cache_limit_summary">Giới hạn bộ nhớ đệm đã chọn: %1$s • Tối đa khả dụng: %2$s. Các mục cũ nhất sẽ bị xóa khi cần; nhạc đã tải xuống không bị ảnh hưởng.</string>
-    <string name="storage_quality_note">Ảnh bìa dùng ảnh thu nhỏ khi dùng dữ liệu di động. Nếu ảnh bìa độ phân giải cao đã có trong bộ nhớ đệm, LastWave sẽ dùng lại mà không tải lại.</string>
+    <string name="storage_quality_note">Ảnh bìa dùng ảnh thu nhỏ khi dùng dữ liệu di động. Nếu ảnh bìa độ phân giải cao đã có trong bộ nhớ đệm, SoundDrop sẽ dùng lại mà không tải lại.</string>
     <string name="storage_clear_cache">Xóa bộ nhớ đệm</string>
     <string name="storage_clear_cache_title">Xóa ảnh bìa và âm thanh trong bộ nhớ đệm?</string>
     <string name="storage_clear_cache_message">Thao tác này xóa ảnh bìa và âm thanh đã phát trong bộ nhớ đệm. Nhạc đã tải xuống vẫn được giữ trên thiết bị.</string>
@@ -280,8 +282,8 @@
     <string name="settings_diagnostics_sub">Chia sẻ nhật ký để khắc phục sự cố</string>
     <string name="settings_check_updates">Kiểm tra cập nhật</string>
     <string name="settings_source_code">Mã nguồn</string>
-    <string name="settings_desktop_app">Tải ứng dụng Desktop</string>
-    <string name="about_made_by">Được tạo bởi LastWave Team</string>
+    <string name="settings_desktop_app">Ứng dụng máy tính sắp ra mắt!</string>
+    <string name="about_made_by">Được tạo bởi SoundDrop Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Hủy</string>
     <string name="common_done">Xong</string>
@@ -484,7 +486,7 @@
     <string name="dialog_clear_all_text">Thao tác này xóa thông tin đăng nhập, danh sách phát, bài hát đã tải và dữ liệu bộ nhớ đệm của bạn. Không thể hoàn tác.</string>
     <string name="dialog_clear_all_confirm">Xóa tất cả</string>
     <string name="dialog_disconnect_yt_title">Ngắt kết nối YouTube Music?</string>
-    <string name="dialog_disconnect_yt_text">Các danh sách phát đã được phản chiếu lên tài khoản của bạn vẫn còn ở đó, nhưng LastWave sẽ ngừng đồng bộ và quên kết nối.</string>
+    <string name="dialog_disconnect_yt_text">Các danh sách phát đã được phản chiếu lên tài khoản của bạn vẫn còn ở đó, nhưng SoundDrop sẽ ngừng đồng bộ và quên kết nối.</string>
     <string name="dialog_logout_title">Đăng xuất khỏi Last.fm?</string>
     <string name="dialog_logout_text">Danh sách phát và dữ liệu bộ nhớ đệm của bạn sẽ được giữ lại.</string>
     <!-- Settings Search -->
@@ -719,7 +721,7 @@
     <string name="menu_start_mix_short">Bắt đầu mix</string>
     <string name="menu_audio_details">Chi tiết âm thanh</string>
     <string name="menu_cast_short">Truyền</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Cùng nghe theo thời gian thực \u2022 Tạo phòng hoặc tham gia bằng mã</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Mới nhất trước</string>
@@ -756,6 +758,7 @@
     <string name="pl_create_cd">Tạo danh sách phát tùy chỉnh</string>
     <string name="pl_sort_cd">Sắp xếp danh sách phát</string>
     <string name="pl_sort_label">Sắp xếp</string>
+    <string name="pl_empty_hint">Hãy đến Trình tạo để tạo mix đầu tiên của bạn.</string>
     <string name="pl_pinned_cd">Đã ghim</string>
     <string name="pl_yt_tracks">%1$d bài hát</string>
     <string name="pl_yt_connected">Tài khoản đã kết nối</string>
@@ -764,6 +767,8 @@
     <string name="pl_options_cd">Tùy chọn danh sách phát</string>
     <string name="pl_pin">Ghim</string>
     <string name="pl_unpin">Bỏ ghim</string>
+    <string name="pl_regenerate">Tạo lại</string>
+    <string name="pl_regenerating">Đang tạo lại…</string>
     <string name="pl_format_csv_desc">Tương thích bảng tính</string>
     <string name="pl_format_m3u_desc">Tệp danh sách phát cho trình phát media</string>
     <!-- Playlist detail -->
@@ -789,6 +794,7 @@
     <string name="pd_reorder_hint">Chuyển sang thứ tự tùy chỉnh để sắp xếp lại</string>
     <string name="playlist_rearrange_songs">Sắp xếp lại bài hát</string>
     <string name="playlist_rearrange_clear_search">Xóa tìm kiếm để sắp xếp lại bài hát</string>
+    <string name="pd_building">Đang tạo danh sách phát mới…</string>
     <string name="pd_sort_custom">Thứ tự tùy chỉnh</string>
     <string name="pd_sort_date">Ngày thêm</string>
     <string name="pd_sort_name">Tên</string>
@@ -804,6 +810,7 @@
     <string name="pd_reorder_unlocked_cd">Đã mở khóa sắp xếp</string>
     <string name="pd_pin_top">Ghim lên đầu</string>
     <string name="pd_unpin">Bỏ ghim danh sách phát</string>
+    <string name="pd_regenerate_playlist">Tạo lại danh sách phát</string>
     <string name="pd_sync_yt">Đồng bộ lên YouTube Music</string>
     <string name="pd_syncing_yt">Đang đồng bộ lên YouTube Music</string>
     <string name="pd_delete_item">Xóa danh sách phát</string>
@@ -872,14 +879,59 @@
     <string name="home_menu_cd">Menu</string>
     <string name="home_play">Phát</string>
     <string name="home_mix">Mix</string>
-    <string name="login_dismiss">Đóng</string>
+    <!-- Generate -->
+    <string name="gen_mode_top">Bài hát hàng đầu</string>
+    <string name="gen_mode_top_desc">Những bài bạn nghe nhiều nhất mọi thời đại</string>
+    <string name="gen_mode_recent">Bài hát gần đây</string>
+    <string name="gen_mode_recent_desc">Những gì bạn đã nghe gần đây</string>
+    <string name="gen_mode_song_radio">Radio bài hát</string>
+    <string name="gen_mode_song_radio_desc">Radio YouTube Music từ bất kỳ bài hát nào</string>
+    <string name="gen_mode_sim_artists">Nghệ sĩ tương tự</string>
+    <string name="gen_mode_sim_artists_desc">Khám phá nghệ sĩ ưu tiên SoundDrop</string>
+    <string name="gen_mode_tag">Theo thẻ / Thể loại</string>
+    <string name="gen_mode_tag_desc">Gợi ý thể loại ưu tiên SoundDrop</string>
+    <string name="gen_mode_mix">Mix của tôi</string>
+    <string name="gen_mode_mix_desc">Gu nhạc của bạn, mix &amp; bài yêu thích cục bộ</string>
+    <string name="gen_mode_reco">Đề xuất của tôi</string>
+    <string name="gen_mode_reco_desc">35 khám phá ưu tiên SoundDrop</string>
+    <string name="gen_mode_never">Chưa từng nghe</string>
+    <string name="gen_mode_never_desc">Những khám phá mới mà bạn chưa từng nghe</string>
+    <string name="gen_mode_library">Thư viện của tôi</string>
+    <string name="gen_mode_library_desc">Khám phá lại âm thanh của quá khứ</string>
+    <string name="gen_period_all">Mọi thời đại</string>
+    <string name="gen_period_12mo">12 tháng</string>
+    <string name="gen_period_6mo">6 tháng</string>
+    <string name="gen_period_3mo">3 tháng</string>
+    <string name="gen_period_1mo">1 tháng</string>
+    <string name="gen_period_7d">7 ngày</string>
+    <string name="gen_options">Tùy chọn</string>
+    <string name="gen_hint_recent">Dùng các scrobble gần đây nhất của bạn</string>
+    <string name="gen_hint_mix">Bài hàng đầu, bài vừa nghe, bài ít người biết và radio YouTube không cần tài khoản.</string>
+    <string name="gen_hint_reco">%1$d bài từ hai nguồn, tôn trọng danh sách loại trừ của bạn</string>
+    <string name="gen_hint_never">Những khám phá mới phù hợp gu của bạn, loại trừ nghiêm ngặt các bài bạn đã nghe trong lịch sử nghe, thư viện và mục yêu thích.</string>
+    <string name="gen_track_count">Số bài hát: %1$d</string>
+    <string name="gen_track_count_fixed">Số bài hát: %1$d (cố định)</string>
+    <string name="gen_build_radio">Tạo radio bài hát</string>
+    <string name="gen_generate">Tạo danh sách phát</string>
+    <string name="gen_dismiss">Đóng</string>
+    <string name="gen_period_label">Khoảng thời gian</string>
+    <string name="gen_tag_label">Thể loại hoặc thẻ</string>
+    <string name="gen_tag_hint">vd: rock, lofi, jazz…</string>
+    <string name="gen_seed_track">Bài hát gốc</string>
+    <string name="gen_seed_track_desc">Chọn bất kỳ bài hát nào; radio YouTube không cần tài khoản của bài đó sẽ được kết hợp với độ tương đồng của Last.fm.</string>
+    <string name="gen_track_name_hint">Tên bài hát…</string>
+    <string name="gen_search">Tìm kiếm</string>
+    <string name="gen_seed_artist">Nghệ sĩ gốc</string>
+    <string name="gen_artist_name_hint">Tên nghệ sĩ…</string>
+    <string name="gen_load_top_tracks">Tải bài hát hàng đầu của tôi</string>
+    <string name="gen_load_top_artists">Tải nghệ sĩ hàng đầu của tôi</string>
     <!-- Search -->
     <string name="search_cd">Tìm kiếm</string>
     <string name="search_clear_cd">Xóa</string>
     <string name="search_voice_cd">Tìm bằng giọng nói</string>
     <string name="search_voice_prompt">Hãy nói tên bài hát, nghệ sĩ hoặc album để tìm kiếm</string>
     <string name="search_voice_unavailable">Thiết bị này không hỗ trợ tìm kiếm bằng giọng nói.</string>
-    <string name="search_hint_yt">Tìm trên YouTube Music…</string>
+    <string name="search_hint_yt">Tìm trong SoundDrop…</string>
     <string name="search_hint_local">Tìm bài hát, album, nghệ sĩ cục bộ…</string>
     <string name="search_tab_tracks">Bài hát</string>
     <string name="search_tab_local">Trên máy</string>
@@ -990,7 +1042,7 @@
     <string name="set_lfm_disc_title">Ngắt kết nối Last.fm?</string>
     <string name="set_lfm_disc_text">Scrobble toàn cầu sẽ tạm dừng. Thống kê của bạn chuyển sang lịch sử nghe cục bộ — không có gì bị xóa.</string>
     <string name="set_lfm_disc_btn">Ngắt kết nối</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Màu tùy chỉnh</string>
     <string name="set_hue">Sắc độ</string>
     <string name="set_sat">Độ bão hòa</string>
@@ -999,7 +1051,7 @@
     <string name="set_eq_enable">Bật bộ cân bằng âm</string>
     <string name="set_eq_custom">Tùy chỉnh</string>
     <string name="set_yt_channel">Kênh YouTube</string>
-    <string name="set_yt_channel_sub">Chọn kênh mà LastWave dùng thư viện, mục thích &amp; lịch sử</string>
+    <string name="set_yt_channel_sub">Chọn kênh mà SoundDrop dùng thư viện, mục thích &amp; lịch sử</string>
     <string name="set_yt_loading">Đang tải các kênh…</string>
     <string name="set_yt_empty_title">Không tìm thấy kênh nào</string>
     <string name="set_yt_empty_sub">Hãy kiểm tra kết nối rồi thử lại.</string>
@@ -1037,18 +1089,18 @@
     <string name="set_usb_old">Yêu cầu Android 10 trở lên</string>
     <string name="set_usb_on">usbdevfs trực tiếp đến DAC • Bit-Perfect tự động kích hoạt chế độ này</string>
     <string name="set_usb_off">Tắt • Cần DAC USB và Bit-Perfect (hoặc bật mục này)</string>
-    <string name="set_yt_hist_on">Bật • các bài bạn nghe trong LastWave, kể cả lossless &amp; bản tải xuống, sẽ xuất hiện trong lịch sử YouTube Music</string>
-    <string name="set_yt_hist_off">Tắt • việc nghe trong LastWave không xuất hiện trong lịch sử YouTube Music</string>
+    <string name="set_yt_hist_on">Bật • các bài bạn nghe trong SoundDrop, kể cả lossless &amp; bản tải xuống, sẽ xuất hiện trong lịch sử YouTube Music</string>
+    <string name="set_yt_hist_off">Tắt • việc nghe trong SoundDrop không xuất hiện trong lịch sử YouTube Music</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">Bật • bài hát, chất lượng và ảnh bìa hiển thị trên hồ sơ Discord của bạn</string>
-    <string name="set_discord_off">Tắt • LastWave không hiển thị trên hồ sơ Discord của bạn</string>
+    <string name="set_discord_off">Tắt • SoundDrop không hiển thị trên hồ sơ Discord của bạn</string>
     <string name="set_discord_paused_title">Hiển thị khi tạm dừng</string>
     <string name="set_discord_paused_on">Bật • thẻ Tạm dừng hiển thị tối đa 10 phút</string>
     <string name="set_discord_paused_off">Tắt • thẻ biến mất ngay khi bạn tạm dừng</string>
-    <string name="set_tg_sub">Tham gia @clashprojects trên Telegram</string>
+    <string name="set_tg_sub">Tham gia @xaero_community trên Telegram</string>
     <string name="set_discord_support">Hỗ trợ Discord</string>
     <string name="set_discord_support_sub">Tham gia cộng đồng Discord của chúng tôi</string>
-    <string name="set_more_apps_sub">Tham gia @MaterialYouApp trên Telegram</string>
+    <string name="set_more_apps_sub">Tham gia Kurogane Labs trên Telegram</string>
     <string name="toast_no_browser_tg">Không có trình duyệt hoặc ứng dụng Telegram tương thích</string>
     <string name="toast_no_browser">Không có trình duyệt tương thích</string>
     <string name="toast_no_browser_plain">Không có trình duyệt nào</string>
@@ -1070,9 +1122,9 @@
     <string name="toast_sync_fail">Đồng bộ danh sách phát thất bại: %1$s</string>
     <string name="toast_synced">Đã đồng bộ %1$d danh sách phát từ JSON cục bộ</string>
     <string name="toast_restored">Đã khôi phục %1$d danh sách phát%2$s</string>
-    <string name="toast_newer_backup">Bản sao lưu này được tạo bằng phiên bản LastWave mới hơn</string>
-    <string name="toast_not_backup">Tệp này không giống bản sao lưu LastWave</string>
-    <string name="toast_not_json">Đây không phải bản sao lưu LastWave hoặc JSON danh sách phát</string>
+    <string name="toast_newer_backup">Bản sao lưu này được tạo bằng phiên bản SoundDrop mới hơn</string>
+    <string name="toast_not_backup">Tệp này không giống bản sao lưu SoundDrop</string>
+    <string name="toast_not_json">Đây không phải bản sao lưu SoundDrop hoặc JSON danh sách phát</string>
     <string name="toast_empty_file">Tệp đã chọn trống hoặc không đọc được</string>
     <string name="toast_restore_fail">Khôi phục thất bại: %1$s</string>
     <string name="toast_restore_read">Lỗi đọc khi khôi phục: %1$s</string>
@@ -1274,6 +1326,7 @@
     <string name="ge_beyond_top">Ngoài thể loại hàng đầu của bạn</string>
     <string name="ge_strength_percent">%1$d%%</string>
     <string name="ge_updating">Đang cập nhật thể loại</string>
+    <string name="ge_tracks">Bài hát của bạn</string>
     <string name="ge_discover">Khám phá thêm</string>
     <string name="ge_no_tracks">Không tìm thấy bài hát nào</string>
     <!-- Login -->
@@ -1301,7 +1354,7 @@
     <string name="lyshare_mode_lyrics">Lời bài hát</string>
     <string name="lyshare_action_share">Chia sẻ</string>
     <string name="lyshare_action_save">Lưu</string>
-    <string name="lyshare_saved_to_gallery">Đã lưu vào Pictures/LastWave</string>
+    <string name="lyshare_saved_to_gallery">Đã lưu vào Pictures/SoundDrop</string>
     <string name="lyshare_save_failed">Không thể lưu ảnh</string>
     <string name="lyshare_share_failed">Không thể chia sẻ ảnh</string>
     <string name="lyshare_button_cd">Chia sẻ lời bài hát</string>
@@ -1316,10 +1369,11 @@
     <string name="lyshare_color_white">Trắng</string>
     <string name="lyshare_color_black">Đen</string>
     <string name="lyshare_color_accent">Màu nhấn</string>
-    <string name="lyshare_color_brand">Xanh chanh LastWave</string>
+    <string name="lyshare_color_brand">SoundDrop Tím</string>
     <string name="lyshare_accessibility_line_selected">Đã chọn, dòng %1$d trên %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Dòng %1$d trên %2$d</string>
     <!-- Remaining screen strings -->
+    <string name="gen_progress_title">Đang tạo danh sách phát</string>
     <string name="disc_error_title">Đã xảy ra lỗi</string>
     <string name="disc_empty_title">Chưa có đề xuất nào</string>
     <string name="disc_empty_hint">Hãy nghe thêm nhạc trên Last.fm, rồi kéo xuống để làm mới.</string>
@@ -1437,8 +1491,8 @@
     <string name="autoeq_gain_label">Độ lợi (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">LastWave áp dụng hiệu chỉnh (làm thay đổi mẫu âm, bộ trộn Android vẫn bị bỏ qua)</string>
-    <string name="signal_verdict_direct_eq">Đã bỏ qua bộ trộn Android. LastWave áp dụng hiệu chỉnh AutoEQ của bạn, sau đó mẫu âm đi thẳng đến HAL.</string>
+    <string name="signal_detail_autoeq">SoundDrop áp dụng hiệu chỉnh (làm thay đổi mẫu âm, bộ trộn Android vẫn bị bỏ qua)</string>
+    <string name="signal_verdict_direct_eq">Đã bỏ qua bộ trộn Android. SoundDrop áp dụng hiệu chỉnh AutoEQ của bạn, sau đó mẫu âm đi thẳng đến HAL.</string>
     <string name="signal_direct_eq">TRỰC TIẾP + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Đề xuất</string>
@@ -1463,7 +1517,7 @@
     <string name="recognize_identifying">Đang nhận diện…</string>
     <string name="recognize_cancel">Hủy</string>
     <string name="recognize_close">Đóng</string>
-    <string name="recognize_search">Tìm trong LastWave</string>
+    <string name="recognize_search">Tìm trong SoundDrop</string>
     <string name="recognize_error_playback">Bài hát này không thể mở được. Hãy kiểm tra kết nối của bạn và thử lại.</string>
     <string name="recognize_retry">Thử lại</string>
     <string name="recognize_open_settings">Mở cài đặt</string>

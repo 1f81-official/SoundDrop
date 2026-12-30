@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Progress capsule stripes (unplayed). White placeholder; the widget tints it per theme. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="64dp"
+    android:viewportWidth="100"
+    android:viewportHeight="64">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M0.8,24.8H3V39.2H0.8ZM4.7,15.7H6.8V48.3H4.7ZM8.5,10.7H10.7V53.3H8.5ZM12.4,7.2H14.5V56.8H12.4ZM16.2,4.7H18.4V59.3H16.2ZM20.1,2.9H22.2V61.1H20.1ZM23.9,1.7H26.1V62.3H23.9ZM27.8,0.9H29.9V63.1H27.8ZM31.6,0.6H33.8V63.4H31.6ZM35.5,0.6H37.6V63.4H35.5ZM39.3,0.6H41.5V63.4H39.3ZM43.2,0.6H45.3V63.4H43.2ZM47,0.6H49.2V63.4H47ZM50.8,0.6H53V63.4H50.8ZM54.7,0.6H56.8V63.4H54.7ZM58.5,0.6H60.7V63.4H58.5ZM62.4,0.6H64.5V63.4H62.4ZM66.2,0.6H68.4V63.4H66.2ZM70.1,0.9H72.2V63.1H70.1ZM73.9,1.7H76.1V62.3H73.9ZM77.8,2.9H79.9V61.1H77.8ZM81.6,4.7H83.8V59.3H81.6ZM85.5,7.2H87.6V56.8H85.5ZM89.3,10.7H91.5V53.3H89.3ZM93.2,15.7H95.3V48.3H93.2ZM97,24.8H99.2V39.2H97Z" />
+</vector>

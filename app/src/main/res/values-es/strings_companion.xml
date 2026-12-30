@@ -8,14 +8,14 @@
     <string name="companion_library_too_large">La biblioteca es demasiado grande para esta sincronización.</string>
     <string name="companion_library_failed">No se pudo sincronizar la biblioteca. Inténtalo de nuevo cuando ambas aplicaciones estén conectadas.</string>
     <string name="companion_title">Remoto de escritorio</string>
-    <string name="companion_settings_subtitle">Controla el escritorio de LastWave en tu red local</string>
+    <string name="companion_settings_subtitle">Controla el escritorio de SoundDrop en tu red local</string>
     <string name="companion_back">Atrás</string>
     <string name="companion_connected">Conectado a %1$s</string>
     <string name="companion_connecting">Conectando a %1$s</string>
     <string name="companion_forget">Olvidar escritorio</string>
-    <string name="companion_pair_instructions">En su ordenador, abra la configuración de LastWave → Integraciones → Remoto de escritorio y muestre el código QR de emparejamiento.</string>
+    <string name="companion_pair_instructions">En su ordenador, abra la configuración de SoundDrop → Integraciones → Remoto de escritorio y muestre el código QR de emparejamiento.</string>
     <string name="companion_scan">Scan QR code</string>
-    <string name="companion_scan_prompt">Escanear el código QR mostrado en LastWave Desktop</string>
+    <string name="companion_scan_prompt">Escanear el código QR mostrado en SoundDrop Desktop</string>
     <string name="companion_manual_pair">Introduzca el código manualmente</string>
     <string name="companion_code">Pairing code</string>
     <string name="companion_pair">Emparejar</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Introduzca el código completo de emparejamiento que se muestra en su ordenador.</string>
     <string name="companion_expired_code">Este código no es válido o ha caducado. Crea uno nuevo en tu ordenador.</string>
     <string name="companion_pairing_revoked">El escritorio revocó este emparejamiento. Crea un nuevo código de emparejamiento para volver a conectar.</string>
-    <string name="companion_desktop_unreachable">No se pudo acceder al escritorio de LastWave. Asegúrese de que está abierto y ambos dispositivos están en la misma red.</string>
+    <string name="companion_desktop_unreachable">No se pudo acceder al escritorio de SoundDrop. Asegúrese de que está abierto y ambos dispositivos están en la misma red.</string>
     <string name="companion_certificate_changed">La identidad del escritorio no coincide con el emparejamiento. Compruebe la dirección y emparejar de nuevo desde su propio ordenador.</string>
     <string name="companion_selection_changed">Esta selección ha cambiado en el ordenador. Inténtalo de nuevo desde la cola de actualización o búsqueda.</string>
     <string name="companion_up_next">Más adelante</string>

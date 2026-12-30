@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dot Matrix Auto picker preview: dark pill beside a light button, hinting that it follows the system theme. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:left="4dp"
+        android:top="4dp"
+        android:right="86dp"
+        android:bottom="4dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FF1B1B1D" />
+            <corners android:radius="34dp" />
+        </shape>
+    </item>
+    <item
+        android:width="300dp"
+        android:height="76dp">
+        <vector xmlns:android="http://schemas.android.com/apk/res/android"
+            android:width="300dp"
+            android:height="76dp"
+            android:viewportWidth="300"
+            android:viewportHeight="76">
+            <path android:fillColor="#FF4F4F54" android:pathData="M10,38a28,28 0 1,0 56,0a28,28 0 1,0 -56,0Z" />
+            <path android:fillColor="#FF38383C" android:pathData="M18,38a20,20 0 1,0 40,0a20,20 0 1,0 -40,0Z" />
+            <path android:fillColor="#FF8E8E93" android:pathData="M29,38a9,9 0 1,0 18,0a9,9 0 1,0 -18,0Z" />
+            <path android:fillColor="#FF1B1B1D" android:pathData="M35.8,38a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0Z" />
+            <group android:translateX="80.6" android:translateY="39" android:scaleX="1.317" android:scaleY="1.317">
+                <path android:strokeColor="#FFFFFFFF" android:strokeWidth="0.99" android:strokeLineCap="round" android:pathData="@string/sd_preview_dot_title" />
+            </group>
+            <path android:strokeColor="#80FFFFFF" android:strokeWidth="0.95" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="@string/sd_preview_dot_artist" />
+        </vector>
+    </item>
+    <item
+        android:left="78dp"
+        android:top="14dp"
+        android:width="17dp"
+        android:height="17dp"
+        android:gravity="top|start"
+        android:drawable="@drawable/ic_launcher_logo" />
+    <item
+        android:left="95.5dp"
+        android:top="17.5dp"
+        android:width="53.3dp"
+        android:height="10dp"
+        android:gravity="top|start"
+        android:drawable="@drawable/ic_sounddrop_wordmark" />
+    <item
+        android:width="300dp"
+        android:height="76dp"
+        android:drawable="@drawable/widget_preview_dot_matrix_button_light" />
+</layer-list>

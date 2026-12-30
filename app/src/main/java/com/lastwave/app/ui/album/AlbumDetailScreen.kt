@@ -1,6 +1,9 @@
 package com.lastwave.app.ui.album
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
@@ -83,7 +86,6 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.lastwave.app.data.model.ArtistAlbumItem
 import com.lastwave.app.playback.PlayableTrack
-import com.lastwave.app.ui.common.AnimatedTopBarSurface
 import com.lastwave.app.ui.common.ArtworkImage
 import com.lastwave.app.ui.common.ExpressiveGroupTrackRow
 import com.lastwave.app.ui.common.ExpressiveLoadingIndicator
@@ -464,14 +466,6 @@ fun AlbumDetailScreen(
                                 viewModel.playAll(startIndex = index)
                             },
                             modifier = Modifier.padding(bottom = GroupGap),
-                            queueTrack = {
-                                // Some album rows carry a play count where the artist should be.
-                                if (track.artist.isBlank() || com.lastwave.app.util.ArtistHelper.isPlayCountOrStat(track.artist)) {
-                                    track.copy(artist = data.artist)
-                                } else {
-                                    track
-                                }
-                            },
                             leading = {
                                 Box(
                                     modifier = Modifier
@@ -580,10 +574,21 @@ fun AlbumDetailScreen(
             }
         }
 
-        AnimatedTopBarSurface(
-            color = if (showScrolledHeader) MaterialTheme.colorScheme.surfaceContainerHigh.copy(alpha = 0.98f) else Color.Transparent,
-            elevation = if (showScrolledHeader) 6.dp else 0.dp,
-            durationMillis = 260,
+        val topBarBg by animateColorAsState(
+            targetValue = if (showScrolledHeader) MaterialTheme.colorScheme.surfaceContainerHigh.copy(alpha = 0.98f) else Color.Transparent,
+            animationSpec = tween(260),
+            label = "topBarBg",
+        )
+        val topBarElevation by animateDpAsState(
+            targetValue = if (showScrolledHeader) 6.dp else 0.dp,
+            animationSpec = tween(260),
+            label = "topBarElevation",
+        )
+
+        Surface(
+            color = topBarBg,
+            tonalElevation = topBarElevation,
+            shadowElevation = topBarElevation,
             modifier = Modifier
                 .fillMaxWidth()
                 .zIndex(10f)

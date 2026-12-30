@@ -35,23 +35,16 @@ class ArtistAlbumMenuViewModel @Inject constructor(
     }
 }
 
-/** Plays a song and swaps the queue for YouTube Music's mix of it. */
+/** Builds similar songs using YouTube Music + Last.fm and switches the queue to
+ *  them: the playing song keeps playing and the mix replaces what came after it. */
 @HiltViewModel
 class StartMixMenuViewModel @Inject constructor(
     private val generateRepository: com.lastwave.app.data.generate.GenerateRepository,
     private val musicPlayer: com.lastwave.app.playback.MusicPlayer,
     @dagger.hilt.android.qualifiers.ApplicationContext private val appContext: android.content.Context,
 ) : ViewModel() {
-    fun startMix(track: com.lastwave.app.playback.PlayableTrack) {
-        val trackName = track.title
-        val artistName = track.artist
-        if (trackName.isBlank()) return
-        if (!musicPlayer.isCasting) {
-            musicPlayer.startMix(track)
-            return
-        }
-        // The endless mix only feeds the phone's player, so a cast queue gets a fixed list.
-        if (artistName.isBlank()) return
+    fun startMix(trackName: String, artistName: String, videoId: String? = null) {
+        if (trackName.isBlank() || artistName.isBlank()) return
         viewModelScope.launch {
             runCatching {
                 android.widget.Toast.makeText(appContext, com.lastwave.app.util.AppLocaleManager.wrap(appContext).getString(com.lastwave.app.R.string.player_finding_related, (trackName).toString()), android.widget.Toast.LENGTH_SHORT).show()
@@ -59,7 +52,7 @@ class StartMixMenuViewModel @Inject constructor(
                     track = trackName,
                     artist = artistName,
                     limit = 30,
-                    seedVideoId = track.videoId,
+                    seedVideoId = videoId,
                 )
                 if (similar.isNotEmpty()) {
                     val playable = similar.map { it.toPlayableTrack() }

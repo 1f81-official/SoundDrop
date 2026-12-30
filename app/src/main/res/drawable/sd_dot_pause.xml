@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dot-matrix pause icon: filled dots, two bars of 2 x 7 dots. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:pathData="M38.4,32.6l0.01,0M44.2,32.6l0.01,0M55.8,32.6l0.01,0M61.6,32.6l0.01,0M38.4,38.4l0.01,0M44.2,38.4l0.01,0M55.8,38.4l0.01,0M61.6,38.4l0.01,0M38.4,44.2l0.01,0M44.2,44.2l0.01,0M55.8,44.2l0.01,0M61.6,44.2l0.01,0M38.4,50l0.01,0M44.2,50l0.01,0M55.8,50l0.01,0M61.6,50l0.01,0M38.4,55.8l0.01,0M44.2,55.8l0.01,0M55.8,55.8l0.01,0M61.6,55.8l0.01,0M38.4,61.6l0.01,0M44.2,61.6l0.01,0M55.8,61.6l0.01,0M61.6,61.6l0.01,0M38.4,67.4l0.01,0M44.2,67.4l0.01,0M55.8,67.4l0.01,0M61.6,67.4l0.01,0"
+        android:strokeColor="@color/sd_nothing_fg"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.34" />
+</vector>

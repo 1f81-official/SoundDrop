@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Normal widget: theme-aware black layer over the cover (see sd_media_colors.xml). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/sd_media_overlay_normal" />
+    <corners android:radius="24dp" />
+</shape>

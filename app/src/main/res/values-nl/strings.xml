@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">LastWave Speler</string>
+    <string name="widget_name">SoundDrop Speler</string>
     <string name="widget_description">Artwork, track details en afspeel besturingselementen voor elke media app</string>
-    <string name="widget_obsidian_name">LastWave Obsidiaan Glas</string>
+    <string name="widget_obsidian_name">SoundDrop Obsidiaan Glas</string>
     <string name="widget_obsidian_description">Bevroren obsidiaan glazen speler met doorschijnende diepte en kristallen rim</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">LastWave Strip · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">SoundDrop Strip · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Volgdekspeler met zoals vroeger, afspelen, volgende en shuffle; verklein grootte tussen 3x1 en 4×1</string>
-    <string name="wave_widget_glass_name">LastWave glas · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop glas · 2×2</string>
     <string name="wave_widget_glass_description">Een vaste vierkante speler met cover kleuren, vooruitgang en afspeel bediening</string>
-    <string name="wave_widget_circular_name">LastWave Wave Rond · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Wave Rond · 2×2</string>
     <string name="wave_widget_circular_description">Een vaste ronde hoes met golfring, voorgaande, speel en volgende besturingselementen</string>
-    <string name="wave_widget_library_name">LastWave Bibliotheek Grid</string>
+    <string name="wave_widget_library_name">SoundDrop Bibliotheek Grid</string>
     <string name="wave_widget_library_description">Nu aan het spelen, vier recente tracks en snelle toegang; verklein tussen 3×2 en 4×2</string>
     <string name="wave_widget_recently_played">Onlangs afgespeeld</string>
     <string name="wave_widget_coming_next">Komende volgende</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Recentelijk</string>
     <string name="wave_widget_playlist_most_played">Meest afgespeeld</string>
     <string name="wave_widget_preview_title">Middernacht stroom</string>
-    <string name="wave_widget_preview_artist">LastWave radio</string>
+    <string name="wave_widget_preview_artist">SoundDrop radio</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Lage Gide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signaal Bloem &#183; boog</string>
@@ -46,10 +46,12 @@
     <string name="nav_feed">Feed</string>
     <string name="nav_stats">Statistieken</string>
     <string name="nav_playlists">Bibliotheek</string>
+    <string name="nav_create_playlist">Afspeellijst aanmaken / genereren</string>
+    <string name="nav_generator">Generator</string>
     <string name="update_available">Update beschikbaar</string>
     <string name="update">Vernieuwen</string>
     <string name="dismiss_update">Update afwijzen</string>
-    <string name="update_ready_to_install">LastWave v%1$s staat klaar om te installeren</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s staat klaar om te installeren</string>
     <!-- Settings -->
     <string name="settings">Instellingen</string>
     <string name="settings_section_language">Taal</string>
@@ -100,15 +102,15 @@
     <string name="settings_section_app_icon">App pictogram</string>
     <string name="settings_app_icon_sub">Kies je startscherm &amp; in-app logo</string>
     <string name="app_icon_default">Standaard</string>
-    <string name="app_icon_default_sub">Originele Elektrisch Limoen &amp; Obsidiaan Groenblauw</string>
-    <string name="app_icon_desktop">Startscherm</string>
-    <string name="app_icon_desktop_sub">LastWave Desktop Speler editie</string>
-    <string name="app_icon_white">Puur Wit</string>
-    <string name="app_icon_white_sub">Witte logo met zwarte strip lijnen</string>
-    <string name="app_icon_black">Obsidiaan Zwart</string>
-    <string name="app_icon_black_sub">Zwart logo met witte strip lijnen</string>
-    <string name="settings_lastwave_theme">LastWave Handtekening Thema</string>
-    <string name="settings_lastwave_theme_sub">Bespoke logo palet • Elektrisch Limoen &amp; Obsidiaan Teal</string>
+    <string name="app_icon_default_sub">Origineel Elektrisch violet &amp; lavendel accent</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Pulse stippenmatrix-logo op zwart</string>
+    <string name="app_icon_white">Pearl</string>
+    <string name="app_icon_white_sub">Pearl wit met zwart logo</string>
+    <string name="app_icon_black">Void</string>
+    <string name="app_icon_black_sub">Void zwart met wit logo</string>
+    <string name="settings_lastwave_theme">SoundDrop Handtekening Thema</string>
+    <string name="settings_lastwave_theme_sub">Op maat gemaakt logopalet • Elektrisch violet &amp; lavendel accent</string>
     <string name="settings_amoled">AMOLED Modus</string>
     <string name="settings_amoled_sub">Pure zwarte achtergrond (alleen donkere modus)</string>
     <string name="settings_legacy_colors">Oude kleuren gebruiken</string>
@@ -219,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Houd scherm wakker bij songteksten</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Voorkom dat het scherm wordt uitgeschakeld tijdens het bekijken van songteksten</string>
     <string name="settings_stop_on_recents">Stop afspelen bij vegen Weg</string>
-    <string name="settings_stop_on_recents_on">LastWave verwijderen van recente stops voor afspelen</string>
+    <string name="settings_stop_on_recents_on">SoundDrop verwijderen van recente stops voor afspelen</string>
     <string name="settings_stop_on_recents_off">Afspelen wordt op de achtergrond voortgezet na het verlaten van Recents</string>
     <string name="settings_pause_on_zero_volume">Afspelen pauzeren op Volume 0</string>
     <string name="settings_pause_on_zero_volume_desc">Afspelen automatisch pauzeren wanneer mediavolume 0 bereikt</string>
@@ -254,7 +256,7 @@
     <string name="storage_cache_last_cleared">Laatst gewist %1$s • %2$s bevrijd</string>
     <string name="storage_cache_limit">Limiet cache grootte</string>
     <string name="storage_cache_limit_summary">Geselecteerde cache limiet: %1$s • Maximum beschikbaar: %2$s. Oudste gecachede items worden indien nodig verwijderd; downloads worden uitgesloten.</string>
-    <string name="storage_quality_note">Artwork gebruikt kleinere miniaturen op mobiele data. Als een omslag met een hoge resolutie al gecachet is, gebruikt LastWave het opnieuw zonder het opnieuw te downloaden.</string>
+    <string name="storage_quality_note">Artwork gebruikt kleinere miniaturen op mobiele data. Als een omslag met een hoge resolutie al gecachet is, gebruikt SoundDrop het opnieuw zonder het opnieuw te downloaden.</string>
     <string name="storage_clear_cache">Cache legen</string>
     <string name="storage_clear_cache_title">Verwijder gecachte bestanden en audio?</string>
     <string name="storage_clear_cache_message">Hiermee verwijdert u gecachte bestanden en gestreamde audio. Gedownloade muziek blijft op uw apparaat.</string>
@@ -280,8 +282,8 @@
     <string name="settings_diagnostics_sub">Deel logs voor het oplossen van problemen</string>
     <string name="settings_check_updates">Controleren op updates</string>
     <string name="settings_source_code">Bron code</string>
-    <string name="settings_desktop_app">Download Desktop App</string>
-    <string name="about_made_by">Gemaakt door het LastWave Team</string>
+    <string name="settings_desktop_app">Desktop-app binnenkort beschikbaar!</string>
+    <string name="about_made_by">Gemaakt door het SoundDrop Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">annuleren</string>
     <string name="common_done">Voltooid</string>
@@ -484,7 +486,7 @@
     <string name="dialog_clear_all_text">Hiermee worden uw inloggegevens, afspeellijsten, gedownloade nummers en gegevens uit de cache verwijderd. Dit kan niet ongedaan worden gemaakt.</string>
     <string name="dialog_clear_all_confirm">Alles wissen</string>
     <string name="dialog_disconnect_yt_title">YouTube-muziek ontkoppelen?</string>
-    <string name="dialog_disconnect_yt_text">Afspeellijsten die al zijn weergegeven naar uw account, blijven daar, maar LastWave stopt met synchroniseren en vergeet de verbinding.</string>
+    <string name="dialog_disconnect_yt_text">Afspeellijsten die al zijn weergegeven naar uw account, blijven daar, maar SoundDrop stopt met synchroniseren en vergeet de verbinding.</string>
     <string name="dialog_logout_title">Log uit bij Last.fm?</string>
     <string name="dialog_logout_text">Jouw afspeellijsten en opgeslagen gegevens in de cache.</string>
     <!-- Settings Search -->
@@ -720,7 +722,7 @@
     <string name="menu_start_mix_short">Begin een mix</string>
     <string name="menu_audio_details">Audio details</string>
     <string name="menu_cast_short">Casten</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Luister samen in real-time \u2022 Host of word lid met code</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Nieuwste eerst</string>
@@ -757,6 +759,7 @@
     <string name="pl_create_cd">Aangepaste afspeellijst maken</string>
     <string name="pl_sort_cd">Afspeellijsten sorteren</string>
     <string name="pl_sort_label">Sorteren</string>
+    <string name="pl_empty_hint">Ga naar genereren om je eerste mix te maken.</string>
     <string name="pl_pinned_cd">Vastgezet</string>
     <string name="pl_yt_tracks">%1$d nummers</string>
     <string name="pl_yt_connected">Verbonden account</string>
@@ -765,6 +768,8 @@
     <string name="pl_options_cd">Afspeellijst opties</string>
     <string name="pl_pin">Vastzetten</string>
     <string name="pl_unpin">Unpin</string>
+    <string name="pl_regenerate">Hergenereren</string>
+    <string name="pl_regenerating">Regenerating…</string>
     <string name="pl_format_csv_desc">Spreadsheet-compatibel</string>
     <string name="pl_format_m3u_desc">Media-speler playlist bestand</string>
     <!-- Playlist detail -->
@@ -790,6 +795,7 @@
     <string name="pd_reorder_hint">Schakel over naar aangepaste volgorde om te sorteren</string>
     <string name="playlist_rearrange_songs">Nummers herschikken</string>
     <string name="playlist_rearrange_clear_search">Wis de zoekopdracht om nummers opnieuw te rangschikken</string>
+    <string name="pd_building">Building a fresh playlist…</string>
     <string name="pd_sort_custom">Aangepaste volgorde</string>
     <string name="pd_sort_date">Datum toegevoegd</string>
     <string name="pd_sort_name">naam</string>
@@ -805,6 +811,7 @@
     <string name="pd_reorder_unlocked_cd">Opnieuw order ontgrendeld</string>
     <string name="pd_pin_top">Bovenaan vastzetten</string>
     <string name="pd_unpin">Afspeellijst losmaken</string>
+    <string name="pd_regenerate_playlist">Hergenereer afspeellijst</string>
     <string name="pd_sync_yt">Synchroniseer met YouTube Muziek</string>
     <string name="pd_syncing_yt">Synchroniseren met YouTube-muziek</string>
     <string name="pd_delete_item">Afspeellijst verwijderen</string>
@@ -873,14 +880,59 @@
     <string name="home_menu_cd">Menu</string>
     <string name="home_play">Afspelen</string>
     <string name="home_mix">Mengen</string>
-    <string name="login_dismiss">Uitschakelen</string>
+    <!-- Generate -->
+    <string name="gen_mode_top">Top Nummers</string>
+    <string name="gen_mode_top_desc">Je meest gespeelde nummers altijd</string>
+    <string name="gen_mode_recent">Recente tracks</string>
+    <string name="gen_mode_recent_desc">Waar je de laatste tijd naar hebt geluisterd</string>
+    <string name="gen_mode_song_radio">Nummer radio</string>
+    <string name="gen_mode_song_radio_desc">YouTube Muziek radio van elk nummer</string>
+    <string name="gen_mode_sim_artists">Vergelijkbare artiesten</string>
+    <string name="gen_mode_sim_artists_desc">SoundDrop-eerste artiest ontdekking</string>
+    <string name="gen_mode_tag">Op tag / genre</string>
+    <string name="gen_mode_tag_desc">SoundDrop-eerste genre picks</string>
+    <string name="gen_mode_mix">Mijn mixen</string>
+    <string name="gen_mode_mix_desc">Jouw smaak, mixen &amp; lokale favorieten</string>
+    <string name="gen_mode_reco">Mijn aanbeveling</string>
+    <string name="gen_mode_reco_desc">35 SoundDrop-eerste ontdekkingen</string>
+    <string name="gen_mode_never">Nooit horen</string>
+    <string name="gen_mode_never_desc">Verse ontdekkingen waar je nooit eerder naar geluisterd hebt</string>
+    <string name="gen_mode_library">Mijn bibliotheek</string>
+    <string name="gen_mode_library_desc">Herontdek de geluiden van je verleden</string>
+    <string name="gen_period_all">Gehele tijd</string>
+    <string name="gen_period_12mo">12 maanden</string>
+    <string name="gen_period_6mo">6 maanden</string>
+    <string name="gen_period_3mo">3 maanden</string>
+    <string name="gen_period_1mo">1 maand</string>
+    <string name="gen_period_7d">7 dagen</string>
+    <string name="gen_options">Instellingen</string>
+    <string name="gen_hint_recent">Gebruikt je meest recente scrobbles</string>
+    <string name="gen_hint_mix">Top nummers, recente plays, diepe kortingen en accountless YouTube-radio.</string>
+    <string name="gen_hint_reco">%1$d dual-engine nummers, respecteer uw uitsluitingen</string>
+    <string name="gen_hint_never">Verse ontdekkingen die zijn afgestemd op je smaak, exclusief nummers die je eerder hebt gehoord over luistergeschiedenis en bibliotheek, en die je leuk vindt.</string>
+    <string name="gen_track_count">Nummer nummer: %1$d</string>
+    <string name="gen_track_count_fixed">Nummer nummer: %1$d (hersteld)</string>
+    <string name="gen_build_radio">Bouw een Liedje Radio</string>
+    <string name="gen_generate">Afspeellijst genereren</string>
+    <string name="gen_dismiss">Uitschakelen</string>
+    <string name="gen_period_label">Tijd Periode</string>
+    <string name="gen_tag_label">Genre of Tag</string>
+    <string name="gen_tag_hint">bijv. rock, lofi, jazz…</string>
+    <string name="gen_seed_track">Seed track</string>
+    <string name="gen_seed_track_desc">Kies een nummer; de accountless YouTube radio wordt gemengd met Last.fm vergelijkbaarheid.</string>
+    <string name="gen_track_name_hint">Track name…</string>
+    <string name="gen_search">Zoeken</string>
+    <string name="gen_seed_artist">Seed Artiest</string>
+    <string name="gen_artist_name_hint">Artiest naam…</string>
+    <string name="gen_load_top_tracks">Laad mijn top tracks</string>
+    <string name="gen_load_top_artists">Laad mijn top artiesten</string>
     <!-- Search -->
     <string name="search_cd">Zoeken</string>
     <string name="search_clear_cd">Verwijderen</string>
     <string name="search_voice_cd">Zoeken op stem</string>
     <string name="search_voice_prompt">Spreek een nummer, artiest, of album om te zoeken</string>
     <string name="search_voice_unavailable">Spraakzoekopdrachten zijn niet beschikbaar op dit apparaat.</string>
-    <string name="search_hint_yt">Zoek in YouTube Muziek…</string>
+    <string name="search_hint_yt">Zoeken in SoundDrop…</string>
     <string name="search_hint_local">Zoek lokale nummers, albums, artiesten…</string>
     <string name="search_tab_tracks">Nummers</string>
     <string name="search_tab_local">lokaal</string>
@@ -991,7 +1043,7 @@
     <string name="set_lfm_disc_title">Last.fm loskoppelen?</string>
     <string name="set_lfm_disc_text">Wereldwijde scrobbles pauzeren. Jouw Stats wisselen naar de lokale luistergeschiedenis - niets wordt verwijderd.</string>
     <string name="set_lfm_disc_btn">Verbreek</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Aangepaste kleur</string>
     <string name="set_hue">Kleurschakering</string>
     <string name="set_sat">Verzadiging</string>
@@ -1000,7 +1052,7 @@
     <string name="set_eq_enable">Equalizer inschakelen</string>
     <string name="set_eq_custom">Aangepaste</string>
     <string name="set_yt_channel">YouTube kanaal</string>
-    <string name="set_yt_channel_sub">Kies welk kanaal de bibliotheek gebruikt, vind &amp; geschiedenis LastWave gebruikt</string>
+    <string name="set_yt_channel_sub">Kies welk kanaal de bibliotheek gebruikt, vind &amp; geschiedenis SoundDrop gebruikt</string>
     <string name="set_yt_loading">Loading channels…</string>
     <string name="set_yt_empty_title">Geen kanalen gevonden</string>
     <string name="set_yt_empty_sub">Controleer je verbinding en probeer het opnieuw.</string>
@@ -1038,18 +1090,18 @@
     <string name="set_usb_old">Vereist Android 10 of nieuwer</string>
     <string name="set_usb_on">Direct usbdevvfs naar de DAC • Bit-Perfect waar dit automatisch mee te maken heeft</string>
     <string name="set_usb_off">Uit • Heeft een USB DAC en Bit-Perfect (of deze schakelaar) nodig</string>
-    <string name="set_yt_hist_on">Op • nummers waarnaar je luistert in LastWave, inclusief lossless &amp; downloads, verschijnt in je geschiedenis van YouTube Muziek</string>
-    <string name="set_yt_hist_off">Uit • Luisteren in LastWave blijft buiten uw YouTube-muziekgeschiedenis</string>
+    <string name="set_yt_hist_on">Op • nummers waarnaar je luistert in SoundDrop, inclusief lossless &amp; downloads, verschijnt in je geschiedenis van YouTube Muziek</string>
+    <string name="set_yt_hist_off">Uit • Luisteren in SoundDrop blijft buiten uw YouTube-muziekgeschiedenis</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">Op • je nummer, kwaliteit en cover tonen op je Discord-profiel</string>
-    <string name="set_discord_off">Uit • LastWave blijft je Discord-profiel kwijt</string>
+    <string name="set_discord_off">Uit • SoundDrop blijft je Discord-profiel kwijt</string>
     <string name="set_discord_paused_title">Toon wanneer gepauzeerd</string>
     <string name="set_discord_paused_on">Op • een onderbroken kaart blijft tot 10 minuten staan</string>
     <string name="set_discord_paused_off">Uit • de kaart verwijdert zodra je pauzeert</string>
-    <string name="set_tg_sub">Doe mee met @clashprojects op Telegram</string>
+    <string name="set_tg_sub">Doe mee met @xaero_community op Telegram</string>
     <string name="set_discord_support">Discord Ondersteuning</string>
     <string name="set_discord_support_sub">Word lid van onze Discord gemeenschap</string>
-    <string name="set_more_apps_sub">Doe mee met @MaterialYouApp op Telegram</string>
+    <string name="set_more_apps_sub">Doe mee met Kurogane Labs op Telegram</string>
     <string name="toast_no_browser_tg">Geen compatibele browser of Telegram app beschikbaar</string>
     <string name="toast_no_browser">Geen compatibele browser beschikbaar</string>
     <string name="toast_no_browser_plain">Geen browser beschikbaar</string>
@@ -1071,9 +1123,9 @@
     <string name="toast_sync_fail">Synchronisatie afspeellijst mislukt: %1$s</string>
     <string name="toast_synced">Gesynchroniseerde %1$d afspeellijsten(s) van lokale JSON</string>
     <string name="toast_restored">Hersteld %1$d afspeellijst(en)%2$s</string>
-    <string name="toast_newer_backup">Deze back-up is gemaakt met een nieuwere versie van LastWave</string>
-    <string name="toast_not_backup">Dat bestand lijkt niet op een LastWave back-up</string>
-    <string name="toast_not_json">Dat is geen LastWave back-up of afspeellijst JSON</string>
+    <string name="toast_newer_backup">Deze back-up is gemaakt met een nieuwere versie van SoundDrop</string>
+    <string name="toast_not_backup">Dat bestand lijkt niet op een SoundDrop back-up</string>
+    <string name="toast_not_json">Dat is geen SoundDrop back-up of afspeellijst JSON</string>
     <string name="toast_empty_file">Geselecteerde bestand is leeg of onleesbaar</string>
     <string name="toast_restore_fail">Herstel mislukt: %1$s</string>
     <string name="toast_restore_read">Leesfout herstel: %1$s</string>
@@ -1275,6 +1327,7 @@
     <string name="ge_beyond_top">Meer dan je top genre</string>
     <string name="ge_strength_percent">%1$d%%</string>
     <string name="ge_updating">Genres bijwerken</string>
+    <string name="ge_tracks">Uw tracks</string>
     <string name="ge_discover">Ontdek meer</string>
     <string name="ge_no_tracks">Geen nummers gevonden</string>
     <!-- Login -->
@@ -1302,7 +1355,7 @@
     <string name="lyshare_mode_lyrics">Songteksten</string>
     <string name="lyshare_action_share">Delen</string>
     <string name="lyshare_action_save">Opslaan</string>
-    <string name="lyshare_saved_to_gallery">Opgeslagen in Afbeeldingen/LastWave</string>
+    <string name="lyshare_saved_to_gallery">Opgeslagen in Afbeeldingen/SoundDrop</string>
     <string name="lyshare_save_failed">Kan afbeelding niet opslaan</string>
     <string name="lyshare_share_failed">Kan afbeelding niet delen</string>
     <string name="lyshare_button_cd">Songtekst delen</string>
@@ -1317,10 +1370,11 @@
     <string name="lyshare_color_white">wit</string>
     <string name="lyshare_color_black">Zwart</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">LastWave Limoen</string>
+    <string name="lyshare_color_brand">SoundDrop Violet</string>
     <string name="lyshare_accessibility_line_selected">Geselecteerd, lijn %1$d van %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Lijn %1$d van %2$d</string>
     <!-- Remaining screen strings -->
+    <string name="gen_progress_title">Afspeellijst wordt gegenereerd</string>
     <string name="disc_error_title">Er ging iets mis</string>
     <string name="disc_empty_title">Nog geen aanbevelingen</string>
     <string name="disc_empty_hint">Luister naar meer muziek op Last.fm en trek om te vernieuwen.</string>
@@ -1438,8 +1492,8 @@
     <string name="autoeq_gain_label">Versterking (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Correctie toegepast door LastWave (wijzigt de samples, Android mixer nog steeds gepasseerd)</string>
-    <string name="signal_verdict_direct_eq">Android mixer gepasseerd. LastWave past uw AutoEQ correctie toe, daarna gaan de monsters direct naar de HAL.</string>
+    <string name="signal_detail_autoeq">Correctie toegepast door SoundDrop (wijzigt de samples, Android mixer nog steeds gepasseerd)</string>
+    <string name="signal_verdict_direct_eq">Android mixer gepasseerd. SoundDrop past uw AutoEQ correctie toe, daarna gaan de monsters direct naar de HAL.</string>
     <string name="signal_direct_eq">VUIL + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Aanbevelingen</string>
@@ -1464,7 +1518,7 @@
     <string name="recognize_identifying">Identifying…</string>
     <string name="recognize_cancel">annuleren</string>
     <string name="recognize_close">Afsluiten</string>
-    <string name="recognize_search">Zoeken in LastWave</string>
+    <string name="recognize_search">Zoeken in SoundDrop</string>
     <string name="recognize_error_playback">Dit nummer kan niet worden geopend. Controleer uw verbinding en probeer het opnieuw.</string>
     <string name="recognize_retry">Opnieuw proberen</string>
     <string name="recognize_open_settings">Instellingen openen</string>

@@ -8,14 +8,14 @@
     <string name="companion_library_too_large">Bu sinxronlash uchun kutubxona juda katta.</string>
     <string name="companion_library_failed">Kutubxonani sinxronlashtirib bo‘lmadi. Ikkala ilova ulanganda qayta urinib ko\'ring.</string>
     <string name="companion_title">Ish stoli pulti</string>
-    <string name="companion_settings_subtitle">Mahalliy tarmoqdagi LastWave ish stolini boshqaring</string>
+    <string name="companion_settings_subtitle">Mahalliy tarmoqdagi SoundDrop ish stolini boshqaring</string>
     <string name="companion_back">Orqaga</string>
     <string name="companion_connected">%1$s ga ulangan</string>
     <string name="companion_connecting">%1$s ga ulanmoqda</string>
     <string name="companion_forget">Ish stolini unuting</string>
-    <string name="companion_pair_instructions">Kompyuteringizda LastWave Settings → Integrations → Desktop pultini oching va ulanish QR kodini ko\'rsating. Ikkala qurilmani bir xil tarmoqqa ulang.</string>
+    <string name="companion_pair_instructions">Kompyuteringizda SoundDrop Settings → Integrations → Desktop pultini oching va ulanish QR kodini ko\'rsating. Ikkala qurilmani bir xil tarmoqqa ulang.</string>
     <string name="companion_scan">QR kodini skanerlang</string>
-    <string name="companion_scan_prompt">LastWave ish stolida ko\'rsatilgan QR kodini skanerlang</string>
+    <string name="companion_scan_prompt">SoundDrop ish stolida ko\'rsatilgan QR kodini skanerlang</string>
     <string name="companion_manual_pair">Kodni qo\'lda kiriting</string>
     <string name="companion_code">Ulanish kodi</string>
     <string name="companion_pair">Juftlash</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Ish stolida ko\'rsatilgan butun ulanish kodini kiriting.</string>
     <string name="companion_expired_code">Bu kod yaroqsiz yoki muddati tugagan. Ish stolida yangisini yarating.</string>
     <string name="companion_pairing_revoked">Ish stoli bu ulanishni bekor qildi. Qayta ulanish uchun yangi ulanish kodini yarating.</string>
-    <string name="companion_desktop_unreachable">LastWave ish stoliga ulanib bo‘lmadi. U ochiq va ikkala qurilma ham bitta tarmoqda ekanligiga ishonch hosil qiling.</string>
+    <string name="companion_desktop_unreachable">SoundDrop ish stoliga ulanib bo‘lmadi. U ochiq va ikkala qurilma ham bitta tarmoqda ekanligiga ishonch hosil qiling.</string>
     <string name="companion_certificate_changed">Ish stoli identifikatori ulanishga mos kelmaydi. Manzilni tekshiring va o\'zingizning ish stolingizdan qayta ulang.</string>
     <string name="companion_selection_changed">Ushbu tanlov ish stolida o\'zgartirildi. Yangilangan navbat yoki qidiruvdan qayta urinib ko\'ring.</string>
     <string name="companion_up_next">Keyingi</string>

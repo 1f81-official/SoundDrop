@@ -62,7 +62,6 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.lastwave.app.data.music.YouTubeMusicTrack
 import com.lastwave.app.playback.PlayableTrack
-import com.lastwave.app.playback.toPlayableTrack
 import com.lastwave.app.ui.common.ArtworkImage
 import com.lastwave.app.ui.common.ExpressiveGroupTrackRow
 import com.lastwave.app.ui.common.ExpressiveHeader
@@ -275,7 +274,6 @@ fun NewReleasesScreen(
                                         onClick = { viewModel.playTrack(index) },
                                         onLongClick = { menuTrack = track },
                                         modifier = Modifier.padding(horizontal = 16.dp),
-                                        queueTrack = { track.toPlayableTrack() },
                                         leading = {
                                             Box(
                                                 modifier = Modifier

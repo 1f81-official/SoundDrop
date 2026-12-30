@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sd_nothing_surface">#FF1B1B1D</color>
+    <color name="sd_nothing_fg">#FFFFFFFF</color>
+    <color name="sd_nothing_secondary">#80FFFFFF</color>
+</resources>

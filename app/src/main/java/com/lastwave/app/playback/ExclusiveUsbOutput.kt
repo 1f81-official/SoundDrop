@@ -42,7 +42,7 @@ import javax.inject.Inject
 import javax.inject.Singleton
 
 /**
- * LastWave session around the decent-player usbdevfs driver (MIT).
+ * SoundDrop session around the decent-player usbdevfs driver (MIT).
  *
  * PCM goes to isochronous URBs. AudioFlinger never sees the stream.
  *
@@ -71,8 +71,7 @@ class ExclusiveUsbOutput @Inject constructor(
     @Volatile private var isDsdStream = false
     @Volatile private var focusGain = 1f
 
-    // Lazy: Hilt builds this on the main thread during service onCreate.
-    private val usbAudio by lazy { UsbAudioDevice.getInstance(appContext) }
+    private val usbAudio = UsbAudioDevice.getInstance(appContext)
     private var stream: UsbAudioStream? = null
     @Volatile private var bufferDurationMs = UsbExclusivePrefs.DEFAULT_BUFFER_MS
     private val pcmLock = Object()
@@ -111,9 +110,8 @@ class ExclusiveUsbOutput @Inject constructor(
     @Volatile private var currentDeviceKey: String? = null
     @Volatile private var sessionSummary: String = ""
 
-    private val volumePrefs by lazy {
+    private val volumePrefs =
         appContext.getSharedPreferences("lastwave_exclusive_usb", Context.MODE_PRIVATE)
-    }
     private val volumeController = UsbVolumeController(
         appContext = appContext,
         executor = lifecycleExecutor,
@@ -123,7 +121,7 @@ class ExclusiveUsbOutput @Inject constructor(
     private val stateLock get() = volumeController.stateLock
 
     init {
-        lifecycleExecutor.execute { clearBlockedDevices() }
+        clearBlockedDevices()
     }
 
     fun setWanted(enabled: Boolean, onClosed: (() -> Unit)? = null) {
@@ -950,7 +948,7 @@ class ExclusiveUsbOutput @Inject constructor(
 
     /** Text for the signal-path "copy USB diagnostic" button. */
     fun diagnosticReport(): String = buildString {
-        append("LastWave USB diagnostic\n")
+        append("SoundDrop USB diagnostic\n")
         append("active=$active wanted=$wanted rate=$configuredRateHz clockMatched=$clockMatched ")
         append("hardwareVolume=${volumeController.hardwareVolume} forceSoftwareVolume=${volumeController.forceSoftwareVolume}\n")
         if (sessionSummary.isNotEmpty()) append(sessionSummary).append('\n')

@@ -83,9 +83,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.AnnotatedString
@@ -143,10 +143,10 @@ fun JamScreen(
 
     // High contrast adaptive theme colors: deep rich green in light mode, neon lime in dark mode
     val isDark = LocalIsDarkTheme.current
-    val jamAccent = if (isDark) Color(0xFFC9FB00) else Color(0xFF2E6B12)
-    val onJamAccent = if (isDark) Color(0xFF012226) else Color.White
-    val jamAccentContainer = if (isDark) Color(0xFFC9FB00).copy(alpha = 0.16f) else Color(0xFF2E6B12).copy(alpha = 0.12f)
-    val onJamAccentContainer = if (isDark) Color(0xFFC9FB00) else Color(0xFF2E6B12)
+    val jamAccent = if (isDark) Color(0xFF9581F6) else Color(0xFF6A55D9)
+    val onJamAccent = if (isDark) Color(0xFF0E0E14) else Color.White
+    val jamAccentContainer = if (isDark) Color(0xFF9581F6).copy(alpha = 0.16f) else Color(0xFF6A55D9).copy(alpha = 0.12f)
+    val onJamAccentContainer = if (isDark) Color(0xFF9581F6) else Color(0xFF6A55D9)
     val liveGreen = if (isDark) Color(0xFF22C55E) else Color(0xFF16A34A)
 
     var selectedTabIndex by remember { mutableIntStateOf(0) }
@@ -205,7 +205,7 @@ fun JamScreen(
                                 Box(
                                     modifier = Modifier
                                         .size(8.dp)
-                                        .graphicsLayer { alpha = pulseAlpha }
+                                        .alpha(pulseAlpha)
                                         .clip(CircleShape)
                                         .background(liveGreen),
                                 )

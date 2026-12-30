@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Suport LastWave</string>
-    <string name="support_eyebrow">Îți place LastWave?</string>
-    <string name="support_headline">Sprijină dezvoltarea LastWave!</string>
-    <string name="support_body">LastWave rămâne gratuit pentru totdeauna. O stea sau orice donație ajută la menținerea fluxului de muzică. Mulțumim că ești aici.</string>
+    <string name="support_title">Suport SoundDrop</string>
+    <string name="support_eyebrow">Îți place SoundDrop?</string>
+    <string name="support_headline">Sprijină dezvoltarea SoundDrop!</string>
+    <string name="support_body">SoundDrop rămâne gratuit pentru totdeauna. O stea sau orice donație ajută la menținerea fluxului de muzică. Mulțumim că ești aici.</string>
     <string name="support_donate">Donează</string>
     <string name="support_star">Marchează repo-ul</string>
     <string name="support_opt_out">Nu afişa din nou</string>
@@ -15,7 +15,7 @@
     </plurals>
     <string name="support_expand_short">Aruncă o privire</string>
     <string name="support_donate_title">Continuați să veniți valurile</string>
-    <string name="support_donate_body">Alegeți un mod de a sprijini LastWave. Fiecare bit înseamnă mult.</string>
+    <string name="support_donate_body">Alegeți un mod de a sprijini SoundDrop. Fiecare bit înseamnă mult.</string>
     <string name="support_back">Înapoi la opțiunile de asistență</string>
     <string name="support_coffee">Cumpără-mi o cafea</string>
     <string name="support_crypto">Crypto</string>

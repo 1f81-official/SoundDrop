@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">תומך ב-LastWave</string>
-    <string name="support_eyebrow">נהנה מ-LastWave?</string>
-    <string name="support_headline">תמכו בפיתוח של LastWave!</string>
-    <string name="support_body">LastWave נשאר בחינם לנצח. כוכב או כל תרומה עוזרים לשמור על המוזיקה זורמת. תודה שהיית כאן.</string>
+    <string name="support_title">תומך ב-SoundDrop</string>
+    <string name="support_eyebrow">נהנה מ-SoundDrop?</string>
+    <string name="support_headline">תמכו בפיתוח של SoundDrop!</string>
+    <string name="support_body">SoundDrop נשאר בחינם לנצח. כוכב או כל תרומה עוזרים לשמור על המוזיקה זורמת. תודה שהיית כאן.</string>
     <string name="support_donate">לתרום</string>
     <string name="support_star">כוכב את הריפו</string>
     <string name="support_opt_out">אל תראה שוב</string>
@@ -15,7 +15,7 @@
     </plurals>
     <string name="support_expand_short">תסתכל</string>
     <string name="support_donate_title">תמשיך את הגלים להגיע</string>
-    <string name="support_donate_body">בחר דרך לתמוך ב-LastWave. כל מעט אומר הרבה.</string>
+    <string name="support_donate_body">בחר דרך לתמוך ב-SoundDrop. כל מעט אומר הרבה.</string>
     <string name="support_back">חזרה לאפשרויות התמיכה</string>
     <string name="support_coffee">קנה לי קפה</string>
     <string name="support_crypto">קריפטו</string>

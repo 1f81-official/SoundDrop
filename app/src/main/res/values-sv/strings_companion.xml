@@ -8,14 +8,14 @@
     <string name="companion_library_too_large">Biblioteket är för stort för denna synkronisering.</string>
     <string name="companion_library_failed">Kunde inte synkronisera biblioteket. Försök igen när båda apparna är anslutna.</string>
     <string name="companion_title">Fjärrkontroll på skrivbordet</string>
-    <string name="companion_settings_subtitle">Control LastWave Desktop på ditt lokala nätverk</string>
+    <string name="companion_settings_subtitle">Control SoundDrop Desktop på ditt lokala nätverk</string>
     <string name="companion_back">Tillbaka</string>
     <string name="companion_connected">Ansluten till %1$s</string>
     <string name="companion_connecting">Ansluter till %1$s</string>
     <string name="companion_forget">Glöm skrivbordet</string>
-    <string name="companion_pair_instructions">Öppna LastWave-inställningar → Integrationer → Fjärrkontroll på datorn och visa QR-koden. Anslut båda enheterna till samma nätverk.</string>
+    <string name="companion_pair_instructions">Öppna SoundDrop-inställningar → Integrationer → Fjärrkontroll på datorn och visa QR-koden. Anslut båda enheterna till samma nätverk.</string>
     <string name="companion_scan">Scan QR code</string>
-    <string name="companion_scan_prompt">Skanna QR-koden som visas på LastWave Desktop</string>
+    <string name="companion_scan_prompt">Skanna QR-koden som visas på SoundDrop Desktop</string>
     <string name="companion_manual_pair">Ange koden manuellt</string>
     <string name="companion_code">Pairing code</string>
     <string name="companion_pair">Para</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Ange hela parningskoden som visas på skrivbordet.</string>
     <string name="companion_expired_code">Denna kod är ogiltig eller har gått ut. Skapa ett nytt på skrivbordet.</string>
     <string name="companion_pairing_revoked">Skrivbordet återkallade detta par. Skapa en ny parningskod för att återansluta.</string>
-    <string name="companion_desktop_unreachable">Kunde inte nå LastWave Desktop. Se till att den är öppen och båda enheterna är på samma nätverk.</string>
+    <string name="companion_desktop_unreachable">Kunde inte nå SoundDrop Desktop. Se till att den är öppen och båda enheterna är på samma nätverk.</string>
     <string name="companion_certificate_changed">Den stationära identiteten matchar inte ihopkopplingen. Kontrollera adressen och para ihop igen från ditt eget skrivbord.</string>
     <string name="companion_selection_changed">Detta val ändrades på skrivbordet. Försök igen från den uppdaterade kön eller sökning.</string>
     <string name="companion_up_next">Upp nästa</string>

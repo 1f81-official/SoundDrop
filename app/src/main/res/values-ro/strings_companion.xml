@@ -8,14 +8,14 @@
     <string name="companion_library_too_large">Biblioteca este prea mare pentru această sincronizare.</string>
     <string name="companion_library_failed">Nu s-a putut sincroniza biblioteca. Încercați din nou când ambele aplicații sunt conectate.</string>
     <string name="companion_title">Telecomandă desktop</string>
-    <string name="companion_settings_subtitle">Control LastWave Desktop pe rețeaua locală</string>
+    <string name="companion_settings_subtitle">Control SoundDrop Desktop pe rețeaua locală</string>
     <string name="companion_back">Înapoi</string>
     <string name="companion_connected">Conectat la %1$s</string>
     <string name="companion_connecting">Conectare la %1$s</string>
     <string name="companion_forget">Uită desktop-ul</string>
-    <string name="companion_pair_instructions">Pe calculatorul tău, deschide Setările LastWave → Integrări → Telecomandă pentru desktop și afișează codul QR pereche. Conectează ambele dispozitive la aceeași rețea.</string>
+    <string name="companion_pair_instructions">Pe calculatorul tău, deschide Setările SoundDrop → Integrări → Telecomandă pentru desktop și afișează codul QR pereche. Conectează ambele dispozitive la aceeași rețea.</string>
     <string name="companion_scan">Scan QR code</string>
-    <string name="companion_scan_prompt">Scanați codul QR afișat pe desktop-ul LastWave</string>
+    <string name="companion_scan_prompt">Scanați codul QR afișat pe desktop-ul SoundDrop</string>
     <string name="companion_manual_pair">Introduceți codul manual</string>
     <string name="companion_code">Pairing code</string>
     <string name="companion_pair">Asociază</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Introdu tot codul de împerechere afișat pe desktop.</string>
     <string name="companion_expired_code">Acest cod nu este valid sau a expirat. Creați unul nou pe desktop.</string>
     <string name="companion_pairing_revoked">desktop-ul a revocat această împerechere. Creează un nou cod de asociere pentru reconectare.</string>
-    <string name="companion_desktop_unreachable">Nu s-a putut ajunge la LastWave Desktop. Asigurați-vă că este deschis și că ambele dispozitive sunt în aceeași rețea.</string>
+    <string name="companion_desktop_unreachable">Nu s-a putut ajunge la SoundDrop Desktop. Asigurați-vă că este deschis și că ambele dispozitive sunt în aceeași rețea.</string>
     <string name="companion_certificate_changed">Identitatea desktop-ului nu se potrivește cu perechea. Verifică adresa și asociază din nou de pe propriul desktop.</string>
     <string name="companion_selection_changed">Această selecție a fost schimbată pe desktop. Încercați din nou din lista de așteptare sau căutare.</string>
     <string name="companion_up_next">Următor sus</string>

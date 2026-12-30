@@ -8,14 +8,14 @@
     <string name="companion_library_too_large">Die Bibliothek ist zu groß für diese Synchronisation.</string>
     <string name="companion_library_failed">Die Bibliothek konnte nicht synchronisiert werden. Versuchen Sie es erneut, wenn beide Apps verbunden sind.</string>
     <string name="companion_title">Desktop-Remote</string>
-    <string name="companion_settings_subtitle">LastWave Desktop in Ihrem lokalen Netzwerk steuern</string>
+    <string name="companion_settings_subtitle">SoundDrop Desktop in Ihrem lokalen Netzwerk steuern</string>
     <string name="companion_back">Zurück</string>
     <string name="companion_connected">Verbunden mit %1$s</string>
     <string name="companion_connecting">Verbinde mit %1$s</string>
     <string name="companion_forget">Desktop vergessen</string>
-    <string name="companion_pair_instructions">Öffnen Sie auf Ihrem Computer Lastwave-Einstellungen → Integrationen → Desktop-Fernbedienung und zeigen Sie den QR-Code an.</string>
+    <string name="companion_pair_instructions">Öffnen Sie auf Ihrem Computer SoundDrop-Einstellungen → Integrationen → Desktop-Fernbedienung und zeigen Sie den QR-Code an.</string>
     <string name="companion_scan">Scan QR code</string>
-    <string name="companion_scan_prompt">Scannen Sie den auf LastWave Desktop angezeigten QR-Code</string>
+    <string name="companion_scan_prompt">Scannen Sie den auf SoundDrop Desktop angezeigten QR-Code</string>
     <string name="companion_manual_pair">Code manuell eingeben</string>
     <string name="companion_code">Pairing code</string>
     <string name="companion_pair">Paar</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Geben Sie den gesamten Paarungscode ein, der auf Ihrem Desktop angezeigt wird.</string>
     <string name="companion_expired_code">Dieser Code ist ungültig oder abgelaufen. Erstellen Sie einen neuen auf Ihrer Arbeitsfläche.</string>
     <string name="companion_pairing_revoked">Der Desktop hat dieses Paar aufgehoben. Erstellen Sie einen neuen Paarungscode zum erneuten Verbinden.</string>
-    <string name="companion_desktop_unreachable">LastWave Desktop konnte nicht erreicht werden. Stellen Sie sicher, dass es geöffnet ist und beide Geräte im selben Netzwerk sind.</string>
+    <string name="companion_desktop_unreachable">SoundDrop Desktop konnte nicht erreicht werden. Stellen Sie sicher, dass es geöffnet ist und beide Geräte im selben Netzwerk sind.</string>
     <string name="companion_certificate_changed">Die Desktop-Identität stimmt nicht mit dem Paar überein. Überprüfen Sie die Adresse und das Paar von Ihrem eigenen Desktop.</string>
     <string name="companion_selection_changed">Diese Auswahl hat sich auf dem Desktop geändert. Versuchen Sie es erneut aus der aktualisierten Warteschlange oder der Suche.</string>
     <string name="companion_up_next">Weiter oben</string>

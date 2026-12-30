@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Picker-preview overlay: solid light play button with dark dots, drawn over the older preview art. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="76dp"
+    android:viewportWidth="300"
+    android:viewportHeight="76">
+    <path android:fillColor="#FFFFFFFF" android:strokeColor="#FFD6D6DA" android:strokeWidth="1" android:strokeLineCap="round" android:pathData="M230,38a34,34 0 1,0 68,0a34,34 0 1,0 -68,0Z" />
+    <path android:strokeColor="#FF1B1B1D" android:strokeWidth="3.63" android:strokeLineCap="round" android:pathData="M257.7,26.2l0.01,0M261.6,26.2l0.01,0M257.7,30.1l0.01,0M261.6,30.1l0.01,0M265.6,30.1l0.01,0M257.7,34.1l0.01,0M261.6,34.1l0.01,0M265.6,34.1l0.01,0M269.5,34.1l0.01,0M257.7,38l0.01,0M261.6,38l0.01,0M265.6,38l0.01,0M269.5,38l0.01,0M273.5,38l0.01,0M257.7,41.9l0.01,0M261.6,41.9l0.01,0M265.6,41.9l0.01,0M269.5,41.9l0.01,0M257.7,45.9l0.01,0M261.6,45.9l0.01,0M265.6,45.9l0.01,0M257.7,49.8l0.01,0M261.6,49.8l0.01,0" />
+</vector>

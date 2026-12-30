@@ -111,9 +111,9 @@ class AppUpdateManager @Inject constructor(
     }
 
     fun getCurrentVersion(): String = try {
-        context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "5.0.0"
+        context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "1.0.0"
     } catch (_: Exception) {
-        "5.0.0"
+        "1.0.0"
     }
 
     fun checkForUpdate(isSilent: Boolean = false) {
@@ -126,9 +126,9 @@ class AppUpdateManager @Inject constructor(
             }
             try {
                 val request = Request.Builder()
-                    .url("https://api.github.com/repos/Clash-Projects/LastWave-native/releases/latest")
+                    .url("https://api.github.com/repos/1f81-official/SoundDrop/releases/latest")
                     .header("Accept", "application/vnd.github.v3+json")
-                    .header("User-Agent", "LastWave-Android")
+                    .header("User-Agent", "SoundDrop-Android")
                     .build()
 
                 val response = withContext(Dispatchers.IO) {
@@ -149,7 +149,7 @@ class AppUpdateManager @Inject constructor(
                 val body = response.body?.string().orEmpty()
                 val json = JSONObject(body)
                 val tagName = json.optString("tag_name", "")
-                val releaseUrl = json.optString("html_url", "https://github.com/Clash-Projects/LastWave-native/releases")
+                val releaseUrl = json.optString("html_url", "https://github.com/1f81-official/SoundDrop/releases")
                 val releaseNotes = json.optString("body", "")
                 val releaseTitle = json.optString("name", "")
                 val publishedAt = json.optString("published_at", "")
@@ -244,7 +244,7 @@ class AppUpdateManager @Inject constructor(
     /** The release page, for the dialog's GitHub button. */
     fun openReleasePage(context: Context) {
         val targetUrl = _updateInfo.value.releaseUrl.ifBlank {
-            "https://github.com/Clash-Projects/LastWave-native/releases"
+            "https://github.com/1f81-official/SoundDrop/releases"
         }
         val intent = Intent(Intent.ACTION_VIEW, Uri.parse(targetUrl)).apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
@@ -271,7 +271,7 @@ class AppUpdateManager @Inject constructor(
         if (fileName == null || url.isNullOrBlank() || digest == null) return openDownload(context)
         // Before Android 8 unknown sources is a global setting the installer prompt checks itself.
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !context.packageManager.canRequestPackageInstalls()) {
-            _updateInfo.update { it.copy(installError = "Allow LastWave to install apps, then tap Update again") }
+            _updateInfo.update { it.copy(installError = "Allow SoundDrop to install apps, then tap Update again") }
             runCatching {
                 context.startActivity(
                     Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:${context.packageName}"))
@@ -313,7 +313,7 @@ class AppUpdateManager @Inject constructor(
         dir.listFiles()?.forEach(File::delete)
         val partial = File(dir, "$fileName.part")
         val output = File(dir, fileName)
-        val request = Request.Builder().url(url).header("User-Agent", "LastWave-Android").build()
+        val request = Request.Builder().url(url).header("User-Agent", "SoundDrop-Android").build()
         val call = okHttpClient.newCall(request).also { activeDownload = it }
         call.execute().use { response ->
             check(response.isSuccessful) { "HTTP ${response.code}" }

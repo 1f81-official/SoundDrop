@@ -1,9 +1,7 @@
 package com.lastwave.app.data.playlist
 
-import com.lastwave.app.data.generate.GeneratedTrack
 import com.lastwave.app.data.generate.LocalAudioFormats
 import com.lastwave.app.data.generate.youtubeVideoIdOrNull
-import com.lastwave.app.data.local.db.DownloadedTrackDao
 import com.lastwave.app.data.localmusic.LocalOfflineRepository
 import com.lastwave.app.data.ytmusic.YtMusicAuthManager
 import com.lastwave.app.playback.PlayableTrack
@@ -31,7 +29,6 @@ class TrackLikeController @Inject constructor(
     private val likedSongsManager: LikedSongsManager,
     private val localOfflineRepository: LocalOfflineRepository,
     private val ytAuth: YtMusicAuthManager,
-    private val downloadedTrackDao: DownloadedTrackDao,
     applicationScope: CoroutineScope,
 ) {
     val youTubeConnection = ytAuth.connection
@@ -52,22 +49,18 @@ class TrackLikeController @Inject constructor(
     fun isLiked(track: PlayableTrack, likedKeys: Set<String> = likedTrackKeys.value): Boolean =
         if (isDeviceLocalTrack(track)) {
             val norm = LocalAudioFormats.importedPathOrNull(track.playbackUrl) ?: return false
-            // A downloaded copy of a song in Liked Songs is still that liked song.
-            localOfflineRepository.isLiked(norm) || "local:$norm" in likedKeys ||
-                track.onlineSong().isLikedIn(likedKeys)
+            localOfflineRepository.isLiked(norm) || "local:$norm" in likedKeys
         } else {
-            track.onlineSong().isLikedIn(likedKeys)
+            track.toGeneratedTrack().isLikedIn(likedKeys)
         }
 
     /** Flips the local heart. Returns the new state; throws when storage could not be updated. */
     suspend fun toggle(track: PlayableTrack): Boolean {
         val localUrl = deviceLocalUrl(track)
         if (localUrl != null) {
-            // A downloaded copy stays tied to its Liked Songs entry in both directions.
-            if (isInLikedSongs(track) || isDownloadedCopy(track)) return setLiked(track, !isLiked(track))
             return localOfflineRepository.toggleLike(localUrl)
         }
-        return likedSongsManager.toggle(track.onlineSong())
+        return likedSongsManager.toggle(track.toGeneratedTrack())
     }
 
     /** Idempotent local like for artwork double-tap: it never unlikes. */
@@ -75,10 +68,9 @@ class TrackLikeController @Inject constructor(
         val localUrl = deviceLocalUrl(track)
         if (localUrl != null) {
             localOfflineRepository.setLiked(localUrl, true)
-            if (isDownloadedCopy(track)) likedSongsManager.like(track.onlineSong())
             return true
         }
-        return likedSongsManager.like(track.onlineSong())
+        return likedSongsManager.like(track.toGeneratedTrack())
     }
 
     /** Idempotent media rating / explicit like command. */
@@ -86,24 +78,10 @@ class TrackLikeController @Inject constructor(
         val localUrl = deviceLocalUrl(track)
         if (localUrl != null) {
             localOfflineRepository.setLiked(localUrl, liked)
-            if (!liked && isInLikedSongs(track)) likedSongsManager.setLiked(track.onlineSong(), false)
-            else if (liked && isDownloadedCopy(track)) likedSongsManager.setLiked(track.onlineSong(), true)
             return liked
         }
-        return likedSongsManager.setLiked(track.onlineSong(), liked)
+        return likedSongsManager.setLiked(track.toGeneratedTrack(), liked)
     }
-
-    /** A local file that matches a download is the downloaded copy of an online song, not a user's own file. */
-    private suspend fun isDownloadedCopy(track: PlayableTrack): Boolean =
-        runCatching { downloadedTrackDao.findByTitleAndArtist(track.title, track.artist) != null }.getOrDefault(false)
-
-    private fun isInLikedSongs(track: PlayableTrack): Boolean =
-        track.onlineSong().isLikedIn(likedSongsManager.likedTrackKeys.value)
-
-    /** The song without its file path: a path would hide the title and YouTube id from the liked check. */
-    private fun PlayableTrack.onlineSong(): GeneratedTrack = toGeneratedTrack().copy(
-        url = videoId?.takeIf { it.isNotBlank() }?.let { "https://music.youtube.com/watch?v=$it" }.orEmpty(),
-    )
 
     fun canUseYouTubeLike(track: PlayableTrack?): Boolean =
         track != null && ytAuth.connection.value.isConnected && youTubeIdOf(track) != null

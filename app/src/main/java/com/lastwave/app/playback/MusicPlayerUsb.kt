@@ -110,6 +110,7 @@ import com.lastwave.app.data.playlist.PlaylistRepository
 import com.lastwave.app.data.plugin.ModuleDrmFactory
 import com.lastwave.app.data.plugin.SegmentedDashBridge
 import com.lastwave.app.data.plugin.stableCacheKey
+import com.lastwave.app.data.recommend.RecommendationRepository
 import com.lastwave.app.data.ytmusic.YtMusicAuthManager
 import com.lastwave.app.playback.resolve.MetadataLog
 import com.lastwave.app.playback.resolve.PlaybackStartupLog
@@ -298,7 +299,14 @@ internal fun MusicPlayer.recomputeUsbExclusivePref() {
         usbExclusivePrefEnabled = bitPerfectEnabled && usbExclusiveRawPref
     }
 
-fun MusicPlayer.isSpatialAudioSupportedOnDevice(): Boolean = FfmpegCompat.isAtmosCapable()
+    private val isAtmosDecoderAvailable: Boolean by lazy {
+        val platform = FfmpegCompat.hasPlatformAtmosDecoder()
+        val ffmpeg = FfmpegCompat.supportsMime(MimeTypes.AUDIO_E_AC3)
+        android.util.Log.i("MusicPlayer", "[ATMOS] decoder availability platform=$platform ffmpeg=$ffmpeg")
+        platform || ffmpeg
+    }
+
+fun MusicPlayer.isSpatialAudioSupportedOnDevice(): Boolean = isAtmosDecoderAvailable
 
     @androidx.annotation.RequiresApi(Build.VERSION_CODES.S_V2)
 internal object SpatializerHelper {
@@ -328,14 +336,11 @@ internal object SpatializerHelper {
 internal fun MusicPlayer.setupSpatializerListener() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S_V2) {
             val am = audioManager ?: return
-            // Spatializer lookup and registration are binder calls; the callback still runs on the main executor.
-            applicationScope.launch(Dispatchers.Default) {
-                runCatching {
-                    SpatializerHelper.registerListener(appContext, am) {
-                        updateSignalPath()
-                        if (isSpatialAudioCodec(_state.value.audioCodec)) {
-                            applyDacRoutingFor(48000)
-                        }
+            runCatching {
+                SpatializerHelper.registerListener(appContext, am) {
+                    updateSignalPath()
+                    if (isSpatialAudioCodec(_state.value.audioCodec)) {
+                        applyDacRoutingFor(48000)
                     }
                 }
             }

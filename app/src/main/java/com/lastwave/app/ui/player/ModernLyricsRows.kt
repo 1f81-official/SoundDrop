@@ -118,44 +118,52 @@ internal fun ModernSyncedLyricsList(
     }
 
     LaunchedEffect(stage, themeSpec, isPlaying) {
-        val autoFollowState = LyricsAutoFollowState()
+        var recovering = false
         var lastUserScroll = 0L
+        var lastFrameNanos = 0L
         snapshotFlow { Triple(focusValue(), userScrolledTime, listState.layoutInfo) }
             .collectLatest { (_, userScroll, _) ->
-                if (userScroll != lastUserScroll) autoFollowState.recovering = userScroll > 0L
+                if (userScroll != lastUserScroll) recovering = userScroll > 0L
                 lastUserScroll = userScroll
                 val graceMs = if (isPlaying) 600L else 5000L
                 val remaining = graceMs - (android.os.SystemClock.uptimeMillis() - userScroll)
                 if (userScroll > 0L && remaining > 0L) delay(remaining)
                 if (userScrollActive[0] || isDraggedState.value || items.isEmpty()) return@collectLatest
                 try {
-                    runLyricsAutoFollowPass(
-                        state = autoFollowState,
-                        awaitFrameNanos = { withFrameNanos { it } },
-                    ) { dt, currentlyRecovering ->
+                    // The first step runs in the frame that moved the focus; waiting for the next
+                    // frame put the scroll one frame behind the rows' scale and fade.
+                    var awaitFrame = false
+                    do {
+                        val now = if (awaitFrame) withFrameNanos { it } else System.nanoTime()
+                        awaitFrame = true
+                        val dt = if (lastFrameNanos == 0L) 16f else
+                            ((now - lastFrameNanos) / 1_000_000f).coerceIn(0f, 50f)
+                        lastFrameNanos = now
                         val focus = focusValue().coerceIn(0f, items.lastIndex.toFloat())
                         val lower = focus.toInt()
                         val fraction = focus - lower
                         val info = listState.layoutInfo
-                        if (info.viewportSize.height <= 0) return@runLyricsAutoFollowPass LyricsAutoFollowStep.STOP
+                        if (info.viewportSize.height <= 0) break
                         val anchor = info.viewportSize.height *
                             (themeSpec.scrollAnchorFraction ?: LYRIC_ANCHOR_FRACTION)
                         val first = info.visibleItemsInfo.find { it.index == lower }
                         if (first == null) {
                             // A seek can cross a whole verse; do not animate through unrelated lyrics.
                             listState.scrollToItem(lower, -anchor.roundToInt())
-                            return@runLyricsAutoFollowPass LyricsAutoFollowStep.JUMPED
+                            recovering = true
+                            continue
                         }
                         val nextOffset = info.visibleItemsInfo.find { it.index == lower + 1 }?.offset
                             ?: (first.offset + first.size)
                         val delta = first.offset + (nextOffset - first.offset) * fraction - anchor
                         if (kotlin.math.abs(delta) < 0.5f) {
-                            return@runLyricsAutoFollowPass LyricsAutoFollowStep.SETTLED
+                            recovering = false
+                            break
                         }
-                        val gain = if (currentlyRecovering) 1f - kotlin.math.exp(-dt / 100f) else 1f
+                        val gain = if (recovering) 1f - kotlin.math.exp(-dt / 100f) else 1f
                         val consumed = listState.scrollBy(delta * gain)
-                        if (kotlin.math.abs(consumed) < 0.01f) LyricsAutoFollowStep.STOP else LyricsAutoFollowStep.CONTINUE
-                    }
+                        if (kotlin.math.abs(consumed) < 0.01f) break
+                    } while (recovering)
                 } catch (_: kotlinx.coroutines.CancellationException) {
                     // A drag may cancel the scroll mutation, but never swallow host cancellation.
                     kotlinx.coroutines.currentCoroutineContext().ensureActive()
@@ -272,49 +280,6 @@ internal fun ModernSyncedLyricsList(
     }
 }
 
-
-internal class LyricsAutoFollowState(
-    var recovering: Boolean = false,
-    var lastFrameNanos: Long = 0L,
-)
-
-internal enum class LyricsAutoFollowStep {
-    CONTINUE,
-    JUMPED,
-    SETTLED,
-    STOP,
-}
-
-/**
- * Runs one auto-follow pass for the current snapshot emission.
- * Always awaits a frame before scrolling: scrollBy mutates layoutInfo, which
- * re-emits into snapshotFlow and restarts collectLatest, so running the first
- * step synchronously would spin on the main thread until ANR.
- *
- * Updates [state] after each step so a pass canceled while awaiting the next
- * frame never discards jump recovery or frame timing progress.
- */
-internal suspend fun runLyricsAutoFollowPass(
-    state: LyricsAutoFollowState,
-    awaitFrameNanos: suspend () -> Long,
-    step: suspend (dtMs: Float, recovering: Boolean) -> LyricsAutoFollowStep,
-) {
-    do {
-        val now = awaitFrameNanos()
-        val dt = if (state.lastFrameNanos == 0L) 16f else
-            ((now - state.lastFrameNanos) / 1_000_000f).coerceIn(0f, 50f)
-        state.lastFrameNanos = now
-        when (step(dt, state.recovering)) {
-            LyricsAutoFollowStep.JUMPED -> state.recovering = true
-            LyricsAutoFollowStep.SETTLED -> {
-                state.recovering = false
-                break
-            }
-            LyricsAutoFollowStep.STOP -> break
-            LyricsAutoFollowStep.CONTINUE -> Unit
-        }
-    } while (state.recovering)
-}
 
 internal class LyricsRowBlurCache(private val maximum: Float) {
     private val effects = if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S && maximum > 0f) {

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Υποστήριξη LastWave</string>
-    <string name="support_eyebrow">Απολαμβάνοντας LastWave?</string>
-    <string name="support_headline">Υποστηρίξτε την ανάπτυξη του LastWave!</string>
-    <string name="support_body">Το LastWave παραμένει δωρεάν για πάντα. Ένα αστέρι ή οποιαδήποτε δωρεά βοηθά στη διατήρηση της μουσικής που ρέει.</string>
+    <string name="support_title">Υποστήριξη SoundDrop</string>
+    <string name="support_eyebrow">Απολαμβάνοντας SoundDrop?</string>
+    <string name="support_headline">Υποστηρίξτε την ανάπτυξη του SoundDrop!</string>
+    <string name="support_body">Το SoundDrop παραμένει δωρεάν για πάντα. Ένα αστέρι ή οποιαδήποτε δωρεά βοηθά στη διατήρηση της μουσικής που ρέει.</string>
     <string name="support_donate">Δωρεά</string>
     <string name="support_star">Αστέρι το repo</string>
     <string name="support_opt_out">Να μην εμφανιστεί ξανά</string>
@@ -14,7 +14,7 @@
     </plurals>
     <string name="support_expand_short">Ρίξτε μια ματιά</string>
     <string name="support_donate_title">Κρατήστε τα κύματα που έρχονται</string>
-    <string name="support_donate_body">Επιλέξτε έναν τρόπο για να υποστηρίξετε το LastWave. Κάθε λίγο σημαίνει πολλά.</string>
+    <string name="support_donate_body">Επιλέξτε έναν τρόπο για να υποστηρίξετε το SoundDrop. Κάθε λίγο σημαίνει πολλά.</string>
     <string name="support_back">Πίσω στις επιλογές υποστήριξης</string>
     <string name="support_coffee">Αγοράστε μου έναν καφέ</string>
     <string name="support_crypto">Crypto</string>

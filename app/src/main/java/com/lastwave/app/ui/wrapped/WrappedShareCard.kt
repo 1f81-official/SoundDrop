@@ -41,7 +41,7 @@ internal suspend fun shareWrappedCard(
         runCatching {
             val dir = File(context.cacheDir, "shared").apply { mkdirs() }
             // One fixed name: each share replaces the last card instead of piling up files.
-            val file = File(dir, "lastwave-wrapped.png")
+            val file = File(dir, "sounddrop-wrapped.png")
             file.outputStream().use { card.compress(Bitmap.CompressFormat.PNG, 100, it) }
             FileProvider.getUriForFile(context, "${context.packageName}.provider", file)
         }.getOrNull()
@@ -49,7 +49,7 @@ internal suspend fun shareWrappedCard(
     val send = Intent(Intent.ACTION_SEND).apply {
         type = "image/png"
         putExtra(Intent.EXTRA_STREAM, uri)
-        putExtra(Intent.EXTRA_TEXT, "My $year Wrapped on LastWave")
+        putExtra(Intent.EXTRA_TEXT, "My $year Wrapped on SoundDrop")
         clipData = ClipData.newRawUri(null, uri) // lets the share sheet show a preview
         addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
     }

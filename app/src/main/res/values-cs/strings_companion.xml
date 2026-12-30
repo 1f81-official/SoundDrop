@@ -8,14 +8,14 @@
     <string name="companion_library_too_large">Knihovna je pro tuto synchronizaci příliš velká.</string>
     <string name="companion_library_failed">Knihovnu nelze synchronizovat. Zkuste to znovu po připojení obou aplikací.</string>
     <string name="companion_title">Dálkový ovladač</string>
-    <string name="companion_settings_subtitle">Ovládání plochy LastWave ve vaší místní síti</string>
+    <string name="companion_settings_subtitle">Ovládání plochy SoundDrop ve vaší místní síti</string>
     <string name="companion_back">Zpět</string>
     <string name="companion_connected">Připojeno k %1$s</string>
     <string name="companion_connecting">Připojuji se k %1$s</string>
     <string name="companion_forget">Zapomenout plochu</string>
-    <string name="companion_pair_instructions">Na vašem počítači otevřete nastavení LastWave → Integrace → Desktop remote a zobrazí párování QR kódu. Připojte obě zařízení ke stejné síti.</string>
+    <string name="companion_pair_instructions">Na vašem počítači otevřete nastavení SoundDrop → Integrace → Desktop remote a zobrazí párování QR kódu. Připojte obě zařízení ke stejné síti.</string>
     <string name="companion_scan">Scan QR code</string>
-    <string name="companion_scan_prompt">Naskenovat QR kód zobrazený na ploše LastWave</string>
+    <string name="companion_scan_prompt">Naskenovat QR kód zobrazený na ploše SoundDrop</string>
     <string name="companion_manual_pair">Zadejte kód ručně</string>
     <string name="companion_code">Pairing code</string>
     <string name="companion_pair">Pár</string>
@@ -23,7 +23,7 @@
     <string name="companion_invalid_code">Zadejte celý párovací kód zobrazený na vaší ploše.</string>
     <string name="companion_expired_code">Tento kód je neplatný nebo vypršel. Vytvořte nový kód na vaší ploše.</string>
     <string name="companion_pairing_revoked">Plošina odvolala toto párování. Pro opětovné připojení vytvořte nový párovací kód.</string>
-    <string name="companion_desktop_unreachable">Nelze dosáhnout plochy LastWave. Ujistěte se, že je otevřená a obě zařízení jsou na stejné síti.</string>
+    <string name="companion_desktop_unreachable">Nelze dosáhnout plochy SoundDrop. Ujistěte se, že je otevřená a obě zařízení jsou na stejné síti.</string>
     <string name="companion_certificate_changed">Identita plochy se neshoduje se spárováním. Zkontrolujte adresu a znovu spárujte z vlastní plochy.</string>
     <string name="companion_selection_changed">Tento výběr byl změněn na ploše. Zkuste to znovu z aktualizované fronty nebo hledání.</string>
     <string name="companion_up_next">Další</string>

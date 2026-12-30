@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dot-matrix play icon: filled dots (white in the dark theme, ink in the light theme), 5.8 pitch grid. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:pathData="M40.7,32.6l0.01,0M46.5,32.6l0.01,0M40.7,38.4l0.01,0M46.5,38.4l0.01,0M52.3,38.4l0.01,0M40.7,44.2l0.01,0M46.5,44.2l0.01,0M52.3,44.2l0.01,0M58.1,44.2l0.01,0M40.7,50l0.01,0M46.5,50l0.01,0M52.3,50l0.01,0M58.1,50l0.01,0M63.9,50l0.01,0M40.7,55.8l0.01,0M46.5,55.8l0.01,0M52.3,55.8l0.01,0M58.1,55.8l0.01,0M40.7,61.6l0.01,0M46.5,61.6l0.01,0M52.3,61.6l0.01,0M40.7,67.4l0.01,0M46.5,67.4l0.01,0"
+        android:strokeColor="@color/sd_nothing_fg"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.34" />
+</vector>

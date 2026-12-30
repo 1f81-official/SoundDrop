@@ -326,7 +326,7 @@ fun WrappedPreparationScreen(
             ) {
                 Image(
                     painter = painterResource(R.drawable.wrapped_logo_default),
-                    contentDescription = "LastWave",
+                    contentDescription = "SoundDrop",
                     modifier = Modifier
                         .size(56.dp)
                         .graphicsLayer {
@@ -411,7 +411,7 @@ private fun WrappedEmptyScreen(
             ) {
                 Image(
                     painter = painterResource(R.drawable.wrapped_logo_default),
-                    contentDescription = "LastWave",
+                    contentDescription = "SoundDrop",
                     modifier = Modifier.size(40.dp),
                 )
                 Text(
@@ -421,7 +421,7 @@ private fun WrappedEmptyScreen(
                     textAlign = TextAlign.Center,
                 )
                 Text(
-                    text = "Play music in LastWave or connect Last.fm, ListenBrainz, or Libre.fm in Settings to build your $year archive.",
+                    text = "Play music in SoundDrop or connect Last.fm, ListenBrainz, or Libre.fm in Settings to build your $year archive.",
                     style = Xp.body,
                     color = palette.fgMuted,
                     textAlign = TextAlign.Center,

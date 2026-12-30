@@ -31,7 +31,7 @@ import java.util.concurrent.atomic.AtomicLong
 import javax.inject.Inject
 
 @HiltAndroidApp
-class LastWaveApplication : Application(), ImageLoaderFactory {
+class SoundDropApplication : Application(), ImageLoaderFactory {
 
     @Inject lateinit var themeRepository: dagger.Lazy<ThemeRepository>
     @Inject lateinit var applicationScope: CoroutineScope
@@ -59,11 +59,8 @@ class LastWaveApplication : Application(), ImageLoaderFactory {
         // This replaces CrashGuard: it records the same uncaught exceptions plus
         // ANRs, native crashes and low-memory kills, keeping the last 10 as
         // separate readable files instead of one truncating log.
-        // The trail starts first: Diagnostics records the previous session end on
-        // its own thread, and that thread writes a trail marker. Started before
-        // begin(), the marker found no file and vanished silently.
-        StartupTrail.begin(this)
         com.lastwave.app.diagnostics.Diagnostics.install(this)
+        StartupTrail.begin(this)
         StartupTrail.mark("app.attach")
     }
 
@@ -79,20 +76,10 @@ class LastWaveApplication : Application(), ImageLoaderFactory {
         runCatching { appLocaleManager.get().start() }
         runCatching { com.lastwave.app.playback.PlaybackDiagnostics.install(this) }
         runCatching { com.lastwave.app.data.music.potoken.BotGuardTokenGenerator.initialize(this) }
-        // Both touch disk or build heavy statics (SimpleCache scans its directory and opens
-        // SQLite; LyricsTranslation's initialiser compiles ICU regexes), so they stay off the
-        // main thread. CanvasCache.init is idempotent and synchronized, and translation only
-        // reads cacheDir later from a suspend call, so late assignment is safe.
-        applicationScope.launch(Dispatchers.IO) {
-            runCatching { com.lastwave.app.data.canvas.CanvasCache.init(this@LastWaveApplication) }
-            // On-demand lyric translation/romanization keeps its bounded result
-            // cache under the app cache directory so Android may reclaim it.
-            runCatching { com.lastwave.app.data.lyrics.LyricsTranslation.cacheDir = cacheDir }
-            // Warm regex-heavy static initialisers here so the first lyrics or scrobble call on the
-            // main thread finds them already built (LASTWAVE-ANDROID-1H, 1G2).
-            runCatching { com.lastwave.app.data.lyrics.LyricsSanitizer.sanitizePlain("") }
-            runCatching { com.lastwave.app.util.cleanScrobbleMetadata("", "") }
-        }
+        runCatching { com.lastwave.app.data.canvas.CanvasCache.init(this) }
+        // On-demand lyric translation/romanization keeps its bounded result
+        // cache under the app cache directory so Android may reclaim it.
+        runCatching { com.lastwave.app.data.lyrics.LyricsTranslation.cacheDir = cacheDir }
         // First-song OPUS warmup: visitorData + BotGuard must be
         // ready before the first tap, not 2.5s after. Immediate and never
         // throws; the delayed block below keeps the rest lazy.
@@ -128,14 +115,14 @@ class LastWaveApplication : Application(), ImageLoaderFactory {
                 }?.forEach { file -> runCatching { file.delete() } }
             }
             runCatching { likedSongsManager.get().start() }
-                .onFailure { com.lastwave.app.diagnostics.AppLog.e("LastWaveStartup", "Liked Songs startup disabled", it) }
+                .onFailure { com.lastwave.app.diagnostics.AppLog.e("SoundDropStartup", "Liked Songs startup disabled", it) }
         }
         // YouTube Music playlist sync heartbeat (no-ops until an account is
         // connected AND sync is enabled in Settings).
         applicationScope.launch {
             delay(OPTIONAL_STARTUP_DELAY_MS)
             runCatching { ytMusicSyncManager.get().start() }
-                .onFailure { com.lastwave.app.diagnostics.AppLog.e("LastWaveStartup", "YT sync startup disabled", it) }
+                .onFailure { com.lastwave.app.diagnostics.AppLog.e("SoundDropStartup", "YT sync startup disabled", it) }
         }
         // YouTube Music playback-history sync (no-ops until an account is
         // connected AND history sync is enabled in Settings — on by default).
@@ -143,11 +130,11 @@ class LastWaveApplication : Application(), ImageLoaderFactory {
         applicationScope.launch {
             delay(OPTIONAL_STARTUP_DELAY_MS)
             runCatching { ytMusicHistorySyncManager.get().start() }
-                .onFailure { com.lastwave.app.diagnostics.AppLog.e("LastWaveStartup", "YT history sync startup disabled", it) }
+                .onFailure { com.lastwave.app.diagnostics.AppLog.e("SoundDropStartup", "YT history sync startup disabled", it) }
         }
         applicationScope.launch(Dispatchers.IO) {
             delay(OPTIONAL_STARTUP_DELAY_MS)
-            runCatching { com.lastwave.app.data.newreleases.NewReleaseNotifications.schedule(this@LastWaveApplication) }
+            runCatching { com.lastwave.app.data.newreleases.NewReleaseNotifications.schedule(this@SoundDropApplication) }
                 .onFailure { com.lastwave.app.diagnostics.AppLog.e("LastWaveStartup", "New release notifications unavailable", it) }
         }
         // Reconcile public download directory & MediaStore with local database
@@ -156,7 +143,7 @@ class LastWaveApplication : Application(), ImageLoaderFactory {
             delay(OPTIONAL_STARTUP_DELAY_MS)
             runCatching { trackDownloadManager.get().restoreDownloadsAfterReinstall() }
             runCatching { trackDownloadManager.get().syncDownloadsFromStorage() }
-                .onFailure { com.lastwave.app.diagnostics.AppLog.e("LastWaveStartup", "Download sync startup failed", it) }
+                .onFailure { com.lastwave.app.diagnostics.AppLog.e("SoundDropStartup", "Download sync startup failed", it) }
         }
         // Auto-save liked songs on play (no-ops unless the switch is on).
         applicationScope.launch {
@@ -171,10 +158,10 @@ class LastWaveApplication : Application(), ImageLoaderFactory {
         applicationScope.launch {
             delay(OPTIONAL_STARTUP_DELAY_MS)
             runCatching { discordPresenceManager.get().start() }
-                .onFailure { com.lastwave.app.diagnostics.AppLog.e("LastWaveStartup", "Discord presence startup disabled", it) }
+                .onFailure { com.lastwave.app.diagnostics.AppLog.e("SoundDropStartup", "Discord presence startup disabled", it) }
         }
         // A widget is a separate RemoteViews surface, so it needs an explicit
-        // refresh whenever LastWave's live theme changes. The widget's palette
+        // refresh whenever SoundDrop's live theme changes. The widget's palette
         // only consumes primary/onPrimary (every other role is fixed), so
         // dedupe on those — otherwise ANY DataStore settings change (pins,
         // toggles, font) rebuilt every placed widget.
@@ -185,12 +172,12 @@ class LastWaveApplication : Application(), ImageLoaderFactory {
                     .map { it.colorScheme.primary to it.colorScheme.onPrimary }
                     .distinctUntilChanged()
                     .collect {
-                        WidgetUpdater.refreshTheme(this@LastWaveApplication)
+                        WidgetUpdater.refreshTheme(this@SoundDropApplication)
                     }
             } catch (cancellation: CancellationException) {
                 throw cancellation
             } catch (error: Throwable) {
-                com.lastwave.app.diagnostics.AppLog.e("LastWaveStartup", "Widget theme observer disabled", error)
+                com.lastwave.app.diagnostics.AppLog.e("SoundDropStartup", "Widget theme observer disabled", error)
             }
         }
         StartupTrail.mark("app.onCreate.end")
@@ -244,10 +231,10 @@ class LastWaveApplication : Application(), ImageLoaderFactory {
             .readTimeout(10, java.util.concurrent.TimeUnit.SECONDS)
             .build()
         } catch (error: Exception) {
-            com.lastwave.app.diagnostics.AppLog.e("LastWaveStartup", "Shared artwork client unavailable; using isolated client", error)
+            com.lastwave.app.diagnostics.AppLog.e("SoundDropStartup", "Shared artwork client unavailable; using isolated client", error)
             okhttp3.OkHttpClient.Builder().build()
         } catch (error: LinkageError) {
-            com.lastwave.app.diagnostics.AppLog.e("LastWaveStartup", "Shared artwork client unsupported; using isolated client", error)
+            com.lastwave.app.diagnostics.AppLog.e("SoundDropStartup", "Shared artwork client unsupported; using isolated client", error)
             okhttp3.OkHttpClient.Builder().build()
         }
 

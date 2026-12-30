@@ -19,6 +19,7 @@ internal fun TvExploreScreen(onNavigate: (String) -> Unit) {
         "Discover" to Screen.Discover.route,
         "New releases" to Screen.NewReleases.route,
         "Identify music" to "tv_recognition",
+        "Generate mix" to Screen.Create.route,
         "History & top music" to "tv_history",
         "Listening stats" to Screen.ListeningStats.route,
         "Listen Together" to Screen.Jam.createRoute(),
@@ -28,7 +29,7 @@ internal fun TvExploreScreen(onNavigate: (String) -> Unit) {
         "Excluded songs" to Screen.ExcludedSongs.route,
     )
     LazyColumn(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(16.dp)) {
-        item { TvHeading("Explore LastWave") }
+        item { TvHeading("Explore SoundDrop") }
         items(destinations, key = { it.second }) { (title, route) -> TvButton(title, { onNavigate(route) }) }
     }
 }

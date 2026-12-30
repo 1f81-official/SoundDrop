@@ -125,6 +125,7 @@ import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.NotificationsActive
 import androidx.compose.material.icons.rounded.Waves
 import com.lastwave.app.data.local.LyricsProvider
+import com.lastwave.app.data.local.RecommendationSource
 import com.lastwave.app.ui.player.LyricsOffsetDialog
 import com.lastwave.app.ui.player.LyricsSizeDialog
 import androidx.compose.material.icons.rounded.FormatSize
@@ -190,7 +191,6 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.State
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
@@ -329,14 +329,14 @@ internal fun SettingsGroup(rowCount: Int, content: @Composable (index: Int, posi
 /** Small tap-scale used across the row-style cards on this screen for a
  *  softer, springier press response than the plain ripple alone gives. */
 @Composable
-internal fun rememberPressScale(interactionSource: MutableInteractionSource): State<Float> {
+internal fun rememberPressScale(interactionSource: MutableInteractionSource): Float {
     val pressed by interactionSource.collectIsPressedAsState()
-    // Returned as State so callers read it inside graphicsLayer, not in composition.
-    return animateFloatAsState(
+    val scale by animateFloatAsState(
         targetValue = if (pressed) 0.97f else 1f,
         animationSpec = spring(dampingRatio = Spring.DampingRatioMediumBouncy, stiffness = Spring.StiffnessMedium),
         label = "pressScale",
     )
+    return scale
 }
 
 @Composable
@@ -415,7 +415,7 @@ internal fun SettingsToggleCard(
     isHighlighted: Boolean = false,
 ) {
     val interactionSource = remember { MutableInteractionSource() }
-    val scale by rememberPressScale(interactionSource)
+    val scale = rememberPressScale(interactionSource)
     val shape = groupShape(position)
     val haptic = LocalHapticFeedback.current
     val detailViewer = LocalSettingDetailViewer.current
@@ -511,7 +511,7 @@ internal fun SettingsToggleCard(
     isHighlighted: Boolean = false,
 ) {
     val interactionSource = remember { MutableInteractionSource() }
-    val scale by rememberPressScale(interactionSource)
+    val scale = rememberPressScale(interactionSource)
     val shape = groupShape(position)
     val haptic = LocalHapticFeedback.current
     val detailViewer = LocalSettingDetailViewer.current
@@ -608,7 +608,7 @@ internal fun SettingsActionCard(
     progress: com.lastwave.app.data.playlist.MatchProgress? = null,
 ) {
     val interactionSource = remember { MutableInteractionSource() }
-    val scale by rememberPressScale(interactionSource)
+    val scale = rememberPressScale(interactionSource)
     val titleColor = if (danger) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface
     val shape = groupShape(position)
 

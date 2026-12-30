@@ -178,17 +178,16 @@ object WaveWidgetUpdater {
         bitmap: Bitmap? = null,
         playlists: List<WavePlaylistShortcut> = WaveWidgetState.defaultShortcuts(),
     ) {
-        // The caller runs on the main thread; building the state also triggers WaveWidgetState's
-        // static initialiser (a Json instance), which stalled low-end phones for seconds.
-        val widgetState = withContext(Dispatchers.Default) {
-            WaveWidgetState.fromPlayer(
+        updateState(
+            context = context,
+            state = WaveWidgetState.fromPlayer(
                 playerState = playerState,
                 isLiked = isLiked,
                 artworkUri = artworkUri,
                 playlists = playlists,
-            )
-        }
-        updateState(context = context, state = widgetState, bitmap = bitmap)
+            ),
+            bitmap = bitmap,
+        )
     }
 
     private suspend fun prepareState(

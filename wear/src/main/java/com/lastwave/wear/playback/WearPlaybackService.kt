@@ -51,7 +51,7 @@ class WearPlaybackService : MediaSessionService() {
         val app = WearApp.instance
         val defaultSource = DefaultDataSource.Factory(
             this,
-            DefaultHttpDataSource.Factory().setUserAgent("LastWave Wear"),
+            DefaultHttpDataSource.Factory().setUserAgent("SoundDrop Wear"),
         )
         val upstream = DataSource.Factory { WatchChunkedRangeDataSource(defaultSource.createDataSource()) }
         val resolving = ResolvingDataSource.Factory(upstream) { spec ->
@@ -177,7 +177,7 @@ class WearPlaybackService : MediaSessionService() {
 
     private fun createNotificationChannel() {
         getSystemService(NotificationManager::class.java)?.createNotificationChannel(
-            NotificationChannel(CHANNEL_ID, "LastWave Watch Playback", NotificationManager.IMPORTANCE_LOW)
+            NotificationChannel(CHANNEL_ID, "SoundDrop Watch Playback", NotificationManager.IMPORTANCE_LOW)
                 .apply { description = "Controls for music playing on this watch" },
         )
     }

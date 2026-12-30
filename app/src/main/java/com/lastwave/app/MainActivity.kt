@@ -76,7 +76,6 @@ open class MainShellActivity : androidx.fragment.app.FragmentActivity() {
                 runCatching { trackDownloadManager.get().restoreDownloadsAfterReinstall() }
             }
         }
-        com.lastwave.app.util.BatteryOptimizationHelper.requestUnrestrictedOnce(this)
     }
 
     private val notificationPermission = registerForActivityResult(ActivityResultContracts.RequestPermission()) {
@@ -407,7 +406,7 @@ open class MainShellActivity : androidx.fragment.app.FragmentActivity() {
             return
         }
         val uri = intent.data
-        val isJamDeepLink = (uri?.scheme == "lastwave" && (uri.host == "jam" || uri.host == "sync")) ||
+        val isJamDeepLink = ((uri?.scheme == "lastwave" || uri?.scheme == "sounddrop") && (uri.host == "jam" || uri.host == "sync")) ||
             ((uri?.scheme == "https" || uri?.scheme == "http") && (uri?.host == "jam.clashgram.org" || uri?.host == "jam.clashprojects.qd.je"))
         if (isJamDeepLink) {
             val code = uri?.getQueryParameter("code")
@@ -433,17 +432,13 @@ open class MainShellActivity : androidx.fragment.app.FragmentActivity() {
         if (hasPromptedAudioThisSession) return
         hasPromptedAudioThisSession = true
 
-        if (com.lastwave.app.data.download.TrackDownloadManager.isDownloadsScanned(this)) {
-            com.lastwave.app.util.BatteryOptimizationHelper.requestUnrestrictedOnce(this)
-            return
-        }
+        if (com.lastwave.app.data.download.TrackDownloadManager.isDownloadsScanned(this)) return
 
         val requiredPermission = com.lastwave.app.data.download.TrackDownloadManager.getRequiredAudioPermission()
         if (checkSelfPermission(requiredPermission) == PackageManager.PERMISSION_GRANTED) {
             lifecycleScope.launch(Dispatchers.IO) {
                 runCatching { trackDownloadManager.get().restoreDownloadsAfterReinstall() }
             }
-            com.lastwave.app.util.BatteryOptimizationHelper.requestUnrestrictedOnce(this)
             return
         }
 
@@ -451,7 +446,6 @@ open class MainShellActivity : androidx.fragment.app.FragmentActivity() {
             audioPermissionLauncher.launch(requiredPermission)
         }.onFailure {
             android.util.Log.w(STARTUP_TAG, "Audio permission request skipped", it)
-            com.lastwave.app.util.BatteryOptimizationHelper.requestUnrestrictedOnce(this)
         }
     }
 

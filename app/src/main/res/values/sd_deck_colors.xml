@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dot Deck progress capsule, light theme: a dark capsule (the opposite of the white pill).
+     values-night holds the dark-theme colours, so the Auto / Colour decks follow the theme. -->
+<resources>
+    <color name="sd_deck_capsule">#FF1B1B1D</color>
+    <color name="sd_deck_capsule_ink">#FFFFFFFF</color>
+    <color name="sd_deck_stripe_off">#FF555559</color>
+</resources>

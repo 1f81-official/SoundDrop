@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Az LastWave támogatása</string>
-    <string name="support_eyebrow">Tetszik az LastWave?</string>
-    <string name="support_headline">Támogassa az LastWave fejlesztését!</string>
-    <string name="support_body">Az LastWave örökre ingyenes marad. Egy csillag vagy bármilyen adomány segít fenntartani a zene áramlását. Köszönöm, hogy itt vagy.</string>
+    <string name="support_title">A SoundDrop támogatása</string>
+    <string name="support_eyebrow">Tetszik a SoundDrop?</string>
+    <string name="support_headline">Támogassa a SoundDrop fejlesztését!</string>
+    <string name="support_body">A SoundDrop örökre ingyenes marad. Egy csillag vagy bármilyen adomány segít fenntartani a zene áramlását. Köszönöm, hogy itt vagy.</string>
     <string name="support_donate">Adományozni</string>
     <string name="support_star">Csillagozza meg a repót</string>
     <string name="support_opt_out">Ne mutasd újra</string>
@@ -14,7 +14,7 @@
     </plurals>
     <string name="support_expand_short">Vessen egy pillantást</string>
     <string name="support_donate_title">Jöjjenek a hullámok</string>
-    <string name="support_donate_body">Válassza ki az LastWave támogatásának módját. Minden apróság sokat jelent.</string>
+    <string name="support_donate_body">Válassza ki a SoundDrop támogatásának módját. Minden apróság sokat jelent.</string>
     <string name="support_back">Vissza a támogatási lehetőségekhez</string>
     <string name="support_coffee">Vegyél nekem egy kávét</string>
     <string name="support_crypto">Crypto</string>

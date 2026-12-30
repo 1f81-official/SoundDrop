@@ -65,7 +65,7 @@
     <string name="search_top_song" formatted="false">"TOP SONG"</string>
     <string name="set_usb_dac_volume_mode" formatted="false">"USB DAC Volume Mode"</string>
     <string name="search_user" formatted="false">"USER"</string>
-    <string name="set_about_sub">"v%1$s • Language, Community, Source code"</string>
+    <string name="set_about_sub">"v%1$s • Language, Community, Developer"</string>
     <string name="set_player_design">Playback Button Style</string>
     <string name="profile_picture_change">Change profile picture</string>
     <string name="player_minimize_video_to_16_9">Minimize video to 16:9</string>
@@ -127,8 +127,8 @@
     <string name="pl_choose" formatted="false">"Choose one or more playlists"</string>
     <string name="set_quality_hint" formatted="false">"Choose the preferred quality for this connection"</string>
     <string name="player_choose_video" formatted="false">"Choose video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"@clashprojects on Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects Support"</string>
+    <string name="profile_clashprojects_on_telegram" formatted="false">"@xaero_community on Telegram"</string>
+    <string name="profile_clashprojects_support" formatted="false">"Kurogane Labs Support"</string>
     <string name="player_close_video" formatted="false">"Close video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Close video, show album art"</string>
     <string name="profile_community_and_discussions" formatted="false">"Community &amp; discussions"</string>
@@ -190,14 +190,14 @@
     <string name="player_in_app_volume" formatted="false">"In-App Volume"</string>
     <string name="set_jam_session_info">"In Session: #%1$s • %2$s listening together"</string>
     <string name="player_pitch_sub" formatted="false">"Independent tempo and pitch stretch"</string>
-    <string name="set_india" formatted="false">"India"</string>
+    <string name="set_india" formatted="false">"Bangladesh"</string>
     <string name="player_intensity" formatted="false">"Intensity"</string>
     <string name="profile_join_support" formatted="false">"Join Support"</string>
-    <string name="set_sync_library_sub" formatted="false">"Keep your YT Music library in sync with LastWave"</string>
+    <string name="set_sync_library_sub" formatted="false">"Keep your YT Music library in sync with SoundDrop"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm only allows scrobbling through a signed session, and the only way to get one without a browser is with your password. It\'s sent once, directly to Last.fm over HTTPS, and never stored."</string>
     <string name="set_sync_retry" formatted="false">"Last pass failed — will retry automatically"</string>
-    <string name="profile_lastwave_discord" formatted="false">"LastWave Discord"</string>
+    <string name="profile_lastwave_discord" formatted="false">"SoundDrop Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Lead vocal phrasing · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • likely match"</string>
     <string name="player_linked" formatted="false">"Linked"</string>
@@ -209,8 +209,8 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Lyrics options"</string>
     <string name="common_lyrics_style" formatted="false">"Lyrics style"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material You Apps"</string>
-    <string name="profile_material_you_channel" formatted="false">"Material You Channel"</string>
+    <string name="profile_material_you_apps" formatted="false">"Kurogane Labs"</string>
+    <string name="profile_material_you_channel" formatted="false">"Kurogane Labs"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimize to Now Playing"</string>
     <string name="set_more_from_us" formatted="false">"More from us"</string>
     <string name="common_music_haptics" formatted="false">"Music Haptics"</string>
@@ -335,7 +335,7 @@
     <string name="addon_active_connected">Active and connected</string>
     <string name="addon_active_connected_info">Active and connected • %1$s</string>
     <string name="lyrics_contribute">Contribute lyrics</string>
-    <string name="lyrics_contribute_on">Share synced lyrics and song codes the app finds with LastWave Lyrics</string>
+    <string name="lyrics_contribute_on">Share synced lyrics and song codes the app finds with SoundDrop Lyrics</string>
     <string name="lyrics_contribute_off">Nothing is shared</string>
     <string name="jiosaavn_enabled_sub">Enabled • native JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">Disabled • JioSaavn will not be used</string>
@@ -351,7 +351,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Local data</string>
     <string name="stats_import_hint">Import your ListenBrainz listens directly into Local stats.</string>
     <string name="stats_empty">Your next listen starts the story</string>
-    <string name="stats_empty_local">Play music in LastWave, or save your ListenBrainz history from Settings -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Play music in SoundDrop, or save your ListenBrainz history from Settings -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">There are no dated listens in this range. Try All Time or choose another source.</string>
     <string name="stats_timeline">Listening timeline</string>
     <string name="stats_bar_hint">Tap a bar to see its value</string>

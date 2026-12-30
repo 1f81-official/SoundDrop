@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LED-style blink: each scattered group switches on and off on its own clock (sd_led_N). A group's
+     glow (hN) shares its dots' animator so both go out together. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/sd_logo_dots">
+    <target android:name="g0" android:animation="@animator/sd_led_0" />
+    <target android:name="h0" android:animation="@animator/sd_led_0" />
+    <target android:name="g1" android:animation="@animator/sd_led_1" />
+    <target android:name="h1" android:animation="@animator/sd_led_1" />
+    <target android:name="g2" android:animation="@animator/sd_led_2" />
+    <target android:name="h2" android:animation="@animator/sd_led_2" />
+    <target android:name="g3" android:animation="@animator/sd_led_3" />
+    <target android:name="h3" android:animation="@animator/sd_led_3" />
+    <target android:name="g4" android:animation="@animator/sd_led_4" />
+    <target android:name="h4" android:animation="@animator/sd_led_4" />
+    <target android:name="g5" android:animation="@animator/sd_led_5" />
+    <target android:name="h5" android:animation="@animator/sd_led_5" />
+    <target android:name="g6" android:animation="@animator/sd_led_6" />
+    <target android:name="h6" android:animation="@animator/sd_led_6" />
+    <target android:name="g7" android:animation="@animator/sd_led_7" />
+    <target android:name="h7" android:animation="@animator/sd_led_7" />
+</animated-vector>

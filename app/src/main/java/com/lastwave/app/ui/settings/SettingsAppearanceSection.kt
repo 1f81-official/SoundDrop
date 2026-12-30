@@ -124,6 +124,7 @@ import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.NotificationsActive
 import androidx.compose.material.icons.rounded.Waves
 import com.lastwave.app.data.local.LyricsProvider
+import com.lastwave.app.data.local.RecommendationSource
 import com.lastwave.app.ui.player.LyricsOffsetDialog
 import com.lastwave.app.ui.player.LyricsSizeDialog
 import androidx.compose.material.icons.rounded.FormatSize
@@ -255,7 +256,7 @@ import kotlin.math.roundToLong
 
 internal data class AccentPreset(val name: String, val hex: String)
 internal val ACCENT_PRESETS = listOf(
-    AccentPreset("Crimson", "#E03030"),
+    AccentPreset("Pinkish", "#fd79ff"),
     AccentPreset("Violet", "#7C4DFF"),
     AccentPreset("Ocean", "#2196C6"),
     AccentPreset("Sage", "#6B9E6B"),
@@ -406,7 +407,8 @@ internal fun ColorTile(
                 .aspectRatio(1f)
                 // Real shadow, not tonal elevation — keeps every tile's
                 // color a true, undistorted preview of the accent it
-                // represents (Card's own elevation param tints the color).
+                // represents (see GenerateScreen's ModeCard fix for why
+                // Card's own elevation param is the wrong tool for this).
                 .shadow(elevation = elevation, shape = tileShape, clip = false)
                 .clip(tileShape)
                 .clickable(

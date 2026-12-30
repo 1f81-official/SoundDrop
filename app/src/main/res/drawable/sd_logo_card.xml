@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rounded square card behind the logo; stays square at any widget size (fitCenter). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/sd_logo_bg"
+        android:pathData="M28,0H80C95.5,0 108,12.5 108,28V80C108,95.5 95.5,108 80,108H28C12.5,108 0,95.5 0,80V28C0,12.5 12.5,0 28,0Z" />
+</vector>

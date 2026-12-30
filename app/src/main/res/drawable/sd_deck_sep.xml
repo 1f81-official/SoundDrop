@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The small row of dots between the two times in the progress capsule. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18dp"
+    android:height="4dp"
+    android:viewportWidth="18"
+    android:viewportHeight="4">
+    <path
+        android:pathData="M2,2l0.01,0M5.5,2l0.01,0M9,2l0.01,0M12.5,2l0.01,0M16,2l0.01,0"
+        android:strokeColor="#FF8E8E93"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+</vector>

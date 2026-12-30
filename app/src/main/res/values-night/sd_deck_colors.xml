@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sd_deck_capsule">#FFFFFFFF</color>
+    <color name="sd_deck_capsule_ink">#FF1B1B1D</color>
+    <color name="sd_deck_stripe_off">#FFD2D2D6</color>
+</resources>

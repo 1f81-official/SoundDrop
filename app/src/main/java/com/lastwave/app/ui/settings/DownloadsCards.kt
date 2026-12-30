@@ -2,7 +2,6 @@
 
 package com.lastwave.app.ui.settings
 
-import com.lastwave.app.ui.common.swipeToQueue
 import com.lastwave.app.ui.common.PredictiveBackScreen
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
@@ -224,7 +223,7 @@ internal fun DownloadedTrackCard(
         shape = groupShape(position),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh),
         elevation = CardDefaults.cardElevation(defaultElevation = 0.dp),
-        modifier = Modifier.swipeToQueue { track.toPlayableTrack() }.fillMaxWidth(),
+        modifier = Modifier.fillMaxWidth(),
     ) {
         Row(
             modifier = Modifier

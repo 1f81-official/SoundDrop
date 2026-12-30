@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">Reproductor LastWave</string>
+    <string name="widget_name">Reproductor SoundDrop</string>
     <string name="widget_description">Caràtula, detalls de la pista i controls de reproducció per a cada aplicació multimèdia</string>
-    <string name="widget_obsidian_name">LastWave Vidre Obsidiana</string>
+    <string name="widget_obsidian_name">SoundDrop Vidre Obsidiana</string>
     <string name="widget_obsidian_description">Reproductor de vidre obsidiana esmerilat amb profunditat translúcida i vora de cristall</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">Franja LastWave · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">Franja SoundDrop · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Reproductor a caràtula completa amb M\'agrada, anterior, reprodueix, següent i aleatori; redimensiona entre 3×1 i 4×1</string>
-    <string name="wave_widget_glass_name">LastWave Vidre · 2×2</string>
+    <string name="wave_widget_glass_name">SoundDrop Vidre · 2×2</string>
     <string name="wave_widget_glass_description">Un reproductor de vidre quadrat fix amb colors de caràtula, progrés i controls de reproducció</string>
-    <string name="wave_widget_circular_name">LastWave Ona Circular · 2×2</string>
+    <string name="wave_widget_circular_name">SoundDrop Ona Circular · 2×2</string>
     <string name="wave_widget_circular_description">Una caràtula circular fixa amb un anell d\'ona i controls d\'anterior, reproducció i següent</string>
-    <string name="wave_widget_library_name">Graella de biblioteca LastWave</string>
+    <string name="wave_widget_library_name">Graella de biblioteca SoundDrop</string>
     <string name="wave_widget_library_description">En reproducció, quatre pistes recents i accés ràpid; redimensiona entre 3×2 i 4×2</string>
     <string name="wave_widget_recently_played">Reproduït recentment</string>
     <string name="wave_widget_coming_next">A continuació</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Recents</string>
     <string name="wave_widget_playlist_most_played">Més reproduïdes</string>
     <string name="wave_widget_preview_title">Midnight Current</string>
-    <string name="wave_widget_preview_artist">LastWave Radio</string>
+    <string name="wave_widget_preview_artist">SoundDrop Radio</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -46,10 +46,12 @@
     <string name="nav_feed">Canal</string>
     <string name="nav_stats">Estadístiques</string>
     <string name="nav_playlists">Biblioteca</string>
+    <string name="nav_create_playlist">Crea / Genera llista de reproducció</string>
+    <string name="nav_generator">Generador</string>
     <string name="update_available">Actualització disponible</string>
     <string name="update">Actualitza</string>
     <string name="dismiss_update">Descarta l\'actualització</string>
-    <string name="update_ready_to_install">LastWave v%1$s està llesta per instal·lar</string>
+    <string name="update_ready_to_install">SoundDrop v%1$s està llesta per instal·lar</string>
     <!-- Settings -->
     <string name="settings">Configuració</string>
     <string name="settings_section_language">Idioma</string>
@@ -100,15 +102,15 @@
     <string name="settings_section_app_icon">Icona de l\'aplicació</string>
     <string name="settings_app_icon_sub">Tria el logotip de la pantalla d\'inici i de l\'aplicació</string>
     <string name="app_icon_default">Predeterminada</string>
-    <string name="app_icon_default_sub">Electric Lime i Obsidian Teal originals</string>
-    <string name="app_icon_desktop">Escriptori</string>
-    <string name="app_icon_desktop_sub">Edició LastWave Desktop Player</string>
-    <string name="app_icon_white">Blanc pur</string>
-    <string name="app_icon_white_sub">Logotip blanc amb línies negres</string>
-    <string name="app_icon_black">Negre obsidiana</string>
-    <string name="app_icon_black_sub">Logotip negre amb línies blanques</string>
-    <string name="settings_lastwave_theme">Tema distintiu de LastWave</string>
-    <string name="settings_lastwave_theme_sub">Paleta exclusiva del logotip • Electric Lime i Obsidian Teal</string>
+    <string name="app_icon_default_sub">Original Violeta Elèctric i accent Lavanda</string>
+    <string name="app_icon_desktop">Pulse</string>
+    <string name="app_icon_desktop_sub">Logotip de matriu de punts Pulse sobre negre</string>
+    <string name="app_icon_white">Pearl</string>
+    <string name="app_icon_white_sub">Blanc Pearl amb logotip negre</string>
+    <string name="app_icon_black">Void</string>
+    <string name="app_icon_black_sub">Negre Void amb logotip blanc</string>
+    <string name="settings_lastwave_theme">Tema distintiu de SoundDrop</string>
+    <string name="settings_lastwave_theme_sub">Paleta de logotip a mida • Violeta Elèctric i accent Lavanda</string>
     <string name="settings_amoled">Mode AMOLED</string>
     <string name="settings_amoled_sub">Fons negre pur (només en mode fosc)</string>
     <string name="settings_legacy_colors">Utilitza els colors clàssics</string>
@@ -219,7 +221,7 @@
     <string name="settings_keep_lyrics_screen_awake">Mantén la pantalla encesa a les lletres</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Evita que la pantalla s\'apagui mentre veus les lletres</string>
     <string name="settings_stop_on_recents">Atura la reproducció en lliscar l\'aplicació</string>
-    <string name="settings_stop_on_recents_on">Treure LastWave de Recents atura la reproducció</string>
+    <string name="settings_stop_on_recents_on">Treure SoundDrop de Recents atura la reproducció</string>
     <string name="settings_stop_on_recents_off">La reproducció continua en segon pla després de sortir de Recents</string>
     <string name="settings_pause_on_zero_volume">Pausa la reproducció a volum 0</string>
     <string name="settings_pause_on_zero_volume_desc">Pausa automàticament la reproducció quan el volum multimèdia arriba a 0</string>
@@ -254,7 +256,7 @@
     <string name="storage_cache_last_cleared">Últim buidatge %1$s • %2$s alliberats</string>
     <string name="storage_cache_limit">Límit de mida de la memòria cau</string>
     <string name="storage_cache_limit_summary">Límit de memòria cau seleccionat: %1$s • Màxim disponible: %2$s. Els elements més antics s\'eliminen segons calgui; les baixades queden excloses.</string>
-    <string name="storage_quality_note">Les caràtules utilitzen miniatures més petites amb dades mòbils. Si ja hi ha una portada d\'alta resolució a la memòria cau, LastWave la reutilitza sense tornar-la a baixar.</string>
+    <string name="storage_quality_note">Les caràtules utilitzen miniatures més petites amb dades mòbils. Si ja hi ha una portada d\'alta resolució a la memòria cau, SoundDrop la reutilitza sense tornar-la a baixar.</string>
     <string name="storage_clear_cache">Buida la memòria cau</string>
     <string name="storage_clear_cache_title">Vols buidar les caràtules i l\'àudio de la memòria cau?</string>
     <string name="storage_clear_cache_message">Això elimina les caràtules i l\'àudio en línia de la memòria cau. La música baixada romandrà al dispositiu.</string>
@@ -280,8 +282,8 @@
     <string name="settings_diagnostics_sub">Comparteix registres per solucionar problemes</string>
     <string name="settings_check_updates">Cerca actualitzacions</string>
     <string name="settings_source_code">Codi font</string>
-    <string name="settings_desktop_app">Baixa l\'aplicació d\'escriptori</string>
-    <string name="about_made_by">Creat per l\'equip de LastWave</string>
+    <string name="settings_desktop_app">Aplicació d\'escriptori molt aviat!</string>
+    <string name="about_made_by">Creat per l\'equip de SoundDrop</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Cancel·la</string>
     <string name="common_done">Fet</string>
@@ -484,7 +486,7 @@
     <string name="dialog_clear_all_text">Això elimina les teves credencials, llistes de reproducció, cançons baixades i dades a la memòria cau. Això no es pot desfer.</string>
     <string name="dialog_clear_all_confirm">Esborra-ho tot</string>
     <string name="dialog_disconnect_yt_title">Vols desconnectar YouTube Music?</string>
-    <string name="dialog_disconnect_yt_text">Les llistes de reproducció ja reflectides al teu compte s\'hi quedaran, però LastWave deixarà de sincronitzar-se i oblidarà la connexió.</string>
+    <string name="dialog_disconnect_yt_text">Les llistes de reproducció ja reflectides al teu compte s\'hi quedaran, però SoundDrop deixarà de sincronitzar-se i oblidarà la connexió.</string>
     <string name="dialog_logout_title">Vols tancar la sessió de Last.fm?</string>
     <string name="dialog_logout_text">Es conservaran les teves llistes de reproducció i les dades a la memòria cau.</string>
     <!-- Settings Search -->
@@ -720,7 +722,7 @@
     <string name="menu_start_mix_short">Inicia un mix</string>
     <string name="menu_audio_details">Detalls de l\'àudio</string>
     <string name="menu_cast_short">Envia</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">SoundDrop Jam</string>
     <string name="settings_jam_sub">Escolteu junts en temps real \u2022 Crea o uneix-te amb un codi</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Més recents primer</string>
@@ -757,6 +759,7 @@
     <string name="pl_create_cd">Crea una llista personalitzada</string>
     <string name="pl_sort_cd">Ordena les llistes</string>
     <string name="pl_sort_label">Ordena</string>
+    <string name="pl_empty_hint">Ves a Genera per crear el teu primer mix.</string>
     <string name="pl_pinned_cd">Fixada</string>
     <string name="pl_yt_tracks">%1$d pistes</string>
     <string name="pl_yt_connected">Compte connectat</string>
@@ -765,6 +768,8 @@
     <string name="pl_options_cd">Opcions de la llista</string>
     <string name="pl_pin">Fixa</string>
     <string name="pl_unpin">Deixa de fixar</string>
+    <string name="pl_regenerate">Torna a generar</string>
+    <string name="pl_regenerating">Tornant a generar…</string>
     <string name="pl_format_csv_desc">Compatible amb fulls de càlcul</string>
     <string name="pl_format_m3u_desc">Fitxer de llista per a reproductors multimèdia</string>
     <!-- Playlist detail -->
@@ -790,6 +795,7 @@
     <string name="pd_reorder_hint">Canvia a Ordre personalitzat per reordenar</string>
     <string name="playlist_rearrange_songs">Reordena les cançons</string>
     <string name="playlist_rearrange_clear_search">Esborra la cerca per reordenar les cançons</string>
+    <string name="pd_building">Creant una llista de reproducció nova…</string>
     <string name="pd_sort_custom">Ordre personalitzat</string>
     <string name="pd_sort_date">Data d\'addició</string>
     <string name="pd_sort_name">Nom</string>
@@ -805,6 +811,7 @@
     <string name="pd_reorder_unlocked_cd">Reordenació desbloquejada</string>
     <string name="pd_pin_top">Fixa a dalt</string>
     <string name="pd_unpin">Desfixa la llista de reproducció</string>
+    <string name="pd_regenerate_playlist">Regenera la llista de reproducció</string>
     <string name="pd_sync_yt">Sincronitza amb YouTube Music</string>
     <string name="pd_syncing_yt">Sincronitzant amb YouTube Music</string>
     <string name="pd_delete_item">Suprimeix la llista de reproducció</string>
@@ -873,14 +880,59 @@
     <string name="home_menu_cd">Menú</string>
     <string name="home_play">Reprodueix</string>
     <string name="home_mix">Mix</string>
-    <string name="login_dismiss">Descarta</string>
+    <!-- Generate -->
+    <string name="gen_mode_top">Pistes principals</string>
+    <string name="gen_mode_top_desc">Les teves pistes més reproduïdes de sempre</string>
+    <string name="gen_mode_recent">Pistes recents</string>
+    <string name="gen_mode_recent_desc">El que has estat escoltant darrerament</string>
+    <string name="gen_mode_song_radio">Ràdio de la cançó</string>
+    <string name="gen_mode_song_radio_desc">Ràdio de YouTube Music a partir de qualsevol cançó</string>
+    <string name="gen_mode_sim_artists">Artistes similars</string>
+    <string name="gen_mode_sim_artists_desc">Descobriment d\'artistes basat en SoundDrop</string>
+    <string name="gen_mode_tag">Per etiqueta / gènere</string>
+    <string name="gen_mode_tag_desc">Seleccions de gènere basades en SoundDrop</string>
+    <string name="gen_mode_mix">El meu mix</string>
+    <string name="gen_mode_mix_desc">Els teus gustos, mixos &amp; preferits locals</string>
+    <string name="gen_mode_reco">La meva recomanació</string>
+    <string name="gen_mode_reco_desc">35 descobriments basats en SoundDrop</string>
+    <string name="gen_mode_never">Mai escoltades</string>
+    <string name="gen_mode_never_desc">Nous descobriments que no has escoltat mai abans</string>
+    <string name="gen_mode_library">La meva biblioteca</string>
+    <string name="gen_mode_library_desc">Redescobreix els sons del teu passat</string>
+    <string name="gen_period_all">Des de sempre</string>
+    <string name="gen_period_12mo">12 mesos</string>
+    <string name="gen_period_6mo">6 mesos</string>
+    <string name="gen_period_3mo">3 mesos</string>
+    <string name="gen_period_1mo">1 mes</string>
+    <string name="gen_period_7d">7 dies</string>
+    <string name="gen_options">Opcions</string>
+    <string name="gen_hint_recent">Utilitza els teus scrobbles més recents</string>
+    <string name="gen_hint_mix">Pistes principals, reproduccions recents, temes menys coneguts i ràdio de YouTube sense compte.</string>
+    <string name="gen_hint_reco">%1$d pistes de motor dual, respectant les teves exclusions</string>
+    <string name="gen_hint_never">Nous descobriments adaptats al teu gust, excloent estrictament les cançons que ja has escoltat a l\'historial d\'escolta, a la biblioteca i als m\'agrada.</string>
+    <string name="gen_track_count">Nombre de pistes: %1$d</string>
+    <string name="gen_track_count_fixed">Nombre de pistes: %1$d (fix)</string>
+    <string name="gen_build_radio">Crea ràdio de la cançó</string>
+    <string name="gen_generate">Genera llista de reproducció</string>
+    <string name="gen_dismiss">Descarta</string>
+    <string name="gen_period_label">Període de temps</string>
+    <string name="gen_tag_label">Gènere o etiqueta</string>
+    <string name="gen_tag_hint">p. ex. rock, lofi, jazz…</string>
+    <string name="gen_seed_track">Pista de partida</string>
+    <string name="gen_seed_track_desc">Tria qualsevol cançó; la seva ràdio de YouTube sense compte es combina amb la similitud de Last.fm.</string>
+    <string name="gen_track_name_hint">Nom de la pista…</string>
+    <string name="gen_search">Cerca</string>
+    <string name="gen_seed_artist">Artista de partida</string>
+    <string name="gen_artist_name_hint">Nom de l\'artista…</string>
+    <string name="gen_load_top_tracks">Carrega les meves pistes principals</string>
+    <string name="gen_load_top_artists">Carrega els meus artistes principals</string>
     <!-- Search -->
     <string name="search_cd">Cerca</string>
     <string name="search_clear_cd">Esborra</string>
     <string name="search_voice_cd">Cerca per veu</string>
     <string name="search_voice_prompt">Digues una cançó, artista o àlbum per cercar</string>
     <string name="search_voice_unavailable">La cerca per veu no està disponible en aquest dispositiu.</string>
-    <string name="search_hint_yt">Cerca a YouTube Music…</string>
+    <string name="search_hint_yt">Cerca a SoundDrop…</string>
     <string name="search_hint_local">Cerca cançons, àlbums i artistes locals…</string>
     <string name="search_tab_tracks">Pistes</string>
     <string name="search_tab_local">Local</string>
@@ -991,7 +1043,7 @@
     <string name="set_lfm_disc_title">Vols desconnectar Last.fm?</string>
     <string name="set_lfm_disc_text">Els scrobbles globals s\'aturen temporalment. Les teves estadístiques canvien a l\'historial d\'escolta local — no s\'elimina res.</string>
     <string name="set_lfm_disc_btn">Desconnecta</string>
-    <string name="set_about_title">LastWave</string>
+    <string name="set_about_title">SoundDrop</string>
     <string name="set_color_title">Color personalitzat</string>
     <string name="set_hue">To</string>
     <string name="set_sat">Saturació</string>
@@ -1000,7 +1052,7 @@
     <string name="set_eq_enable">Activa l\'equalitzador</string>
     <string name="set_eq_custom">Personalitzat</string>
     <string name="set_yt_channel">Canal de YouTube</string>
-    <string name="set_yt_channel_sub">Tria de quin canal fa servir LastWave la biblioteca, els m\'agrada &amp; l\'historial</string>
+    <string name="set_yt_channel_sub">Tria de quin canal fa servir SoundDrop la biblioteca, els m\'agrada &amp; l\'historial</string>
     <string name="set_yt_loading">S\'estan carregant els canals…</string>
     <string name="set_yt_empty_title">No s\'ha trobat cap canal</string>
     <string name="set_yt_empty_sub">Comprova la connexió i torna-ho a provar.</string>
@@ -1038,18 +1090,18 @@
     <string name="set_usb_old">Requereix Android 10 o posterior</string>
     <string name="set_usb_on">usbdevfs directe al DAC • Bit-Perfect l\'activa automàticament</string>
     <string name="set_usb_off">Desactivat • Requereix un USB DAC i Bit-Perfect (o aquest interruptor)</string>
-    <string name="set_yt_hist_on">Activat • les cançons que escoltes a LastWave, inclosos àudio sense pèrdua &amp; baixades, apareixen al teu historial de YouTube Music</string>
-    <string name="set_yt_hist_off">Desactivat • el que escoltes a LastWave no s\'afegeix al teu historial de YouTube Music</string>
+    <string name="set_yt_hist_on">Activat • les cançons que escoltes a SoundDrop, inclosos àudio sense pèrdua &amp; baixades, apareixen al teu historial de YouTube Music</string>
+    <string name="set_yt_hist_off">Desactivat • el que escoltes a SoundDrop no s\'afegeix al teu historial de YouTube Music</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">Activat • la pista, la qualitat i la caràtula es mostren al teu perfil de Discord</string>
-    <string name="set_discord_off">Desactivat • LastWave no es mostra al teu perfil de Discord</string>
+    <string name="set_discord_off">Desactivat • SoundDrop no es mostra al teu perfil de Discord</string>
     <string name="set_discord_paused_title">Mostra en pausa</string>
     <string name="set_discord_paused_on">Activat • la targeta d\'En pausa es manté visible fins a 10 minuts</string>
     <string name="set_discord_paused_off">Desactivat • la targeta s\'esborra tan bon punt pauses la reproducció</string>
-    <string name="set_tg_sub">Uneix-te a @clashprojects a Telegram</string>
+    <string name="set_tg_sub">Uneix-te a @xaero_community a Telegram</string>
     <string name="set_discord_support">Assistència a Discord</string>
     <string name="set_discord_support_sub">Uneix-te a la nostra comunitat de Discord</string>
-    <string name="set_more_apps_sub">Uneix-te a @MaterialYouApp a Telegram</string>
+    <string name="set_more_apps_sub">Uneix-te a Kurogane Labs a Telegram</string>
     <string name="toast_no_browser_tg">No hi ha cap navegador compatible ni aplicació de Telegram disponible</string>
     <string name="toast_no_browser">No hi ha cap navegador compatible disponible</string>
     <string name="toast_no_browser_plain">No hi ha cap navegador disponible</string>
@@ -1071,9 +1123,9 @@
     <string name="toast_sync_fail">Error en sincronitzar la llista de reproducció: %1$s</string>
     <string name="toast_synced">S\'han sincronitzat %1$d llista(es) de reproducció des del JSON local</string>
     <string name="toast_restored">S\'han restaurat %1$d llista(es) de reproducció%2$s</string>
-    <string name="toast_newer_backup">Aquesta còpia de seguretat es va crear amb una versió més recent de LastWave</string>
-    <string name="toast_not_backup">Aquest fitxer no sembla una còpia de seguretat de LastWave</string>
-    <string name="toast_not_json">Això no és una còpia de seguretat de LastWave ni un JSON de llista de reproducció</string>
+    <string name="toast_newer_backup">Aquesta còpia de seguretat es va crear amb una versió més recent de SoundDrop</string>
+    <string name="toast_not_backup">Aquest fitxer no sembla una còpia de seguretat de SoundDrop</string>
+    <string name="toast_not_json">Això no és una còpia de seguretat de SoundDrop ni un JSON de llista de reproducció</string>
     <string name="toast_empty_file">El fitxer seleccionat és buit o il·legible</string>
     <string name="toast_restore_fail">Error en restaurar: %1$s</string>
     <string name="toast_restore_read">Error de lectura en restaurar: %1$s</string>
@@ -1275,6 +1327,7 @@
     <string name="ge_beyond_top">Més enllà del teu gènere principal</string>
     <string name="ge_strength_percent">%1$d%%</string>
     <string name="ge_updating">Actualitzant gèneres</string>
+    <string name="ge_tracks">Les teves pistes</string>
     <string name="ge_discover">Descobreix-ne més</string>
     <string name="ge_no_tracks">No s\'han trobat pistes</string>
     <!-- Login -->
@@ -1302,7 +1355,7 @@
     <string name="lyshare_mode_lyrics">Lletra</string>
     <string name="lyshare_action_share">Comparteix</string>
     <string name="lyshare_action_save">Desa</string>
-    <string name="lyshare_saved_to_gallery">Desat a Pictures/LastWave</string>
+    <string name="lyshare_saved_to_gallery">Desat a Pictures/SoundDrop</string>
     <string name="lyshare_save_failed">No s\'ha pogut desar la imatge</string>
     <string name="lyshare_share_failed">No s\'ha pogut compartir la imatge</string>
     <string name="lyshare_button_cd">Comparteix la lletra</string>
@@ -1317,10 +1370,11 @@
     <string name="lyshare_color_white">Blanc</string>
     <string name="lyshare_color_black">Negre</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">Llima LastWave</string>
+    <string name="lyshare_color_brand">Violeta SoundDrop</string>
     <string name="lyshare_accessibility_line_selected">Seleccionada, línia %1$d de %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Línia %1$d de %2$d</string>
     <!-- Remaining screen strings -->
+    <string name="gen_progress_title">S\'està generant la llista</string>
     <string name="disc_error_title">Alguna cosa ha anat malament</string>
     <string name="disc_empty_title">Encara no hi ha recomanacions</string>
     <string name="disc_empty_hint">Escolta més música a Last.fm i arrossega per actualitzar.</string>
@@ -1438,8 +1492,8 @@
     <string name="autoeq_gain_label">Guany (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Correcció aplicada per LastWave (canvia les mostres, el mesclador d\'Android encara s\'omet)</string>
-    <string name="signal_verdict_direct_eq">S\'ha omès el mesclador d\'Android. LastWave aplica la vostra correcció AutoEQ i, a continuació, les mostres van directament al HAL.</string>
+    <string name="signal_detail_autoeq">Correcció aplicada per SoundDrop (canvia les mostres, el mesclador d\'Android encara s\'omet)</string>
+    <string name="signal_verdict_direct_eq">S\'ha omès el mesclador d\'Android. SoundDrop aplica la vostra correcció AutoEQ i, a continuació, les mostres van directament al HAL.</string>
     <string name="signal_direct_eq">DIRECTE + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Recomanacions</string>
@@ -1464,7 +1518,7 @@
     <string name="recognize_identifying">S\'està identificant…</string>
     <string name="recognize_cancel">Cancel·la</string>
     <string name="recognize_close">Tancar</string>
-    <string name="recognize_search">Cerca a LastWave</string>
+    <string name="recognize_search">Cerca a SoundDrop</string>
     <string name="recognize_error_playback">Aquesta cançó no s\'ha pogut obrir. Comprova la teva connexió i torna-ho a provar.</string>
     <string name="recognize_retry">Torna-ho a provar</string>
     <string name="recognize_open_settings">Obre la configuració</string>
