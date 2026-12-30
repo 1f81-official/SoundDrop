@@ -6,6 +6,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import com.lastwave.app.widget.WidgetActions
+import kotlinx.coroutines.delay
 
 /**
  * SoundDrop Media widget, Dynamic mode (4x2). Lives in its own package so LastWave updates never
@@ -16,6 +17,11 @@ import com.lastwave.app.widget.WidgetActions
  * The buttons control SoundDrop's own player only ([SdOwnPlayer]).
  */
 open class SdMediaWidgetProvider : AppWidgetProvider() {
+
+    internal companion object {
+        const val ACTION_SD_LIKE = "com.lastwave.app.widget.sd.action.LIKE"
+        private const val LIKE_SETTLE_MS = 600L
+    }
 
     override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
         renderAsync(context, appWidgetIds)
@@ -50,7 +56,8 @@ open class SdMediaWidgetProvider : AppWidgetProvider() {
 
     override fun onReceive(context: Context, intent: Intent) {
         val action = intent.action
-        if (action == WidgetActions.ACTION_TOGGLE ||
+        if (action == ACTION_SD_LIKE ||
+            action == WidgetActions.ACTION_TOGGLE ||
             action == WidgetActions.ACTION_NEXT ||
             action == WidgetActions.ACTION_PREV
         ) {
@@ -58,6 +65,12 @@ open class SdMediaWidgetProvider : AppWidgetProvider() {
             SdMediaWidgetController.launch {
                 try {
                     when (action) {
+                        ACTION_SD_LIKE -> {
+                            SdOwnPlayer.like(context)
+                            // Liking changes no saved playback data, so redraw once the player has applied it.
+                            delay(LIKE_SETTLE_MS)
+                            runCatching { SdMediaWidgetController.render(context, null, mediaOnly = true) }
+                        }
                         WidgetActions.ACTION_TOGGLE -> SdOwnPlayer.toggle(context)
                         WidgetActions.ACTION_NEXT -> SdOwnPlayer.skip(context, next = true)
                         WidgetActions.ACTION_PREV -> SdOwnPlayer.skip(context, next = false)

@@ -1,42 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- LED-style blink: each dot group dips to 25% on its own clock. The accelerate interpolator keeps
-     a group lit most of the time, so it reads as a blink rather than a slow fade. -->
+<!-- LED-style blink: each scattered group switches on and off on its own clock (sd_led_N). A group's
+     glow (hN) shares its dots' animator so both go out together. -->
 <animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:aapt="http://schemas.android.com/aapt"
     android:drawable="@drawable/sd_logo_dots">
-    <target android:name="g0">
-        <aapt:attr name="android:animation">
-            <objectAnimator android:propertyName="strokeAlpha" android:valueFrom="1" android:valueTo="0.25"
-                android:duration="900" android:repeatCount="infinite" android:repeatMode="reverse"
-                android:interpolator="@android:interpolator/accelerate_quint" />
-        </aapt:attr>
-    </target>
-    <target android:name="g1">
-        <aapt:attr name="android:animation">
-            <objectAnimator android:propertyName="strokeAlpha" android:valueFrom="1" android:valueTo="0.25"
-                android:duration="1300" android:startOffset="300" android:repeatCount="infinite" android:repeatMode="reverse"
-                android:interpolator="@android:interpolator/accelerate_quint" />
-        </aapt:attr>
-    </target>
-    <target android:name="g2">
-        <aapt:attr name="android:animation">
-            <objectAnimator android:propertyName="strokeAlpha" android:valueFrom="1" android:valueTo="0.25"
-                android:duration="1100" android:startOffset="600" android:repeatCount="infinite" android:repeatMode="reverse"
-                android:interpolator="@android:interpolator/accelerate_quint" />
-        </aapt:attr>
-    </target>
-    <target android:name="g3">
-        <aapt:attr name="android:animation">
-            <objectAnimator android:propertyName="strokeAlpha" android:valueFrom="1" android:valueTo="0.25"
-                android:duration="1700" android:startOffset="150" android:repeatCount="infinite" android:repeatMode="reverse"
-                android:interpolator="@android:interpolator/accelerate_quint" />
-        </aapt:attr>
-    </target>
-    <target android:name="g4">
-        <aapt:attr name="android:animation">
-            <objectAnimator android:propertyName="strokeAlpha" android:valueFrom="1" android:valueTo="0.25"
-                android:duration="1500" android:startOffset="450" android:repeatCount="infinite" android:repeatMode="reverse"
-                android:interpolator="@android:interpolator/accelerate_quint" />
-        </aapt:attr>
-    </target>
+    <target android:name="g0" android:animation="@animator/sd_led_0" />
+    <target android:name="h0" android:animation="@animator/sd_led_0" />
+    <target android:name="g1" android:animation="@animator/sd_led_1" />
+    <target android:name="h1" android:animation="@animator/sd_led_1" />
+    <target android:name="g2" android:animation="@animator/sd_led_2" />
+    <target android:name="h2" android:animation="@animator/sd_led_2" />
+    <target android:name="g3" android:animation="@animator/sd_led_3" />
+    <target android:name="h3" android:animation="@animator/sd_led_3" />
+    <target android:name="g4" android:animation="@animator/sd_led_4" />
+    <target android:name="h4" android:animation="@animator/sd_led_4" />
+    <target android:name="g5" android:animation="@animator/sd_led_5" />
+    <target android:name="h5" android:animation="@animator/sd_led_5" />
+    <target android:name="g6" android:animation="@animator/sd_led_6" />
+    <target android:name="h6" android:animation="@animator/sd_led_6" />
+    <target android:name="g7" android:animation="@animator/sd_led_7" />
+    <target android:name="h7" android:animation="@animator/sd_led_7" />
 </animated-vector>

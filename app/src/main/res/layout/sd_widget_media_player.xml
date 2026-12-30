@@ -142,4 +142,13 @@
                 android:textSize="12sp" />
         </LinearLayout>
     </LinearLayout>
+
+    <!-- Like (Liked Songs), top right; icon, padding and visibility are set in code. -->
+    <ImageView
+        android:id="@+id/sd_like"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:contentDescription="@string/wave_widget_like"
+        android:visibility="gone" />
 </FrameLayout>

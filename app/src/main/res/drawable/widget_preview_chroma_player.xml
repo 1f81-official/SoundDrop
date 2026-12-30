@@ -25,6 +25,7 @@
             <path android:fillColor="#B3FFD9A0" android:pathData="M201,46a11,11 0 1,0 22,0a11,11 0 1,0 -22,0Z" />
             <path android:fillColor="#FF2B2830" android:pathData="M209.5,46a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0Z" />
             <path android:fillColor="#80000000" android:pathData="M24,0H276Q300,0 300,24V104Q300,128 276,128H24Q0,128 0,104V24Q0,0 24,0Z" />
+            <path android:strokeColor="#FFFCE9F3" android:strokeWidth="2" android:strokeLineJoin="round" android:pathData="M278,28l-7,-6.5c-3,-3 -2,-8.5 2,-9c2,-0.3 4,0.8 5,2.6c1,-1.8 3,-2.9 5,-2.6c4,0.5 5,6 2,9Z" />
             <group android:translateY="4">
             <path android:strokeColor="#FFFCE9F3" android:strokeWidth="2.3" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="@string/sd_preview_player_title" />
             <path android:strokeColor="#9AFCE9F3" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="@string/sd_preview_player_artist" />

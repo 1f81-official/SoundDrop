@@ -4,6 +4,7 @@ import android.content.Context
 import android.media.session.MediaController
 import android.media.session.MediaSession
 import android.media.session.PlaybackState
+import com.lastwave.app.playback.ACTION_LIKE
 import com.lastwave.app.widget.ActiveMediaSessionHolder
 import com.lastwave.app.widget.WidgetSnapshot
 import com.lastwave.app.widget.WidgetUpdater
@@ -42,6 +43,12 @@ internal object SdOwnPlayer {
         // Flip the saved state straight away so the button responds instantly; the player service
         // publishes the confirmed state a moment later.
         if (ok) WidgetUpdater.setPlaying(context, !playing)
+    }
+
+    /** Toggles Liked Songs through the same session command as the notification's like button. */
+    fun like(context: Context) {
+        val controller = controller(context) ?: return
+        runCatching { controller.transportControls.sendCustomAction(ACTION_LIKE, null) }
     }
 
     fun skip(context: Context, next: Boolean) {

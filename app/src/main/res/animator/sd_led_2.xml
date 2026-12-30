@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android" android:propertyName="strokeAlpha" android:valueFrom="1" android:valueTo="0.18" android:duration="1370" android:startOffset="250" android:repeatCount="infinite" android:repeatMode="reverse" android:interpolator="@interpolator/sd_led_step" />

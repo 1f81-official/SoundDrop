@@ -4,6 +4,7 @@ import android.content.Context
 import android.media.MediaMetadata
 import android.media.session.PlaybackState
 import android.os.SystemClock
+import com.lastwave.app.playback.ACTION_LIKE
 import com.lastwave.app.widget.WidgetSnapshot
 
 /**
@@ -27,6 +28,8 @@ internal data class SdMediaModel(
     val durationMs: Long,
     /** Progress 0..1. */
     val fraction: Float,
+    /** The track is in Liked Songs, as reported by SoundDrop's notification like button. */
+    val isLiked: Boolean = false,
 ) {
     companion object {
         fun read(context: Context): SdMediaModel {
@@ -42,7 +45,12 @@ internal data class SdMediaModel(
             val controller = SdOwnPlayer.controller(context)
             var durationMs = 0L
             var positionMs = -1L
+            var liked = false
             if (controller != null) {
+                runCatching {
+                    liked = controller.playbackState?.customActions.orEmpty()
+                        .any { it.action == ACTION_LIKE && it.name.startsWith("Unlike") }
+                }
                 runCatching {
                     val duration = controller.metadata?.getLong(MediaMetadata.METADATA_KEY_DURATION) ?: 0L
                     val state = controller.playbackState
@@ -75,6 +83,7 @@ internal data class SdMediaModel(
                 positionMs = positionMs,
                 durationMs = durationMs,
                 fraction = fraction,
+                isLiked = liked,
             )
         }
     }

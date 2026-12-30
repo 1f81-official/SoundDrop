@@ -1,7 +1,9 @@
 package com.lastwave.app.widget.sd
 
+import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.content.Context
+import android.content.Intent
 import android.content.res.Configuration
 import android.os.Build
 import android.os.SystemClock
@@ -54,6 +56,7 @@ internal object SdMediaWidgetViews {
     private const val TILE_DP = 38f
     private const val TILE_GAP_DP = 8f
     private const val ICON_DP = 32f
+    private const val LIKE_DP = 20f
     private const val TIME_SP = 12f
     private const val TITLE_SP = 17f
     private const val ARTIST_SP = 12f
@@ -195,6 +198,24 @@ internal object SdMediaWidgetViews {
         views.setImageViewBitmap(
             R.id.sd_next, SdMediaIcons.icon(context, R.drawable.ic_widget_skip_next, px(ICON_DP), style.foreground),
         )
+
+        // Like button: only while the player runs, filled and accented once the track is liked.
+        if (model.usable && model.controllable) {
+            views.setViewVisibility(R.id.sd_like, View.VISIBLE)
+            views.setViewPadding(R.id.sd_like, pad, pad, pad, pad)
+            val heart = if (model.isLiked) R.drawable.ic_wave_widget_favorite_filled else R.drawable.ic_wave_widget_favorite
+            val heartColor = if (model.isLiked) style.fill else style.foreground
+            views.setImageViewBitmap(R.id.sd_like, SdMediaIcons.icon(context, heart, px(LIKE_DP), heartColor))
+            val like = Intent(context, SdMediaWidgetProvider::class.java).setAction(SdMediaWidgetProvider.ACTION_SD_LIKE)
+            views.setOnClickPendingIntent(
+                R.id.sd_like,
+                PendingIntent.getBroadcast(
+                    context, 0, like, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+                ),
+            )
+        } else {
+            views.setViewVisibility(R.id.sd_like, View.GONE)
+        }
 
         views.setTextColor(R.id.sd_position, style.secondary)
         views.setTextColor(R.id.sd_duration, style.secondary)

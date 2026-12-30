@@ -74,12 +74,8 @@ internal object SdMediaWidgetController {
     private val providerClasses: List<Class<*>> = listOf(
         SdMediaWidgetProvider::class.java,
         SdMediaWidgetNormalProvider::class.java,
-        SdNothingDarkWidgetProvider::class.java,
-        SdNothingLightWidgetProvider::class.java,
         SdNothingSystemWidgetProvider::class.java,
         SdNothingColorWidgetProvider::class.java,
-        SdDeckDarkWidgetProvider::class.java,
-        SdDeckLightWidgetProvider::class.java,
         SdDeckSystemWidgetProvider::class.java,
         SdDeckColorWidgetProvider::class.java,
     )
@@ -175,19 +171,15 @@ internal object SdMediaWidgetController {
 
         val dynamicIds = idsOf(SdMediaWidgetProvider::class.java)
         val normalIds = idsOf(SdMediaWidgetNormalProvider::class.java)
-        val darkIds = idsOf(SdNothingDarkWidgetProvider::class.java)
-        val lightIds = idsOf(SdNothingLightWidgetProvider::class.java)
         val systemIds = idsOf(SdNothingSystemWidgetProvider::class.java)
         val colorIds = idsOf(SdNothingColorWidgetProvider::class.java)
-        val deckDarkIds = idsOf(SdDeckDarkWidgetProvider::class.java)
-        val deckLightIds = idsOf(SdDeckLightWidgetProvider::class.java)
         val deckSystemIds = idsOf(SdDeckSystemWidgetProvider::class.java)
         val deckColorIds = idsOf(SdDeckColorWidgetProvider::class.java)
-        val deckIds = deckDarkIds + deckLightIds + deckSystemIds + deckColorIds
+        val deckIds = deckSystemIds + deckColorIds
 
         // Everything with a progress display gets light ticks: Chroma / Mono and the Decks.
         val mediaPlaced = dynamicIds + normalIds + deckIds
-        val placed = mediaPlaced + darkIds + lightIds + systemIds + colorIds
+        val placed = mediaPlaced + systemIds + colorIds
         if (placed.isEmpty()) {
             lastKeys.clear()
             lastLevels.clear()
@@ -207,7 +199,7 @@ internal object SdMediaWidgetController {
         val artKey = if (model.usable) SdMediaArtResolver.resolve(model.artPath).key else "none"
         val baseKey = "${model.usable}|${model.title}|${model.artist}|${model.isPlaying}|" +
             "${model.controllable}|$artKey|$night"
-        val mediaKey = "$baseKey|${model.durationMs / 1000L}"
+        val mediaKey = "$baseKey|${model.durationMs / 1000L}|${model.isLiked}"
         val mediaLevel = SdMediaWidgetViews.progressLevel(model.fraction)
         val deckLevel = SdNothingWidgetViews.deckLevel(model)
         val now = SystemClock.elapsedRealtime()
@@ -222,12 +214,8 @@ internal object SdMediaWidgetController {
                 val updated = runCatching {
                     val views = when (id) {
                         in normalIds -> SdMediaWidgetViews.build(app, id, model, SdMediaMode.NORMAL)
-                        in darkIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.DARK)
-                        in lightIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.LIGHT)
                         in systemIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.SYSTEM)
                         in colorIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.SYSTEM, grayscale = false)
-                        in deckDarkIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.DARK, deck = true)
-                        in deckLightIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.LIGHT, deck = true)
                         in deckSystemIds -> SdNothingWidgetViews.build(app, id, model, SdNothingMode.SYSTEM, deck = true)
                         in deckColorIds -> SdNothingWidgetViews.build(
                             app, id, model, SdNothingMode.SYSTEM, grayscale = false, deck = true,
